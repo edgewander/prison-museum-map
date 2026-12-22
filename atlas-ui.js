@@ -143,7 +143,8 @@
   window.onload = function () {
     originalInit();
     updateMenu();
-    if (narrow.matches) map.setView([25,10],2);
+    if (narrow.matches) map.setView([25,10],1.5);
+    else map.fitBounds([[-65,-175],[78,175]],{padding:[16,16],maxZoom:3});
     refreshMarkerScale();
     map.on('zoomend',refreshMarkerScale);
     resizeMap();
