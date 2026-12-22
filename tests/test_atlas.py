@@ -17,6 +17,8 @@ with sync_playwright() as pw:
    if 'unpkg.com/leaflet@1.9.4/dist/leaflet.js' in u:r.fulfill(path='/tmp/map-leaflet.js',content_type='application/javascript')
    elif 'unpkg.com/leaflet@1.9.4/dist/leaflet.css' in u:r.fulfill(path='/tmp/map-leaflet.css',content_type='text/css')
    elif 'giscus.app/client.js' in u or 'html2canvas' in u:r.fulfill(body='',content_type='application/javascript')
+   elif 'tile.openstreetmap.org/' in u:r.abort()  # deterministic network-outage simulation
+   elif 'basemaps.cartocdn.com/' in u:raise AssertionError('Deprecated authenticated tiles requested')
    else:r.continue_()
   ctx.route('**/*',route)
   page=ctx.new_page()
@@ -28,6 +30,8 @@ with sync_playwright() as pw:
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
   assert page.locator('#total-count').inner_text()=='285'
   assert page.locator('#map').bounding_box()['height']>240
+  assert page.locator('.leaflet-atlas-world-pane path').count()>100, 'local geographic basemap missing'
+  assert 'Natural Earth' in page.locator('.leaflet-control-attribution').inner_text()
   if width==1440: page.screenshot(path=str(out/'atlas-desktop.png'))
   if width==390: page.screenshot(path=str(out/'atlas-mobile-map.png'))
   # mobile drawer / desktop list
@@ -42,6 +46,7 @@ with sync_playwright() as pw:
   page.wait_for_function('floatingVisible', timeout=5000)
   page.wait_for_timeout(300)
   assert page.locator('.floating-popup .popup-name').inner_text().find('东州监狱')>=0
+  page.wait_for_function("document.querySelector('.atlas-world-note').textContent.includes('暂不可用')", timeout=10000)
   b=page.locator('.floating-popup-inner').bounding_box()
   assert b['x']>=-1 and b['x']+b['width']<=width+1 and b['y']>=-1 and b['y']+b['height']<=height+1,(width,b)
   if width==390:page.screenshot(path=str(out/'atlas-mobile-detail.png'))
