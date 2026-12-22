@@ -25,15 +25,26 @@ with sync_playwright() as pw:
   errors=[]
   page.on('pageerror',lambda e: errors.append(str(e)))
   page.goto(url,wait_until='domcontentloaded',timeout=20000)
-  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===285',timeout=20000)
+  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===287',timeout=20000)
   page.wait_for_timeout(1200)
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
-  assert page.locator('#total-count').inner_text()=='285'
+  assert page.locator('#total-count').inner_text()=='287'
+  assert page.evaluate('MUSEUMS.length===287 && new Set(MUSEUMS.map(m=>m.id)).size===287')
+  assert page.evaluate('[286,287].every(id=>markers[id]&&MUSEUMS.find(m=>m.id===id).sources.length>1)')
   assert page.locator('#map').bounding_box()['height']>240
   assert page.locator('.leaflet-atlas-world-pane path').count()>100, 'local geographic basemap missing'
   assert 'Natural Earth' in page.locator('.leaflet-control-attribution').inner_text()
   if width==1440: page.screenshot(path=str(out/'atlas-desktop.png'))
   if width==390: page.screenshot(path=str(out/'atlas-mobile-map.png'))
+  if width==1440:
+   page.locator('#search-box').fill('尼什红十字')
+   assert page.locator('.museum-item').count()==1
+   page.locator('.museum-item .item-info').click()
+   page.wait_for_function('floatingVisible')
+   assert page.locator('.popup-sources a').count()==4
+   assert '300' in page.locator('.floating-popup .popup-body').inner_text()
+   page.locator('.floating-popup-close').click()
+   page.locator('#search-box').fill('')
   # mobile drawer / desktop list
   if width < 769: 
    page.locator('#hamburger-btn').click();page.wait_for_timeout(350)
@@ -55,7 +66,7 @@ with sync_playwright() as pw:
   assert page.locator('.popup-share-btn').is_visible()
   saved=page.evaluate('localStorage.getItem("prison_checked")')
   page.reload(wait_until='domcontentloaded')
-  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===285')
+  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===287')
   assert page.evaluate('localStorage.getItem("prison_checked")')==saved
   for key in ['events','routes','history','travel','giscus']:
    page.locator(f'[data-atlas-panel="{key}"]').click()
@@ -70,7 +81,7 @@ with sync_playwright() as pw:
   assert not page.locator('#stats-overlay').is_visible()
   if width < 769:page.locator('#hamburger-btn').click()
   page.locator('#btn-timeline').click()
-  assert page.locator('.tl-item').count()==285
+  assert page.locator('.tl-item').count()==287
   if width < 769:page.locator('#drawer-close-btn').click()
   else:
    page.locator('#hamburger-btn').click();assert not page.locator('#sidebar').is_visible()
