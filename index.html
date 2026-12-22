@@ -767,6 +767,8 @@
   .ha-overlay-back { color: #4a9eff; cursor: pointer; font-size: 14px; padding: 12px 0; display: inline-block; }
   .ha-overlay-back:hover { text-decoration: underline; }
 </style>
+<link rel="stylesheet" href="atlas-ui.css">
+<meta name="description" content="狱望 PRISON ART：探索世界监狱博物馆、历史遗址、监狱建筑与人文旅行。">
 </head>
 <body>
 
@@ -775,10 +777,10 @@
     <span class="title-icon">🏛️</span>
     <div>
       <h1>世界监狱博物馆地图</h1>
-      <div class="subtitle">探索历史的暗角，品味救赎与自由</div>
+      <div class="subtitle">PRISON ART · 世界监狱文化地图</div>
     </div>
   </div>
-  <div id="stats-bar" onclick="showStats()" title="点击查看打卡统计详情">
+  <button type="button" id="stats-bar" onclick="showStats()" title="点击查看打卡统计详情" aria-label="查看打卡统计">
     <div class="stat-item">
       <div class="stat-num" id="total-count">0</div>
       <div class="stat-label">总计景点</div>
@@ -787,9 +789,9 @@
       <div class="stat-num" id="checked-count" style="color:#51cf66;">0</div>
       <div class="stat-label">已打卡</div>
     </div>
-    <div id="progress-text">开始你的旅程吧！</div>
-  </div>
-  <button id="hamburger-btn" onclick="openDrawer()" title="打开列表">☰</button>
+    <span id="progress-text">开始你的旅程吧！</span>
+  </button>
+  <button type="button" id="hamburger-btn" onclick="openDrawer()" aria-controls="sidebar" aria-expanded="true">地点</button>
 </div>
 
 <!-- 移动端抽屉遮罩 -->
@@ -797,10 +799,10 @@
 
 <div id="app">
   <div id="sidebar">
-    <button id="drawer-close-btn" onclick="closeDrawer()" title="关闭">✕</button>
+    <button type="button" id="drawer-close-btn" onclick="closeDrawer()" aria-label="关闭地点列表">✕</button>
     <div id="sidebar-header">
-      <h2>🔍 博物馆列表</h2>
-      <input type="text" id="search-box" placeholder="搜索名称、城市、国家…" oninput="filterList()">
+      <h2>探索地点</h2>
+      <input type="text" id="search-box" aria-label="搜索地点" placeholder="搜索名称、城市、国家…" oninput="filterList()">
     </div>
     <div id="region-filter">
       <button class="region-btn active" onclick="setRegion('全部', this)">全部</button>
@@ -816,10 +818,10 @@
       <button class="region-btn" onclick="setRegion('南美洲', this)">南美洲</button>
     </div>
     <div id="view-toggle">
-      <button class="view-btn active" id="btn-all" onclick="setView('all', this)">📍 全部</button>
-      <button class="view-btn" id="btn-unchecked" onclick="setView('unchecked', this)">⭕ 未打卡</button>
-      <button class="view-btn" id="btn-checked" onclick="setView('checked', this)">✅ 已打卡</button>
-      <button class="view-btn" id="btn-timeline" onclick="setView('timeline', this)">⏳ 时间轴</button>
+      <button class="view-btn active" id="btn-all" onclick="setView('all', this)">全部</button>
+      <button class="view-btn" id="btn-unchecked" onclick="setView('unchecked', this)">未打卡</button>
+      <button class="view-btn" id="btn-checked" onclick="setView('checked', this)">已打卡</button>
+      <button class="view-btn" id="btn-timeline" onclick="setView('timeline', this)">时间轴</button>
     </div>
     <div id="museum-list"></div>
   </div>
@@ -853,6 +855,14 @@
         <div class="panel-body giscus-body"><div class="giscus"></div></div>
       </div>
     </div>
+    <nav id="atlas-dock" aria-label="地图内容导航">
+      <button type="button" class="atlas-tab" data-atlas-panel="map" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg><span>地图</span></button>
+      <button type="button" class="atlas-tab" data-atlas-panel="events" aria-pressed="false" aria-controls="bottom-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>日历</span></button>
+      <button type="button" class="atlas-tab" data-atlas-panel="routes" aria-pressed="false" aria-controls="bottom-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 5h9a4 4 0 010 8H8a3 3 0 000 6h9"/></svg><span>线路</span></button>
+      <button type="button" class="atlas-tab" data-atlas-panel="history" aria-pressed="false" aria-controls="bottom-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5M4 9h16M6 10v8M10 10v8M14 10v8M18 10v8M3 20h18"/></svg><span>历史</span></button>
+      <button type="button" class="atlas-tab" data-atlas-panel="travel" aria-pressed="false" aria-controls="bottom-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 3v18M11 8h6M11 12h6M11 16h4"/></svg><span>游记</span></button>
+      <button type="button" class="atlas-tab" data-atlas-panel="giscus" aria-pressed="false" aria-controls="bottom-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11a9 9 0 01-9 9H4l2-4a9 9 0 1115-5z"/><path d="M8 11h8"/></svg><span>留言</span></button>
+    </nav>
   </div>
 </div>
 
@@ -1200,24 +1210,9 @@ const MUSEUMS = [{id:1, name:"满洲里沙俄监狱陈列馆", region:"东亚", 
 let currentRegion = '全部';
 let currentView = 'all';
 let searchText = '';
-// === 自动迁移旧ID打卡记录（必须在 checkedSet 初始化之前执行）===
-(function(){
-  var m={1:10,2:8,3:7,4:13,5:17,6:16,7:14,8:15,10:4,11:1,12:28,13:19,14:20,15:25,16:24,17:21,18:22,19:26,21:18,22:23,23:37,24:34,25:36,26:35,27:48,28:49,29:47,30:50,31:46,32:44,33:43,34:42,35:41,36:40,37:39,38:161,39:160,40:141,41:162,42:150,43:166,44:165,45:146,46:148,47:151,48:143,49:153,50:52,51:94,52:93,53:97,54:96,55:95,56:98,58:99,59:56,60:57,61:107,62:108,63:109,64:110,65:67,66:122,67:121,68:101,69:58,70:75,71:70,72:74,73:72,74:76,75:73,76:69,77:68,78:65,79:64,80:63,81:60,82:62,83:54,84:129,85:133,86:131,87:130,88:132,89:128,90:119,91:125,92:112,93:124,94:55,95:51,96:92,97:81,98:88,99:89,100:83,101:84,102:85,103:79,104:90,105:91,106:82,107:80,108:78,110:86,111:87,112:117,113:115,114:116,115:53,116:127,117:113,118:270,119:281,120:267,121:277,122:272,123:279,124:268,125:266,126:274,127:273,128:280,129:265,130:275,131:271,132:283,133:170,134:169,135:173,136:168,137:172,138:179,139:181,140:177,141:180,142:213,143:224,145:222,146:196,147:223,148:210,149:241,150:239,151:240,152:234,153:200,154:190,155:245,156:197,157:203,158:219,159:249,160:175,161:261,162:258,163:260,164:264,165:256,166:252,167:254,168:27,169:171,170:5,171:176,172:38,173:59,174:61,175:118,176:31,177:33,178:32,179:6,180:9,181:235,182:184,183:189,184:247,185:244,186:231,187:225,188:238,189:246,190:228,191:205,192:207,193:206,194:216,195:192,196:212,197:186,198:183,199:233,200:194,201:188,202:218,203:230,204:199,205:202,206:243,207:227,208:209,209:237,210:215,211:221,212:142,213:155,214:163,215:154,216:147,217:137,218:136,219:164,220:149,221:135,222:140,223:139,224:152,225:138,226:156,227:145,228:134,229:192,230:212,231:186,232:183,233:233,234:194,235:188,236:218,237:230,238:199,239:202,240:243,241:227,242:209,243:237,244:215,245:221,246:249,247:175,248:261,249:258,250:260,251:264,252:262,253:256,254:252,255:254,256:30,257:2,258:3,262:29,263:195,264:204,265:178,266:157,267:159,268:158,269:167,270:144,271:71,272:77,273:123,274:120,275:66,276:100,277:105,278:104,279:111,280:106,281:103,282:45,283:126,284:114,285:102,286:185,287:191,288:11,289:12};
-  var old=JSON.parse(localStorage.getItem('prison_checked')||'[]');
-  var hasOld=0;
-  old.forEach(function(id){if(m[id])hasOld++;});
-  if(hasOld){
-    var nw=[...new Set(old.map(function(id){return m[id];}).filter(Boolean))];
-    console.log('打卡记录已从旧ID迁移：'+old.length+'→'+nw.length+'（'+hasOld+'条匹配）');
-    localStorage.setItem('prison_checked',JSON.stringify(nw));
-  }
-  try{
-    var on=JSON.parse(localStorage.getItem('prison_travel_notes')||'{}');
-    var nn={},c=0;
-    for(var k in on){if(on.hasOwnProperty(k)&&m[k]){nn[m[k]]=on[k];c++;}}
-    if(c){localStorage.setItem('prison_travel_notes',JSON.stringify(nn));console.log('游记迁移:'+c+'条');}
-  }catch(e){}
-})();
+// Historical ID migration is deliberately disabled: old and current IDs overlap,
+// so running the migration on every page load can corrupt existing check-ins.
+// Keep current localStorage data unchanged. Any recovery must be explicit and backed up.
 
 let checkedSet = new Set(JSON.parse(localStorage.getItem('prison_checked') || '[]'));
 let checkedDates = JSON.parse(localStorage.getItem('prison_checked_dates') || '{}');
@@ -1356,7 +1351,7 @@ function initMap() {
   });
 
   MUSEUMS.forEach(m => {
-    if (!m.lat || !m.lng) return;
+    if (!Number.isFinite(m.lat) || !Number.isFinite(m.lng) || (m.lat === 0 && m.lng === 0)) return;
     const marker = L.marker([m.lat, m.lng], { icon: createMarkerIcon(m) });
     marker.on('click', () => showPopup(m));
     marker.addTo(map);
@@ -1388,8 +1383,6 @@ function initFloatingPopup() {
 function showPopup(museum) {
   activeMarkerId = museum.id;
   var marker = markers[museum.id];
-  if (!marker) return;
-
   var checked = checkedSet.has(museum.id);
   var color = getColor(museum.region);
   var websiteHtml = museum.website
@@ -1412,56 +1405,37 @@ function showPopup(museum) {
     imageHtml +
     '<div class="popup-body">' +
     '<div class="popup-desc">' + (museum.desc || '') + '</div>' +
+    (!marker ? '<p class="popup-desc"><strong>地图坐标待核实</strong></p>' : '') +
     addrHtml + ticketHtml + hoursHtml + websiteHtml +
     '</div>' +
     '<button class="popup-check-btn ' + (checked ? 'checked' : '') + '" data-id="' + museum.id + '" onclick="toggleCheck(' + museum.id + ')">' +
     (checked ? '✅ 已打卡！' : '📍 标记为已打卡') +
     '</button>' +
-    (checked ? '<button class="popup-share-btn" data-id="' + museum.id + '" onclick="showShareCard(' + museum.id + ');event.stopPropagation()">📤 分享打卡</button>' : '');
+    '<button class="popup-share-btn" data-id="' + museum.id + '" style="display:' + (checked ? 'block' : 'none') + '" onclick="showShareCard(' + museum.id + ');event.stopPropagation()">📤 分享打卡</button>';
 
   floatingInner.innerHTML = content;
-  positionFloatingPopup(marker);
   floatingPopup.classList.add('show');
+  positionFloatingPopup(marker);
   floatingVisible = true;
 
   highlightListItem(museum.id);
 }
 
 function positionFloatingPopup(marker) {
-  var mapEl = document.getElementById('map');
-  var mapRect = mapEl.getBoundingClientRect();
-  var point = map.latLngToContainerPoint(marker.getLatLng());
-  var popupW = 340;
-
-  // Position popup horizontally: centered on marker, clamped within map
-  var left = mapRect.left + point.x - popupW / 2;
-  if (left < mapRect.left + 10) left = mapRect.left + 10;
-  if (left + popupW > mapRect.right - 10) left = mapRect.right - popupW - 10;
-
-  // Vertical: above or below marker depending on available space
-  var markerScreenY = mapRect.top + point.y;
-  var aboveSpace = markerScreenY - 20;
-  var belowSpace = window.innerHeight - markerScreenY - 20;
-  var popupH = floatingPopup.offsetHeight || 300;
-  var arrow = floatingPopup.querySelector('.floating-popup-arrow');
-
-  if (aboveSpace > popupH + 30 || aboveSpace > belowSpace) {
-    // Show above marker
-    floatingPopup.style.top = (markerScreenY - popupH - 18) + 'px';
-    floatingPopup.style.left = left + 'px';
-    floatingPopup.style.bottom = 'auto';
-    arrow.className = 'floating-popup-arrow'; // bottom arrow (default)
-    arrow.style.left = (point.x - left) + 'px';
-    arrow.style.bottom = '-7px'; arrow.style.top = 'auto';
-  } else {
-    // Show below marker
-    floatingPopup.style.top = (markerScreenY + 24) + 'px';
-    floatingPopup.style.left = left + 'px';
-    floatingPopup.style.bottom = 'auto';
-    arrow.className = 'floating-popup-arrow arrow-top';
-    arrow.style.left = (point.x - left) + 'px';
-    arrow.style.top = '-7px'; arrow.style.bottom = 'auto';
-  }
+  if (window.innerWidth <= 768) return; // Mobile uses a viewport-clamped bottom sheet.
+  var rect = document.getElementById('map').getBoundingClientRect();
+  var point = marker ? map.latLngToContainerPoint(marker.getLatLng()) : {x:rect.width/2,y:rect.height/2};
+  var width = Math.min(360, Math.max(220,rect.width-16));
+  floatingPopup.style.width = width + 'px';
+  var height = floatingPopup.offsetHeight || 300;
+  var left = Math.max(rect.left+8, Math.min(rect.right-width-8,rect.left+point.x-width/2));
+  var y = rect.top+point.y;
+  var top = y-height-12;
+  if (top < rect.top+8) top=y+16;
+  top = Math.max(rect.top+8, Math.min(window.innerHeight-height-8,top));
+  floatingPopup.style.top=top+'px';
+  floatingPopup.style.left=left+'px';
+  floatingPopup.style.bottom='auto';
 }
 
 function hideFloatingPopup() {
@@ -4750,7 +4724,7 @@ function renderTimeline() {
 
   // Highlight nav node on scroll
   const container = list;
-  container.addEventListener('scroll', function() {
+  container.onscroll = function() {
     const nodes = activePeriods.map(tp => document.getElementById('era-' + tp.key)).filter(Boolean);
     let current = null;
     nodes.forEach(node => {
@@ -4761,7 +4735,7 @@ function renderTimeline() {
       const activeNav = document.getElementById('nav-' + current);
       if (activeNav) activeNav.classList.add('active');
     }
-  }, { passive: true });
+  };
 }
 
 // ============================================================
@@ -4815,8 +4789,9 @@ function flyToMuseum(id) {
   const museum = MUSEUMS.find(m => m.id === id);
   if (!museum) return;
   autoCloseDrawer();
+  if (!markers[id]) { setTimeout(() => showPopup(museum), 0); return; }
   map.flyTo([museum.lat, museum.lng], 16, { duration: 1.2 });
-  setTimeout(() => showPopup(museum), 800);
+  setTimeout(() => showPopup(museum), 1250);
 }
 
 // ============================================================
@@ -5064,5 +5039,6 @@ window.onload = function() {
         async>
 </script>
 
+<script src="atlas-ui.js"></script>
 </body>
 </html>
