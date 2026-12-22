@@ -5,6 +5,7 @@ on:
       - index.html
       - atlas-ui.css
       - atlas-ui.js
+      - atlas-world.js
       - tests/**
       - .github/workflows/atlas-ci.yml
   workflow_dispatch:
