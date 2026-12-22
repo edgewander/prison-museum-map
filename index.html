@@ -768,6 +768,7 @@
   .ha-overlay-back:hover { text-decoration: underline; }
 </style>
 <link rel="stylesheet" href="atlas-ui.css">
+<style>.popup-sources{margin-top:12px;border-top:1px solid #d5d0c3;padding-top:10px;font-size:13px;line-height:1.55}.popup-sources a{display:block;color:#385c4c;text-decoration:underline;overflow-wrap:anywhere;min-height:32px;padding:4px 0}.popup-sources small{display:block;color:#645f53;margin-top:4px}</style>
 <script src="atlas-world.js"></script>
 <meta name="description" content="狱望 PRISON ART：探索世界监狱博物馆、历史遗址、监狱建筑与人文旅行。">
 </head>
@@ -1205,6 +1206,10 @@ const MUSEUMS = [{id:1, name:"满洲里沙俄监狱陈列馆", region:"东亚", 
 {id:284, name:"澳大利亚里士满监狱", region:"大洋洲", country:"澳大利亚", lat:-42.7358, lng:147.4325, address:"风景如画的里士满镇", ticket:"成人门票为10 澳元", hours:"里士满监狱具体位置为塔斯马尼亚里士满镇巴瑟斯特街37 号（37Bathurst Street, Richmond, TAS 7025），每日9:00-17:00 开放（圣诞节除外），", image:"https://raw.githubusercontent.com/edgewander/prison-museum-map/main/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E9%87%8C%E5%A3%AB%E6%BB%A1%E7%9B%91%E7%8B%B1.jpg", desc:"澳大利亚里士满监狱（Richmond Gaol）是一座殖民时期监狱遗址，位于风景如画的里士满镇。是澳大利亚现存最古老的完整监狱，建于1825 年，比亚瑟港还要早五年。"},
 {id:285, name:"亚瑟港监狱", region:"大洋洲", country:"澳大利亚", lat:-43.153135, lng:147.8694, address:"澳大利亚塔斯马尼亚州亚瑟港亚瑟高速公路边", ticket:"成人门票为48 澳元，含渡轮与导览", hours:"每日9:00-17:00（16:30 停止入场），圣诞节休息。夜游（GhostTour）20:00 开始，需预约。建议查阅", image:"https://raw.githubusercontent.com/edgewander/prison-museum-photos/main/119_亚瑟港监狱.jpeg", desc:"亚瑟港监狱（Port Arthur Historic Site）位于澳大利亚塔斯马尼亚州塔斯曼半岛亚瑟高速公路边，距霍巴特约95 公里。是澳大利亚保存最完好的殖民时期流放遗址之一。"}];
 
+// Newly verified catalogue entries. Existing IDs and check-ins remain unchanged.
+MUSEUMS.push({"id":286,"name":"尼什红十字集中营纪念馆（Crveni Krst）","region":"欧洲","country":"塞尔维亚","lat":43.330436,"lng":21.888669,"address":"Bulevar 12. februara 71, Niš, Serbia","ticket":"普通票300塞尔维亚第纳尔；优惠票250第纳尔（官网，2026-12-23核验）","hours":"周二至周五9:00–16:00；周六、周日9:00–15:00；周一闭馆，闭馆前30分钟停止入场。出行前复核官网。","image":"","website":"https://narodnimuzejnis.rs/en/o-muzeju/objekti/memorijalni-kompleks-12-februar/","desc":"德国占领当局于1941年在尼什红十字区设置集中营，关押政治反抗者、犹太人、罗姆人及其他被拘禁者。1967年，旧营建筑成为以2月12日命名的纪念博物馆，保存文献、照片和被囚者的私人物品，纪念受难与反抗。","verifiedAt":"2026-12-23","sources":[{"label":"馆史（尼什国家博物馆）","url":"https://narodnimuzejnis.rs/en/o-muzeju/objekti/memorijalni-kompleks-12-februar/"},{"label":"官方开放时间","url":"https://narodnimuzejnis.rs/en/za-posetioce/radno-vreme/"},{"label":"官方票价","url":"https://narodnimuzejnis.rs/en/za-posetioce/ulaznice/"},{"label":"馆址与坐标参考（当地资料）","url":"https://museum-pravets.com/wp-content/uploads/2020/07/Pravets_katalog_project_151bg_srb.pdf#page=43"}]},
+{"id":287,"name":"贝尔格莱德班尼察集中营博物馆（Banjica）","region":"欧洲","country":"塞尔维亚","lat":44.77033,"lng":20.4683,"address":"Pavla Jurišića Štruma 33, Belgrade, Serbia（馆方公布地址）","ticket":"普通票200塞尔维亚第纳尔；优惠票100第纳尔（官网，2026-12-23核验）","hours":"周四、周五、周六10:00–17:00；出行前复核官网。","image":"","website":"https://www.mgb.org.rs/visit/details/21","desc":"1941年，班尼察的原军营建筑成为德国占领时期的集中营。贝尔格莱德市博物馆在这里设立纪念展览，1969年首次开放；展品包括照片、文献、营区模型以及被拘禁者留下的素描、手工艺品和个人物品。","verifiedAt":"2026-12-23","sources":[{"label":"馆史、开放时间和票价（贝尔格莱德市博物馆）","url":"https://www.mgb.org.rs/visit/details/21"},{"label":"馆址坐标参考（基于OpenStreetMap）","url":"https://mapcarta.com/W429965859"}]});
+
 // ============================================================
 // STATE
 // ============================================================
@@ -1369,6 +1374,7 @@ function showPopup(museum) {
   var websiteHtml = museum.website
     ? '<div class="popup-info-row"><span class="popup-info-icon">🌐</span><a class="popup-website" href="' + museum.website + '" target="_blank">' + museum.website + '</a></div>'
     : '';
+  var sourceHtml = Array.isArray(museum.sources) && museum.sources.length ? '<div class="popup-sources"><strong>核验来源</strong>' + museum.sources.map(function(item) { return '<a href="' + item.url + '" target="_blank" rel="noopener noreferrer">' + item.label + '</a>'; }).join('') + (museum.verifiedAt ? '<small>资料核验：' + museum.verifiedAt + '</small>' : '') + '</div>' : '';
   var ticketHtml = museum.ticket
     ? '<div class="popup-info-row"><span class="popup-info-icon">🎫</span><span class="popup-info-text">' + museum.ticket + '</span></div>' : '';
   var hoursHtml = museum.hours
@@ -1387,7 +1393,7 @@ function showPopup(museum) {
     '<div class="popup-body">' +
     '<div class="popup-desc">' + (museum.desc || '') + '</div>' +
     (!marker ? '<p class="popup-desc"><strong>地图坐标待核实</strong></p>' : '') +
-    addrHtml + ticketHtml + hoursHtml + websiteHtml +
+    addrHtml + ticketHtml + hoursHtml + websiteHtml + sourceHtml +
     '</div>' +
     '<button class="popup-check-btn ' + (checked ? 'checked' : '') + '" data-id="' + museum.id + '" onclick="toggleCheck(' + museum.id + ')">' +
     (checked ? '✅ 已打卡！' : '📍 标记为已打卡') +
@@ -4605,6 +4611,7 @@ const MUSEUM_PERIODS = {
   274:'c19', 275:'c19', 276:'c19', 277:'c19', 278:'c19', 279:'c19', 280:'c19', 281:'c19', 282:'c19', 283:'c19',
   284:'c19', 285:'c19',
   // === 20世纪早期 ===
+  286:'early20', 287:'early20',
   1:'early20', 2:'early20', 4:'early20', 8:'early20', 12:'early20', 13:'early20', 14:'early20', 18:'early20',
   21:'early20', 28:'early20', 32:'early20', 41:'early20', 42:'early20', 46:'early20', 50:'early20',
   51:'early20', 52:'early20', 61:'early20', 69:'early20', 71:'early20', 74:'early20', 75:'early20',
