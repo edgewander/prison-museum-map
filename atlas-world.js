@@ -6,6 +6,7 @@ window.ATLAS_WORLD_LAND={"type":"FeatureCollection","features":[{"type":"Feature
  * never removes the underlying geography or the user's museum markers.
  */
 window.initAtlasBasemap = function (map) {
+  const english = new URLSearchParams(location.search).get('lang') === 'en';
   const localPane = map.createPane('atlas-world');
   localPane.style.zIndex = '190';
   localPane.style.pointerEvents = 'none';
@@ -16,14 +17,17 @@ window.initAtlasBasemap = function (map) {
     pane: 'atlas-world', interactive: false,
     style: {color:'#989e8c', weight:0.65, opacity:1, fillColor:'#56665a', fillOpacity:1}
   }).addTo(map);
-  map.attributionControl.addAttribution('<a href="https://www.naturalearthdata.com/">Natural Earth</a>（示意）');
-  const labelData = [
+  map.attributionControl.addAttribution('<a href="https://www.naturalearthdata.com/">Natural Earth</a>'+ (english?' (overview)':'（示意）'));
+  const labelData = english ? [
+    ['North America',48,-108],['South America',-15,-59],['Europe',55,24],
+    ['Asia',43,92],['Africa',4,18],['Oceania',-24,135]
+  ] : [
     ['北美洲',48,-108],['南美洲',-15,-59],['欧洲',55,24],
     ['亚洲',43,92],['非洲',4,18],['大洋洲',-24,135]
   ];
   const labels = L.layerGroup(labelData.map(([name,lat,lng]) =>
     L.marker([lat,lng],{pane:'atlas-world-labels',interactive:false,keyboard:false,
-      icon:L.divIcon({className:'atlas-world-label',html:name,iconSize:[80,20],iconAnchor:[40,10]})})
+      icon:L.divIcon({className:'atlas-world-label',html:name,iconSize:[english?112:80,20],iconAnchor:[english?56:40,10]})})
   )).addTo(map);
   const road = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -34,7 +38,7 @@ window.initAtlasBasemap = function (map) {
   control.onAdd = function () {
     const outer = L.DomUtil.create('div','atlas-world-control');
     const button = L.DomUtil.create('button','',outer);
-    button.type = 'button'; button.textContent = '全球'; button.setAttribute('aria-label','查看全球地图');
+    button.type = 'button'; button.textContent = english?'World':'全球'; button.setAttribute('aria-label',english?'Show world map':'查看全球地图');
     L.DomEvent.on(button,'click',() => map.fitBounds([[-65,-175],[78,175]],{padding:[12,12],maxZoom:3}));
     note = L.DomUtil.create('div','atlas-world-note',outer);
     note.setAttribute('role','status');
@@ -60,7 +64,7 @@ window.initAtlasBasemap = function (map) {
     if (!map.hasLayer(road)) return;
     failed = true;
     map.removeLayer(road);
-    note.textContent = '道路底图暂不可用；地点仍可查看';
+    note.textContent = english?'Street map temporarily unavailable; places remain visible.':'道路底图暂不可用；地点仍可查看';
   });
   map.on('zoomend',refresh);
   refresh();
