@@ -324,6 +324,21 @@ with sync_playwright() as pw:
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  ctx.close()
  print('PASS bilingual section links',flush=True)
+ # Shared access-filter URLs restore selection and survive language changes.
+ ctx=br.new_context(viewport={'width':390,'height':844})
+ ctx.route('**/*',route)
+ page=ctx.new_page()
+ page.goto(url+'?access=construction',wait_until='domcontentloaded')
+ page.wait_for_function('typeof map !== "undefined" && !!map')
+ assert page.locator('#access-select').input_value()=='construction'
+ assert page.evaluate('getFilteredMuseums().every(m=>[174,295].includes(m.id))')
+ page.locator('#access-select').evaluate("(el)=>{el.value='partial';el.dispatchEvent(new Event('change'))}")
+ assert 'access=partial' in page.url
+ assert 'access=partial' in page.locator('a[aria-label="Switch to English"]').get_attribute('href')
+ page.reload(wait_until='domcontentloaded')
+ assert page.locator('#access-select').input_value()=='partial'
+ ctx.close()
+ print('PASS shareable access filter',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
 

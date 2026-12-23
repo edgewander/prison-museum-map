@@ -80,7 +80,7 @@
     268:['原目录记录因结构及地震风险评估关闭，重开日期待确认。','Catalogue records closure for structural and earthquake-risk assessment; reopening unconfirmed.'],
     295:['作者实访：施工中，未开放。请勿进入施工区域。','Author visit: construction in progress, no public entry.']
   };
-  let accessFilter = 'all';
+  let accessFilter = Object.hasOwn(accessLabels,params.get('access')) ? params.get('access') : 'all';
   const accessControl = document.createElement('div');
   accessControl.id = 'access-filter';
   const accessSelect = document.createElement('select');
@@ -89,12 +89,18 @@
   Object.keys(accessLabels).forEach(key=>{
     const option=document.createElement('option');option.value=key;option.textContent=label(key);accessSelect.append(option);
   });
+  accessSelect.value=accessFilter;
   const resultCount=document.createElement('span');
   resultCount.id='access-count';resultCount.setAttribute('aria-live','polite');
   accessControl.append(accessSelect,resultCount);
   document.getElementById('view-toggle').after(accessControl);
   accessSelect.addEventListener('change',()=>{
     accessFilter=accessSelect.value;
+    const next=new URL(location.href);
+    if(accessFilter==='all')next.searchParams.delete('access');else next.searchParams.set('access',accessFilter);
+    history.replaceState(history.state,'',next);
+    const switcher=document.querySelector('#header .title-wrap a[aria-label^="Switch to"]');
+    if(switcher){const target=new URL(next);if(english)target.searchParams.delete('lang');else target.searchParams.set('lang','en');switcher.href=target.href;}
     if(floatingVisible)hideFloatingPopup();
     renderList();
   });
