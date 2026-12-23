@@ -211,6 +211,8 @@ with sync_playwright() as pw:
   frame=page.frame_locator('#map-preview')
   frame.locator('.leaflet-container').wait_for(timeout=20000)
   assert frame.locator('html').get_attribute('lang')=='en'
+  assert frame.locator('.atlas-world-control button').inner_text()=='World'
+  assert 'North America' in frame.locator('.atlas-world-label').all_inner_texts()
   assert frame.locator('#map').evaluate('(el)=>Object.keys(ATLAS_EN).length===295 && !!map')
   assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents')=='none'
   page.locator('#map-toggle').click()
