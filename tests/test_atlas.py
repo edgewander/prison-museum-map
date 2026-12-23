@@ -29,6 +29,7 @@ with sync_playwright() as pw:
   page.wait_for_timeout(1200)
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
   assert page.locator('#total-count').inner_text()=='295'
+  assert page.evaluate("MUSEUMS.find(m=>m.id===42).name.includes('礼拜堂与博物馆') && MUSEUMS.find(m=>m.id===52).name.includes('旧监狱') && MUSEUMS.find(m=>m.id===95).hours.includes('记忆花园')")
   assert page.evaluate('MUSEUMS.length===295 && new Set(MUSEUMS.map(m=>m.id)).size===295')
   assert page.evaluate("MUSEUMS.find(m=>m.id===295).hours.includes('暂不开放') && MUSEUMS.find(m=>m.id===295).hours.includes('实地确认')")
   assert page.evaluate('[62,286,287,288,289,290,291,292,293,294,295].every(id=>markers[id]&&MUSEUMS.find(m=>m.id===id).sources.length>1)')
@@ -313,6 +314,25 @@ with sync_playwright() as pw:
    page.screenshot(path=str(out/f'{name}-{width}.png'),full_page=True)
   ctx.close()
   print(f'PASS {width}: bilingual stays, home links, atlas IDs, combined filters',flush=True)
+ # Paired itinerary page: same routes, IDs, anchors and no horizontal overflow.
+ for width,height in [(1440,900),(320,568)]:
+  ctx=br.new_context(viewport={'width':width,'height':height})
+  ctx.route('**/*',route)
+  page=ctx.new_page()
+  page.goto(url.replace('atlas.html','routes.html'),wait_until='load')
+  assert page.locator('article.itinerary').count()==7
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  ids=page.evaluate("""[...document.querySelectorAll('a[href*="museum="]')].map(a=>Number(new URL(a.href).searchParams.get('museum')))""")
+  assert len(ids)==22 and set(ids)<=set(valid_ids)
+  for link in page.locator('.notebook-index a').all():
+   assert page.locator(link.get_attribute('href')).count()==1
+  page.locator('#japan a[href="routes-en.html#japan"]').click()
+  page.wait_for_url('**/routes-en.html#japan')
+  page.locator('#japan a[href="routes.html#japan"]').click()
+  page.wait_for_url('**/routes.html#japan')
+  assert page.locator('#japan h2').is_visible()
+  ctx.close()
+  print(f'PASS {width}: paired Chinese and English itineraries',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
 
