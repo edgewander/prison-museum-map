@@ -236,7 +236,8 @@
       add('p','',entry.desc).className='popup-desc';
       add('p','Location',entry.location).className='popup-desc';
       const trip=add('p','Visiting information',entry.travel);trip.className='popup-desc';
-      const note=add('p','', 'Visitor information is based on the original catalogue and author notes, not a live check. Confirm access, prices and opening times before travelling.');note.style.cssText='font-size:11px;opacity:.8;margin:8px 0';
+      if(entry.visitSource && entry.visitChecked){const check=add('p','Visitor source checked: '+entry.visitChecked,'');check.className='popup-desc';const link=document.createElement('a');link.href=entry.visitSource;link.target='_blank';link.rel='noopener noreferrer';link.textContent=entry.visitSourceLabel||'Visitor information';check.append(link);}
+      const note=add('p','', entry.visitChecked?'Source details are a dated snapshot, not live availability. Confirm access, prices and opening times before travelling.':'Visitor information is based on the original catalogue and author notes, not a live check. Confirm access, prices and opening times before travelling.');note.style.cssText='font-size:11px;opacity:.8;margin:8px 0';
       if(!markers[museum.id])add('p','','Map coordinates not confirmed.').className='popup-desc';
       if(website){website.querySelector('a').textContent='Official / listed website';body.append(website);}
       if(source){
