@@ -182,6 +182,8 @@ with sync_playwright() as pw:
   page.locator('.floating-popup-close').click()
   page.evaluate('showPopup(MUSEUMS.find(m=>m.id===55))')
   assert 'Pudu Prison Gate' in page.locator('.popup-name').inner_text()
+  assert 'Visitor source checked: 2026-12-23' in page.locator('.popup-body').inner_text()
+  assert page.locator('.popup-body a[href="https://mitsui-shopping-park.com.my/lalaportbbcc/"]').count()>=1
   assert 'Visited' in page.locator('.popup-check-btn').inner_text() or 'visited' in page.locator('.popup-check-btn').inner_text()
   page.locator('.floating-popup-close').click()
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
@@ -228,6 +230,10 @@ with sync_playwright() as pw:
   page.locator('a[href="routes-en.html#malaysia"]').first.click()
   page.wait_for_url('**/routes-en.html#malaysia')
   assert page.locator('.itinerary').count()==7
+  assert page.locator('.visit-facts a[href^="https://"]').count()==14
+  assert '¥3,500' in page.locator('#japan').inner_text()
+  assert '£38' in page.locator('#london').inner_text()
+  assert '23 December 2026' in page.locator('.itinerary-intro').inner_text()
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English routes overflow'
   assert set(ids_on_page()) <= set(valid_ids)
   assert len(ids_on_page())>=20
