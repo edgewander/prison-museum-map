@@ -337,6 +337,10 @@ with sync_playwright() as pw:
  assert 'access=partial' in page.locator('a[aria-label="Switch to English"]').get_attribute('href')
  page.reload(wait_until='domcontentloaded')
  assert page.locator('#access-select').input_value()=='partial'
+ assert page.locator('#sidebar-header a[href="routes.html"]').count()==1
+ page.locator('button[aria-label="清除参观状态筛选"]').evaluate('(el)=>el.click()')
+ assert page.locator('#access-select').input_value()=='all'
+ assert 'access=' not in page.url
  ctx.close()
  print('PASS shareable access filter',flush=True)
  br.close()
