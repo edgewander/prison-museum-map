@@ -294,6 +294,13 @@ with sync_playwright() as pw:
    page.locator(f'a[href="{name}"]').first.click()
    page.wait_for_url('**/'+name)
    assert page.locator('article').count()==24
+   assert page.locator('.photo-feature figure').count()==3
+   for img in page.locator('.photo-feature img').all():
+    img.scroll_into_view_if_needed()
+    img.evaluate("(img)=>{img.loading='eager'}")
+    src=img.get_attribute('src')
+    page.wait_for_function("""src=>Array.from(document.images).some(img=>img.getAttribute('src')===src && img.complete && img.naturalWidth>0)""",arg=src,timeout=15000)
+   assert page.locator('.photo-feature a[href*="creativecommons.org/licenses/by-sa/"]').count()==3
    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
    assert set(ids_on_page()) <= set(valid_ids)
    page.select_option('#country','GB')
