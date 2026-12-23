@@ -67,20 +67,24 @@
       "country": "GB",
       "city": "London",
       "name": "Courthouse Hotel London",
-      "verification": "pending",
+      "verification": "operator listing reviewed; availability not checked",
       "atlasId": 175,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.bestwestern.com/en-us/book/hotel/86043",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原法院改建酒店，116间客房，酒吧保留原拘留室。",
+      "notesEn": "Former courthouse with 116 guest rooms and original holding cells in the bar."
     },
     {
       "sourceNumber": 6,
       "country": "GB",
       "city": "London",
       "name": "Clink 78",
-      "verification": "pending",
+      "verification": "temporarily closed",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.clinkhostels.com/london/clink78/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "翻修中，计划2027年重新开放，目前不接受预订。",
+      "notesEn": "Closed for renovation; planned reopening in 2027, not accepting bookings."
     },
     {
       "sourceNumber": 7,
@@ -99,10 +103,14 @@
       "country": "GB",
       "city": "Liverpool",
       "name": "Caro Short Stay Main Bridewell",
-      "verification": "pending",
+      "verification": "historical site confirmed; current hotel operation unconfirmed",
       "atlasId": null,
       "officialUrl": null,
-      "checkedAt": null
+      "checkedAt": null,
+      "sources": [
+        "https://www.prisonhistory.org/lockup/liverpool-main-bridewell/"
+      ],
+      "reviewedAt": "2026-12-23"
     },
     {
       "sourceNumber": 9,
@@ -167,10 +175,13 @@
       "country": "DK",
       "city": "Horsens",
       "name": "Horsens prison accommodation",
-      "verification": "pending",
+      "verification": "official tourism listing reviewed; availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.visitdenmark.com/denmark/plan-your-trip/sleepin-faengslet-gdk972615",
+      "checkedAt": "2026-12-23",
+      "currentName": "SleepIn FÆNGSLET",
+      "notesZh": "原医务区改为22间客房，保留双层床、收音机和刻痕，毗邻博物馆。",
+      "notesEn": "Former infirmary with 22 rooms, original bunk beds, radios and inscriptions; adjacent to prison museum."
     },
     {
       "sourceNumber": 14,
@@ -193,14 +204,18 @@
       "country": "NL",
       "city": "Amsterdam",
       "name": "Lloyd Hotel",
-      "verification": "current operator confirmed; detention history and surviving prison features require separate verification",
+      "verification": "current hotel confirmed; historical detention use reported, surviving cell features unconfirmed",
       "atlasId": null,
       "officialUrl": "https://thehoxton.com/amsterdam/lloyd/",
       "checkedAt": null,
       "currentName": "The Hoxton, Lloyd Amsterdam",
       "operatorCheckedAt": "2026-12-23",
       "notesZh": "现为拥有136间客房的酒店，建筑最初为航运公司兴建，监禁历史及遗存待独立核查。",
-      "notesEn": "Currently a 136-room hotel in a building originally commissioned by a shipping company. Detention history and surviving prison features require independent verification."
+      "notesEn": "Currently a 136-room hotel in a building originally commissioned by a shipping company. Detention history and surviving prison features require independent verification.",
+      "sources": [
+        "https://www.nomadicnotes.com/lloyd-hotel-cultural-embassy-amsterdam/"
+      ],
+      "reviewedAt": "2026-12-23"
     },
     {
       "sourceNumber": 16,
