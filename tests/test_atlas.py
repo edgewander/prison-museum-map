@@ -25,12 +25,13 @@ with sync_playwright() as pw:
   errors=[]
   page.on('pageerror',lambda e: errors.append(str(e)))
   page.goto(url,wait_until='domcontentloaded',timeout=20000)
-  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===287',timeout=20000)
+  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===295',timeout=20000)
   page.wait_for_timeout(1200)
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
-  assert page.locator('#total-count').inner_text()=='287'
-  assert page.evaluate('MUSEUMS.length===287 && new Set(MUSEUMS.map(m=>m.id)).size===287')
-  assert page.evaluate('[286,287].every(id=>markers[id]&&MUSEUMS.find(m=>m.id===id).sources.length>1)')
+  assert page.locator('#total-count').inner_text()=='295'
+  assert page.evaluate('MUSEUMS.length===295 && new Set(MUSEUMS.map(m=>m.id)).size===295')
+  assert page.evaluate("MUSEUMS.find(m=>m.id===295).hours.includes('暂不开放') && MUSEUMS.find(m=>m.id===295).hours.includes('实地确认')")
+  assert page.evaluate('[62,286,287,288,289,290,291,292,293,294,295].every(id=>markers[id]&&MUSEUMS.find(m=>m.id===id).sources.length>1)')
   assert page.evaluate("""Object.entries({263:[-33.046196,-71.627576],265:[-34.536642,-58.465333],268:[-39.484479,176.918793],269:[-30.87733,153.07019],272:[-37.80781,144.96513],281:[-33.869444,151.2125]}).every(([id,[lat,lng]])=>{const m=MUSEUMS.find(m=>m.id===Number(id));return m.lat===lat&&m.lng===lng&&m.sources.length>=2&&markers[id]&&Math.abs(markers[id].getLatLng().lat-lat)<0.00001})""")
   assert page.evaluate("MUSEUMS.find(m=>m.id===268).hours.includes('暂不对公众开放') && MUSEUMS.find(m=>m.id===281).ticket==='免费入场'")
   assert page.locator('#map').bounding_box()['height']>240
@@ -68,7 +69,7 @@ with sync_playwright() as pw:
   assert page.locator('.popup-share-btn').is_visible()
   saved=page.evaluate('localStorage.getItem("prison_checked")')
   page.reload(wait_until='domcontentloaded')
-  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===287')
+  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===295')
   assert page.evaluate('localStorage.getItem("prison_checked")')==saved
   for key in ['events','routes','history','travel','giscus']:
    page.locator(f'[data-atlas-panel="{key}"]').click()
@@ -83,7 +84,7 @@ with sync_playwright() as pw:
   assert not page.locator('#stats-overlay').is_visible()
   if width < 769:page.locator('#hamburger-btn').click()
   page.locator('#btn-timeline').click()
-  assert page.locator('.tl-item').count()==287
+  assert page.locator('.tl-item').count()==295
   if width < 769:page.locator('#drawer-close-btn').click()
   else:
    page.locator('#hamburger-btn').click();assert not page.locator('#sidebar').is_visible()
@@ -134,6 +135,8 @@ with sync_playwright() as pw:
   page.wait_for_url('**/stories.html')
   assert page.locator('#field article').count()==10
   assert page.locator('#architecture article').count()==2
+  assert page.locator('#new-destinations article').count()==4
+  assert page.locator('#new-destinations a[href^="atlas.html?museum="]').count()==10
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} stories overflow'
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
