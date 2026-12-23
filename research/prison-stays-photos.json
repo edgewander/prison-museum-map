@@ -34,5 +34,50 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "date": "2025-04-06",
     "source": "https://commons.wikimedia.org/wiki/File:Oxford_Castle_by_night_(geograph_8014869).jpg"
+  },
+  {
+    "id": 273,
+    "file": "YHA Fremantle Prison, WA Australia 12.jpg",
+    "author": "Ridiculopathy",
+    "license": "CC0 1.0",
+    "date": "2024-09-18",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:YHA_Fremantle_Prison%2C_WA_Australia_12.jpg"
+  },
+  {
+    "id": 140,
+    "file": "Långholmens centralfängelse 2009b.jpg",
+    "author": "Holger.Ellgaard",
+    "license": "CC BY-SA 3.0",
+    "date": "2009",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngholmens_centralf%C3%A4ngelse_2009b.jpg"
+  },
+  {
+    "id": 140,
+    "file": "Långholmens centralfängels plan.jpg",
+    "author": "Unknown; Kriminalvårdsverket",
+    "license": "Public domain",
+    "date": "1880s",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngholmens_centralf%C3%A4ngels_plan.jpg"
+  },
+  {
+    "id": 140,
+    "file": "Långholmens centralfängelse 1890.jpg",
+    "author": "Unknown; Nationalmuseum",
+    "license": "Public domain",
+    "date": "1890",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngholmens_centralf%C3%A4ngelse_1890.jpg"
+  },
+  {
+    "id": 140,
+    "file": "Långholmens centralfängelse 1910.jpg",
+    "author": "Georg Baldini; Stockholms stadsmuseum",
+    "license": "Public domain",
+    "date": "1910",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngholmens_centralf%C3%A4ngelse_1910.jpg"
   }
 ]
