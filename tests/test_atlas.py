@@ -30,6 +30,7 @@ with sync_playwright() as pw:
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
   assert page.locator('#total-count').inner_text()=='295'
   assert page.evaluate('MUSEUMS.length===295 && new Set(MUSEUMS.map(m=>m.id)).size===295')
+  assert page.evaluate("MUSEUMS.find(m=>m.id===295).hours.includes('暂不开放') && MUSEUMS.find(m=>m.id===295).hours.includes('实地确认')")
   assert page.evaluate('[62,286,287,288,289,290,291,292,293,294,295].every(id=>markers[id]&&MUSEUMS.find(m=>m.id===id).sources.length>1)')
   assert page.evaluate("""Object.entries({263:[-33.046196,-71.627576],265:[-34.536642,-58.465333],268:[-39.484479,176.918793],269:[-30.87733,153.07019],272:[-37.80781,144.96513],281:[-33.869444,151.2125]}).every(([id,[lat,lng]])=>{const m=MUSEUMS.find(m=>m.id===Number(id));return m.lat===lat&&m.lng===lng&&m.sources.length>=2&&markers[id]&&Math.abs(markers[id].getLatLng().lat-lat)<0.00001})""")
   assert page.evaluate("MUSEUMS.find(m=>m.id===268).hours.includes('暂不对公众开放') && MUSEUMS.find(m=>m.id===281).ticket==='免费入场'")
