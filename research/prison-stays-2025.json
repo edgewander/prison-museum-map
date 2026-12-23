@@ -37,10 +37,15 @@
       "country": "GB",
       "city": "Oxford",
       "name": "Malmaison Oxford",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.malmaison.com/locations/oxford/rooms-suites/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "A翼提供原牢房改造的客房，另有非牢房房型；酒店设餐厅和酒吧。",
+      "notesEn": "Cell rooms in A Wing; other room types also available. Brasserie and bar.",
+      "sources": [
+        "https://www.malmaison.com/locations/oxford/"
+      ]
     },
     {
       "sourceNumber": 5,
@@ -119,10 +124,15 @@
       "country": "SE",
       "city": "Stockholm",
       "name": "Långholmen Hotell & Vandrarhem",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://langholmen.com/en/hotel/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原监狱改为酒店、青年旅舍、餐厅及博物馆；官网列出12月23至27日临时关闭。",
+      "notesEn": "Former prison with hotel, hostel, restaurant and museum. Operator lists seasonal closure December 23–27.",
+      "sources": [
+        "https://langholmen.com/en/hotel/hotel-rooms/"
+      ]
     },
     {
       "sourceNumber": 13,
@@ -215,10 +225,15 @@
       "country": "SI",
       "city": "Ljubljana",
       "name": "Hostel Celica",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.hostelcelica.com/en/rooms",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原军事监狱牢房由艺术家改造，保留铁窗铁门，部分房型共用浴室。",
+      "notesEn": "Artist-designed former military prison cells retain bars; some rooms have shared bathrooms.",
+      "sources": [
+        "https://www.hostelcelica.com/en/rooms/cell-118"
+      ]
     },
     {
       "sourceNumber": 22,
