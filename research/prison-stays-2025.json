@@ -1,0 +1,266 @@
+{
+  "source": "世界监狱博物馆巡礼, 王胜华, 2025-03-28, printed pp. 403–411",
+  "status": "research candidates; not verified for current operation; not for publication as booking recommendations",
+  "records": [
+    {
+      "sourceNumber": 1,
+      "country": "US",
+      "city": "Boston",
+      "name": "The Liberty Hotel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 2,
+      "country": "US",
+      "city": "Newport",
+      "name": "Jailhouse Inn",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 3,
+      "country": "CA",
+      "city": "Ottawa",
+      "name": "HI Ottawa Jail Hostel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 4,
+      "country": "GB",
+      "city": "Oxford",
+      "name": "Malmaison Oxford",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 5,
+      "country": "GB",
+      "city": "London",
+      "name": "Courthouse Hotel London",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 6,
+      "country": "GB",
+      "city": "London",
+      "name": "Clink 78",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 7,
+      "country": "GB",
+      "city": "Bodmin",
+      "name": "Bodmin Jail Hotel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 8,
+      "country": "GB",
+      "city": "Liverpool",
+      "name": "Caro Short Stay Main Bridewell",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 9,
+      "country": "DE",
+      "city": "Berlin",
+      "name": "Wilmina",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 10,
+      "country": "DE",
+      "city": "Kaiserslautern",
+      "name": "Alcatraz Hotel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 11,
+      "country": "CH",
+      "city": "Lucerne",
+      "name": "Barabas Hotel Luzern",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 12,
+      "country": "SE",
+      "city": "Stockholm",
+      "name": "Långholmen Hotell & Vandrarhem",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 13,
+      "country": "DK",
+      "city": "Horsens",
+      "name": "Horsens prison accommodation",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 14,
+      "country": "FI",
+      "city": "Helsinki",
+      "name": "Katajanokka Hotel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 15,
+      "country": "NL",
+      "city": "Amsterdam",
+      "name": "Lloyd Hotel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 16,
+      "country": "NL",
+      "city": "Alkmaar",
+      "name": "The Fallon Hotel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 17,
+      "country": "NL",
+      "city": "Roermond",
+      "name": "Het Arresthuis",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 18,
+      "country": "NL",
+      "city": "Almelo",
+      "name": "Huis van Bewaring",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 19,
+      "country": "NL",
+      "city": "Leeuwarden",
+      "name": "Alibi Hostel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 20,
+      "country": "TR",
+      "city": "Istanbul",
+      "name": "Four Seasons Sultanahmet",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 21,
+      "country": "SI",
+      "city": "Ljubljana",
+      "name": "Hostel Celica",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 22,
+      "country": "LV",
+      "city": "Liepāja",
+      "name": "Karosta Prison Hotel",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 23,
+      "country": "AU",
+      "city": "Melbourne",
+      "name": "Adina Apartment Hotel Pentridge",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 24,
+      "country": "AU",
+      "city": "Fremantle",
+      "name": "Fremantle Prison YHA",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 25,
+      "country": "AU",
+      "city": "Mount Gambier",
+      "name": "Old Mount Gambier Gaol",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    },
+    {
+      "sourceNumber": 26,
+      "country": "NZ",
+      "city": "Christchurch",
+      "name": "Jailhouse Accommodation",
+      "verification": "pending",
+      "atlasId": null,
+      "officialUrl": null,
+      "checkedAt": null
+    }
+  ]
+}
