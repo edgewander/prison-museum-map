@@ -19,6 +19,11 @@
     switcher.style.cssText = 'color:inherit;font-size:12px;white-space:nowrap;margin-left:6px';
     switcher.setAttribute('aria-label',english?'Switch to Chinese':'Switch to English');
     document.querySelector('#header .title-wrap').append(switcher);
+    const guide=document.createElement('a');
+    guide.href=english?'routes-en.html':'routes.html';
+    guide.textContent=english?'Travel guide':'旅行指南';
+    guide.style.cssText='display:block;color:inherit;font-size:12px;margin-top:4px;text-decoration:underline;text-underline-offset:3px';
+    document.querySelector('#sidebar-header').append(guide);
   }
   if (english) {
     document.documentElement.lang = 'en';
@@ -92,10 +97,18 @@
   accessSelect.value=accessFilter;
   const resultCount=document.createElement('span');
   resultCount.id='access-count';resultCount.setAttribute('aria-live','polite');
-  accessControl.append(accessSelect,resultCount);
+  const resetAccess=document.createElement('button');
+  resetAccess.type='button';
+  resetAccess.textContent=english?'Reset':'清除';
+  resetAccess.setAttribute('aria-label',english?'Clear access filter':'清除参观状态筛选');
+  resetAccess.style.cssText='font:inherit;font-size:12px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:4px;padding:4px 8px;cursor:pointer';
+  resetAccess.hidden=accessFilter==='all';
+  resetAccess.addEventListener('click',()=>{accessSelect.value='all';accessSelect.dispatchEvent(new Event('change'));});
+  accessControl.append(accessSelect,resultCount,resetAccess);
   document.getElementById('view-toggle').after(accessControl);
   accessSelect.addEventListener('change',()=>{
     accessFilter=accessSelect.value;
+    resetAccess.hidden=accessFilter==='all';
     const next=new URL(location.href);
     if(accessFilter==='all')next.searchParams.delete('access');else next.searchParams.set('access',accessFilter);
     history.replaceState(history.state,'',next);
