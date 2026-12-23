@@ -255,7 +255,7 @@ window.ATLAS_EN = Object.freeze({
   "42": {
     "name": "Changi Chapel and Museum",
     "location": "1000 Upper Changi Road North, Singapore",
-    "desc": "The museum recalls the wartime imprisonment of Allied soldiers and civilians during the Japanese occupation of Singapore, with a chapel and personal stories of captivity.",
+    "desc": "The museum recalls the wartime imprisonment of Allied soldiers and civilians during the Japanese occupation of Singapore, with a chapel and personal stories of captivity. In the author’s firsthand assessment, the exhibition is modest relative to the admission price; best visited when already nearby.",
     "travel": "Adults SGD 9, concessions SGD 7; citizens and permanent residents free; under six free; family SGD 27. Tue–Sun 09:30–17:30, last entry 17:00"
   },
   "43": {
@@ -580,7 +580,7 @@ window.ATLAS_EN = Object.freeze({
     "name": "Gulag History Museum",
     "location": "9 Samotechny Lane, building 1, Moscow",
     "desc": "Founded in 2001 by historian and former prisoner Anton Antonov-Ovseyenko. The museum interprets mass repression and forced labour; the main museum's reopening should be confirmed before travel.",
-    "travel": "Main museum closed since November 2024 according to author's notes; confirm reopening and separate garden access"
+    "travel": "The main museum was closed during the author’s visit, but the adjacent Memory Garden was accessible, with plants transplanted from Gulag regions and a guard tower. Confirm current access before travelling."
   },
   "96": {
     "name": "Solovetsky Monastery and Gulag Memorial Sites",
