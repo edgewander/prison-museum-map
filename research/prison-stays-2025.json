@@ -19,10 +19,16 @@
       "country": "US",
       "city": "Newport",
       "name": "Jailhouse Inn",
-      "verification": "pending",
+      "verification": "operator or official tourism information reviewed; live availability not checked",
       "atlasId": 226,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.jailhouse.com/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "1772年旧监狱及警察局，23间现代客房；冬季关闭，2027年预订信息尚未公布。",
+      "notesEn": "Former jail and police station dating to 1772, with 23 modern guest rooms. Closed for winter; 2027 availability not yet published.",
+      "sources": [
+        "https://www.jailhouse.com/about-us/",
+        "https://www.jailhouse.com/accommodations/"
+      ]
     },
     {
       "sourceNumber": 3,
@@ -232,10 +238,15 @@
       "country": "NL",
       "city": "Almelo",
       "name": "Huis van Bewaring",
-      "verification": "pending",
+      "verification": "operator or official tourism information reviewed; live availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.sheetz.nl/huisvanbewaring/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "32间客房，设监区主题房型；可咨询建筑导览，步行可达火车站。",
+      "notesEn": "32 rooms including cell-block room categories; ask about guided tours. Within walking distance of the station.",
+      "sources": [
+        "https://www.visittwente.com/overnight-stay/in-the-city/2559-b-b-huis-van-bewaring/"
+      ]
     },
     {
       "sourceNumber": 19,
@@ -334,10 +345,15 @@
       "country": "AU",
       "city": "Mount Gambier",
       "name": "Old Mount Gambier Gaol",
-      "verification": "pending",
+      "verification": "operator or official tourism information reviewed; live availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://theoldmountgambiergaol.com.au/accommodation.aspx",
+      "checkedAt": "2026-12-23",
+      "notesZh": "提供原牢房双人房、家庭房和多人宿舍，设历史介绍，承办音乐活动。",
+      "notesEn": "Original cell accommodation, family rooms and dormitories; historical signage and music events.",
+      "sources": [
+        "https://southaustralia.com/products/limestone-coast/accommodation/the-old-mount-gambier-gaol"
+      ]
     },
     {
       "sourceNumber": 26,
