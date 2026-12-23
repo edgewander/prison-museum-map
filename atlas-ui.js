@@ -8,7 +8,8 @@
   const english = params.get('lang') === 'en';
   const regions = {'全部':'All','东亚':'East Asia','东南亚':'Southeast Asia','南亚':'South Asia','西亚':'West Asia','中亚':'Central Asia','欧洲':'Europe','大洋洲':'Oceania','非洲':'Africa','北美':'North America','南美洲':'South America'};
   const countries = {'中国':'China','中国台湾':'Taiwan','中国香港':'Hong Kong','日本':'Japan','韩国':'South Korea','印尼':'Indonesia','印度尼西亚':'Indonesia','新加坡':'Singapore','柬埔寨':'Cambodia','泰国':'Thailand','缅甸':'Myanmar','菲律宾':'Philippines','越南':'Vietnam','马来西亚':'Malaysia','印度':'India','斯里兰卡':'Sri Lanka','乌兹别克斯坦':'Uzbekistan','哈萨克斯坦':'Kazakhstan','阿塞拜疆':'Azerbaijan','以色列':'Israel','伊拉克':'Iraq','伊朗':'Iran','土耳其':'Türkiye','格鲁吉亚':'Georgia','丹麦':'Denmark','乌克兰':'Ukraine','俄罗斯':'Russia','保加利亚':'Bulgaria','克罗地亚':'Croatia','冰岛':'Iceland','匈牙利':'Hungary','塞尔维亚':'Serbia','奥地利':'Austria','德国':'Germany','意大利':'Italy','拉脱维亚':'Latvia','斯洛文尼亚':'Slovenia','比利时':'Belgium','法国':'France','法国（新喀里多尼亚）':'New Caledonia','法国（法属圭亚那）':'French Guiana','法属圭亚那':'French Guiana','波兰':'Poland','爱尔兰':'Ireland','爱沙尼亚':'Estonia','瑞典':'Sweden','瑞士':'Switzerland','立陶宛':'Lithuania','芬兰':'Finland','英国':'United Kingdom','荷兰':'Netherlands','葡萄牙':'Portugal','西班牙':'Spain','阿尔巴尼亚':'Albania','加纳':'Ghana','南非':'South Africa','塞内加尔':'Senegal','尼日利亚':'Nigeria','摩洛哥':'Morocco','加拿大':'Canada','古巴':'Cuba','墨西哥':'Mexico','尼加拉瓜':'Nicaragua','美国':'United States','哥伦比亚':'Colombia','巴西':'Brazil','智利':'Chile','阿根廷':'Argentina','新西兰':'New Zealand','澳大利亚':'Australia','黑山':'Montenegro','约旦':'Jordan'};
-  const names = {25:'CAPIC Prison Products Shop',27:'Museum Meiji-Mura',41:'Wirogunan Prison',55:'Pudu Prison Gate',166:'Oxford Castle & Prison',176:'Tower of London',177:'Clink Prison Museum',263:'Valparaíso Cultural Park',264:'Museum of Memory and Human Rights',274:'Fremantle Prison'};
+  const catalogue = window.ATLAS_EN || {};
+  const names = Object.fromEntries(Object.entries(catalogue).map(([id, record]) => [id, record.name]));
   if (!embedded) {
     const switcher = document.createElement('a');
     const next = new URL(location.href);
@@ -32,7 +33,7 @@
     search.placeholder='Search names, countries or regions';
     search.setAttribute('aria-label','Search places');
     const note=document.createElement('p');
-    note.textContent='English navigation and selected place names. Full records are being translated.';
+    note.textContent='295 places · English summaries and visitor notes.';
     note.style.cssText='font-size:11px;color:#adb5bd;margin:6px 0';
     search.after(note);
     const originalFilter=getFilteredMuseums;
@@ -40,7 +41,7 @@
       const q=searchText.toLowerCase();
       if(!q)return originalFilter();
       const saved=searchText;searchText='';
-      try{return originalFilter().filter(m=>[m.name,m.country,m.region,m.address,names[m.id],countries[m.country],regions[m.region]].some(v=>v&&v.toLowerCase().includes(q)));}
+      try{return originalFilter().filter(m=>[m.name,m.country,m.region,m.address,names[m.id],catalogue[m.id]?.location,countries[m.country],regions[m.region]].some(v=>v&&v.toLowerCase().includes(q)));}
       finally{searchText=saved;}
     };
   }
@@ -50,8 +51,8 @@
     const link = document.createElement('a');
     link.href = english ? 'en.html' : 'index.html';
     link.textContent = title.textContent;
-    link.title = '返回世界监狱博物馆首页';
-    link.setAttribute('aria-label', '返回世界监狱博物馆首页');
+    link.title = english ? 'Back to World Prison Museums' : '返回世界监狱博物馆首页';
+    link.setAttribute('aria-label', link.title);
     title.replaceChildren(link);
   }
   const narrow = matchMedia('(max-width: 768px)');
@@ -175,13 +176,33 @@
         item.querySelector('.item-meta').textContent=(countries[m.country]||m.country)+' · '+(regions[m.region]||m.region);
       }
     }
+    if (english && currentView === 'timeline') {
+      const eras = {ancient:'Ancient & medieval',colonial:'Colonial era',c19:'Prison reform',early20:'Early 20th century',ww2:'World War II',coldwar:'Cold War',modern:'Contemporary reuse',unknown:'Unclassified'};
+      const short = {ancient:'Ancient',colonial:'Colonial',c19:'19th c.',early20:'Early 20th',ww2:'WWII',coldwar:'Cold War',modern:'Modern',unknown:'Unknown'};
+      document.querySelectorAll('.tl-era').forEach(el => {
+        const key=el.id.slice(4), heading=el.querySelector('.tl-era-header > span');
+        if (heading && heading.firstChild) heading.firstChild.textContent=eras[key]+' ';
+        const count=el.querySelector('.tl-era-count'); if(count)count.textContent=count.textContent.replace('个','places');
+      });
+      document.querySelectorAll('.tl-nav-node').forEach(el=>{el.querySelector('.tl-nav-label').textContent=short[el.id.slice(4)]||'';});
+      document.querySelectorAll('.tl-item').forEach(el=>{
+        const id=Number(el.getAttribute('onclick').match(/\d+/)?.[0]);
+        const m=MUSEUMS.find(x=>x.id===id);
+        if(m&&catalogue[id]){
+          el.querySelector('.tl-name').textContent=(m.category==='hotel'?'🏨 ':'')+catalogue[id].name;
+          el.querySelector('.tl-country').textContent=countries[m.country]||m.country;
+        }
+      });
+    }
+    if(english && !getFilteredMuseums().length) document.getElementById('museum-list').textContent='No matching places.';
     syncMapMarkers();
     // Keyboard users can trigger the same existing item and check-in actions.
     document.querySelectorAll('.museum-item,.tl-item,.item-check,.tl-check,.tl-era-header,.tl-nav-node').forEach(el => {
       el.tabIndex = 0;
       el.setAttribute('role','button');
       if (el.matches('.item-check,.tl-check')) {
-        el.setAttribute('aria-label','切换打卡状态');
+        el.setAttribute('aria-label',english?'Toggle visited status':'切换打卡状态');
+        if (english) el.title='Toggle visited status';
         el.setAttribute('aria-pressed',String(el.classList.contains('checked')));
       }
       el.addEventListener('keydown', e => {
@@ -189,6 +210,57 @@
       });
     });
   };
+  if (english) {
+    const originalPopup = showPopup, originalToggle=toggleCheck, originalShare=showShareCard;
+    function updateVisitButtons() {
+      const btn=document.querySelector('.popup-check-btn');
+      if(btn)btn.textContent=checkedSet.has(Number(btn.dataset.id))?'✓ Visited':'Mark as visited';
+      const share=document.querySelector('.popup-share-btn'); if(share)share.textContent='Share visit';
+    }
+    window.showPopup=function(museum) {
+      originalPopup(museum);
+      const entry=catalogue[museum.id];
+      if(!entry)return;
+      const header=floatingInner.querySelector('.popup-name');
+      header.textContent=entry.name;
+      floatingInner.querySelector('.popup-region').textContent=(regions[museum.region]||museum.region)+' · '+(countries[museum.country]||museum.country);
+      const img=floatingInner.querySelector('img'); if(img)img.alt=entry.name;
+      const body=floatingInner.querySelector('.popup-body');
+      const source=body.querySelector('.popup-sources');
+      const website=body.querySelector('.popup-website')?.closest('.popup-info-row');
+      body.replaceChildren();
+      function add(tag, title, content, parent=body) {
+        const el=document.createElement(tag); if(title){const b=document.createElement('strong');b.textContent=title;el.append(b,document.createElement('br'));}
+        if(content)el.append(document.createTextNode(content)); parent.append(el);return el;
+      }
+      add('p','',entry.desc).className='popup-desc';
+      add('p','Location',entry.location).className='popup-desc';
+      const trip=add('p','Visiting information',entry.travel);trip.className='popup-desc';
+      const note=add('p','', 'Visitor information is based on the original catalogue and author notes, not a live check. Confirm access, prices and opening times before travelling.');note.style.cssText='font-size:11px;opacity:.8;margin:8px 0';
+      if(!markers[museum.id])add('p','','Map coordinates not confirmed.').className='popup-desc';
+      if(website){website.querySelector('a').textContent='Official / listed website';body.append(website);}
+      if(source){
+        source.querySelector('strong').textContent='Sources in the original catalogue';
+        source.querySelectorAll('a').forEach((a,i)=>{try{a.textContent='Source '+(i+1)+' · '+new URL(a.href).hostname;}catch{a.textContent='Source '+(i+1);}});
+        const stamp=source.querySelector('small'); if(stamp)stamp.textContent='Original record checked: '+museum.verifiedAt;
+        body.append(source);
+      }
+      const details=add('details','','');details.style.cssText='font-size:12px;margin:12px 0;overflow-wrap:anywhere';
+      add('summary','','Original Chinese record',details);
+      add('p','',museum.name,details);
+      if(museum.desc)add('p','',museum.desc,details).style.whiteSpace='pre-line';
+      for(const field of ['address','ticket','hours'])if(museum[field])add('p','',museum[field],details);
+      updateVisitButtons();
+      positionFloatingPopup(markers[museum.id]);
+    };
+    window.toggleCheck=function(...args){const result=originalToggle(...args);updateVisitButtons();return result;};
+    window.showShareCard=function(id){originalShare(id);const m=MUSEUMS.find(x=>x.id===id);if(!m)return;
+      document.getElementById('sc-name').textContent=names[id]||m.name;
+      document.getElementById('sc-country').textContent='🌍 '+(countries[m.country]||m.country);
+      document.getElementById('sc-region').textContent=regions[m.region]||m.region;
+      document.getElementById('sc-date').textContent=checkedDates[id]?'📅 '+checkedDates[id]:'Visit date unknown';
+    };
+  }
   const oldFly = flyToMuseum;
   window.flyToMuseum = function (id) {
     if (openPanel !== 'map') setAtlasPanel('map');
@@ -211,7 +283,7 @@
     map.on('zoomend',refreshMarkerScale);
     resizeMap();
     const closer = document.querySelector('.floating-popup-close');
-    if (closer) closer.setAttribute('aria-label','关闭地点详情');
+    if (closer) closer.setAttribute('aria-label',english?'Close place details':'关闭地点详情');
     if (embedded) {
       // The parent page controls activation; keep vertical page scrolling available.
       sidebar.inert = true;
