@@ -172,6 +172,18 @@ with sync_playwright() as pw:
   assert page.locator('#item-55').count()==1
   page.locator('#search-box').fill('')
   assert page.locator('.museum-item').count()==295
+  assert page.evaluate("""Object.keys(ATLAS_EN).length===295 && MUSEUMS.every(m=>{const e=ATLAS_EN[m.id];return e && e.name && e.location && e.desc && e.travel})""")
+  assert page.evaluate("""MUSEUMS.every(m=>document.querySelector('#item-'+m.id+' .item-name').textContent.includes(ATLAS_EN[m.id].name))""")
+  if width<769: page.locator('#drawer-close-btn').click()
+  # Every record opens with an English title, summary and visitor guidance.
+  assert page.evaluate("""MUSEUMS.every(m=>{showPopup(m);const p=document.querySelector('.floating-popup');return p.querySelector('.popup-name').textContent===ATLAS_EN[m.id].name && p.textContent.includes(ATLAS_EN[m.id].desc) && p.textContent.includes(ATLAS_EN[m.id].travel)})""")
+  assert 'Under construction, not open' in page.locator('.floating-popup').inner_text()
+  assert page.locator('.popup-sources a').count()>=2
+  page.locator('.floating-popup-close').click()
+  page.evaluate('showPopup(MUSEUMS.find(m=>m.id===55))')
+  assert 'Pudu Prison Gate' in page.locator('.popup-name').inner_text()
+  assert 'Visited' in page.locator('.popup-check-btn').inner_text() or 'visited' in page.locator('.popup-check-btn').inner_text()
+  page.locator('.floating-popup-close').click()
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
   assert not errors,errors
   ctx.close()
