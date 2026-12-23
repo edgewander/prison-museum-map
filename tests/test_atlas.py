@@ -154,6 +154,28 @@ with sync_playwright() as pw:
   assert not errors, (width,errors)
   ctx.close()
   print(f'PASS {width}x{height}: editorial homepage, real photos, scroll, map activation, place and route deep links',flush=True)
+ # English atlas must preserve the same data and support both search languages.
+ for width,height in [(1440,900),(390,844)]:
+  ctx=br.new_context(viewport={'width':width,'height':height},is_mobile=width<769,has_touch=width<769,ignore_https_errors=True)
+  ctx.route('**/*',route)
+  page=ctx.new_page()
+  errors=[]
+  page.on('pageerror',lambda e: errors.append(str(e)))
+  page.goto(url+'?lang=en',wait_until='load')
+  assert page.locator('html').get_attribute('lang')=='en'
+  assert page.locator('#total-count').inner_text()=='295'
+  if width<769: page.locator('#hamburger-btn').click()
+  page.locator('#search-box').fill('Pudu Prison Gate')
+  assert page.locator('.museum-item').count()==1
+  assert page.locator('#item-55').count()==1
+  page.locator('#search-box').fill('半山芭')
+  assert page.locator('#item-55').count()==1
+  page.locator('#search-box').fill('')
+  assert page.locator('.museum-item').count()==295
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  assert not errors,errors
+  ctx.close()
+  print(f'PASS {width}: English atlas and bilingual search',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
 
