@@ -45,6 +45,71 @@
       finally{searchText=saved;}
     };
   }
+
+  // Access status is editorial metadata, independent of check-ins and site type.
+  // Never infer that a site is open simply because the catalogue lists hours.
+  const accessLabels = {
+    all:['全部参观状态','All access statuses'],
+    open:['可参观（资料显示）','Public access listed'],
+    guided:['预约／导览','Booking / guided tour'],
+    exterior:['仅公共外部','Public exterior only'],
+    partial:['局部开放（曾实访）','Partial access (observed)'],
+    closed:['暂停开放','Closed to visitors'],
+    construction:['施工中','Under construction'],
+    lost:['建筑已拆除','Demolished historic site'],
+    unknown:['开放待确认','Access unconfirmed']
+  };
+  const accessIds = {
+    open:[27,57,176,177,263,264,286,287,293],
+    guided:[28,166,274],
+    exterior:[41,55],
+    partial:[95],
+    closed:[62,268],
+    construction:[174,295],
+    lost:[178]
+  };
+  const accessById = Object.fromEntries(Object.entries(accessIds).flatMap(([status,ids])=>ids.map(id=>[id,status])));
+  const accessOf = id => accessById[id] || 'unknown';
+  const label = status => accessLabels[status][english?1:0];
+  const localNotes = {
+    41:['作者实访：仅公共外墙；不进入现役监狱。','Author visit: public murals only; no prison admission.'],
+    62:['作者2026年8月未获准入内；最新状态待确认。','Author denied entry in August 2026; reconfirm current status.'],
+    95:['作者实访时主馆关闭，旁边记忆花园可进入；不代表今天开放。','Main museum closed at the author’s visit; adjacent garden accessible then. Reconfirm before travel.'],
+    174:['住宿专题资料：2026-12-23，翻修，计划2027年重开；须向经营方确认。','Accommodation guide, 2026-12-23: renovation, planned 2027 reopening; confirm with operator.'],
+    178:['历史位置仍予保留，并非现存监狱建筑。','Historic location retained in the atlas; prison building no longer survives.'],
+    268:['原目录记录因结构及地震风险评估关闭，重开日期待确认。','Catalogue records closure for structural and earthquake-risk assessment; reopening unconfirmed.'],
+    295:['作者实访：施工中，未开放。请勿进入施工区域。','Author visit: construction in progress, no public entry.']
+  };
+  let accessFilter = 'all';
+  const accessControl = document.createElement('div');
+  accessControl.id = 'access-filter';
+  const accessSelect = document.createElement('select');
+  accessSelect.id = 'access-select';
+  accessSelect.setAttribute('aria-label',english?'Filter by visitor access':'按参观状态筛选');
+  Object.keys(accessLabels).forEach(key=>{
+    const option=document.createElement('option');option.value=key;option.textContent=label(key);accessSelect.append(option);
+  });
+  const resultCount=document.createElement('span');
+  resultCount.id='access-count';resultCount.setAttribute('aria-live','polite');
+  accessControl.append(accessSelect,resultCount);
+  document.getElementById('view-toggle').after(accessControl);
+  accessSelect.addEventListener('change',()=>{
+    accessFilter=accessSelect.value;
+    if(floatingVisible)hideFloatingPopup();
+    renderList();
+  });
+  function badgeFor(id) {
+    const badge=document.createElement('span');
+    const status=accessOf(id);
+    badge.className='access-badge';badge.dataset.status=status;badge.textContent=label(status);
+    return badge;
+  }
+
+  const filterBySearch=getFilteredMuseums;
+  window.getFilteredMuseums=function(){
+    const items=filterBySearch();
+    return accessFilter==='all'?items:items.filter(m=>accessOf(m.id)===accessFilter);
+  };
   // Keep the original atlas document and its check-in storage intact.
   const title = document.querySelector('#header h1');
   if (title && !embedded) {
@@ -195,6 +260,18 @@
       });
     }
     if(english && !getFilteredMuseums().length) document.getElementById('museum-list').textContent='No matching places.';
+    const filtered=getFilteredMuseums();
+    resultCount.textContent=english?filtered.length+' places':filtered.length+' 处';
+    for(const m of filtered){
+      const item=document.getElementById('item-'+m.id);
+      if(item)item.querySelector('.item-meta').append(document.createTextNode(' '),badgeFor(m.id));
+    }
+    if(currentView==='timeline'){
+      document.querySelectorAll('.tl-item').forEach(el=>{
+        const id=Number(el.getAttribute('onclick').match(/\d+/)?.[0]);
+        el.querySelector('.tl-name')?.append(document.createElement('br'),badgeFor(id));
+      });
+    }
     syncMapMarkers();
     // Keyboard users can trigger the same existing item and check-in actions.
     document.querySelectorAll('.museum-item,.tl-item,.item-check,.tl-check,.tl-era-header,.tl-nav-node').forEach(el => {
@@ -262,6 +339,33 @@
       document.getElementById('sc-date').textContent=checkedDates[id]?'📅 '+checkedDates[id]:'Visit date unknown';
     };
   }
+
+  const showTranslated=showPopup;
+  window.showPopup=function(museum){
+    showTranslated(museum);
+    const body=floatingInner.querySelector('.popup-body');
+    if(!body)return;
+    const block=document.createElement('div');
+    block.className='access-detail';
+    const title=document.createElement('strong');
+    title.textContent=english?'Visitor access':'参观状态';
+    block.append(title,document.createTextNode(' '),badgeFor(museum.id));
+    const note=document.createElement('p');
+    const entry=catalogue[museum.id];
+    note.textContent=localNotes[museum.id]?.[english?1:0] ||
+      (entry?.visitChecked
+        ? (english?'Visitor source checked '+entry.visitChecked+'. Confirm before travel.':'参观资料核验：'+entry.visitChecked+'。出行前请再次确认。')
+        : (english?'Current access has not been independently confirmed. Check before travel.':'目前参观条件尚未独立核实，出行前请确认。'));
+    block.append(note);
+    if(entry?.visitSource){
+      const link=document.createElement('a');link.href=entry.visitSource;link.target='_blank';link.rel='noopener noreferrer';
+      link.textContent=english?'Visitor source ↗':'参观资料来源 ↗';block.append(link);
+    }
+    body.prepend(block);
+    // Images decode without blocking rendering the visitor details.
+    const image=floatingInner.querySelector('img');if(image)image.decoding='async';
+    positionFloatingPopup(markers[museum.id]);
+  };
   const oldFly = flyToMuseum;
   window.flyToMuseum = function (id) {
     if (openPanel !== 'map') setAtlasPanel('map');
@@ -276,6 +380,8 @@
   }
   const originalInit = window.onload;
   window.onload = function () {
+    // Initial view is already below the small-marker threshold.
+    previousSmallMarkers = true;
     originalInit();
     updateMenu();
     if (narrow.matches) map.setView([25,10],1.5);

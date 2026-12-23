@@ -53,6 +53,17 @@ with sync_playwright() as pw:
    page.locator('#hamburger-btn').click();page.wait_for_timeout(350)
    assert page.locator('#sidebar').evaluate('(el)=>el.classList.contains("drawer-open")')
    if width==390:page.screenshot(path=str(out/'atlas-mobile-list.png'))
+  # Access filter is independent of check-ins and shared by pins, list and timeline.
+  page.locator('#access-select').select_option('construction')
+  assert page.locator('.museum-item').count()==2
+  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==2
+  assert page.locator('#item-295 .access-badge').inner_text()=='施工中'
+  page.locator('#btn-timeline').click()
+  assert page.locator('.tl-item').count()==2
+  assert page.locator('.tl-item .access-badge').count()==2
+  page.locator('#btn-all').click()
+  page.locator('#access-select').select_option('all')
+  assert page.locator('.museum-item').count()==295
   page.locator('#search-box').fill('东州监狱')
   assert page.locator('.museum-item').count()==1
   assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==1
@@ -165,9 +176,14 @@ with sync_playwright() as pw:
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.locator('#total-count').inner_text()=='295'
   if width<769: page.locator('#hamburger-btn').click()
+  page.locator('#access-select').select_option('exterior')
+  assert page.locator('.museum-item').count()==2
+  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==2
+  assert page.locator('#item-55 .access-badge').inner_text()=='Public exterior only'
   page.locator('#search-box').fill('Pudu Prison Gate')
   assert page.locator('.museum-item').count()==1
   assert page.locator('#item-55').count()==1
+  page.locator('#access-select').select_option('all')
   page.locator('#search-box').fill('半山芭')
   assert page.locator('#item-55').count()==1
   page.locator('#search-box').fill('')
@@ -182,6 +198,7 @@ with sync_playwright() as pw:
   page.locator('.floating-popup-close').click()
   page.evaluate('showPopup(MUSEUMS.find(m=>m.id===55))')
   assert 'Pudu Prison Gate' in page.locator('.popup-name').inner_text()
+  assert page.locator('.access-detail .access-badge').get_attribute('data-status')=='exterior'
   assert 'Visitor source checked: 2026-12-23' in page.locator('.popup-body').inner_text()
   assert page.locator('.popup-body a[href="https://mitsui-shopping-park.com.my/lalaportbbcc/"]').count()>=1
   assert 'Visited' in page.locator('.popup-check-btn').inner_text() or 'visited' in page.locator('.popup-check-btn').inner_text()
