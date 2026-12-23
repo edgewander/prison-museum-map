@@ -7,10 +7,12 @@
       "country": "US",
       "city": "Boston",
       "name": "The Liberty Hotel",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://libertyhotel.com/hotel/history/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原查尔斯街监狱，保留中央大厅及餐厅牢房；周三14点历史导览仅限住客，须预约。",
+      "notesEn": "Former Charles Street Jail; preserved atrium and restaurant cells. Wednesday 2 pm history tour for hotel guests by reservation only."
     },
     {
       "sourceNumber": 2,
@@ -72,10 +74,12 @@
       "country": "GB",
       "city": "Bodmin",
       "name": "Bodmin Jail Hotel",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.bodminjailhotel.com/rooms/king-cells/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "三间原牢房合并为客房，附近另有监狱历史展览。",
+      "notesEn": "Guest rooms combine three former cells; separate prison heritage attraction nearby."
     },
     {
       "sourceNumber": 8,
@@ -260,10 +264,12 @@
       "country": "AU",
       "city": "Fremantle",
       "name": "Fremantle Prison YHA",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.yha.com.au/hostels/wa/perth-surrounds/fremantle-backpackers-hostel/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原女子监区，提供真实牢房房型及新建客房；旅舍区域仅限住客，监狱博物馆另行参观。",
+      "notesEn": "Former women's division; historic cell rooms and purpose-built rooms. Hostel areas are guest-only; prison museum is separate."
     },
     {
       "sourceNumber": 25,
@@ -280,10 +286,12 @@
       "country": "NZ",
       "city": "Christchurch",
       "name": "Jailhouse Accommodation",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.jail.co.nz/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原阿丁顿监狱，提供私人房、家庭房和多人宿舍，步行可达火车站。",
+      "notesEn": "Former Addington Prison with private, family and dorm rooms, within walking distance of the railway station."
     }
   ]
 }
