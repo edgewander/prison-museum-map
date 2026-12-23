@@ -131,10 +131,15 @@
       "country": "CH",
       "city": "Lucerne",
       "name": "Barabas Hotel Luzern",
-      "verification": "pending",
+      "verification": "operator information reviewed; availability not checked",
       "atlasId": 143,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://en.barabas-luzern.ch/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "60间牢房房型；1975年拒服兵役的艺术家Hugo Siegrist在27号牢房留下画作，酒店以其化名命名。",
+      "notesEn": "60 cell rooms. Artist Hugo Siegrist, imprisoned for refusing military service in 1975, left artwork in cell 27; the hotel takes its name from his alias.",
+      "sources": [
+        "https://en.barabas-luzern.ch/ueberuns"
+      ]
     },
     {
       "sourceNumber": 12,
@@ -196,10 +201,15 @@
       "country": "NL",
       "city": "Alkmaar",
       "name": "The Fallon Hotel",
-      "verification": "pending",
+      "verification": "operator information reviewed; availability not checked",
       "atlasId": 185,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://sheetz.nl/thefallonalkmaar/en/index.html",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原Schutterswei监狱于2020年改为四星酒店，设D’arrêt餐厅。原样牢房已不存，导览可向前台咨询。",
+      "notesEn": "Former Schutterswei prison converted into a four-star hotel in 2020, with D’arrêt restaurant. No intact original cell remains; ask reception about tours.",
+      "sources": [
+        "https://nl.linkedin.com/posts/the-fallon-hotel-alkmaar_hotel-prisontour-prison-activity-7167835813936906240-0GbT"
+      ]
     },
     {
       "sourceNumber": 17,
@@ -295,10 +305,17 @@
       "country": "AU",
       "city": "Melbourne",
       "name": "Adina Apartment Hotel Pentridge",
-      "verification": "pending",
+      "verification": "operator information reviewed; availability not checked",
       "atlasId": 280,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://adinahotels.com/en/hotels/the-interlude-melbourne/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "同一旧监狱园区内，Adina是现代公寓酒店；The Interlude是独立的B监区改造酒店，19间套房由原牢房组合而成。",
+      "notesEn": "Adina is the modern apartment hotel; The Interlude is a separate heritage hotel in B Division, with 19 suites converted from former cells.",
+      "sources": [
+        "https://www.tfehotels.com/en/press/australias-most-unique-urban-retreat-opens-its-doors/",
+        "https://guide.michelin.com/en/hotels-stays/melbourne/the-interlude-13595"
+      ],
+      "currentName": "Pentridge: The Interlude / Adina"
     },
     {
       "sourceNumber": 24,
