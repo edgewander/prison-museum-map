@@ -4,11 +4,51 @@
   const params = new URLSearchParams(location.search);
   const embedded = params.get('embed') === '1';
   document.documentElement.classList.toggle('atlas-embed', embedded);
+
+  const english = params.get('lang') === 'en';
+  const regions = {'全部':'All','东亚':'East Asia','东南亚':'Southeast Asia','南亚':'South Asia','西亚':'West Asia','中亚':'Central Asia','欧洲':'Europe','大洋洲':'Oceania','非洲':'Africa','北美':'North America','南美洲':'South America'};
+  const countries = {'中国':'China','中国台湾':'Taiwan','中国香港':'Hong Kong','日本':'Japan','韩国':'South Korea','印尼':'Indonesia','印度尼西亚':'Indonesia','新加坡':'Singapore','柬埔寨':'Cambodia','泰国':'Thailand','缅甸':'Myanmar','菲律宾':'Philippines','越南':'Vietnam','马来西亚':'Malaysia','印度':'India','斯里兰卡':'Sri Lanka','乌兹别克斯坦':'Uzbekistan','哈萨克斯坦':'Kazakhstan','阿塞拜疆':'Azerbaijan','以色列':'Israel','伊拉克':'Iraq','伊朗':'Iran','土耳其':'Türkiye','格鲁吉亚':'Georgia','丹麦':'Denmark','乌克兰':'Ukraine','俄罗斯':'Russia','保加利亚':'Bulgaria','克罗地亚':'Croatia','冰岛':'Iceland','匈牙利':'Hungary','塞尔维亚':'Serbia','奥地利':'Austria','德国':'Germany','意大利':'Italy','拉脱维亚':'Latvia','斯洛文尼亚':'Slovenia','比利时':'Belgium','法国':'France','法国（新喀里多尼亚）':'New Caledonia','法国（法属圭亚那）':'French Guiana','法属圭亚那':'French Guiana','波兰':'Poland','爱尔兰':'Ireland','爱沙尼亚':'Estonia','瑞典':'Sweden','瑞士':'Switzerland','立陶宛':'Lithuania','芬兰':'Finland','英国':'United Kingdom','荷兰':'Netherlands','葡萄牙':'Portugal','西班牙':'Spain','阿尔巴尼亚':'Albania','加纳':'Ghana','南非':'South Africa','塞内加尔':'Senegal','尼日利亚':'Nigeria','摩洛哥':'Morocco','加拿大':'Canada','古巴':'Cuba','墨西哥':'Mexico','尼加拉瓜':'Nicaragua','美国':'United States','哥伦比亚':'Colombia','巴西':'Brazil','智利':'Chile','阿根廷':'Argentina','新西兰':'New Zealand','澳大利亚':'Australia','黑山':'Montenegro','约旦':'Jordan'};
+  const names = {25:'CAPIC Prison Products Shop',27:'Museum Meiji-Mura',41:'Wirogunan Prison',55:'Pudu Prison Gate',166:'Oxford Castle & Prison',176:'Tower of London',177:'Clink Prison Museum',263:'Valparaíso Cultural Park',264:'Museum of Memory and Human Rights',274:'Fremantle Prison'};
+  if (!embedded) {
+    const switcher = document.createElement('a');
+    const next = new URL(location.href);
+    if (english) next.searchParams.delete('lang'); else next.searchParams.set('lang','en');
+    switcher.href = next.href;
+    switcher.textContent = english ? '中文' : 'EN';
+    switcher.style.cssText = 'color:inherit;font-size:12px;white-space:nowrap;margin-left:6px';
+    switcher.setAttribute('aria-label',english?'Switch to Chinese':'Switch to English');
+    document.querySelector('#header .title-wrap').append(switcher);
+  }
+  if (english) {
+    document.documentElement.lang = 'en';
+    document.title = 'World Prison Museums | Atlas';
+    const labels = {'#header h1':'World Prison Museums','#header .subtitle':'PRISON ART · World Atlas','#sidebar-header h2':'Explore places','#btn-all':'All','#btn-unchecked':'Not visited','#btn-checked':'Visited','#btn-timeline':'Timeline'};
+    for (const [selector,label] of Object.entries(labels)) document.querySelector(selector).textContent=label;
+    document.querySelectorAll('.stat-label').forEach((el,i)=>el.textContent=['Places','Visited'][i]||el.textContent);
+    document.querySelectorAll('.region-btn').forEach(el=>el.textContent=regions[el.textContent.trim()]||el.textContent);
+    const tabs={map:'Map',events:'Calendar',routes:'Routes',history:'History',travel:'Stories',giscus:'Comments'};
+    document.querySelectorAll('[data-atlas-panel] span').forEach(el=>el.textContent=tabs[el.parentElement.dataset.atlasPanel]||el.textContent);
+    const search=document.getElementById('search-box');
+    search.placeholder='Search names, countries or regions';
+    search.setAttribute('aria-label','Search places');
+    const note=document.createElement('p');
+    note.textContent='English navigation and selected place names. Full records are being translated.';
+    note.style.cssText='font-size:11px;color:#adb5bd;margin:6px 0';
+    search.after(note);
+    const originalFilter=getFilteredMuseums;
+    window.getFilteredMuseums=function(){
+      const q=searchText.toLowerCase();
+      if(!q)return originalFilter();
+      const saved=searchText;searchText='';
+      try{return originalFilter().filter(m=>[m.name,m.country,m.region,m.address,names[m.id],countries[m.country],regions[m.region]].some(v=>v&&v.toLowerCase().includes(q)));}
+      finally{searchText=saved;}
+    };
+  }
   // Keep the original atlas document and its check-in storage intact.
   const title = document.querySelector('#header h1');
   if (title && !embedded) {
     const link = document.createElement('a');
-    link.href = 'index.html';
+    link.href = english ? 'en.html' : 'index.html';
     link.textContent = title.textContent;
     link.title = '返回世界监狱博物馆首页';
     link.setAttribute('aria-label', '返回世界监狱博物馆首页');
@@ -33,7 +73,7 @@
     const expanded = narrow.matches ? sidebar.classList.contains('drawer-open') : !sidebar.classList.contains('atlas-collapsed');
     menu.setAttribute('aria-expanded', String(expanded));
     sidebar.inert = !expanded;
-    menu.textContent = narrow.matches ? '地点' : (expanded ? '收起地点' : '展开地点');
+    menu.textContent = english ? (narrow.matches ? 'Places' : (expanded ? 'Hide places' : 'Show places')) : (narrow.matches ? '地点' : (expanded ? '收起地点' : '展开地点'));
   }
   function closeDetails() {
     if (floatingPopup && floatingVisible) hideFloatingPopup();
@@ -126,6 +166,15 @@
   const originalRender = renderList;
   window.renderList = function () {
     originalRender();
+    if(english && currentView !== 'timeline'){
+      for(const m of getFilteredMuseums()){
+        const item=document.getElementById('item-'+m.id);
+        if(!item)continue;
+        const name=item.querySelector('.item-name');
+        if(names[m.id])name.lastChild.textContent=names[m.id];
+        item.querySelector('.item-meta').textContent=(countries[m.country]||m.country)+' · '+(regions[m.region]||m.region);
+      }
+    }
     syncMapMarkers();
     // Keyboard users can trigger the same existing item and check-in actions.
     document.querySelectorAll('.museum-item,.tl-item,.item-check,.tl-check,.tl-era-header,.tl-nav-node').forEach(el => {
