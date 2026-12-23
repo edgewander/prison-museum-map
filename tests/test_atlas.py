@@ -306,6 +306,17 @@ with sync_playwright() as pw:
    page.screenshot(path=str(out/f'{name}-{width}.png'),full_page=True)
   ctx.close()
   print(f'PASS {width}: bilingual stays, home links, atlas IDs, combined filters',flush=True)
+ # Verify homepage and itinerary language switches preserve section anchors.
+ ctx=br.new_context(viewport={'width':390,'height':844})
+ ctx.route('**/*',route)
+ page=ctx.new_page()
+ for src,dst,section in [('index.html','en.html','discover'),('en.html','index.html','map'),('routes.html','routes-en.html','japan'),('routes-en.html','routes.html','malaysia')]:
+  page.goto(url.replace('atlas.html',src)+'#'+section,wait_until='domcontentloaded')
+  assert page.locator('header a[href="'+dst+'#'+section+'"]').count()==1
+  assert page.locator('#'+section).count()==1
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ ctx.close()
+ print('PASS bilingual section links',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
 
