@@ -87,10 +87,12 @@
       "country": "DE",
       "city": "Berlin",
       "name": "Wilmina",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://wilmina.org/about/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "前女子监狱，2022年开业；原法院改为艺术文化空间，另有餐厅、酒吧及面包房。",
+      "notesEn": "Former women's prison, hotel opened in 2022; adjoining courthouse reused as an arts venue, with restaurant, bar and bakery."
     },
     {
       "sourceNumber": 10,
@@ -167,10 +169,16 @@
       "country": "NL",
       "city": "Roermond",
       "name": "Het Arresthuis",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://www.hetarresthuis.nl/en/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原牢房合并为客房，保留监狱建筑元素；设Damianz餐厅。",
+      "notesEn": "Former cells combined into guest rooms, retaining historic prison features; Damianz restaurant on site.",
+      "sources": [
+        "https://www.valklife.com/en/vestigingen/het-arresthuis",
+        "https://www.hetarresthuis.nl/en/rooms-suites"
+      ]
     },
     {
       "sourceNumber": 18,
