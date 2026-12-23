@@ -241,7 +241,8 @@ with sync_playwright() as pw:
    assert page.locator(link.get_attribute('href')).count()==1
   if width in [1440,390]: page.screenshot(path=str(out/f'en-routes-{width}.png'),full_page=True)
   page.locator('#malaysia a[href="atlas.html?lang=en&museum=55"]').click()
-  page.wait_for_function('floatingVisible && activeMarkerId===55',timeout=12000)
+  page.wait_for_url('**/atlas.html?lang=en&museum=55',timeout=12000)
+  page.wait_for_function('typeof floatingVisible !== "undefined" && floatingVisible && typeof activeMarkerId !== "undefined" && activeMarkerId===55',timeout=12000)
   assert 'Pudu Prison Gate' in page.locator('.popup-name').inner_text()
   page.goto(url.replace('atlas.html','stories-en.html'),wait_until='domcontentloaded')
   assert page.locator('#field article').count()==12
@@ -266,6 +267,28 @@ with sync_playwright() as pw:
   assert not errors, (width,errors)
   ctx.close()
   print(f'PASS {width}x{height}: English homepage, embedded map, 7 itineraries, 12 field notes, language switch and atlas links',flush=True)
+ # Accommodation feature: both languages, mobile layout and combined filters.
+ for width,height in [(1440,900),(320,568)]:
+  ctx=br.new_context(viewport={'width':width,'height':height})
+  ctx.route('**/*',route)
+  page=ctx.new_page()
+  for name,home in [('stays.html','index.html'),('stays-en.html','en.html')]:
+   page.goto(url.replace('atlas.html',home),wait_until='domcontentloaded')
+   page.locator(f'a[href="{name}"]').first.click()
+   page.wait_for_url('**/'+name)
+   assert page.locator('article').count()==24
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+   assert set(ids_on_page()) <= set(valid_ids)
+   page.select_option('#country','GB')
+   assert page.locator('article:visible').count()==4
+   page.select_option('#category','2')
+   assert page.locator('article:visible').count()==1
+   page.select_option('#country','')
+   page.select_option('#category','')
+   assert page.locator('article:visible').count()==24
+   page.screenshot(path=str(out/f'{name}-{width}.png'),full_page=True)
+  ctx.close()
+  print(f'PASS {width}: bilingual stays, home links, atlas IDs, combined filters',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
 

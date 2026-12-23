@@ -1,0 +1,412 @@
+{
+  "source": "世界监狱博物馆巡礼, 王胜华, 2025-03-28, printed pp. 403–411",
+  "status": "research candidates; not verified for current operation; not for publication as booking recommendations",
+  "records": [
+    {
+      "sourceNumber": 1,
+      "country": "US",
+      "city": "Boston",
+      "name": "The Liberty Hotel",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 219,
+      "officialUrl": "https://libertyhotel.com/hotel/history/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原查尔斯街监狱，保留中央大厅及餐厅牢房；周三14点历史导览仅限住客，须预约。",
+      "notesEn": "Former Charles Street Jail; preserved atrium and restaurant cells. Wednesday 2 pm history tour for hotel guests by reservation only.",
+      "category": 0
+    },
+    {
+      "sourceNumber": 2,
+      "country": "US",
+      "city": "Newport",
+      "name": "Jailhouse Inn",
+      "verification": "operator or official tourism information reviewed; live availability not checked",
+      "atlasId": 226,
+      "officialUrl": "https://www.jailhouse.com/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "1772年旧监狱及警察局，23间现代客房；冬季关闭，2027年预订信息尚未公布。",
+      "notesEn": "Former jail and police station dating to 1772, with 23 modern guest rooms. Closed for winter; 2027 availability not yet published.",
+      "sources": [
+        "https://www.jailhouse.com/about-us/",
+        "https://www.jailhouse.com/accommodations/"
+      ],
+      "category": 0
+    },
+    {
+      "sourceNumber": 3,
+      "country": "CA",
+      "city": "Ottawa",
+      "name": "HI Ottawa Jail Hostel",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 204,
+      "officialUrl": "https://saintlo.ca/en/hostels/ottawa-jail/",
+      "checkedAt": "2026-12-23",
+      "currentName": "Saintlo Ottawa Jail Hostel",
+      "notesZh": "1862年建成的监狱，1972年关闭，1973年改为旅舍。保留石墙铁门，提供单人及双人牢房住宿，住客免费历史导览，非住客亦可预约。",
+      "notesEn": "Built in 1862, closed in 1972 and reopened as a hostel in 1973. Original stone walls and iron doors remain. Single and double cell rooms, free tours for guests and public guided tours.",
+      "sources": [
+        "https://ottawa.ca/en/arts-heritage-and-events/doors-open-ottawa/2026-buildings/ottawa-jail-hostel",
+        "https://saintlo.ca/app/uploads/2024/10/Saintlo_2021-2022AnnualReport_EN.pdf"
+      ],
+      "category": 2
+    },
+    {
+      "sourceNumber": 4,
+      "country": "GB",
+      "city": "Oxford",
+      "name": "Malmaison Oxford",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 173,
+      "officialUrl": "https://www.malmaison.com/locations/oxford/rooms-suites/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "A翼提供原牢房改造的客房，另有非牢房房型；酒店设餐厅和酒吧。",
+      "notesEn": "Cell rooms in A Wing; other room types also available. Brasserie and bar.",
+      "sources": [
+        "https://www.malmaison.com/locations/oxford/"
+      ],
+      "category": 0
+    },
+    {
+      "sourceNumber": 5,
+      "country": "GB",
+      "city": "London",
+      "name": "Courthouse Hotel London",
+      "verification": "operator listing reviewed; availability not checked",
+      "atlasId": 175,
+      "officialUrl": "https://www.bestwestern.com/en-us/book/hotel/86043",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原法院改建酒店，116间客房，酒吧保留原拘留室。",
+      "notesEn": "Former courthouse with 116 guest rooms and original holding cells in the bar.",
+      "category": 0
+    },
+    {
+      "sourceNumber": 6,
+      "country": "GB",
+      "city": "London",
+      "name": "Clink 78",
+      "verification": "temporarily closed",
+      "atlasId": 174,
+      "officialUrl": "https://www.clinkhostels.com/london/clink78/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "翻修中，计划2027年重新开放，目前不接受预订。",
+      "notesEn": "Closed for renovation; planned reopening in 2027, not accepting bookings.",
+      "category": 2
+    },
+    {
+      "sourceNumber": 7,
+      "country": "GB",
+      "city": "Bodmin",
+      "name": "Bodmin Jail Hotel",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 183,
+      "officialUrl": "https://www.bodminjailhotel.com/rooms/king-cells/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "三间原牢房合并为客房，附近另有监狱历史展览。",
+      "notesEn": "Guest rooms combine three former cells; separate prison heritage attraction nearby.",
+      "category": 0
+    },
+    {
+      "sourceNumber": 8,
+      "country": "GB",
+      "city": "Liverpool",
+      "name": "Caro Short Stay Main Bridewell",
+      "verification": "historical site confirmed; current hotel operation unconfirmed",
+      "atlasId": 160,
+      "officialUrl": null,
+      "checkedAt": null,
+      "sources": [
+        "https://www.prisonhistory.org/lockup/liverpool-main-bridewell/"
+      ],
+      "reviewedAt": "2026-12-23",
+      "category": null
+    },
+    {
+      "sourceNumber": 9,
+      "country": "DE",
+      "city": "Berlin",
+      "name": "Wilmina",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 106,
+      "officialUrl": "https://wilmina.org/about/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "前女子监狱，2022年开业；原法院改为艺术文化空间，另有餐厅、酒吧及面包房。",
+      "notesEn": "Former women's prison, hotel opened in 2022; adjoining courthouse reused as an arts venue, with restaurant, bar and bakery.",
+      "category": 1
+    },
+    {
+      "sourceNumber": 10,
+      "country": "DE",
+      "city": "Kaiserslautern",
+      "name": "Alcatraz Hotel",
+      "verification": "operator or official tourism listing reviewed; availability not checked",
+      "atlasId": 112,
+      "officialUrl": "https://www.alcatraz-hotel.com/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "提供牢房、舒适客房及套房；牢房内有厕所和洗手池，公共淋浴。",
+      "notesEn": "Cell rooms, comfort rooms and suites. Cell rooms have a toilet and sink, with shared showers.",
+      "sources": [
+        "https://www.alcatraz-hotel.com/index.php?lang=en&page=rates",
+        "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/tagungen_und_kongresse/tagungshotels/020774/index.html.en"
+      ],
+      "category": 2
+    },
+    {
+      "sourceNumber": 11,
+      "country": "CH",
+      "city": "Lucerne",
+      "name": "Barabas Hotel Luzern",
+      "verification": "operator information reviewed; availability not checked",
+      "atlasId": 143,
+      "officialUrl": "https://en.barabas-luzern.ch/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "60间牢房房型；1975年拒服兵役的艺术家Hugo Siegrist在27号牢房留下画作，酒店以其化名命名。",
+      "notesEn": "60 cell rooms. Artist Hugo Siegrist, imprisoned for refusing military service in 1975, left artwork in cell 27; the hotel takes its name from his alias.",
+      "sources": [
+        "https://en.barabas-luzern.ch/ueberuns"
+      ],
+      "category": 1
+    },
+    {
+      "sourceNumber": 12,
+      "country": "SE",
+      "city": "Stockholm",
+      "name": "Långholmen Hotell & Vandrarhem",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 140,
+      "officialUrl": "https://langholmen.com/en/hotel/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原监狱改为酒店、青年旅舍、餐厅及博物馆；官网列出12月23至27日临时关闭。",
+      "notesEn": "Former prison with hotel, hostel, restaurant and museum. Operator lists seasonal closure December 23–27.",
+      "sources": [
+        "https://langholmen.com/en/hotel/hotel-rooms/"
+      ],
+      "category": 2
+    },
+    {
+      "sourceNumber": 13,
+      "country": "DK",
+      "city": "Horsens",
+      "name": "Horsens prison accommodation",
+      "verification": "official tourism listing reviewed; availability not checked",
+      "atlasId": 78,
+      "officialUrl": "https://www.visitdenmark.com/denmark/plan-your-trip/sleepin-faengslet-gdk972615",
+      "checkedAt": "2026-12-23",
+      "currentName": "SleepIn FÆNGSLET",
+      "notesZh": "原医务区改为22间客房，保留双层床、收音机和刻痕，毗邻博物馆。",
+      "notesEn": "Former infirmary with 22 rooms, original bunk beds, radios and inscriptions; adjacent to prison museum.",
+      "category": 2
+    },
+    {
+      "sourceNumber": 14,
+      "country": "FI",
+      "city": "Helsinki",
+      "name": "Katajanokka Hotel",
+      "verification": "operator and municipal service listing reviewed; availability not checked",
+      "atlasId": 148,
+      "officialUrl": "https://www.choicehotels.com/en-xl/finland/helsinki/clarion-hotels/fi030",
+      "checkedAt": "2026-12-23",
+      "currentName": "Home Hotel Katajanokka",
+      "notesZh": "原赫尔辛基县监狱，红砖建筑，现有106间客房及餐厅。原牢房房型需另行确认。",
+      "notesEn": "Former Helsinki County Prison, a red-brick building with 106 guest rooms and a restaurant. Confirm original cell room options separately.",
+      "sources": [
+        "https://palvelukartta.hel.fi/en/unit/21031"
+      ],
+      "category": 0
+    },
+    {
+      "sourceNumber": 15,
+      "country": "NL",
+      "city": "Amsterdam",
+      "name": "Lloyd Hotel",
+      "verification": "current hotel confirmed; historical detention use reported, surviving cell features unconfirmed",
+      "atlasId": 186,
+      "officialUrl": "https://thehoxton.com/amsterdam/lloyd/",
+      "checkedAt": null,
+      "currentName": "The Hoxton, Lloyd Amsterdam",
+      "operatorCheckedAt": "2026-12-23",
+      "notesZh": "现为拥有136间客房的酒店，建筑最初为航运公司兴建，监禁历史及遗存待独立核查。",
+      "notesEn": "Currently a 136-room hotel in a building originally commissioned by a shipping company. Detention history and surviving prison features require independent verification.",
+      "sources": [
+        "https://www.nomadicnotes.com/lloyd-hotel-cultural-embassy-amsterdam/"
+      ],
+      "reviewedAt": "2026-12-23",
+      "category": null
+    },
+    {
+      "sourceNumber": 16,
+      "country": "NL",
+      "city": "Alkmaar",
+      "name": "The Fallon Hotel",
+      "verification": "operator information reviewed; availability not checked",
+      "atlasId": 185,
+      "officialUrl": "https://sheetz.nl/thefallonalkmaar/en/index.html",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原Schutterswei监狱于2020年改为四星酒店，设D’arrêt餐厅。原样牢房已不存，导览可向前台咨询。",
+      "notesEn": "Former Schutterswei prison converted into a four-star hotel in 2020, with D’arrêt restaurant. No intact original cell remains; ask reception about tours.",
+      "sources": [
+        "https://nl.linkedin.com/posts/the-fallon-hotel-alkmaar_hotel-prisontour-prison-activity-7167835813936906240-0GbT"
+      ],
+      "category": 0
+    },
+    {
+      "sourceNumber": 17,
+      "country": "NL",
+      "city": "Roermond",
+      "name": "Het Arresthuis",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 192,
+      "officialUrl": "https://www.hetarresthuis.nl/en/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原牢房合并为客房，保留监狱建筑元素；设Damianz餐厅。",
+      "notesEn": "Former cells combined into guest rooms, retaining historic prison features; Damianz restaurant on site.",
+      "sources": [
+        "https://www.valklife.com/en/vestigingen/het-arresthuis",
+        "https://www.hetarresthuis.nl/en/rooms-suites"
+      ],
+      "category": 0
+    },
+    {
+      "sourceNumber": 18,
+      "country": "NL",
+      "city": "Almelo",
+      "name": "Huis van Bewaring",
+      "verification": "operator or official tourism information reviewed; live availability not checked",
+      "atlasId": 187,
+      "officialUrl": "https://www.sheetz.nl/huisvanbewaring/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "32间客房，设监区主题房型；可咨询建筑导览，步行可达火车站。",
+      "notesEn": "32 rooms including cell-block room categories; ask about guided tours. Within walking distance of the station.",
+      "sources": [
+        "https://www.visittwente.com/overnight-stay/in-the-city/2559-b-b-huis-van-bewaring/"
+      ],
+      "category": 0
+    },
+    {
+      "sourceNumber": 19,
+      "country": "NL",
+      "city": "Leeuwarden",
+      "name": "Alibi Hostel",
+      "verification": "operator or official tourism listing reviewed; availability not checked",
+      "atlasId": 184,
+      "officialUrl": "https://alibihostel.nl/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "1875年监区改为旅舍，提供牢房住宿；旧监狱另有图书馆、咖啡馆、艺术工作室、商店及导览。",
+      "notesEn": "1875 cell block converted into a hostel. The wider former prison houses a library, cafés, creative studios and shops, with guided tours.",
+      "sources": [
+        "https://www.visitleeuwarden.com/en/locations/212647174/alibi-hostel",
+        "https://www.friesland.nl/en/locations/2512012004/blokhuispoort"
+      ],
+      "category": 1
+    },
+    {
+      "sourceNumber": 20,
+      "country": "TR",
+      "city": "Istanbul",
+      "name": "Four Seasons Sultanahmet",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 74,
+      "officialUrl": "https://www.fourseasons.com/istanbul/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "1918—1919年建造，1996年改为酒店，2022年翻修后重新开放。西南翼保留较多历史建筑元素，设庭院餐厅、酒吧及65间客房。非住客用餐政策请向酒店确认。",
+      "notesEn": "Built in 1918–1919, converted to a hotel in 1996 and reopened after renovation in 2022. Historic features survive in the southwest wing. 65 rooms, courtyard restaurant and bars; confirm non-guest access directly.",
+      "sources": [
+        "https://press.fourseasons.com/istanbul/hotel-facts/",
+        "https://www.fourseasons.com/istanbul/accommodations/"
+      ],
+      "category": 0
+    },
+    {
+      "sourceNumber": 21,
+      "country": "SI",
+      "city": "Ljubljana",
+      "name": "Hostel Celica",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 120,
+      "officialUrl": "https://www.hostelcelica.com/en/rooms",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原军事监狱牢房由艺术家改造，保留铁窗铁门，部分房型共用浴室。",
+      "notesEn": "Artist-designed former military prison cells retain bars; some rooms have shared bathrooms.",
+      "sources": [
+        "https://www.hostelcelica.com/en/rooms/cell-118"
+      ],
+      "category": 1
+    },
+    {
+      "sourceNumber": 22,
+      "country": "LV",
+      "city": "Liepāja",
+      "name": "Karosta Prison Hotel",
+      "verification": "operator accommodation page reviewed; 2027 season and availability not confirmed",
+      "atlasId": 118,
+      "officialUrl": "https://www.karosta.lv/naksnosana-1",
+      "checkedAt": "2026-12-23",
+      "notesZh": "提供预约制牢房住宿，另有团体夜间体验。官网列出5月19日至9月14日的住宿季，但未明确2027年日期，出行前须确认。",
+      "notesEn": "Cell accommodation by advance request; separate group overnight experience. The website lists a May 19–September 14 season, but 2027 dates are not confirmed.",
+      "sources": [
+        "https://www.karosta.lv/ekstrema-nakts-1/",
+        "https://www.karosta.lv/karostas-cietums-1/"
+      ],
+      "category": 3
+    },
+    {
+      "sourceNumber": 23,
+      "country": "AU",
+      "city": "Melbourne",
+      "name": "Adina Apartment Hotel Pentridge",
+      "verification": "operator information reviewed; availability not checked",
+      "atlasId": 280,
+      "officialUrl": "https://adinahotels.com/en/hotels/the-interlude-melbourne/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "同一旧监狱园区内，Adina是现代公寓酒店；The Interlude是独立的B监区改造酒店，19间套房由原牢房组合而成。",
+      "notesEn": "Adina is the modern apartment hotel; The Interlude is a separate heritage hotel in B Division, with 19 suites converted from former cells.",
+      "sources": [
+        "https://www.tfehotels.com/en/press/australias-most-unique-urban-retreat-opens-its-doors/",
+        "https://guide.michelin.com/en/hotels-stays/melbourne/the-interlude-13595"
+      ],
+      "currentName": "Pentridge: The Interlude / Adina",
+      "category": 0
+    },
+    {
+      "sourceNumber": 24,
+      "country": "AU",
+      "city": "Fremantle",
+      "name": "Fremantle Prison YHA",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 273,
+      "officialUrl": "https://www.yha.com.au/hostels/wa/perth-surrounds/fremantle-backpackers-hostel/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原女子监区，提供真实牢房房型及新建客房；旅舍区域仅限住客，监狱博物馆另行参观。",
+      "notesEn": "Former women's division; historic cell rooms and purpose-built rooms. Hostel areas are guest-only; prison museum is separate.",
+      "category": 2
+    },
+    {
+      "sourceNumber": 25,
+      "country": "AU",
+      "city": "Mount Gambier",
+      "name": "Old Mount Gambier Gaol",
+      "verification": "operator or official tourism information reviewed; live availability not checked",
+      "atlasId": 282,
+      "officialUrl": "https://theoldmountgambiergaol.com.au/accommodation.aspx",
+      "checkedAt": "2026-12-23",
+      "notesZh": "提供原牢房双人房、家庭房和多人宿舍，设历史介绍，承办音乐活动。",
+      "notesEn": "Original cell accommodation, family rooms and dormitories; historical signage and music events.",
+      "sources": [
+        "https://southaustralia.com/products/limestone-coast/accommodation/the-old-mount-gambier-gaol"
+      ],
+      "category": 2
+    },
+    {
+      "sourceNumber": 26,
+      "country": "NZ",
+      "city": "Christchurch",
+      "name": "Jailhouse Accommodation",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
+      "atlasId": 267,
+      "officialUrl": "https://www.jail.co.nz/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "原阿丁顿监狱，提供私人房、家庭房和多人宿舍，步行可达火车站。",
+      "notesEn": "Former Addington Prison with private, family and dorm rooms, within walking distance of the railway station.",
+      "category": 2
+    }
+  ]
+}
