@@ -1,4 +1,4 @@
-/* English editorial summaries and legacy visitor information. IDs match the unchanged Chinese catalogue. Prices/hours are source snapshots, not live verification. */
+/* English editorial summaries; original catalogue plus dated visitor-source checks. Prices and hours are snapshots, not live verification. */
 window.ATLAS_EN = Object.freeze({
   "1": {
     "name": "Manzhouli Russian Imperial Prison Museum",
@@ -160,13 +160,19 @@ window.ATLAS_EN = Object.freeze({
     "name": "Museum Meiji-Mura",
     "location": "Inuyama, Aichi",
     "desc": "An open-air museum of relocated Meiji-era architecture, including Kanazawa Prison's central guardhouse and cells and a former Maebashi Prison communal cell. A prison trail leads into a much wider architectural history.",
-    "travel": "Adults JPY 2,000 listed"
+    "travel": "Allow most of a day. From Meitetsu Inuyama station, take the Meiji-Mura bus; hours vary by season and closure dates. Admission price not rechecked.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://www.nagoya-info.jp/en/spot/detail/82/",
+    "visitSourceLabel": "Nagoya official visitor guide"
   },
   "28": {
     "name": "Former Nara Prison",
     "location": "18 Hannyaji-cho, Nara",
-    "desc": "Completed in 1908, this remarkably intact Meiji-era prison features red brick and five radiating cell wings. Its conversion includes a museum and a hotel project; confirm the latest opening and booking arrangements.",
-    "travel": "Museum opening and hotel reservations: check the official operator"
+    "desc": "Completed in 1908, this remarkably intact Meiji-era prison features red brick and five radiating cell wings. The Nara Prison Museum opened on 27 April 2026, interpreting penal history, art and freedom; a separate hotel also operates within the reused complex.",
+    "travel": "Museum open since 27 April 2026. General adult ¥3,500; regular hours 09:00–17:00 (last entry 16:00). Reserve admission; central guard station requires a separate timed reservation. Hotel booking separate.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://hoshinoresorts.com/nara-prison-museum/en/visit/",
+    "visitSourceLabel": "Museum reservations & visitor information"
   },
   "29": {
     "name": "Hiroshima Detention House Murals",
@@ -328,7 +334,10 @@ window.ATLAS_EN = Object.freeze({
     "name": "Pudu Prison Gate at LaLaport",
     "location": "LaLaport Bukit Bintang City Centre, Kuala Lumpur",
     "desc": "Opened in 1895 and closed in 1996, the prison was largely demolished for a shopping mall. Its surviving gate now frames a modern bakery and cafe, CHEF KECIK. The original long mural painted by prisoners no longer survives.",
-    "travel": "Public gate exterior; cafe opening hours and purchases separate"
+    "travel": "Public area at LaLaport BBCC, 2 Jalan Hang Tuah; check the mall directory for the bakery's current status and hours. The preserved gate is a separate attraction from any cafe purchase.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://mitsui-shopping-park.com.my/lalaportbbcc/",
+    "visitSourceLabel": "Mall directory"
   },
   "56": {
     "name": "Malaysia Prison Museum",
@@ -339,8 +348,11 @@ window.ATLAS_EN = Object.freeze({
   "57": {
     "name": "Kota Jail (Former Ayer Molek Prison)",
     "location": "Jalan Ayer Molek, Johor Bahru",
-    "desc": "Dating to 1883, the former Johor Bahru prison has been reused as a cultural venue combining a museum, creative spaces and events.",
-    "travel": "International adult MYR 15; 10:00–22:00 listed, events vary"
+    "desc": "Dating to 1883, the former Johor Bahru prison has reopened as Kota Jail, a public creative hub for art, heritage and community events.",
+    "travel": "Operator lists daily 10:00–22:00; individual exhibits, events and vendors may have separate hours and charges.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://www.kotajail.com/",
+    "visitSourceLabel": "Kota Jail operator"
   },
   "58": {
     "name": "Dagshai Central Jail Museum",
@@ -994,7 +1006,10 @@ window.ATLAS_EN = Object.freeze({
     "name": "Oxford Castle & Prison",
     "location": "44–46 Oxford Castle, Oxford",
     "desc": "A Norman castle dating to 1071, later used as a prison until 1996. The preserved historic complex includes medieval and Victorian structures.",
-    "travel": "Adults GBP 16.20; daily 10:00–17:00"
+    "travel": "Guided tours from £16.20 adult online, around 50–60 minutes; check the date-specific calendar and any temporary closures.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://www.oxfordcastleprison.co.uk/tickets-prices/",
+    "visitSourceLabel": "Tours & prices"
   },
   "167": {
     "name": "Crumlin Road Gaol",
@@ -1054,13 +1069,19 @@ window.ATLAS_EN = Object.freeze({
     "name": "Tower of London",
     "location": "Tower Hill, London EC3N 4AB",
     "desc": "The royal fortress on the Thames also served as a place of imprisonment for prominent figures, with historic inscriptions and buildings recalling its penal past.",
-    "travel": "Adults GBP 34.80 listed; Mar–Oct Tue–Sat 09:00–17:30, Sun–Mon 10:00–17:30; winter closes 16:30"
+    "travel": "£38 adult (without donation); opening hours vary by day. Reserve ahead if your schedule is fixed.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/",
+    "visitSourceLabel": "Tickets & prices"
   },
   "177": {
     "name": "The Clink Prison Museum",
     "location": "1 Clink Street, London SE1 9DG",
     "desc": "A museum at the historic Southwark prison site, interpreting medieval imprisonment and the history behind the English expression 'the clink'.",
-    "travel": "Adults GBP 8.80; Jul–Sep 10:00–21:00, Oct–Jun weekdays 10:00–18:00, weekends until 19:30"
+    "travel": "£10 adult; normally 10:00–18:00 daily, last admission 17:30; closed Christmas Day. London Bridge station nearby. The museum reports no wheelchair access.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://www.clink.co.uk/plan-your-visit.html",
+    "visitSourceLabel": "Plan your visit"
   },
   "178": {
     "name": "Former Millbank Penitentiary Site",
@@ -1576,13 +1597,19 @@ window.ATLAS_EN = Object.freeze({
     "name": "Valparaíso Cultural Park (Ex Cárcel)",
     "location": "Cerro Cárcel, Valparaíso",
     "desc": "A former public jail and site of political imprisonment transformed into a cultural park with theatres, galleries and rehearsal rooms. The surviving watchtower prompted the author's unexpected discovery during a comic convention.",
-    "travel": "Check cultural park announcements for current opening and ticketing"
+    "travel": "Free general entry; park Tue–Sun 10:00–20:00. Separate gallery hours and some events may charge or require reservations.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://parquecultural.cl/",
+    "visitSourceLabel": "Park programme & hours"
   },
   "264": {
     "name": "Museum of Memory and Human Rights",
     "location": "Avenida Matucana 501, Santiago",
     "desc": "Not a former prison, this museum uses testimony, documents and objects to recall repression under the Pinochet dictatorship from 1973 to 1990, including the network of secret detention centres.",
-    "travel": "Free; Tue–Sun 10:00–18:00, summer until 20:00; closed Mondays and public holidays"
+    "travel": "Free entry for individual visitors; Tue–Sun 10:00–18:00, last entry 17:30; group visits require advance arrangements. Quinta Normal metro station (Line 5).",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://mmdh.cl/visitanos",
+    "visitSourceLabel": "Museum visitor information"
   },
   "265": {
     "name": "ESMA Museum and Site of Memory",
@@ -1642,7 +1669,10 @@ window.ATLAS_EN = Object.freeze({
     "name": "Fremantle Prison",
     "location": "1 The Terrace, Fremantle",
     "desc": "A major former convict prison in Western Australia, later used as a state prison. Its preserved complex offers insight into colonial transportation and later prison practices.",
-    "travel": "Adults AUD 23 for convict prison tour; daily 09:00–17:00, Wed and Fri until 20:00"
+    "travel": "Gatehouse free, normally daily 09:00–17:00; interior by guided tour. Standard prison tours AUD 25 adult; Torchlight AUD 30, Wed/Fri evenings, 90 minutes, advance booking essential. Listed prices valid through 30 June 2027.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://fremantleprison.com.au/tours/tour-prices",
+    "visitSourceLabel": "Tour prices & admission"
   },
   "275": {
     "name": "Old Dubbo Gaol",
@@ -1714,13 +1744,19 @@ window.ATLAS_EN = Object.freeze({
     "name": "Crveni Krst Concentration Camp Memorial (Niš)",
     "location": "Bulevar 12. februara 71, Niš, Serbia",
     "desc": "Established by German occupation authorities in 1941, the camp held political opponents, Jews, Roma and other detainees. Its memorial museum opened in 1967 and preserves documents, photographs and personal belongings.",
-    "travel": "Official-source check Dec 23, 2026: RSD 300, reduced RSD 250; Tue–Fri 09:00–16:00, Sat–Sun 09:00–15:00, last entry 30 minutes early"
+    "travel": "RSD 300 adult; Tue–Fri 09:00–16:00, Sat–Sun 09:00–15:00, last entry 30 minutes early; closed Monday.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://narodnimuzejnis.rs/en/za-posetioce/radno-vreme/",
+    "visitSourceLabel": "National Museum Niš hours"
   },
   "287": {
     "name": "Banjica Concentration Camp Museum",
     "location": "Pavla Jurišića Štruma 33, Belgrade, Serbia",
     "desc": "The former barracks became a concentration camp under German occupation in 1941. The museum opened in 1969 and displays documents, drawings, crafts and personal objects.",
-    "travel": "Official-source check Dec 23, 2026: RSD 200, reduced RSD 100; Thu–Sat 10:00–17:00"
+    "travel": "RSD 200 adult; Thu–Sat 10:00–17:00. Plan around these limited days.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://www.mgb.org.rs/visit/details/21",
+    "visitSourceLabel": "Belgrade City Museum"
   },
   "288": {
     "name": "Shol Prison (Potala Palace Shol Village)",
@@ -1756,13 +1792,19 @@ window.ATLAS_EN = Object.freeze({
     "name": "Bunk’Art 2",
     "location": "Rruga Abdi Toptani, Tirana, Albania",
     "desc": "A museum in a former Interior Ministry bunker, interpreting secret police, imprisonment, exile and political persecution. It is a prison-history exhibition rather than a former jail.",
-    "travel": "Public exhibition; consult the museum's official visitor information"
+    "travel": "Public bunker museum; current seasonal schedule and admission price not independently confirmed. Consult the operator before visiting.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://bunkart.al/2",
+    "visitSourceLabel": "Bunk’Art 2 website"
   },
   "294": {
     "name": "Gjirokastër Castle – Former Prison and Arms Museum",
     "location": "Gjirokastër Castle, Albania",
     "desc": "The castle contains former prison spaces, some reused for the Arms Museum which opened in 1971. The site connects military architecture and memories of political imprisonment.",
-    "travel": "Castle and museum hours subject to official visitor notices"
+    "travel": "The national tourism authority identifies former prison ruins and the Weapons Museum within the castle; individual room access and current admission prices remain unconfirmed.",
+    "visitChecked": "2026-12-23",
+    "visitSource": "https://akt.gov.al/en/attractions/the-fortress-of-Girokaster/",
+    "visitSourceLabel": "National tourism authority"
   },
   "295": {
     "name": "Former Jusovača Prison",
