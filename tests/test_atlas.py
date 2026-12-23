@@ -202,8 +202,11 @@ with sync_playwright() as pw:
   assert page.locator('.route-card').count()==7
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
-   img.evaluate('(img)=>img.decode()')
-   assert img.evaluate('(img)=>img.naturalWidth>0')
+   # Lazy loading may not have selected the image source at the instant scroll finishes.
+   img.evaluate("(img)=>{img.loading='eager'}")
+   src=img.get_attribute('src')
+   page.wait_for_function("""src=>Array.from(document.images).some(img=>img.getAttribute('src')===src && img.complete && img.naturalWidth>0)""",arg=src,timeout=15000)
+   assert img.evaluate('(img)=>img.naturalWidth>0'), src
   page.locator('#map').scroll_into_view_if_needed()
   frame=page.frame_locator('#map-preview')
   frame.locator('.leaflet-container').wait_for(timeout=20000)
@@ -242,8 +245,11 @@ with sync_playwright() as pw:
    assert page.locator(link.get_attribute('href')).count()==1
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
-   img.evaluate('(img)=>img.decode()')
-   assert img.evaluate('(img)=>img.naturalWidth>0')
+   # Lazy loading may not have selected the image source at the instant scroll finishes.
+   img.evaluate("(img)=>{img.loading='eager'}")
+   src=img.get_attribute('src')
+   page.wait_for_function("""src=>Array.from(document.images).some(img=>img.getAttribute('src')===src && img.complete && img.naturalWidth>0)""",arg=src,timeout=15000)
+   assert img.evaluate('(img)=>img.naturalWidth>0'), src
   if width in [1440,390]: page.screenshot(path=str(out/f'en-journal-{width}.png'),full_page=True)
   page.locator('nav a[href="stories.html"]').click()
   page.wait_for_url('**/stories.html')
