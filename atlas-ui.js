@@ -379,7 +379,10 @@
     };
   }
   const originalInit = window.onload;
-  window.onload = function () {
+  let atlasStarted = false;
+  function startAtlas() {
+    if(atlasStarted)return;
+    atlasStarted=true;
     // Initial view is already below the small-marker threshold.
     previousSmallMarkers = true;
     originalInit();
@@ -407,7 +410,12 @@
         setAtlasPanel(panel);
       }
     }
-  };
+  }
+  // Start as soon as the document and local scripts are ready, without waiting
+  // for unrelated asynchronous comments or images to finish loading.
+  window.onload = startAtlas;
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startAtlas,{once:true});
+  else startAtlas();
   updateMenu();
 })();
 
