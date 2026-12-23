@@ -168,6 +168,7 @@
       sidebar.inert = true;
       map.scrollWheelZoom.disable();
       resizeMap();
+      map.fitBounds([[-65,-175],[78,175]],{padding:[10,10],maxZoom:3});
     } else {
       const museumId = Number(params.get('museum'));
       const panel = params.get('panel');

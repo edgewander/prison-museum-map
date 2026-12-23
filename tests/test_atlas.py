@@ -114,6 +114,7 @@ with sync_playwright() as pw:
   frame.locator('.leaflet-container').wait_for(timeout=20000)
   assert frame.locator('html').evaluate('(el)=>el.classList.contains("atlas-embed")')
   assert frame.locator('#header').is_hidden()
+  assert frame.locator('#map').evaluate('(el)=>{const b=map.getBounds();return b.getWest()<=-170&&b.getEast()>=170}')
   assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents')=='none'
   page.locator('#map-toggle').click()
   assert page.locator('#map-toggle').get_attribute('aria-pressed')=='true'

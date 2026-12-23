@@ -199,3 +199,5 @@ html.atlas-embed #header,html.atlas-embed #atlas-dock,html.atlas-embed #sidebar,
 html.atlas-embed #app{flex:1;min-height:0}
 html.atlas-embed #map{height:100%;width:100%}
 
+#header h1 a::before{content:'‹ ';color:#d8c6af;font-weight:400}
+
