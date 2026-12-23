@@ -188,6 +188,78 @@ with sync_playwright() as pw:
   assert not errors,errors
   ctx.close()
   print(f'PASS {width}: English atlas and bilingual search',flush=True)
+ # English editorial experience including the previously missing embedded map.
+ for width,height in [(1440,900),(768,1024),(390,844),(320,568)]:
+  ctx=br.new_context(viewport={'width':width,'height':height},is_mobile=width<769,has_touch=width<769,ignore_https_errors=True)
+  ctx.route('**/*',route)
+  page=ctx.new_page()
+  errors=[]
+  page.on('pageerror',lambda e: errors.append(str(e)))
+  page.goto(url.replace('atlas.html','en.html'),wait_until='domcontentloaded')
+  assert page.locator('html').get_attribute('lang')=='en'
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English home overflow'
+  assert page.locator('.story').count()==6
+  assert page.locator('.route-card').count()==7
+  for img in page.locator('main img').all():
+   img.scroll_into_view_if_needed()
+   # Lazy loading may not have selected the image source at the instant scroll finishes.
+   img.evaluate("(img)=>{img.loading='eager'}")
+   src=img.get_attribute('src')
+   page.wait_for_function("""src=>Array.from(document.images).some(img=>img.getAttribute('src')===src && img.complete && img.naturalWidth>0)""",arg=src,timeout=15000)
+   assert img.evaluate('(img)=>img.naturalWidth>0'), src
+  page.locator('#map').scroll_into_view_if_needed()
+  frame=page.frame_locator('#map-preview')
+  frame.locator('.leaflet-container').wait_for(timeout=20000)
+  assert frame.locator('html').get_attribute('lang')=='en'
+  assert frame.locator('.atlas-world-control button').inner_text()=='World'
+  assert 'North America' in frame.locator('.atlas-world-label').all_inner_texts()
+  assert frame.locator('#map').evaluate('(el)=>Object.keys(ATLAS_EN).length===295 && !!map')
+  assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents')=='none'
+  page.locator('#map-toggle').click()
+  assert page.locator('#map-toggle').get_attribute('aria-pressed')=='true'
+  assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents')=='auto'
+  page.locator('#map-toggle').click()
+  assert page.locator('#map-toggle').get_attribute('aria-pressed')=='false'
+  valid_ids=frame.locator('#map').evaluate('(el)=>Object.keys(ATLAS_EN).map(Number)')
+  def ids_on_page():
+   return page.evaluate("""Array.from(document.querySelectorAll('a[href*="museum="]')).map(a=>Number(new URL(a.href).searchParams.get('museum')))""")
+  assert set(ids_on_page()) <= set(valid_ids)
+  if width in [1440,390]: page.screenshot(path=str(out/f'en-home-{width}.png'),full_page=True)
+  page.locator('a[href="routes-en.html#malaysia"]').first.click()
+  page.wait_for_url('**/routes-en.html#malaysia')
+  assert page.locator('.itinerary').count()==7
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English routes overflow'
+  assert set(ids_on_page()) <= set(valid_ids)
+  assert len(ids_on_page())>=20
+  for link in page.locator('.notebook-index a').all():
+   assert page.locator(link.get_attribute('href')).count()==1
+  if width in [1440,390]: page.screenshot(path=str(out/f'en-routes-{width}.png'),full_page=True)
+  page.locator('#malaysia a[href="atlas.html?lang=en&museum=55"]').click()
+  page.wait_for_function('floatingVisible && activeMarkerId===55',timeout=12000)
+  assert 'Pudu Prison Gate' in page.locator('.popup-name').inner_text()
+  page.goto(url.replace('atlas.html','stories-en.html'),wait_until='domcontentloaded')
+  assert page.locator('#field article').count()==12
+  assert page.locator('#architecture article').count()==2
+  assert page.locator('#new-destinations article').count()==4
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English journal overflow'
+  assert set(ids_on_page()) <= set(valid_ids)
+  for link in page.locator('.notebook-index a').all():
+   assert page.locator(link.get_attribute('href')).count()==1
+  for img in page.locator('main img').all():
+   img.scroll_into_view_if_needed()
+   # Lazy loading may not have selected the image source at the instant scroll finishes.
+   img.evaluate("(img)=>{img.loading='eager'}")
+   src=img.get_attribute('src')
+   page.wait_for_function("""src=>Array.from(document.images).some(img=>img.getAttribute('src')===src && img.complete && img.naturalWidth>0)""",arg=src,timeout=15000)
+   assert img.evaluate('(img)=>img.naturalWidth>0'), src
+  if width in [1440,390]: page.screenshot(path=str(out/f'en-journal-{width}.png'),full_page=True)
+  page.locator('nav a[href="stories.html"]').click()
+  page.wait_for_url('**/stories.html')
+  page.locator('nav a[href="stories-en.html"]').click()
+  page.wait_for_url('**/stories-en.html')
+  assert not errors, (width,errors)
+  ctx.close()
+  print(f'PASS {width}x{height}: English homepage, embedded map, 7 itineraries, 12 field notes, language switch and atlas links',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
 
