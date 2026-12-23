@@ -6,10 +6,10 @@ class Handler(SimpleHTTPRequestHandler):
  def log_message(self,*a): pass
 server=ThreadingHTTPServer(('127.0.0.1',0),Handler)
 threading.Thread(target=server.serve_forever,daemon=True).start()
-url=f'http://127.0.0.1:{server.server_port}/index.html'
+url=f'http://127.0.0.1:{server.server_port}/atlas.html'
 out=Path('screenshots');out.mkdir(exist_ok=True)
 with sync_playwright() as pw:
- br=pw.chromium.launch(headless=True,args=['--no-sandbox','--ignore-certificate-errors'])
+ br=pw.chromium.launch(headless=True,executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox','--ignore-certificate-errors'])
  for width,height in [(1440,900),(390,844),(360,740),(320,568)]:
   ctx=br.new_context(viewport={'width':width,'height':height}, device_scale_factor=1, is_mobile=width<769, has_touch=width<769,ignore_https_errors=True)
   def route(r):
@@ -91,5 +91,51 @@ with sync_playwright() as pw:
   assert not errors, (width,errors)
   print(f'PASS {width}x{height}: map, filter, details, check-in persistence, 5 panels, stats, timeline, list toggle; no JS runtime errors',flush=True)
   ctx.close()
+ # The editorial homepage is intentionally independent of the atlas layout.
+ for width,height in [(1440,900),(768,1024),(390,844),(320,568)]:
+  ctx=br.new_context(viewport={'width':width,'height':height}, device_scale_factor=1, is_mobile=width<769, has_touch=width<769,ignore_https_errors=True)
+  ctx.route('**/*',route)
+  page=ctx.new_page()
+  errors=[]
+  page.on('pageerror',lambda e: errors.append(str(e)))
+  page.goto(url.replace('atlas.html','index.html'),wait_until='domcontentloaded',timeout=20000)
+  page.locator('.hero-photo img').evaluate('(img)=>img.decode()')
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} homepage overflow'
+  assert page.evaluate('document.documentElement.scrollHeight > innerHeight * 3'), 'homepage must scroll naturally'
+  assert page.locator('.story').count()==6
+  assert page.locator('.route-card').count()==3
+  for img in page.locator('.story-image img').all():
+   img.scroll_into_view_if_needed()
+   img.evaluate('(img)=>img.decode()')
+   assert img.evaluate('(img)=>img.naturalWidth>0')
+  # Every image and homepage section link is real; all cards link to actual atlas records.
+  page.locator('#map').scroll_into_view_if_needed()
+  frame=page.frame_locator('#map-preview')
+  frame.locator('.leaflet-container').wait_for(timeout=20000)
+  assert frame.locator('html').evaluate('(el)=>el.classList.contains("atlas-embed")')
+  assert frame.locator('#header').is_hidden()
+  assert frame.locator('#map').evaluate('(el)=>{const b=map.getBounds();return b.getWest()<=-170&&b.getEast()>=170}')
+  assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents')=='none'
+  page.locator('#map-toggle').click()
+  assert page.locator('#map-toggle').get_attribute('aria-pressed')=='true'
+  assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents')=='auto'
+  page.locator('#map-toggle').click()
+  assert page.locator('#map-toggle').get_attribute('aria-pressed')=='false'
+  page.evaluate('window.scrollTo(0,0)')
+  page.wait_for_timeout(500)
+  if width in [1440,390]: page.screenshot(path=str(out/f'home-{width}.png'),full_page=True)
+  page.locator('a[href="atlas.html?museum=55"]').first.click()
+  page.wait_for_function('floatingVisible && activeMarkerId===55',timeout=12000)
+  assert '半山芭' in page.locator('.floating-popup .popup-name').inner_text()
+  page.locator('.floating-popup-close').click()
+  page.locator('#header h1 a').click()
+  page.wait_for_url('**/index.html')
+  page.goto(url+'?panel=routes',wait_until='domcontentloaded')
+  page.wait_for_function('document.querySelector(\'[data-atlas-panel="routes"]\').getAttribute("aria-pressed")==="true"')
+  assert page.locator('#bottom-panel').is_visible()
+  assert not errors, (width,errors)
+  ctx.close()
+  print(f'PASS {width}x{height}: editorial homepage, real photos, scroll, map activation, place and route deep links',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
+

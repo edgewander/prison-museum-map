@@ -1,6 +1,19 @@
 /* Atlas navigation and responsive interaction; preserve the underlying dataset. */
 (function () {
   'use strict';
+  const params = new URLSearchParams(location.search);
+  const embedded = params.get('embed') === '1';
+  document.documentElement.classList.toggle('atlas-embed', embedded);
+  // Keep the original atlas document and its check-in storage intact.
+  const title = document.querySelector('#header h1');
+  if (title && !embedded) {
+    const link = document.createElement('a');
+    link.href = 'index.html';
+    link.textContent = title.textContent;
+    link.title = '返回世界监狱博物馆首页';
+    link.setAttribute('aria-label', '返回世界监狱博物馆首页');
+    title.replaceChildren(link);
+  }
   const narrow = matchMedia('(max-width: 768px)');
   const sidebar = document.getElementById('sidebar');
   const dock = document.getElementById('atlas-dock');
@@ -150,6 +163,23 @@
     resizeMap();
     const closer = document.querySelector('.floating-popup-close');
     if (closer) closer.setAttribute('aria-label','关闭地点详情');
+    if (embedded) {
+      // The parent page controls activation; keep vertical page scrolling available.
+      sidebar.inert = true;
+      map.scrollWheelZoom.disable();
+      resizeMap();
+      map.fitBounds([[-65,-175],[78,175]],{padding:[10,10],maxZoom:3});
+    } else {
+      const museumId = Number(params.get('museum'));
+      const panel = params.get('panel');
+      if (museumId > 0 && MUSEUMS.some(m => m.id === museumId)) {
+        // Wait for the responsive map layout before opening a specific pin.
+        setTimeout(() => flyToMuseum(museumId), 100);
+      } else if (panel && panelNames[panel]) {
+        setAtlasPanel(panel);
+      }
+    }
   };
   updateMenu();
 })();
+
