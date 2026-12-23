@@ -226,12 +226,16 @@
       "country": "TR",
       "city": "Istanbul",
       "name": "Four Seasons Sultanahmet",
-      "verification": "operator historical source reviewed; current room availability and visitor access pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": 74,
-      "officialUrl": "https://press.fourseasons.com/istanbul/trending-now/building-history/",
-      "checkedAt": null,
-      "notesZh": "建筑于1918至1919年建成，毗邻法院，曾作拘留及短刑期监禁场所。",
-      "notesEn": "Built in 1918–1919 beside the courthouse, used for pretrial detention and short sentences."
+      "officialUrl": "https://www.fourseasons.com/istanbul/",
+      "checkedAt": "2026-12-23",
+      "notesZh": "1918—1919年建造，1996年改为酒店，2022年翻修后重新开放。西南翼保留较多历史建筑元素，设庭院餐厅、酒吧及65间客房。非住客用餐政策请向酒店确认。",
+      "notesEn": "Built in 1918–1919, converted to a hotel in 1996 and reopened after renovation in 2022. Historic features survive in the southwest wing. 65 rooms, courtyard restaurant and bars; confirm non-guest access directly.",
+      "sources": [
+        "https://press.fourseasons.com/istanbul/hotel-facts/",
+        "https://www.fourseasons.com/istanbul/accommodations/"
+      ]
     },
     {
       "sourceNumber": 21,
