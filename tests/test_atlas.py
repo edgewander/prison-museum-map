@@ -321,6 +321,8 @@ with sync_playwright() as pw:
   page.goto(url.replace('atlas.html',src)+'#'+section,wait_until='domcontentloaded')
   assert page.locator('header a[href="'+dst+'#'+section+'"]').count()==1
   assert page.locator('#'+section).count()==1
+ if src.startswith('routes'):
+  assert page.locator('.itinerary .itinerary-heading a[href="#main"]').count()==7
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  ctx.close()
  print('PASS bilingual section links',flush=True)
