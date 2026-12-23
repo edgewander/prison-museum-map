@@ -29,10 +29,17 @@
       "country": "CA",
       "city": "Ottawa",
       "name": "HI Ottawa Jail Hostel",
-      "verification": "pending",
+      "verification": "operator website reviewed; accommodation advertised, availability not checked",
       "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "officialUrl": "https://saintlo.ca/en/hostels/ottawa-jail/",
+      "checkedAt": "2026-12-23",
+      "currentName": "Saintlo Ottawa Jail Hostel",
+      "notesZh": "1862年建成的监狱，1972年关闭，1973年改为旅舍。保留石墙铁门，提供单人及双人牢房住宿，住客免费历史导览，非住客亦可预约。",
+      "notesEn": "Built in 1862, closed in 1972 and reopened as a hostel in 1973. Original stone walls and iron doors remain. Single and double cell rooms, free tours for guests and public guided tours.",
+      "sources": [
+        "https://ottawa.ca/en/arts-heritage-and-events/doors-open-ottawa/2026-buildings/ottawa-jail-hostel",
+        "https://saintlo.ca/app/uploads/2024/10/Saintlo_2021-2022AnnualReport_EN.pdf"
+      ]
     },
     {
       "sourceNumber": 4,
@@ -219,10 +226,12 @@
       "country": "TR",
       "city": "Istanbul",
       "name": "Four Seasons Sultanahmet",
-      "verification": "pending",
-      "atlasId": null,
-      "officialUrl": null,
-      "checkedAt": null
+      "verification": "operator historical source reviewed; current room availability and visitor access pending",
+      "atlasId": 74,
+      "officialUrl": "https://press.fourseasons.com/istanbul/trending-now/building-history/",
+      "checkedAt": null,
+      "notesZh": "建筑于1918至1919年建成，毗邻法院，曾作拘留及短刑期监禁场所。",
+      "notesEn": "Built in 1918–1919 beside the courthouse, used for pretrial detention and short sentences."
     },
     {
       "sourceNumber": 21,
