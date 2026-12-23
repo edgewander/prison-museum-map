@@ -130,6 +130,20 @@ with sync_playwright() as pw:
   page.locator('.floating-popup-close').click()
   page.locator('#header h1 a').click()
   page.wait_for_url('**/index.html')
+  page.locator('a[href="stories.html"]').click()
+  page.wait_for_url('**/stories.html')
+  assert page.locator('#field article').count()==10
+  assert page.locator('#architecture article').count()==2
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} stories overflow'
+  for img in page.locator('main img').all():
+   img.scroll_into_view_if_needed()
+   img.evaluate('(img)=>img.decode()')
+   assert img.evaluate('(img)=>img.naturalWidth>0')
+  for link in page.locator('.notebook-index a').all():
+   assert page.locator(link.get_attribute('href')).count()==1
+  if width in [1440,390]: page.screenshot(path=str(out/f'stories-{width}.png'),full_page=True)
+  page.locator('.brand').click()
+  page.wait_for_url('**/index.html')
   page.goto(url+'?panel=routes',wait_until='domcontentloaded')
   page.wait_for_function('document.querySelector(\'[data-atlas-panel="routes"]\').getAttribute("aria-pressed")==="true"')
   assert page.locator('#bottom-panel').is_visible()
@@ -138,4 +152,5 @@ with sync_playwright() as pw:
   print(f'PASS {width}x{height}: editorial homepage, real photos, scroll, map activation, place and route deep links',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
+
 
