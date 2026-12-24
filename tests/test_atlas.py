@@ -123,8 +123,10 @@ with sync_playwright() as pw:
   assert page.locator('.route-card').count()==3
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
-   img.evaluate('(img)=>img.decode()')
-   assert img.evaluate('(img)=>img.naturalWidth>0')
+   img.evaluate("(img)=>{img.loading='eager'}")
+   src=img.get_attribute('src')
+   page.wait_for_function("src=>Array.from(document.images).some(i=>i.getAttribute('src')===src && i.complete && i.naturalWidth>0)",arg=src,timeout=20000)
+   assert img.evaluate('(img)=>img.naturalWidth>0'), src
   # Every image and homepage section link is real; all cards link to actual atlas records.
   page.locator('#map').scroll_into_view_if_needed()
   frame=page.frame_locator('#map-preview')
@@ -157,8 +159,10 @@ with sync_playwright() as pw:
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} stories overflow'
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
-   img.evaluate('(img)=>img.decode()')
-   assert img.evaluate('(img)=>img.naturalWidth>0')
+   img.evaluate("(img)=>{img.loading='eager'}")
+   src=img.get_attribute('src')
+   page.wait_for_function("src=>Array.from(document.images).some(i=>i.getAttribute('src')===src && i.complete && i.naturalWidth>0)",arg=src,timeout=20000)
+   assert img.evaluate('(img)=>img.naturalWidth>0'), src
   for link in page.locator('.notebook-index a').all():
    assert page.locator(link.get_attribute('href')).count()==1
   if width in [1440,390]: page.screenshot(path=str(out/f'stories-{width}.png'),full_page=True)
