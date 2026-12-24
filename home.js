@@ -51,10 +51,11 @@ window.addEventListener('pageshow',()=>setMapActive(false));
   restart();
 })();
 
-/* PRISON ART merchandise: click any thumbnail to enlarge. */
+/* PRISON ART merchandise: open category panel, then enlarge thumbnails. */
 (function(){
-  var shop=document.getElementById('merch-shop');
-  if(!shop) return;
+  var open=document.getElementById('merch-open'), panel=document.getElementById('merch-panel');
+  if(!open||!panel) return;
+  var closeBtn=panel.querySelector('.merch-panel-close');
   var lb=document.createElement('div');
   lb.className='merch-lightbox';
   lb.hidden=true;
@@ -62,8 +63,13 @@ window.addEventListener('pageshow',()=>setMapActive(false));
   big.alt='';
   lb.appendChild(big);
   document.body.appendChild(lb);
-  function close(){lb.hidden=true;big.removeAttribute('src');}
-  shop.addEventListener('click',function(e){
+  function closeLightbox(){lb.hidden=true;big.removeAttribute('src');}
+  function openPanel(){panel.hidden=false;document.body.style.overflow='hidden';if(closeBtn)closeBtn.focus();}
+  function closePanel(){closeLightbox();panel.hidden=true;document.body.style.overflow='';open.focus();}
+  open.addEventListener('click',openPanel);
+  if(closeBtn) closeBtn.addEventListener('click',closePanel);
+  panel.addEventListener('click',function(e){
+    if(e.target===panel){closePanel();return;}
     var b=e.target.closest('.merch-thumb');
     if(!b) return;
     var im=b.querySelector('img');
@@ -72,6 +78,10 @@ window.addEventListener('pageshow',()=>setMapActive(false));
     big.alt=im.alt;
     lb.hidden=false;
   });
-  lb.addEventListener('click',close);
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close();});
+  lb.addEventListener('click',closeLightbox);
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Escape') return;
+    if(!lb.hidden) closeLightbox();
+    else if(!panel.hidden) closePanel();
+  });
 })();
