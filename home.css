@@ -253,6 +253,7 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
 .planet-v2 .hero{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,4vw,56px);padding-top:52px;padding-bottom:44px}
 .planet-v2 .hero h1{font-size:clamp(44px,5.4vw,74px);line-height:1.16;margin-bottom:0;color:var(--green)}
 .planet-v2 .hero h1 em{font-style:normal;font-weight:700;color:var(--accent)}
+.planet-v2 .hero-slogan{display:inline-block;white-space:nowrap;margin:14px 0 0;font:700 clamp(11px,1.35vw,20px)/1.35 var(--sans);letter-spacing:.01em;color:var(--accent)}
 .planet-v2 .hero-actions{margin-top:32px}
 .planet-v2 .hero .button.primary{background:var(--accent);border-color:var(--accent);padding:13px 22px;gap:8px}
 .planet-v2 .hero .button.primary:hover{background:#9f3d13}
