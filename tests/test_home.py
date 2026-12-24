@@ -1,4 +1,4 @@
-"""Prison Planet V2 homepage regression: logo, six ordered sections, responsive layout."""
+"""Prison Planet V2 homepage regression: logo, sections, hero slideshow, responsive layout."""
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
@@ -17,20 +17,22 @@ VIEWPORTS = [(1440, 900), (768, 1024), (390, 844), (320, 568)]
 EDITIONS = {
     'index.html': {
         'lang': 'zh-CN',
-        'labels': ['监狱可以这样玩', '高墙内外的故事', '当监狱不再是监狱',
-                   '寻找历史上的监狱', '跟着监狱去旅行', '世界监狱地图'],
+        'headline': '监狱，可以这么玩。',
+        'labels': ['监狱可以这么玩', '把一段经历带回家', '高墙内外的故事',
+                   '当监狱不再是监狱', '寻找历史上的监狱', '跟着监狱去旅行', '世界监狱地图'],
         'switch': 'en.html',
         'tag': 'zh',
     },
     'en.html': {
         'lang': 'en',
-        'labels': ['Ways to experience a prison', 'Stories behind the walls',
+        'headline': 'Prisons, can be this fun.',
+        'labels': ['Ways to play', 'Take a story home', 'Stories behind the walls',
                    'Prisons reimagined', 'Prison heritage', 'Journeys', 'World prison map'],
         'switch': 'index.html',
         'tag': 'en',
     },
 }
-SECTION_IDS = ['discover', 'stories', 'reimagined', 'heritage', 'routes', 'map']
+SECTION_IDS = ['discover', 'merch', 'stories', 'reimagined', 'heritage', 'routes', 'map']
 
 def mock_route(r):
     u = r.request.url
@@ -79,20 +81,33 @@ with sync_playwright() as pw:
             assert abs(info['ratio'] - 1.5) < 0.01, f'header logo: unexpected ratio {info["ratio"]}'
             assert info['fit'] == 'contain', 'header logo must not be cropped'
 
-            # First screen presents the header logo, headline and lead photograph.
+            # First screen presents the header logo, headline and three-photo slideshow.
+            assert page.locator('.hero h1').text_content() == spec['headline']
             hero = page.evaluate("""() => {
                 const r = s => document.querySelector(s).getBoundingClientRect();
-                return {logo: r('header .brand-logo'), title: r('.hero h1'), photo: r('.hero-photo img')};
+                return {logo: r('header .brand-logo'), title: r('.hero h1'), photo: r('.hero-slider')};
             }""")
             assert hero['logo']['top'] < height and hero['logo']['bottom'] > 0
             assert hero['title']['top'] < height and hero['title']['bottom'] > 0
             assert hero['photo']['top'] < height * 1.2
+            if width <= 980:
+                assert hero['photo']['top'] >= hero['title']['bottom'] - 1, \
+                    f'{page_name} {width}: hero should stack in one column'
+            assert page.locator('.hero-slider img').count() == 3
+            assert page.locator('.slider-dots button').count() == 3
+            assert page.locator('.hero-slider img.on').count() == 1
+            assert page.locator('.hero-actions').evaluate('(el)=>getComputedStyle(el).display') == ('none' if width < 701 else 'flex')
+            first_caption = page.locator('#slide-place').inner_text()
+            page.locator('.slider-dots button').nth(1).click()
+            assert page.locator('#slide-place').inner_text() != first_caption, 'slideshow caption did not change'
+            assert page.locator('.hero-slider img.on').get_attribute('src') == 'cebu-jail.webp'
+            page.locator('.slider-dots button').nth(0).click()
 
-            # Six sections in the approved order, with exact titles and quick index.
+            # Sections in the approved order, with exact titles and quick index.
             headings = page.locator('main section[id] .section-head h2').all_inner_texts()
-            assert headings[:6] == spec['labels'], (page_name, headings[:6])
+            assert headings == spec['labels'], (page_name, headings)
             section_ids = page.locator('main section[id]').evaluate_all('(els)=>els.map(e=>e.id)')
-            assert section_ids[:6] == SECTION_IDS, (page_name, section_ids[:6])
+            assert section_ids == SECTION_IDS, (page_name, section_ids)
             assert section_ids.index('map') > section_ids.index('routes'), 'map must come after journeys'
             index_links = page.locator('.theme-index a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert index_links == ['#' + i for i in SECTION_IDS], (page_name, index_links)
@@ -142,6 +157,6 @@ with sync_playwright() as pw:
                 page.wait_for_timeout(300)
                 page.screenshot(path=str(out / f'{spec["tag"]}-mobile-{width}.png'), full_page=True)
             ctx.close()
-            print(f'PASS {page_name} {width}x{height}: logo, six sections, images, map, language switch', flush=True)
+            print(f'PASS {page_name} {width}x{height}: logo, sections, slideshow, images, map, language switch', flush=True)
     br.close()
 print('V2 HOME ALL PASSED', flush=True)

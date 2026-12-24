@@ -14,3 +14,39 @@ function setMapActive(active) {
 toggle.addEventListener('click',()=>setMapActive(toggle.getAttribute('aria-pressed')!=='true'));
 window.addEventListener('pageshow',()=>setMapActive(false));
 
+
+/* Hero slideshow: three real photographs, with manual controls and reduced-motion support. */
+(function(){
+  var box=document.getElementById('hero-slider');
+  if(!box) return;
+  var imgs=Array.from(box.querySelectorAll('img'));
+  var dots=Array.from(document.querySelectorAll('.slider-dots button'));
+  var place=document.getElementById('slide-place'), note=document.getElementById('slide-note');
+  var en=document.documentElement.lang==='en';
+  var captions=en?[
+    ['Louisiana, USA | Angola Prison Rodeo','Spring & autumn · Public tickets'],
+    ['Cebu, Philippines | Inmate dance festival','Sinulog season · Access to be confirmed'],
+    ['Chiang Mai, Thailand | Women’s prison massage','Daily · Walk-in queue']
+  ]:[
+    ['美国 · 路易斯安那｜安哥拉监狱牛仔竞技','春秋两季 · 对公众售票'],
+    ['菲律宾 · 宿务｜囚犯舞蹈节','Sinulog 节期间 · 开放情况需核实'],
+    ['泰国 · 清迈｜女子监狱按摩','每日营业 · 现场排队']
+  ];
+  var i=0, timer=null;
+  function show(n){
+    i=(n+imgs.length)%imgs.length;
+    imgs.forEach(function(el,k){el.classList.toggle('on',k===i)});
+    dots.forEach(function(el,k){el.classList.toggle('on',k===i)});
+    if(place) place.textContent=captions[i][0];
+    if(note) note.textContent=captions[i][1];
+  }
+  function restart(){
+    clearInterval(timer);
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+      timer=setInterval(function(){show(i+1)},4500);
+  }
+  dots.forEach(function(b,k){b.addEventListener('click',function(){show(k);restart()})});
+  box.addEventListener('mouseenter',function(){clearInterval(timer)});
+  box.addEventListener('mouseleave',restart);
+  restart();
+})();
