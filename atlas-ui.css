@@ -206,10 +206,12 @@ html.atlas-embed #map{height:100%;width:100%}
 #access-filter{display:flex;align-items:center;gap:8px;padding:4px 18px 9px;border-bottom:1px solid var(--line);flex-shrink:0}
 #access-select{flex:1;min-width:0;max-width:100%;font:inherit;font-size:12px;color:var(--ink);background:var(--surface);border:1px solid #b8b9af;border-radius:5px;padding:7px;min-height:36px}
 #access-count{font-size:11px;white-space:nowrap;color:var(--muted)}
-.access-badge{display:inline-block;font-size:10px;font-weight:600;line-height:1.45;padding:2px 6px;border-radius:3px;border:1px solid #c9c6bb;background:#f0ede4;color:#565951;white-space:normal;vertical-align:middle}
-.access-badge[data-status="open"],.access-badge[data-status="guided"]{background:#e2ebe0;color:#31533b;border-color:#aec4aa}
-.access-badge[data-status="closed"],.access-badge[data-status="construction"]{background:#f4e5db;color:#793c28;border-color:#d6b3a0}
-.access-badge[data-status="exterior"],.access-badge[data-status="partial"]{background:#e7edf0;color:#335565;border-color:#b4c6cf}
+.access-badge{display:inline-block;font-size:10px;font-weight:700;line-height:1.5;padding:1px 7px;border-radius:999px;border:1px solid #c9c6bb;background:#f0ede4;color:#565951;white-space:nowrap;vertical-align:middle;letter-spacing:.02em}
+.access-badge[data-status="verified"]{background:#e2ebe0;color:#2c5237;border-color:#aec4aa}
+.access-badge[data-status="unconfirmed"]{background:#f1eee4;color:#5c5d52;border-color:#cfcbbd}
+.access-badge[data-status="closed"]{background:#f6e4da;color:#7c3a24;border-color:#d9b29e}
+.access-detail-label{font-size:11px;color:var(--muted)}
+.trust-legend{margin:0;padding:0 18px 10px;font-size:11px;line-height:1.65;color:var(--muted);border-bottom:1px solid var(--line)}
 .access-detail{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px;color:var(--ink);line-height:1.6}
 .access-detail p{font-size:12px;color:var(--muted);margin:5px 0}
 .access-detail a{font-size:12px;color:#315d4b;text-decoration:underline}

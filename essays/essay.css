@@ -1,0 +1,48 @@
+/* Standalone essay pages: editorial reading column, 760px, cream and ink palette. */
+:root{--paper:#f6f3eb;--ink:#243b32;--teal:#1f5c66;--accent:#c2542a;--muted:#5d6f66;--line:rgba(36,59,50,.18)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.95 "Noto Serif SC","Songti SC","STSong","Source Han Serif SC",Georgia,serif}
+a{color:var(--teal);text-underline-offset:4px}
+a:hover{color:var(--accent)}
+.essay-skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:8px 14px;z-index:10}
+.essay-skip:focus{left:12px;top:12px}
+.essay-header{border-bottom:1px solid var(--line)}
+.essay-header-inner{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.essay-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.essay-brand img{height:44px;width:auto;object-fit:contain;display:block}
+.essay-brand strong{display:block;font:700 17px/1.1 "Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:.06em}
+.essay-brand small{display:block;font:600 10px/1.4 "Microsoft YaHei",sans-serif;letter-spacing:.2em;color:var(--muted)}
+.essay-header nav{display:flex;gap:22px;flex-wrap:wrap;font:14px/1.5 "Microsoft YaHei","PingFang SC",sans-serif}
+.essay-header nav a{text-decoration:none}
+.essay{max-width:800px;margin:0 auto;padding:48px 24px 72px}
+.essay-eyebrow{margin:0 0 14px;font:600 12px/1.4 "Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.essay h1{margin:0 0 18px;font:700 clamp(30px,5vw,46px)/1.28 Georgia,"Songti SC","STSong",serif;letter-spacing:.01em;overflow-wrap:anywhere}
+.essay-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 26px;color:var(--muted);font:13px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+.essay-note{margin:0 0 34px;padding:14px 18px;border-left:3px solid var(--teal);background:rgba(31,92,102,.06);font:14px/1.75 "Microsoft YaHei","PingFang SC",sans-serif;color:#33473e}
+.essay-note strong{display:block;margin-bottom:2px;font-size:12px;letter-spacing:.16em;color:var(--teal)}
+.essay-note p{margin:0}
+.essay-body{overflow-wrap:anywhere}
+.essay-body p{margin:0 0 1.2em}
+.essay-body img{display:block;max-width:100%;height:auto;margin:20px auto;border-radius:4px}
+.essay-body a{word-break:break-word}
+.essay-end{margin:44px 0 0;padding:24px 0 0;border-top:1px solid var(--line)}
+.essay-end-brand{margin:0 0 12px;font:700 15px/1.6 "Microsoft YaHei",sans-serif;letter-spacing:.04em}
+.essay-end-brand span{display:block;font:600 11px/1.8 "Microsoft YaHei",sans-serif;letter-spacing:.14em;color:var(--accent)}
+.essay-actions{display:flex;flex-wrap:wrap;gap:10px 22px;font:14px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+.essay-related{margin-top:44px}
+.essay-related h2{margin:0 0 14px;font:700 20px/1.4 Georgia,"Songti SC",serif}
+.essay-related ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.essay-related li{border-top:1px solid var(--line)}
+.essay-related li:last-child{border-bottom:1px solid var(--line)}
+.essay-related a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 2px;text-decoration:none;color:var(--ink);font:16px/1.55 "Noto Serif SC","Songti SC","STSong",serif}
+.essay-related a:hover{color:var(--accent)}
+.essay-related small{flex:none;color:var(--muted);font:12px/1.5 "Microsoft YaHei",sans-serif}
+.essay-footer{border-top:1px solid var(--line);padding:22px 24px 36px;color:var(--muted);font:12px/1.7 "Microsoft YaHei","PingFang SC",sans-serif}
+.essay-footer p{max-width:800px;margin:0 auto}
+@media (max-width:560px){
+ .essay{padding:32px 18px 56px}
+ .essay-header-inner{padding:10px 18px}
+ .essay-brand img{height:36px}
+ .essay-related a{flex-direction:column;gap:2px}
+}

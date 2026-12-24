@@ -51,10 +51,9 @@
     };
   }
 
-  // Access status is editorial metadata, independent of check-ins and site type.
-  // Never infer that a site is open simply because the catalogue lists hours.
-  const accessLabels = {
-    all:['全部参观状态','All access statuses'],
+  // Editorial verification standard: three states readers can scan at a glance.
+  // Detailed visitor arrangements stay as a secondary label; access is never inferred from opening hours alone.
+  const detailLabels = {
     open:['可参观（资料显示）','Public access listed'],
     guided:['预约／导览','Booking / guided tour'],
     exterior:['仅公共外部','Public exterior only'],
@@ -62,7 +61,7 @@
     closed:['暂停开放','Closed to visitors'],
     construction:['施工中','Under construction'],
     lost:['建筑已拆除','Demolished historic site'],
-    unknown:['开放待确认','Access unconfirmed']
+    unknown:['参观方式未标注','Visitor arrangements not listed']
   };
   const accessIds = {
     open:[27,57,176,177,263,264,286,287,293],
@@ -74,8 +73,22 @@
     lost:[178]
   };
   const accessById = Object.fromEntries(Object.entries(accessIds).flatMap(([status,ids])=>ids.map(id=>[id,status])));
-  const accessOf = id => accessById[id] || 'unknown';
-  const label = status => accessLabels[status][english?1:0];
+  const detailOf = id => accessById[id] || 'unknown';
+  const closedTrustIds = new Set([...accessIds.closed, ...accessIds.construction, ...accessIds.lost]);
+  const verifiedTrustIds = new Set(MUSEUMS.filter(m => m.verifiedAt || catalogue[m.id]?.visitChecked).map(m => m.id));
+  const trustOf = id => closedTrustIds.has(id) ? 'closed' : (verifiedTrustIds.has(id) ? 'verified' : 'unconfirmed');
+  const trustLabels = {
+    all:['全部核验状态','All verification states'],
+    verified:['已核','Verified'],
+    unconfirmed:['待核','To confirm'],
+    closed:['暂停开放','Closed']
+  };
+  const trustLong = {
+    verified:['已核：参观信息经官方或实地来源核对（标注日期），出行前仍请复核。','Verified: visitor details checked against an official or field source (dated); reconfirm before travel.'],
+    unconfirmed:['待核：沿用原目录资料，尚未独立复核，出行前请确认。','To confirm: catalogue record not yet independently re-checked; confirm before travel.'],
+    closed:['暂停开放：已知关闭、施工中或建筑已不存，请勿据此安排行程。','Closed: known closure, construction or lost building; do not plan a visit on this record.']
+  };
+  const trustLabel = key => trustLabels[key][english?1:0];
   const localNotes = {
     41:['作者实访：仅公共外墙；不进入现役监狱。','Author visit: public murals only; no prison admission.'],
     62:['作者2026年8月未获准入内；最新状态待确认。','Author denied entry in August 2026; reconfirm current status.'],
@@ -85,14 +98,20 @@
     268:['原目录记录因结构及地震风险评估关闭，重开日期待确认。','Catalogue records closure for structural and earthquake-risk assessment; reopening unconfirmed.'],
     295:['作者实访：施工中，未开放。请勿进入施工区域。','Author visit: construction in progress, no public entry.']
   };
-  let accessFilter = Object.hasOwn(accessLabels,params.get('access')) ? params.get('access') : 'all';
+  let accessFilter = 'all';
+  for (const key of ['status', 'access']) {
+    const value = params.get(key);
+    if (value && value !== 'all' && Object.hasOwn(trustLabels, value)) { accessFilter = value; break; }
+  }
+  const trustCounts = {all: MUSEUMS.length, verified:0, unconfirmed:0, closed:0};
+  MUSEUMS.forEach(m => { trustCounts[trustOf(m.id)]++; });
   const accessControl = document.createElement('div');
   accessControl.id = 'access-filter';
   const accessSelect = document.createElement('select');
   accessSelect.id = 'access-select';
-  accessSelect.setAttribute('aria-label',english?'Filter by visitor access':'按参观状态筛选');
-  Object.keys(accessLabels).forEach(key=>{
-    const option=document.createElement('option');option.value=key;option.textContent=label(key);accessSelect.append(option);
+  accessSelect.setAttribute('aria-label',english?'Filter by editorial verification':'按资料核验状态筛选');
+  Object.keys(trustLabels).forEach(key=>{
+    const option=document.createElement('option');option.value=key;option.textContent=trustLabel(key)+' · '+trustCounts[key];accessSelect.append(option);
   });
   accessSelect.value=accessFilter;
   const resultCount=document.createElement('span');
@@ -100,17 +119,24 @@
   const resetAccess=document.createElement('button');
   resetAccess.type='button';
   resetAccess.textContent=english?'Reset':'清除';
-  resetAccess.setAttribute('aria-label',english?'Clear access filter':'清除参观状态筛选');
+  resetAccess.setAttribute('aria-label',english?'Clear verification filter':'清除核验状态筛选');
   resetAccess.style.cssText='font:inherit;font-size:12px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:4px;padding:4px 8px;cursor:pointer';
   resetAccess.hidden=accessFilter==='all';
   resetAccess.addEventListener('click',()=>{accessSelect.value='all';accessSelect.dispatchEvent(new Event('change'));});
   accessControl.append(accessSelect,resultCount,resetAccess);
   document.getElementById('view-toggle').after(accessControl);
+  const trustLegend=document.createElement('p');
+  trustLegend.className='trust-legend';
+  trustLegend.textContent=english
+    ? 'Verified: checked against an official or field source, dated. To confirm: catalogue record not yet re-checked. Closed: known closure, construction or lost building. Reconfirm before travel.'
+    : '已核：参观信息经官方或实地来源核对并标注日期；待核：原目录资料尚未独立复核；暂停开放：已知关闭、施工或建筑不存。出行前请再次确认。';
+  accessControl.after(trustLegend);
   accessSelect.addEventListener('change',()=>{
     accessFilter=accessSelect.value;
     resetAccess.hidden=accessFilter==='all';
     const next=new URL(location.href);
-    if(accessFilter==='all')next.searchParams.delete('access');else next.searchParams.set('access',accessFilter);
+    next.searchParams.delete('access');
+    if(accessFilter==='all')next.searchParams.delete('status');else next.searchParams.set('status',accessFilter);
     history.replaceState(history.state,'',next);
     const switcher=document.querySelector('#header .title-wrap a[aria-label^="Switch to"]');
     if(switcher){const target=new URL(next);if(english)target.searchParams.delete('lang');else target.searchParams.set('lang','en');switcher.href=target.href;}
@@ -119,15 +145,16 @@
   });
   function badgeFor(id) {
     const badge=document.createElement('span');
-    const status=accessOf(id);
-    badge.className='access-badge';badge.dataset.status=status;badge.textContent=label(status);
+    const status=trustOf(id);
+    badge.className='access-badge';badge.dataset.status=status;badge.textContent=trustLabel(status);
+    badge.title=trustLong[status][english?1:0];
     return badge;
   }
 
   const filterBySearch=getFilteredMuseums;
   window.getFilteredMuseums=function(){
     const items=filterBySearch();
-    return accessFilter==='all'?items:items.filter(m=>accessOf(m.id)===accessFilter);
+    return accessFilter==='all'?items:items.filter(m=>trustOf(m.id)===accessFilter);
   };
   // Keep the original atlas document and its check-in storage intact.
   const title = document.querySelector('#header h1');
@@ -367,14 +394,21 @@
     const block=document.createElement('div');
     block.className='access-detail';
     const title=document.createElement('strong');
-    title.textContent=english?'Visitor access':'参观状态';
-    block.append(title,document.createTextNode(' '),badgeFor(museum.id));
+    title.textContent=english?'Editorial verification':'资料核验';
+    const status=trustOf(museum.id);
+    const detailLabel=document.createElement('span');
+    detailLabel.className='access-detail-label';
+    detailLabel.textContent=detailLabels[detailOf(museum.id)][english?1:0];
+    block.append(title,document.createTextNode(' '),badgeFor(museum.id),document.createTextNode(' '),detailLabel);
     const note=document.createElement('p');
     const entry=catalogue[museum.id];
+    const record=MUSEUMS.find(m=>m.id===museum.id);
     note.textContent=localNotes[museum.id]?.[english?1:0] ||
       (entry?.visitChecked
-        ? (english?'Visitor source checked '+entry.visitChecked+'. Confirm before travel.':'参观资料核验：'+entry.visitChecked+'。出行前请再次确认。')
-        : (english?'Current access has not been independently confirmed. Check before travel.':'目前参观条件尚未独立核实，出行前请确认。'));
+        ? (english?'Visitor information checked '+entry.visitChecked+'. Reconfirm before travel.':'参观资料核对于 '+entry.visitChecked+'。出行前请再次确认。')
+        : record?.verifiedAt
+          ? (english?'Record checked '+record.verifiedAt+' against the listed sources. Reconfirm before travel.':'条目资料核对于 '+record.verifiedAt+'（见下方来源）。出行前请再次确认。')
+          : trustLong[status][english?1:0]);
     block.append(note);
     if(entry?.visitSource){
       const link=document.createElement('a');link.href=entry.visitSource;link.target='_blank';link.rel='noopener noreferrer';

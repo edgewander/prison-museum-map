@@ -53,15 +53,22 @@ with sync_playwright() as pw:
    page.locator('#hamburger-btn').click();page.wait_for_timeout(350)
    assert page.locator('#sidebar').evaluate('(el)=>el.classList.contains("drawer-open")')
    if width==390:page.screenshot(path=str(out/'atlas-mobile-list.png'))
-  # Access filter is independent of check-ins and shared by pins, list and timeline.
-  page.locator('#access-select').select_option('construction')
-  assert page.locator('.museum-item').count()==2
-  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==2
-  assert page.locator('#item-295 .access-badge').inner_text()=='施工中'
+  # Three-state editorial verification (已核 / 待核 / 暂停开放) is independent of check-ins, shared by pins, list and timeline.
+  assert page.locator('#access-select option').all_inner_texts()==['全部核验状态 · 295','已核 · 23','待核 · 267','暂停开放 · 5']
+  assert '已核' in page.locator('.trust-legend').inner_text() and '待核' in page.locator('.trust-legend').inner_text() and '暂停开放' in page.locator('.trust-legend').inner_text()
+  page.locator('#access-select').select_option('closed')
+  assert page.locator('.museum-item').count()==5
+  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==5
+  assert page.locator('#item-295 .access-badge').inner_text()=='暂停开放'
+  assert 'status=closed' in page.url
   page.locator('#btn-timeline').click()
-  assert page.locator('.tl-item').count()==2
-  assert page.locator('.tl-item .access-badge').count()==2
+  assert page.locator('.tl-item').count()==5
+  assert page.locator('.tl-item .access-badge').count()==5
   page.locator('#btn-all').click()
+  page.locator('#access-select').select_option('verified')
+  assert page.locator('.museum-item').count()==23
+  assert page.locator('#btn-timeline').inner_text()=='时间轴'
+  assert page.locator('.museum-item .access-badge').first.inner_text()=='已核'
   page.locator('#access-select').select_option('all')
   assert page.locator('.museum-item').count()==295
   page.locator('#search-box').fill('东州监狱')
@@ -71,6 +78,7 @@ with sync_playwright() as pw:
   page.wait_for_function('floatingVisible', timeout=5000)
   page.wait_for_timeout(300)
   assert page.locator('.floating-popup .popup-name').inner_text().find('东州监狱')>=0
+  assert '资料核验' in page.locator('.floating-popup .access-detail').inner_text() and '待核' in page.locator('.floating-popup .access-detail').inner_text()
   page.wait_for_function("document.querySelector('.atlas-world-note').textContent.includes('暂不可用')", timeout=10000)
   b=page.locator('.floating-popup-inner').bounding_box()
   assert b['x']>=-1 and b['x']+b['width']<=width+1 and b['y']>=-1 and b['y']+b['height']<=height+1,(width,b)
@@ -189,10 +197,11 @@ with sync_playwright() as pw:
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.locator('#total-count').inner_text()=='295'
   if width<769: page.locator('#hamburger-btn').click()
-  page.locator('#access-select').select_option('exterior')
-  assert page.locator('.museum-item').count()==2
-  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==2
-  assert page.locator('#item-55 .access-badge').inner_text()=='Public exterior only'
+  assert page.locator('#access-select option').all_inner_texts()==['All verification states · 295','Verified · 23','To confirm · 267','Closed · 5']
+  page.locator('#access-select').select_option('verified')
+  assert page.locator('.museum-item').count()==23
+  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==23
+  assert page.locator('#item-55 .access-badge').inner_text()=='Verified'
   page.locator('#search-box').fill('Pudu Prison Gate')
   assert page.locator('.museum-item').count()==1
   assert page.locator('#item-55').count()==1
@@ -211,8 +220,9 @@ with sync_playwright() as pw:
   page.locator('.floating-popup-close').click()
   page.evaluate('showPopup(MUSEUMS.find(m=>m.id===55))')
   assert 'Pudu Prison Gate' in page.locator('.popup-name').inner_text()
-  assert page.locator('.access-detail .access-badge').get_attribute('data-status')=='exterior'
-  assert 'Visitor source checked: 2026-12-23' in page.locator('.popup-body').inner_text()
+  assert page.locator('.access-detail .access-badge').get_attribute('data-status')=='verified'
+  assert 'Public exterior only' in page.locator('.access-detail').inner_text()
+  assert 'Visitor information checked 2026-12-23' in page.locator('.popup-body').inner_text()
   assert page.locator('.popup-body a[href="https://mitsui-shopping-park.com.my/lalaportbbcc/"]').count()>=1
   assert 'Visited' in page.locator('.popup-check-btn').inner_text() or 'visited' in page.locator('.popup-check-btn').inner_text()
   page.locator('.floating-popup-close').click()
@@ -346,19 +356,19 @@ with sync_playwright() as pw:
  ctx=br.new_context(viewport={'width':390,'height':844})
  ctx.route('**/*',route)
  page=ctx.new_page()
- page.goto(url+'?access=construction',wait_until='domcontentloaded')
+ page.goto(url+'?status=closed',wait_until='domcontentloaded')
  page.wait_for_function('typeof map !== "undefined" && !!map')
- assert page.locator('#access-select').input_value()=='construction'
- assert page.evaluate('getFilteredMuseums().every(m=>[174,295].includes(m.id))')
- page.locator('#access-select').evaluate("(el)=>{el.value='partial';el.dispatchEvent(new Event('change'))}")
- assert 'access=partial' in page.url
- assert 'access=partial' in page.locator('a[aria-label="Switch to English"]').get_attribute('href')
+ assert page.locator('#access-select').input_value()=='closed'
+ assert page.evaluate('getFilteredMuseums().every(m=>[62,174,178,268,295].includes(m.id))')
+ page.locator('#access-select').evaluate("(el)=>{el.value='verified';el.dispatchEvent(new Event('change'))}")
+ assert 'status=verified' in page.url
+ assert 'status=verified' in page.locator('a[aria-label="Switch to English"]').get_attribute('href')
  page.reload(wait_until='domcontentloaded')
- assert page.locator('#access-select').input_value()=='partial'
+ assert page.locator('#access-select').input_value()=='verified'
  assert page.locator('#sidebar-header a[href="routes.html"]').count()==1
- page.locator('button[aria-label="清除参观状态筛选"]').evaluate('(el)=>el.click()')
+ page.locator('button[aria-label="清除核验状态筛选"]').evaluate('(el)=>el.click()')
  assert page.locator('#access-select').input_value()=='all'
- assert 'access=' not in page.url
+ assert 'status=' not in page.url and 'access=' not in page.url
  ctx.close()
  print('PASS shareable access filter',flush=True)
  # All 17 archived essays linked from the homepage, plus the prison brew essay.
@@ -376,6 +386,10 @@ with sync_playwright() as pw:
   page.locator('.ha-overlay').wait_for(timeout=15000)
   text=page.locator('.ha-overlay').inner_text()
   assert needle in text, (panel,article)
+  if (panel,article)==('history',4):
+   assert page.locator('.ha-overlay .ha-essay-link').get_attribute('href')=='essays/occupation-of-alcatraz.html'
+  if (panel,article)==('travel',1):
+   assert page.locator('.ha-overlay .ha-essay-link').get_attribute('href')=='essays/qinghai-prison-road-trip.html'
   assert len(text)>200, (panel,article,'empty body')
   for img in page.locator('.ha-overlay img').all():
    src=img.get_attribute('src')

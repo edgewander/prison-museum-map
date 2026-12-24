@@ -4,6 +4,66 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>世界监狱博物馆地图</title>
+<meta name="description" content="世界监狱博物馆地图：收录 295 处监狱博物馆、旧址、艺术空间与监狱改造住宿，可按地区、目的与资料核验状态筛选，并标记已到访地点。">
+<link rel="canonical" href="https://map.prison-art.cn/atlas.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="玩转监狱 · Prison Planet">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="世界监狱博物馆地图｜295 处监狱博物馆、旧址与住宿">
+<meta property="og:description" content="世界监狱博物馆地图：收录 295 处监狱博物馆、旧址、艺术空间与监狱改造住宿，可按地区、目的与资料核验状态筛选，并标记已到访地点。">
+<meta property="og:url" content="https://map.prison-art.cn/atlas.html">
+<meta property="og:image" content="https://map.prison-art.cn/assets/share/atlas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="圣彼得堡十字监狱（Kresty）的砖砌建筑">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="世界监狱博物馆地图｜295 处监狱博物馆、旧址与住宿">
+<meta name="twitter:description" content="世界监狱博物馆地图：收录 295 处监狱博物馆、旧址、艺术空间与监狱改造住宿，可按地区、目的与资料核验状态筛选，并标记已到访地点。">
+<meta name="twitter:image" content="https://map.prison-art.cn/assets/share/atlas.jpg">
+<link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/atlas.html">
+<link rel="alternate" hreflang="en" href="https://map.prison-art.cn/atlas.html?lang=en">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://map.prison-art.cn/atlas.html#webpage",
+   "url": "https://map.prison-art.cn/atlas.html",
+   "name": "世界监狱博物馆地图",
+   "description": "世界监狱博物馆地图：收录 295 处监狱博物馆、旧址、艺术空间与监狱改造住宿，可按地区、目的与资料核验状态筛选，并标记已到访地点。",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@id": "https://map.prison-art.cn/#website"
+   },
+   "primaryImageOfPage": "https://map.prison-art.cn/assets/share/atlas.jpg",
+   "publisher": {
+    "@type": "Organization",
+    "name": "狱望 PRISON ART",
+    "url": "https://prison-art.cn/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "玩转监狱 · Prison Planet",
+     "item": "https://map.prison-art.cn/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "世界监狱博物馆地图",
+     "item": "https://map.prison-art.cn/atlas.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
@@ -766,12 +826,14 @@
   .ha-overlay-inner { max-width: 800px; margin: 0 auto; padding: 20px 24px 60px; }
   .ha-overlay-back { color: #4a9eff; cursor: pointer; font-size: 14px; padding: 12px 0; display: inline-block; }
   .ha-overlay-back:hover { text-decoration: underline; }
+  .ha-essay-link { display: inline-block; margin: 4px 0 12px 14px; padding: 6px 12px; border: 1px solid #315d4b; border-radius: 4px; color: #315d4b; font-size: 13px; text-decoration: none; }
+  .ha-essay-link:hover { background: #315d4b; color: #fff; }
 </style>
 <link rel="stylesheet" href="atlas-ui.css">
 <style>.popup-sources{margin-top:12px;border-top:1px solid #d5d0c3;padding-top:10px;font-size:13px;line-height:1.55}.popup-sources a{display:block;color:#385c4c;text-decoration:underline;overflow-wrap:anywhere;min-height:32px;padding:4px 0}.popup-sources small{display:block;color:#645f53;margin-top:4px}.popup-shared{margin-top:10px;padding-top:10px;border-top:1px solid #d5d0c3;font-size:13px;line-height:1.5}.popup-shared strong{display:block;color:#645f53;font-size:12px;margin-bottom:4px}.popup-shared a{display:inline-block;margin:2px 8px 2px 0;color:#b94a19;text-decoration:underline}</style>
 <script src="atlas-world.js"></script>
 <script src="data/shared-content.js"></script>
-<meta name="description" content="狱望 PRISON ART：探索世界监狱博物馆、历史遗址、监狱建筑与人文旅行。">
+<script src="data/essays.js"></script>
 </head>
 <body>
 
@@ -4615,11 +4677,13 @@ function showTravelArticle(id) {
   var html = article.content;
 
   // Full-page overlay same as history articles
+  var essay = window.PRISON_ESSAYS && window.PRISON_ESSAYS['travel-' + id];
+  var essayLink = essay ? '<a class="ha-essay-link" href="essays/' + essay.slug + '.html">在独立页面阅读 / 分享 ↗</a>' : '';
   var overlay = document.createElement('div');
   overlay.className = 'ha-overlay';
   overlay.id = 'ha-overlay';
   overlay.innerHTML = '<div class="ha-overlay-inner">'
-    + '<div class="ha-overlay-back" onclick="closeTravelArticle()">← 返回列表</div>'
+    + '<div class="ha-overlay-back" onclick="closeTravelArticle()">← 返回列表</div>' + essayLink
     + html
     + '<div class="ha-overlay-back" onclick="closeTravelArticle()" style="margin-top:30px;">← 返回列表</div>'
     + '</div>';
@@ -4666,12 +4730,14 @@ function showHistoryArticle(id) {
   });
 
   // Create full-page overlay
+  var essay = window.PRISON_ESSAYS && window.PRISON_ESSAYS['history-' + id];
+  var essayLink = essay ? '<a class="ha-essay-link" href="essays/' + essay.slug + '.html">在独立页面阅读 / 分享 ↗</a>' : '';
   var overlay = document.createElement('div');
   overlay.className = 'ha-overlay';
   overlay.id = 'ha-overlay';
   overlay.innerHTML = `
     <div class="ha-overlay-inner">
-      <div class="ha-overlay-back" onclick="closeHistoryArticle()">← 返回列表</div>
+      <div class="ha-overlay-back" onclick="closeHistoryArticle()">← 返回列表</div>${essayLink}
       ${html}
       <div class="ha-overlay-back" onclick="closeHistoryArticle()" style="margin-top:30px;">← 返回列表</div>
     </div>

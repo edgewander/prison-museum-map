@@ -2,7 +2,7 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
-import threading, os
+import threading, os, json
 
 class Handler(SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -37,14 +37,17 @@ EDITIONS = {
 }
 SECTION_IDS = ['discover', 'reimagined', 'heritage', 'eat', 'stay',
                'museums', 'stories', 'routes', 'map', 'merch']
-# All 17 archived PRISON ART essays, grouped under their relevant homepage category.
+# All 17 archived PRISON ART essays now live at standalone /essays/<slug>.html pages.
 ESSAY_LINKS = {
-    'discover': [13, 35],
-    'heritage': [27, 29, 31],
-    'museums': [4],
-    'stories': [10, 36, 25],
-    'routes': [7, 8, 1, 3, 4, 5, 6, 9],
+    'discover': ['angola-prison-rodeo', 'cebu-prison-dancing'],
+    'heritage': ['holmesburg-prison', 'pudu-prison-mural', 'yinmatang-prison'],
+    'museums': ['occupation-of-alcatraz'],
+    'stories': ['john-howard-prison-reformer', 'parajanov-prison-art', 'koestler-arts-award'],
+    'routes': ['prisons-as-tourism', 'prison-tourism-development', 'qinghai-prison-road-trip',
+               'anhui-prison-route', 'leimaping-dabao-field-notes', 'russia-dark-tour',
+               'southeast-asia-prison-trip', 'yujing-surface-prison-travel'],
 }
+PURPOSES = ['all', 'museum', 'heritage', 'merch', 'stay', 'eat', 'other']
 
 def mock_route(r):
     u = r.request.url
@@ -134,14 +137,61 @@ with sync_playwright() as pw:
             assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
-            assert page.locator('#eat a[href*="article=12"]').count() == 1, 'prison brew essay missing'
+            assert page.locator('#eat a[href="essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
             assert page.locator('#routes .route-notes .brief').count() == 5
-            assert page.locator('#routes a[href*="panel=travel&article=5"]').count() >= 1
-            assert page.locator('#routes a[href*="panel=travel&article=6"]').count() >= 1
-            for section, ids in ESSAY_LINKS.items():
-                for article_id in ids:
-                    assert page.locator(f'#{section} a[href*="article={article_id}"]').count() >= 1, \
-                        f'{page_name}: essay {article_id} missing from #{section}'
+            assert page.locator('#routes a[href="essays/russia-dark-tour.html"]').count() >= 1
+            assert page.locator('#routes a[href="essays/southeast-asia-prison-trip.html"]').count() >= 1
+            for section, slugs in ESSAY_LINKS.items():
+                for slug in slugs:
+                    assert page.locator(f'#{section} a[href="essays/{slug}.html"]').count() >= 1, \
+                        f'{page_name}: essay {slug} missing from #{section}'
+            assert page.locator('a[href*="panel=history"][href*="article="]').count() == 0, 'essays must use standalone URLs'
+            assert page.locator('a[href*="panel=travel"][href*="article="]').count() == 0, 'essays must use standalone URLs'
+
+            # Homepage search: destination query + purpose filter over the 295-place atlas index.
+            assert page.locator('.home-search #home-search-input').count() == 1
+            chip_ids = page.locator('.home-search .purpose-chip').evaluate_all('(els)=>els.map(e=>e.dataset.purpose)')
+            assert chip_ids == PURPOSES, (page_name, chip_ids)
+            page.locator('#home-search-input').click()
+            page.wait_for_selector('#home-search-results:not([hidden])', timeout=5000)
+            assert page.locator('.search-popular-chip').count() == 6, 'idle state should suggest destinations'
+            page.locator('#home-search-input').fill('英国' if spec['lang'] == 'zh-CN' else 'United Kingdom')
+            page.wait_for_timeout(150)
+            total_my = page.locator('.search-result').count()
+            assert total_my >= 3, (page_name, 'Malaysia search should return several places', total_my)
+            page.locator('.purpose-chip[data-purpose="stay"]').click()
+            page.wait_for_timeout(150)
+            stays = page.locator('.search-result').count()
+            assert 0 < stays <= total_my
+            assert page.locator('.search-result[href*="museum="]').count() == stays
+            assert page.locator('.purpose-chip[data-purpose="stay"]').get_attribute('aria-pressed') == 'true'
+            href0 = page.locator('.search-result').first.get_attribute('href')
+            if spec['lang'] == 'zh-CN':
+                assert 'lang=en' not in href0
+            else:
+                assert 'lang=en' in href0
+            page.locator('#home-search-input').fill('zzzz-no-such-place')
+            page.wait_for_timeout(120)
+            assert page.locator('.search-result').count() == 0
+            assert page.locator('#home-search-status').inner_text() and page.locator('#home-search-results').is_visible()
+            page.locator('#home-search-input').fill('')
+            page.locator('.purpose-chip[data-purpose="all"]').click()
+            page.wait_for_timeout(120)
+            page.locator('#home-search-input').press('Escape')
+            assert page.locator('#home-search-results').is_hidden(), 'Escape should close search results'
+            page.locator('#home-search-input').blur()
+
+            # Share metadata: Open Graph, Twitter card and JSON-LD on the homepage.
+            og_image = page.locator('meta[property="og:image"]').get_attribute('content')
+            assert og_image == 'https://map.prison-art.cn/assets/share/home.jpg'
+            assert page.locator('meta[property="og:title"]').get_attribute('content')
+            assert page.locator('meta[property="og:description"]').get_attribute('content')
+            assert page.locator('meta[name="twitter:card"]').get_attribute('content') == 'summary_large_image'
+            ld = page.locator('script[type="application/ld+json"]').first.text_content()
+            ld_data = json.loads(ld)
+            assert any(n.get('@type') == 'WebSite' for n in ld_data['@graph']), 'WebSite JSON-LD missing'
+            assert page.locator('link[rel="canonical"]').get_attribute('href') == (
+                'https://map.prison-art.cn/' if spec['lang'] == 'zh-CN' else 'https://map.prison-art.cn/en.html')
             # PRISON ART merchandise: compact entry card, categories open in a dialog.
             cats = ['服装', '手机壳', '台历', '器物·摆件'] if spec['lang'] == 'zh-CN' else \
                    ['Apparel', 'Phone cases', 'Desk calendar', 'Objects & ornaments']

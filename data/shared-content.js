@@ -280,7 +280,7 @@ window.PRISON_SHARED = {
         "links": [
           {
             "label": "全文 ↗",
-            "href": "atlas.html?panel=history&article=12"
+            "href": "essays/prison-pruno.html"
           }
         ]
       },

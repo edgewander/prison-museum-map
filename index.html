@@ -4,6 +4,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。探索全球监狱主题旅行地图、实地故事和线路。">
+<link rel="canonical" href="https://map.prison-art.cn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="玩转监狱 · Prison Planet">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="玩转监狱 · Prison Planet｜监狱，可以这么玩。">
+<meta property="og:description" content="从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。探索全球监狱主题旅行地图、实地故事和线路。">
+<meta property="og:url" content="https://map.prison-art.cn/">
+<meta property="og:image" content="https://map.prison-art.cn/assets/share/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="安哥拉监狱牛仔竞技：身穿条纹囚服的牛仔被马甩向空中的瞬间">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="玩转监狱 · Prison Planet｜监狱，可以这么玩。">
+<meta name="twitter:description" content="从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。">
+<meta name="twitter:image" content="https://map.prison-art.cn/assets/share/home.jpg">
+<meta name="theme-color" content="#f8f6ef">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://map.prison-art.cn/#website",
+   "name": "玩转监狱 · Prison Planet",
+   "alternateName": "Prison Planet",
+   "url": "https://map.prison-art.cn/",
+   "inLanguage": ["zh-CN", "en"],
+   "description": "从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。",
+   "publisher": {"@id": "https://map.prison-art.cn/#organization"},
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": {"@type": "EntryPoint", "urlTemplate": "https://map.prison-art.cn/?q={search_term_string}"},
+    "query-input": "required name=search_term_string"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://map.prison-art.cn/#organization",
+   "name": "狱望 PRISON ART",
+   "url": "https://prison-art.cn/",
+   "logo": {"@type": "ImageObject", "url": "https://map.prison-art.cn/prison-planet-logo.webp"}
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://map.prison-art.cn/#webpage",
+   "url": "https://map.prison-art.cn/",
+   "name": "玩转监狱 · Prison Planet｜发现世界的另一面",
+   "isPartOf": {"@id": "https://map.prison-art.cn/#website"},
+   "primaryImageOfPage": "https://map.prison-art.cn/assets/share/home.jpg",
+   "about": {"@type": "Thing", "name": "监狱主题旅行"}
+  }
+ ]
+}
+</script>
 <title>玩转监狱 · Prison Planet｜发现世界的另一面</title>
 <link rel="stylesheet" href="home.css">
 <link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en.html">
@@ -40,13 +94,36 @@
    <div class="slider-dots" role="group" aria-label="切换首屏图片"><button type="button" class="on" aria-label="安哥拉监狱牛仔竞技"></button><button type="button" aria-label="宿务囚犯舞蹈节"></button><button type="button" aria-label="清迈女子监狱按摩"></button></div>
   </figure>
  </section>
+<section class="home-search shell" aria-label="搜索地点">
+ <div class="search-wrap">
+  <form class="search-form" id="home-search-form" role="search" action="index.html" method="get" autocomplete="off">
+   <label class="search-field" for="home-search-input">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    <input id="home-search-input" name="q" type="search" placeholder="搜目的地：国家、城市、监狱或博物馆" autocomplete="off" spellcheck="false" aria-controls="home-search-results" aria-expanded="false" aria-autocomplete="list">
+   </label>
+   <div class="purpose-chips" role="group" aria-label="按目的筛选">
+    <button type="button" class="purpose-chip on" data-purpose="all" aria-pressed="true">全部</button>
+    <button type="button" class="purpose-chip" data-purpose="museum" aria-pressed="false">博物馆</button>
+    <button type="button" class="purpose-chip" data-purpose="heritage" aria-pressed="false">遗址</button>
+    <button type="button" class="purpose-chip" data-purpose="merch" aria-pressed="false">文创</button>
+    <button type="button" class="purpose-chip" data-purpose="stay" aria-pressed="false">住宿</button>
+    <button type="button" class="purpose-chip" data-purpose="eat" aria-pressed="false">餐饮</button>
+    <button type="button" class="purpose-chip" data-purpose="other" aria-pressed="false">其他</button>
+   </div>
+  </form>
+  <div class="search-results" id="home-search-results" hidden>
+   <p class="search-status" id="home-search-status" role="status" aria-live="polite"></p>
+   <ul class="search-list" id="home-search-list"></ul>
+  </div>
+ </div>
+</section>
  <nav class="theme-index shell" aria-label="探索主题"><a href="#discover">监狱可以这么玩 <span aria-hidden="true">↗</span></a><a href="#reimagined">当监狱不再是监狱 <span aria-hidden="true">↗</span></a><a href="#heritage">消失的监狱 <span aria-hidden="true">↗</span></a><a href="#eat">吃在监狱 <span aria-hidden="true">↗</span></a><a href="#stay">住在监狱 <span aria-hidden="true">↗</span></a><a href="#museums">监狱博物馆 <span aria-hidden="true">↗</span></a><a href="#stories">高墙内外的故事 <span aria-hidden="true">↗</span></a><a href="#routes">跟着监狱去旅行 <span aria-hidden="true">↗</span></a><a href="#map">世界监狱博物馆地图 <span aria-hidden="true">↗</span></a><a href="#merch">监狱文创 <span aria-hidden="true">↗</span></a></nav>
 
  <section class="section shell" id="discover" aria-labelledby="discover-title">
   <div class="section-head"><div><p class="eyebrow">01 / Ways to play</p><h2 id="discover-title">监狱可以这么玩</h2></div></div>
   <div class="brief-grid">
-   <article class="brief"><p class="card-place">美国 · 路易斯安那</p><h4>安哥拉监狱牛仔竞技</h4><p>已办 50 多年的监狱活动：囚犯驯野马、骑蛮牛，春秋两季对公众售票。</p><div class="card-meta"><a class="map-link" href="atlas.html?museum=253" aria-label="在地图中查看: 安哥拉监狱牛仔竞技" title="在地图中查看"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a> 年度活动 · <a href="atlas.html?panel=history&amp;article=13">读《监狱里的牛仔竞技》 ↗</a></div></article>
-   <article class="brief"><p class="card-place">菲律宾 · 宿务</p><h4>囚犯舞蹈节</h4><p>每年 Sinulog 节期间，上千名囚犯在监狱广场排练大型集体舞，曾在网络上刷屏。</p><div class="card-meta"><a href="atlas.html?panel=events">年度活动 · 开放情况需核实 ↗</a> · <a href="atlas.html?panel=history&amp;article=35">读《宿务安乐监狱》 ↗</a></div></article>
+   <article class="brief"><p class="card-place">美国 · 路易斯安那</p><h4>安哥拉监狱牛仔竞技</h4><p>已办 50 多年的监狱活动：囚犯驯野马、骑蛮牛，春秋两季对公众售票。</p><div class="card-meta"><a class="map-link" href="atlas.html?museum=253" aria-label="在地图中查看: 安哥拉监狱牛仔竞技" title="在地图中查看"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a> 年度活动 · <a href="essays/angola-prison-rodeo.html">读《监狱里的牛仔竞技》 ↗</a></div></article>
+   <article class="brief"><p class="card-place">菲律宾 · 宿务</p><h4>囚犯舞蹈节</h4><p>每年 Sinulog 节期间，上千名囚犯在监狱广场排练大型集体舞，曾在网络上刷屏。</p><div class="card-meta"><a href="atlas.html?panel=events">年度活动 · 开放情况需核实 ↗</a> · <a href="essays/cebu-prison-dancing.html">读《宿务安乐监狱》 ↗</a></div></article>
    <article class="brief"><p class="card-place">泰国 · 清迈</p><h4>女子监狱按摩</h4><p>由服刑人员提供、经公共卫生部认证的职业技能培训项目，周一至周日营业，不接受预约、现场排队。</p><div class="card-meta"><a class="map-link" href="atlas.html?museum=45" aria-label="在地图中查看: 女子监狱按摩" title="在地图中查看"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div></article>
   </div>
   <p class="more-line"><b>更多</b><a href="atlas.html?museum=60">印度 · 桑加雷迪 24 小时监狱生活体验<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=173">英国 · 牛津马尔梅森原牢房过夜<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=118">拉脱维亚 · 卡罗斯塔 Behind Bars<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=274">澳大利亚 · 弗里曼特尔火把夜游<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=263">智利 · 瓦尔帕莱索文化公园<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=57">马来西亚 · 哥打监狱<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=27">日本 · 明治村<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="stays.html">监狱住宿指南 ↗</a></p>
@@ -60,7 +137,7 @@
  <section class="section shell planet-feature" id="heritage" aria-labelledby="heritage-title">
   <div class="section-head"><div><p class="eyebrow">03 / Vanished prisons</p><h2 id="heritage-title">消失的监狱</h2></div></div>
   <div class="planet-feature-grid cols-4"><figure class="planet-feature-photo"><img src="%E5%90%89%E9%9A%86%E5%9D%A1%E5%8D%8A%E5%B1%B1%E8%8A%AD%E7%9B%91%E7%8B%B1%E9%81%97%E5%9D%80.jpg" alt="半山芭监狱旧门" loading="lazy" decoding="async"></figure><a href="atlas.html?panel=history"><span>从建筑认识历史</span><strong>监狱建筑与制度</strong><span class="feature-desc">从堡垒、地牢到近代监房，看空间怎样记录制度。</span><span aria-hidden="true">↗</span></a><a href="atlas.html?museum=55" data-shared-id="55"><span>马来西亚 · 仅存的旧门</span><strong>半山芭监狱遗址</strong><span class="feature-desc">城市更新之后，这扇旧门仍立在商场与城铁之间。</span><span aria-hidden="true">↗</span></a><a href="atlas.html"><span>历史地点与资料</span><strong>监禁与历史记忆</strong><span class="feature-desc">在完整档案中按地区、状态与年代查找地点。</span><span aria-hidden="true">↗</span></a></div>
-  <p class="more-line"><b>更多</b><a href="atlas.html?panel=history&amp;article=27">废弃的美国霍姆斯堡监狱</a>　/　<a href="atlas.html?panel=history&amp;article=29">马来西亚半山芭监狱与最长壁画</a>　/　<a href="atlas.html?panel=history&amp;article=31">百年变迁饮马塘</a></p>
+  <p class="more-line"><b>更多</b><a href="essays/holmesburg-prison.html">废弃的美国霍姆斯堡监狱</a>　/　<a href="essays/pudu-prison-mural.html">马来西亚半山芭监狱与最长壁画</a>　/　<a href="essays/yinmatang-prison.html">百年变迁饮马塘</a></p>
  </section>
 
  <section class="section shell" id="eat" aria-labelledby="eat-title">
@@ -79,7 +156,7 @@
   <div class="section-head"><div><p class="eyebrow">06 / Prison museums</p><h2 id="museums-title">监狱博物馆</h2></div></div>
   <div class="brief-grid" data-shared-cards="museums"></div>
   <div class="shared-gallery-wrap"><div class="photo-grid" data-shared-gallery="museums" data-limit="12"></div></div>
-  <p class="more-line"><b>更多</b><a href="atlas.html?museum=56">马来西亚监狱博物馆<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=264">智利 · 记忆与人权博物馆<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=241">阿尔卡特兹监狱：恶魔岛<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=24">日本 · 网走监狱博物馆<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?panel=history&amp;article=4">读《占领恶魔岛》 ↗</a></p>
+  <p class="more-line"><b>更多</b><a href="atlas.html?museum=56">马来西亚监狱博物馆<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=264">智利 · 记忆与人权博物馆<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=241">阿尔卡特兹监狱：恶魔岛<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="atlas.html?museum=24">日本 · 网走监狱博物馆<svg class="map-ico" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>　/　<a href="essays/occupation-of-alcatraz.html">读《占领恶魔岛》 ↗</a></p>
  </section>
 
  <section class="section shell planet-feature" id="stories" aria-labelledby="stories-title">
@@ -89,7 +166,7 @@
    <div class="journal-photo"><img decoding="async" src="stories-media/solovetsky.webp" alt="白海索洛维茨基岛的修道院与海岸" width="960" height="612" loading="lazy"></div>
    <div><p class="eyebrow">Field notes / 亲历游记</p><h2>走过高墙以后</h2><p>圣彼得堡的十字监狱、白海深处的岛屿、东南亚的街头与城市旧址，都成了狱望旅行的一部分。我们关心监狱，不只因为历史与建筑，还因为那些在墙内生活过的人、自由，以及我们共享的社会。</p><div class="journal-links"><a href="stories.html">阅读亲历游记与建筑研究 ↗</a><a href="atlas.html?panel=travel">地图中的游记 ↗</a></div></div>
   </div>
-  <p class="more-line"><b>更多</b><a href="atlas.html?panel=history&amp;article=10">监狱界的徐霞客：约翰·霍华德与他的暗黑苦旅</a>　/　<a href="atlas.html?panel=history&amp;article=36">铁窗里的石榴——帕拉杰诺夫的狱中艺术</a>　/　<a href="atlas.html?panel=history&amp;article=25">英国科斯特勒艺术奖作品欣赏</a></p>
+  <p class="more-line"><b>更多</b><a href="essays/john-howard-prison-reformer.html">监狱界的徐霞客：约翰·霍华德与他的暗黑苦旅</a>　/　<a href="essays/parajanov-prison-art.html">铁窗里的石榴——帕拉杰诺夫的狱中艺术</a>　/　<a href="essays/koestler-arts-award.html">英国科斯特勒艺术奖作品欣赏</a></p>
  </section>
 
  <section class="section shell" id="routes" aria-labelledby="routes-title">
@@ -97,13 +174,13 @@
   <div class="route-notes">
    <h3>线路推荐</h3>
    <div class="brief-grid">
-    <article class="brief"><p class="card-place">俄罗斯 / 2026</p><h4>俄罗斯暗黑之旅</h4><p>从莫斯科、圣彼得堡一路走向古拉格线索：电子签、现金换汇、居住证明，以及沿途遇见的纪念地。</p><div class="card-meta"><a href="atlas.html?panel=travel&amp;article=5">全文 ↗</a></div></article>
-    <article class="brief"><p class="card-place">东南亚 / 2025</p><h4>东南亚监狱旅游流水账</h4><p>二十天走过马来西亚、新加坡、印尼与菲律宾，打卡十处监狱博物馆与遗址。</p><div class="card-meta"><a href="atlas.html?panel=travel&amp;article=6">全文 ↗</a></div></article>
-    <article class="brief"><p class="card-place">青海</p><h4>五嶽归来不看山，青海归来不看狱</h4><p>一趟八天两千公里的青海大环线：从西宁的监狱历史博物馆，到沿途荒废的劳改农场旧址。</p><div class="card-meta"><a href="atlas.html?panel=travel&amp;article=1">全文 ↗</a></div></article>
-    <article class="brief"><p class="card-place">安徽</p><h4>安徽监狱旅游线路提要</h4><p>从清代习艺所、民国模范监狱到今天的艺术区，串起芜湖、宣城、铜陵、安庆与合肥的监狱旧址。</p><div class="card-meta"><a href="atlas.html?panel=travel&amp;article=3">全文 ↗</a></div></article>
-    <article class="brief"><p class="card-place">四川</p><h4>雷马屏及大堡走访简报</h4><p>走访峨边沙坪农场大堡作业区、雷马屏监狱多个大队与沐川五马坪监狱的现场记录。</p><div class="card-meta"><a href="atlas.html?panel=travel&amp;article=4">全文 ↗</a></div></article>
+    <article class="brief"><p class="card-place">俄罗斯 / 2026</p><h4>俄罗斯暗黑之旅</h4><p>从莫斯科、圣彼得堡一路走向古拉格线索：电子签、现金换汇、居住证明，以及沿途遇见的纪念地。</p><div class="card-meta"><a href="essays/russia-dark-tour.html">全文 ↗</a></div></article>
+    <article class="brief"><p class="card-place">东南亚 / 2025</p><h4>东南亚监狱旅游流水账</h4><p>二十天走过马来西亚、新加坡、印尼与菲律宾，打卡十处监狱博物馆与遗址。</p><div class="card-meta"><a href="essays/southeast-asia-prison-trip.html">全文 ↗</a></div></article>
+    <article class="brief"><p class="card-place">青海</p><h4>五嶽归来不看山，青海归来不看狱</h4><p>一趟八天两千公里的青海大环线：从西宁的监狱历史博物馆，到沿途荒废的劳改农场旧址。</p><div class="card-meta"><a href="essays/qinghai-prison-road-trip.html">全文 ↗</a></div></article>
+    <article class="brief"><p class="card-place">安徽</p><h4>安徽监狱旅游线路提要</h4><p>从清代习艺所、民国模范监狱到今天的艺术区，串起芜湖、宣城、铜陵、安庆与合肥的监狱旧址。</p><div class="card-meta"><a href="essays/anhui-prison-route.html">全文 ↗</a></div></article>
+    <article class="brief"><p class="card-place">四川</p><h4>雷马屏及大堡走访简报</h4><p>走访峨边沙坪农场大堡作业区、雷马屏监狱多个大队与沐川五马坪监狱的现场记录。</p><div class="card-meta"><a href="essays/leimaping-dabao-field-notes.html">全文 ↗</a></div></article>
    </div>
-   <p class="more-line"><b>更多游记</b><a href="atlas.html?panel=travel&amp;article=7">作为旅游主题的监狱</a>　/　<a href="atlas.html?panel=travel&amp;article=8">监狱旅游开发初探</a>　/　<a href="atlas.html?panel=travel&amp;article=9">监狱游记：喻井 · 表面</a></p>
+   <p class="more-line"><b>更多游记</b><a href="essays/prisons-as-tourism.html">作为旅游主题的监狱</a>　/　<a href="essays/prison-tourism-development.html">监狱旅游开发初探</a>　/　<a href="essays/yujing-surface-prison-travel.html">监狱游记：喻井 · 表面</a></p>
   </div>
   <div class="route-grid">
    <article class="route-card"><p class="place">英格兰 · 伦敦 / 牛津</p><h3>沿泰晤士河读司法史</h3><p>先在伦敦看皇家堡垒和城市旧监狱，再另择一天去牛津，把历史和建筑串起来。</p><ol class="route-stops"><li><a href="atlas.html?museum=176">伦敦塔</a></li><li><a href="atlas.html?museum=177">克林克监狱博物馆</a></li><li><a href="atlas.html?museum=166">牛津城堡与监狱</a></li></ol><a class="text-link" href="atlas.html?panel=routes">更多英伦线路 ↗</a></article>
@@ -187,7 +264,9 @@
 </div>
 <footer><div class="shell footer-inner"><div><a class="footer-brand" href="index.html">玩转监狱</a><p>狱望发起的监狱主题旅行项目。</p><a href="https://prison-art.cn/">狱望 · PRISON ART ↗</a></div><div><a href="atlas.html">地点档案与资料来源</a><p>页面摄影来自本站原有地点图档；亲历与一般资料分别标明。实地参观请尊重场所规定、历史记忆和个人隐私。</p></div><nav aria-label="相关网站" style="grid-column:1/-1;border-top:1px solid currentColor;padding-top:16px;display:flex;flex-wrap:wrap;gap:8px 20px"><strong>相关网站</strong><a href="https://prison-art.cn/">狱望主站</a><a href="https://shenghua.prison-art.cn/">王胜华个人主页</a><a href="https://wander.prison-art.cn/">游荡者日历</a><a href="https://edgewander.github.io/earth-voice/">地球之声</a></nav></div></footer>
 <script src="data/shared-content.js" defer></script>
+<script src="data/search-index.js" defer></script>
 <script src="home-sections.js" defer></script>
+<script src="home-search.js" defer></script>
 <script src="home.js" defer></script>
 <script>(()=>{const link=document.querySelector('header a[href="en.html"]');if(!link)return;const sync=()=>{const id=location.hash.slice(1);link.href='en.html'+(id&&document.getElementById(id)?location.hash:'');};window.addEventListener('hashchange',sync);sync();})();</script></body>
 </html>
