@@ -182,8 +182,11 @@ from playwright.sync_api import sync_playwright
 
 with site() as base, sync_playwright() as pw:
     import os
-    exe = os.environ.get('CHROMIUM_PATH') or r'C:\Program Files\Google\Chrome\Application\chrome.exe'
-    br = pw.chromium.launch(headless=True, executable_path=exe, args=['--no-sandbox'])
+    exe = os.environ.get('CHROMIUM_PATH')
+    launch = {'headless': True, 'args': ['--no-sandbox']}
+    if exe:
+        launch['executable_path'] = exe
+    br = pw.chromium.launch(**launch)
     for slug in ('prison-pruno', 'qinghai-prison-road-trip'):
         for width, height in ((1440, 900), (390, 844), (320, 568)):
             ctx = br.new_context(viewport={'width': width, 'height': height}, is_mobile=width < 700, has_touch=width < 700)
