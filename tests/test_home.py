@@ -175,6 +175,8 @@ with sync_playwright() as pw:
                 assert '一个由狱望 PRISON ART 发起' not in footer_text
             index_links = page.locator('.theme-index a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert index_links == ['#' + i for i in SECTION_IDS], (page_name, index_links)
+            header_links = page.locator('.site-header nav a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
+            assert header_links == ['#' + i for i in SECTION_IDS], (page_name, header_links)
             for anchor in page.locator('a[href^="#"]').all():
                 target = anchor.get_attribute('href')[1:]
                 assert page.locator('#' + target).count() == 1, f'{page_name}: broken anchor #{target}'
