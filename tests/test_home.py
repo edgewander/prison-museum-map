@@ -183,6 +183,28 @@ with sync_playwright() as pw:
             assert index_links == ['#' + i for i in SECTION_IDS], (page_name, index_links)
             header_links = page.locator('.site-header nav a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert header_links == ['#' + i for i in SECTION_IDS], (page_name, header_links)
+
+            # Shared content registry: one destination can belong to several sections.
+            shared = page.evaluate('()=>window.PRISON_SHARED')
+            assert shared and shared['places']['55']['sections'] == ['heritage', 'eat'], (page_name, 'Pudu shared tags missing')
+            assert page.locator('#eat [data-shared-id="55"]').count() == 1
+            assert page.locator('#heritage [data-shared-id="55"]').count() == 1
+            if spec['lang'] == 'zh-CN':
+                assert '同属：消失的监狱' in page.locator('#eat [data-shared-id="55"]').inner_text()
+                assert '同属：吃在监狱' in page.locator('#heritage [data-shared-id="55"]').inner_text()
+            else:
+                assert 'Also in: Vanished prisons' in page.locator('#eat [data-shared-id="55"]').inner_text()
+                assert 'Also in: Eating in prison' in page.locator('#heritage [data-shared-id="55"]').inner_text()
+            if spec['lang'] == 'zh-CN':
+                assert page.locator('#stay [data-shared-cards="stay"] .brief-photo').count() == 6
+            assert page.locator('#stay .photo-card').count() == 12
+            assert page.locator('#museums .photo-card').count() == 12
+            assert page.locator('#stay .gallery-expand').count() == 1
+            if width == 1440 and page_name == 'index.html':
+                page.locator('#stay .gallery-expand').click()
+                assert page.locator('#stay .photo-card').count() == 21
+                page.locator('#stay .gallery-expand').click()
+                assert page.locator('#stay .photo-card').count() == 12
             for anchor in page.locator('a[href^="#"]').all():
                 target = anchor.get_attribute('href')[1:]
                 assert page.locator('#' + target).count() == 1, f'{page_name}: broken anchor #{target}'

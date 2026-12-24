@@ -768,8 +768,9 @@
   .ha-overlay-back:hover { text-decoration: underline; }
 </style>
 <link rel="stylesheet" href="atlas-ui.css">
-<style>.popup-sources{margin-top:12px;border-top:1px solid #d5d0c3;padding-top:10px;font-size:13px;line-height:1.55}.popup-sources a{display:block;color:#385c4c;text-decoration:underline;overflow-wrap:anywhere;min-height:32px;padding:4px 0}.popup-sources small{display:block;color:#645f53;margin-top:4px}</style>
+<style>.popup-sources{margin-top:12px;border-top:1px solid #d5d0c3;padding-top:10px;font-size:13px;line-height:1.55}.popup-sources a{display:block;color:#385c4c;text-decoration:underline;overflow-wrap:anywhere;min-height:32px;padding:4px 0}.popup-sources small{display:block;color:#645f53;margin-top:4px}.popup-shared{margin-top:10px;padding-top:10px;border-top:1px solid #d5d0c3;font-size:13px;line-height:1.5}.popup-shared strong{display:block;color:#645f53;font-size:12px;margin-bottom:4px}.popup-shared a{display:inline-block;margin:2px 8px 2px 0;color:#b94a19;text-decoration:underline}</style>
 <script src="atlas-world.js"></script>
+<script src="data/shared-content.js"></script>
 <meta name="description" content="狱望 PRISON ART：探索世界监狱博物馆、历史遗址、监狱建筑与人文旅行。">
 </head>
 <body>
@@ -1395,6 +1396,14 @@ function showPopup(museum) {
   var imageHtml = museum.image
     ? '<div class="popup-image-wrap"><img src="' + museum.image + '" alt="' + museum.name + '" onerror="this.parentElement.style.display=\'none\'"></div>' : '';
 
+  var sharedEntry = window.PRISON_SHARED && window.PRISON_SHARED.places[String(museum.id)];
+  var sharedHtml = sharedEntry && sharedEntry.sections && sharedEntry.sections.length
+    ? '<div class="popup-shared"><strong>' + (window.location.search.indexOf('lang=en') >= 0 ? 'Also in' : '首页栏目') + '</strong>'
+      + sharedEntry.sections.map(function(k) {
+          var label = ((window.location.search.indexOf('lang=en') >= 0 ? window.PRISON_SHARED.sectionsEn : window.PRISON_SHARED.sections) || {})[k] || k;
+          return '<a href="index.html#' + k + '">' + label + ' ↗</a>';
+        }).join('') + '</div>'
+    : '';
   var content = '<div class="popup-header" style="background:linear-gradient(135deg,#1a1a2e,' + color + ')">' +
     '<div class="popup-num"># ' + museum.id + '</div>' +
     '<div class="popup-name">' + museum.name + '</div>' +
@@ -1404,7 +1413,7 @@ function showPopup(museum) {
     '<div class="popup-body">' +
     '<div class="popup-desc">' + (museum.desc || '') + '</div>' +
     (!marker ? '<p class="popup-desc"><strong>地图坐标待核实</strong></p>' : '') +
-    addrHtml + ticketHtml + hoursHtml + websiteHtml + sourceHtml +
+    addrHtml + ticketHtml + hoursHtml + websiteHtml + sourceHtml + sharedHtml +
     '</div>' +
     '<button class="popup-check-btn ' + (checked ? 'checked' : '') + '" data-id="' + museum.id + '" onclick="toggleCheck(' + museum.id + ')">' +
     (checked ? '✅ 已打卡！' : '📍 标记为已打卡') +
