@@ -274,7 +274,7 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
 .planet-v2 .more-line a{text-decoration:underline;text-decoration-color:#d3c5b2;text-underline-offset:3px}
 .planet-v2 .more-line a:hover{color:var(--accent)}
 .planet-v2 .section.merch{background:linear-gradient(180deg,#f4eadc,#fffaf2);border-top:1px solid var(--rule);padding-block:52px}
-.planet-v2 .merch-grid{display:grid;grid-template-columns:1fr;gap:24px}
+.planet-v2 .merch-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:24px}
 .planet-v2 .merch-col{background:var(--white);border:1px solid var(--rule);border-radius:4px;padding:24px;min-width:0;display:flex;flex-direction:column}
 .planet-v2 .merch-col h3{font:700 21px/1.3 var(--serif);color:var(--green);margin:0 0 6px}
 .planet-v2 .merch-col .sub{font-size:12.5px;color:var(--muted);margin:0 0 18px}
@@ -322,12 +322,19 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
  .planet-v2 .route-notes .brief-grid{gap:22px}
 }
 
-/* V6: PRISON ART merchandise gallery by category. */
-.planet-v2 .merch-item{flex-direction:row;align-items:stretch}
-.planet-v2 .merch-item img{width:180px;flex:0 0 180px;aspect-ratio:auto;height:auto;min-height:160px;object-fit:cover}
-.planet-v2 .merch-item .text{padding:16px 18px;justify-content:center}
-.planet-v2 .merch-shop{margin-top:24px;background:var(--white);border:1px solid var(--rule);border-radius:4px;padding:24px}
-.planet-v2 .merch-shop h3{font:700 21px/1.3 var(--serif);color:var(--green);margin:0 0 20px}
+/* V6: PRISON ART merchandise entry card + category panel. */
+.planet-v2 .merch-entry-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0 12px}
+.planet-v2 .merch-entry-thumbs img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fbf8f3;border:1px solid var(--rule);border-radius:3px;padding:4px}
+.planet-v2 .merch-entry-cats{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px}
+.planet-v2 .merch-entry .button.primary{margin-top:auto;align-self:flex-start;background:var(--accent);border-color:var(--accent);padding:11px 18px;cursor:pointer}
+.planet-v2 .merch-entry .button.primary:hover{background:#9f3d13}
+.planet-v2 .merch-panel{position:fixed;inset:0;z-index:9998;background:rgba(18,28,26,.72);display:flex;align-items:center;justify-content:center;padding:24px;overflow-y:auto}
+.planet-v2 .merch-panel[hidden]{display:none}
+.planet-v2 .merch-panel-inner{width:min(960px,100%);max-height:88vh;overflow-y:auto;background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:26px 28px;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.planet-v2 .merch-panel-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.planet-v2 .merch-panel-head h3{font:700 22px/1.3 var(--serif);color:var(--green);margin:0}
+.planet-v2 .merch-panel-close{width:36px;height:36px;flex:0 0 36px;border:1px solid var(--rule);border-radius:50%;background:var(--paper);color:var(--green);font-size:22px;line-height:1;cursor:pointer}
+.planet-v2 .merch-panel-close:hover{border-color:var(--accent);color:var(--accent)}
 .planet-v2 .merch-cat + .merch-cat{margin-top:22px;padding-top:20px;border-top:1px dashed var(--rule)}
 .planet-v2 .merch-cat h4{font:700 15px/1.3 var(--serif);color:var(--green);margin:0 0 12px;display:flex;align-items:baseline;gap:8px}
 .planet-v2 .merch-cat h4 span{font:400 11px/1 sans-serif;color:var(--muted)}
@@ -339,11 +346,10 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
 .planet-v2 .merch-lightbox[hidden]{display:none}
 .planet-v2 .merch-lightbox img{max-width:min(90vw,720px);max-height:86vh;object-fit:contain;border-radius:4px;box-shadow:0 18px 60px rgba(0,0,0,.45)}
 @media(max-width:700px){
- .planet-v2 .merch-item{flex-direction:column}
- .planet-v2 .merch-item img{width:100%;flex:none;aspect-ratio:1.5;min-height:0}
- .planet-v2 .merch-item .text{padding:12px 14px}
- .planet-v2 .merch-shop{padding:18px;margin-top:18px}
- .planet-v2 .merch-shop h3{font-size:19px;margin-bottom:16px}
+ .planet-v2 .merch-panel{padding:0;align-items:flex-end}
+ .planet-v2 .merch-panel-inner{width:100%;max-height:92vh;border-radius:12px 12px 0 0;padding:18px}
+ .planet-v2 .merch-panel-head h3{font-size:19px}
+ .planet-v2 .merch-entry-thumbs{gap:6px}
  .planet-v2 .merch-thumbs{grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
  .planet-v2 .merch-thumb{padding:4px}
 }
