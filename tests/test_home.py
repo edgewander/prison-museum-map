@@ -152,6 +152,8 @@ with sync_playwright() as pw:
             assert '前往狱望主站' not in page.locator('#merch').inner_text()
             assert '与「玩转监狱」同源' not in page.locator('#merch').inner_text()
             assert page.locator('#merch .merch-entry-thumbs img').count() == 4
+            expected_more = '查看更多' if spec['lang'] == 'zh-CN' else 'More'
+            assert page.locator('#merch-open').inner_text().strip() == expected_more
             page.locator('#merch-open').scroll_into_view_if_needed()
             page.locator('#merch-open').click()
             assert page.locator('#merch-panel').is_visible(), 'merch panel did not open'
@@ -189,20 +191,30 @@ with sync_playwright() as pw:
             assert shared and shared['places']['55']['sections'] == ['heritage', 'eat'], (page_name, 'Pudu shared tags missing')
             assert page.locator('#eat [data-shared-id="55"]').count() == 1
             assert page.locator('#heritage [data-shared-id="55"]').count() == 1
+            main_text = page.locator('main').inner_text()
+            for banned in ('同属', 'Also in:', '地点档案 #', 'Place record #', '展开全部', '上传的监狱', 'Uploaded photographs', 'gallery-label'):
+                assert banned not in main_text, (page_name, 'low-end label still present', banned)
             if spec['lang'] == 'zh-CN':
-                assert '同属：消失的监狱' in page.locator('#eat [data-shared-id="55"]').inner_text()
-                assert '同属：吃在监狱' in page.locator('#heritage [data-shared-id="55"]').inner_text()
+                assert '不必把整趟旅行变成监狱打卡' not in main_text
             else:
-                assert 'Also in: Vanished prisons' in page.locator('#eat [data-shared-id="55"]').inner_text()
-                assert 'Also in: Eating in prison' in page.locator('#heritage [data-shared-id="55"]').inner_text()
+                assert 'There is no need to skip the ordinary sights' not in main_text
+            assert page.locator('#routes .section-head > p').count() == 0, 'routes editorial intro should be removed'
+            assert page.locator('.gallery-label').count() == 0
+            # Map links are represented by an icon rather than verbose place-record text.
+            assert page.locator('main a.map-link').count() >= 12
+            assert page.locator('main a.map-link[href*="museum="]').count() >= 12
+            assert page.locator('#discover a.map-link').count() == 2
             if spec['lang'] == 'zh-CN':
+                assert page.locator('#merch a.map-link').count() == 2
                 assert page.locator('#stay [data-shared-cards="stay"] .brief-photo').count() == 6
             assert page.locator('#stay .photo-card').count() == 12
             assert page.locator('#museums .photo-card').count() == 12
             assert page.locator('#stay .gallery-expand').count() == 1
+            assert page.locator('#stay .gallery-expand').inner_text().strip() == expected_more
             if width == 1440 and page_name == 'index.html':
                 page.locator('#stay .gallery-expand').click()
                 assert page.locator('#stay .photo-card').count() == 21
+                assert page.locator('#stay .gallery-expand').inner_text().strip() == '收起'
                 page.locator('#stay .gallery-expand').click()
                 assert page.locator('#stay .photo-card').count() == 12
             for anchor in page.locator('a[href^="#"]').all():

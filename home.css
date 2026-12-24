@@ -365,7 +365,6 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
 .planet-v2 .shared-tag{display:inline-block;font-size:11px;line-height:1.4;font-weight:600;padding:2px 7px;border:1px solid #d9c3b2;border-radius:2px;color:var(--accent);background:#fff8f1;overflow-wrap:anywhere}
 .planet-v2 .brief-photo{width:100%;aspect-ratio:1.5;object-fit:cover;border-radius:3px;margin-bottom:13px}
 .planet-v2 .shared-gallery-wrap{margin-top:26px}
-.planet-v2 .gallery-label{font-size:12px;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
 .planet-v2 .photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .planet-v2 .photo-card{display:block;min-width:0;border:1px solid var(--rule);background:var(--white);padding:8px;transition:border-color .2s,transform .2s}
 .planet-v2 .photo-card:hover{border-color:var(--accent);transform:translateY(-2px)}
@@ -377,3 +376,10 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
 .planet-v2 .gallery-expand:hover{background:var(--green);color:var(--white)}
 @media(max-width:980px){.planet-v2 .photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.planet-v2 .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.planet-v2 .shared-gallery-wrap{margin-top:20px}.planet-v2 .brief-photo{aspect-ratio:1.4}}
+
+/* V11 map icon links replace verbose "place record #N" labels. */
+.planet-v2 .card-meta a.map-link{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1px solid var(--rule);border-radius:3px;color:var(--green);text-decoration:none;vertical-align:middle;margin:0 2px 0 0;transform:translateY(-1px);transition:border-color .2s,color .2s}
+.planet-v2 .card-meta a.map-link:hover{border-color:var(--accent);color:var(--accent)}
+.planet-v2 .map-ico{width:12px;height:12px;vertical-align:-2px;margin-left:3px;opacity:.55}
+.planet-v2 .more-line a:hover .map-ico{opacity:.9}
+@media(max-width:700px){.planet-v2 .card-meta a.map-link{width:24px;height:24px}}

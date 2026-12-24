@@ -310,18 +310,18 @@ window.PRISON_SHARED = {
         "placeId": 219,
         "place": "旧监狱里的餐厅 · 欧美",
         "title": "在铁栅与牢房之间吃饭",
-        "text": "波士顿自由酒店（原查尔斯街监狱）的餐厅以铁栅装饰；荷兰法伦酒店设 D’arrêt 餐厅，赫塔利耶监狱酒店设 Damianz 餐厅。这几处住宿与餐厅共享同一份地点档案。",
+        "text": "波士顿自由酒店（原查尔斯街监狱）的餐厅以铁栅装饰；荷兰法伦酒店设 D’arrêt 餐厅，赫塔利耶监狱酒店设 Damianz 餐厅。",
         "links": [
           {
-            "label": "#219",
+            "mapId": 219,
             "href": "atlas.html?museum=219"
           },
           {
-            "label": "#185",
+            "mapId": 185,
             "href": "atlas.html?museum=185"
           },
           {
-            "label": "#192",
+            "mapId": 192,
             "href": "atlas.html?museum=192"
           }
         ]
@@ -336,7 +336,7 @@ window.PRISON_SHARED = {
         "text": "1851 年查尔斯街监狱改建，中央圆形大厅、瞭望塔与牢房铁栅被完整保留；周三历史导览仅限住客预约。",
         "links": [
           {
-            "label": "地点档案 #219 ↗",
+            "mapId": 219,
             "href": "atlas.html?museum=219"
           }
         ]
@@ -349,7 +349,7 @@ window.PRISON_SHARED = {
         "text": "牛津城堡内的 A 翼提供原牢房改造的客房，另有非牢房房型；酒店设餐厅与酒吧。",
         "links": [
           {
-            "label": "地点档案 #173 ↗",
+            "mapId": 173,
             "href": "atlas.html?museum=173"
           }
         ]
@@ -362,7 +362,7 @@ window.PRISON_SHARED = {
         "text": "由三间原牢房合并而成的客房，保留石墙与铁门，旁边另有监狱历史展览。",
         "links": [
           {
-            "label": "地点档案 #183 ↗",
+            "mapId": 183,
             "href": "atlas.html?museum=183"
           }
         ]
@@ -375,7 +375,7 @@ window.PRISON_SHARED = {
         "text": "原赫尔辛基县监狱红砖建筑，106 间客房与餐厅；原牢房房型需另行确认。",
         "links": [
           {
-            "label": "地点档案 #148 ↗",
+            "mapId": 148,
             "href": "atlas.html?museum=148"
           }
         ]
@@ -388,7 +388,7 @@ window.PRISON_SHARED = {
         "text": "2020 年由旧监狱改建的四星酒店，设 D’arrêt 餐厅，保留监狱建筑元素。",
         "links": [
           {
-            "label": "地点档案 #185 ↗",
+            "mapId": 185,
             "href": "atlas.html?museum=185"
           }
         ]
@@ -401,7 +401,7 @@ window.PRISON_SHARED = {
         "text": "原女子监区，提供真实牢房房型及新建客房；白天看监狱建筑、预约晚间火把导览，夜里住进旧监狱。",
         "links": [
           {
-            "label": "地点档案 #273 ↗",
+            "mapId": 273,
             "href": "atlas.html?museum=273"
           }
         ]
@@ -415,7 +415,7 @@ window.PRISON_SHARED = {
         "text": "前身为俄日殖民时期中国东北最大的监狱，旧址保存完整，免费开放。",
         "links": [
           {
-            "label": "地点档案 #4 ↗",
+            "mapId": 4,
             "href": "atlas.html?museum=4"
           }
         ]
@@ -427,7 +427,7 @@ window.PRISON_SHARED = {
         "text": "19 世纪「单独监禁」改革理念的代表建筑，现作为历史遗址开放，含音频导览。",
         "links": [
           {
-            "label": "地点档案 #233 ↗",
+            "mapId": 233,
             "href": "atlas.html?museum=233"
           }
         ]
@@ -439,7 +439,7 @@ window.PRISON_SHARED = {
         "text": "记录古拉格劳改营体系与记忆；到访时主馆关闭、记忆花园开放，出发前请核实最新状态。",
         "links": [
           {
-            "label": "地点档案 #95 ↗",
+            "mapId": 95,
             "href": "atlas.html?museum=95"
           }
         ]

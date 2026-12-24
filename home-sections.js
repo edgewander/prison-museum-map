@@ -12,19 +12,23 @@
     return ids.filter(function (id) { return id !== current && names[id]; });
   }
 
-  function tagHtml(ids, current) {
-    var others = otherSections(ids, current);
-    if (!others.length) return '';
-    return '<div class="shared-tags">' + others.map(function (id) {
-      return '<span class="shared-tag">' + (en ? 'Also in: ' : '同属：') + names[id] + '</span>';
-    }).join('') + '</div>';
+  function tagHtml() {
+    return '';
   }
+
+  var MAP_ICON = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false">'
+    + '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'
+    + '<path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
 
   function imgSrc(file) {
     return encodeURIComponent(file).replace(/!/g, '%21').replace(/'/g, '%27');
   }
 
   function linkHtml(link) {
+    if (link.mapId != null) {
+      var tip = en ? 'View on map' : '在地图中查看';
+      return '<a class="map-link" href="' + link.href + '" aria-label="' + tip + '" title="' + tip + '">' + MAP_ICON + '</a>';
+    }
     var ext = link.external ? ' target="_blank" rel="noopener noreferrer"' : '';
     return '<a href="' + link.href + '"' + ext + '>' + link.label + '</a>';
   }
@@ -77,15 +81,15 @@
       btn.type = 'button';
       btn.className = 'gallery-expand';
       btn.setAttribute('aria-expanded', 'false');
-      btn.textContent = en ? 'Show all ' + items.length + ' photos' : '展开全部 ' + items.length + ' 张照片';
+      btn.textContent = en ? 'More' : '查看更多';
       btn.addEventListener('click', function () {
         var open = btn.getAttribute('aria-expanded') !== 'true';
         container.innerHTML = items.slice(0, open ? items.length : shown).map(cardHtml).join('');
         container.appendChild(btn);
         btn.setAttribute('aria-expanded', String(open));
         btn.textContent = open
-          ? (en ? 'Show fewer photos' : '收起照片')
-          : (en ? 'Show all ' + items.length + ' photos' : '展开全部 ' + items.length + ' 张照片');
+          ? (en ? 'Less' : '收起')
+          : (en ? 'More' : '查看更多');
       });
       container.appendChild(btn);
     }
