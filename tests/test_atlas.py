@@ -143,7 +143,7 @@ with sync_playwright() as pw:
   page.locator('.floating-popup-close').click()
   page.locator('#header h1 a').click()
   page.wait_for_url('**/index.html')
-  page.locator('a[href="stories.html"]').click()
+  page.locator('a[href="stories.html"]').first.click()
   page.wait_for_url('**/stories.html')
   assert page.locator('#field article').count()==10
   assert page.locator('#architecture article').count()==2

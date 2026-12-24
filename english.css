@@ -1,9 +1,10 @@
 /* The English edition shares the Chinese site's paper, type and colour palette.
    These rules only adjust longer English copy and new editorial layouts. */
 .english-edition { --serif: Georgia, "Times New Roman", serif; }
-.english-edition .hero h1 { font-size:clamp(46px,6.1vw,83px); line-height:1.04; letter-spacing:-.055em; }
+.english-edition.planet-v2 .hero h1 { font-size:clamp(40px,4.8vw,66px); line-height:1.1; letter-spacing:-.05em; }
 .english-edition .hero h1 em { font-weight:400; color:var(--green); }
 .english-edition .hero-deck { max-width:42ch; line-height:1.75; }
+.english-edition.planet-v2 .statement span { font-size:clamp(15px,1.8vw,21px); }
 .english-edition .statement span { font-size:clamp(15px,1.8vw,22px); color:var(--green); }
 .english-edition .story h3 { font-size:clamp(22px,2.1vw,28px); line-height:1.2; }
 .english-edition .story-body>p:not(.place) { line-height:1.7; }
@@ -16,7 +17,7 @@
 .english-routes .route-card h3 { font-size:25px; line-height:1.25; }
 .english-routes .route-card .text-link { margin-top:auto; }
 .english-edition .journal { padding-bottom:26px; }
-.journal-index { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule);margin-bottom:30px; }
+.journal-index { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule);margin-top:26px; }
 .journal-index>a { padding:18px 22px;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--rule);min-width:0; }
 .journal-index>a:first-child { padding-left:0; }
 .journal-index>a:last-child { border-right:0; }
@@ -56,7 +57,7 @@
   .itinerary { grid-template-columns:1fr;gap:18px;padding:31px 0; }
   .itinerary-intro { padding-top:36px; }
 }
-@media(max-width:380px) { .english-edition .brand-mark { width:27px;height:29px;font-size:16px; } .english-edition .brand { gap:5px; } .english-edition .brand strong { font-size:14px; } .english-edition .header-inner nav { font-size:12px;gap:7px; } }
+@media(max-width:380px) { .english-edition .brand { gap:6px; } .english-edition .brand-word strong { font-size:12px; } .english-edition .brand-word small { font-size:6.5px; } .english-edition.planet-v2 .hero h1 { font-size:clamp(36px,9.5vw,44px); } }
 
 .english-edition .route-stops .visit-facts {margin:.6rem 0 1rem;padding:.65rem .85rem;border-left:2px solid currentColor;font-size:.92em;line-height:1.55;overflow-wrap:anywhere;}
 .english-edition .visit-facts a{text-decoration:underline;text-underline-offset:3px;}

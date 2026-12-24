@@ -1,0 +1,147 @@
+"""Prison Planet V2 homepage regression: logo, six ordered sections, responsive layout."""
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+import threading, os
+
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+
+server = ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+threading.Thread(target=server.serve_forever, daemon=True).start()
+base = f'http://127.0.0.1:{server.server_port}'
+out = Path('screenshots')
+out.mkdir(exist_ok=True)
+
+VIEWPORTS = [(1440, 900), (768, 1024), (390, 844), (320, 568)]
+EDITIONS = {
+    'index.html': {
+        'lang': 'zh-CN',
+        'labels': ['监狱可以这样玩', '高墙内外的故事', '当监狱不再是监狱',
+                   '寻找历史上的监狱', '跟着监狱去旅行', '世界监狱地图'],
+        'switch': 'en.html',
+        'tag': 'zh',
+    },
+    'en.html': {
+        'lang': 'en',
+        'labels': ['Ways to experience a prison', 'Stories behind the walls',
+                   'Prisons reimagined', 'Prison heritage', 'Journeys', 'World prison map'],
+        'switch': 'index.html',
+        'tag': 'en',
+    },
+}
+SECTION_IDS = ['discover', 'stories', 'reimagined', 'heritage', 'routes', 'map']
+
+def mock_route(r):
+    u = r.request.url
+    if 'unpkg.com/leaflet@1.9.4/dist/leaflet.js' in u:
+        r.fulfill(path='/tmp/map-leaflet.js', content_type='application/javascript')
+    elif 'unpkg.com/leaflet@1.9.4/dist/leaflet.css' in u:
+        r.fulfill(path='/tmp/map-leaflet.css', content_type='text/css')
+    elif 'giscus.app/client.js' in u or 'html2canvas' in u:
+        r.fulfill(body='', content_type='application/javascript')
+    elif 'tile.openstreetmap.org/' in u:
+        r.abort()
+    else:
+        r.continue_()
+
+with sync_playwright() as pw:
+    br = pw.chromium.launch(headless=True, executable_path=os.environ.get('CHROMIUM_PATH'),
+                            args=['--no-sandbox', '--ignore-certificate-errors'])
+
+    for page_name, spec in EDITIONS.items():
+        for width, height in VIEWPORTS:
+            ctx = br.new_context(viewport={'width': width, 'height': height},
+                                 device_scale_factor=1, is_mobile=width < 769,
+                                 has_touch=width < 769, ignore_https_errors=True)
+            ctx.route('**/*', mock_route)
+            page = ctx.new_page()
+            errors = []
+            page.on('pageerror', lambda e: errors.append(str(e)))
+            page.goto(base + '/' + page_name, wait_until='domcontentloaded', timeout=20000)
+            assert page.locator('html').get_attribute('lang') == spec['lang']
+
+            # No horizontal overflow, even at 320px.
+            assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), \
+                f'{page_name} {width}: horizontal overflow'
+
+            # Real logo in both header and hero; temporary PP monogram is gone.
+            assert page.locator('.brand-mark').count() == 0, 'PP placeholder still present'
+            assert page.locator('header .brand-logo').count() == 1
+            assert page.locator('.hero .hero-logo').count() == 1
+            for sel in ['header .brand-logo', '.hero .hero-logo']:
+                info = page.locator(sel).evaluate("""(img)=>({
+                    ok: img.complete && img.naturalWidth > 0,
+                    ratio: img.naturalWidth / img.naturalHeight,
+                    fit: getComputedStyle(img).objectFit
+                })""")
+                assert info['ok'], f'{page_name} {sel}: logo failed to load'
+                assert abs(info['ratio'] - 1.5) < 0.01, f'{sel}: unexpected logo ratio {info["ratio"]}'
+                assert info['fit'] == 'contain', f'{sel}: logo must not be cropped'
+
+            # First screen presents the logo, headline and lead photograph.
+            hero = page.evaluate("""() => {
+                const r = s => document.querySelector(s).getBoundingClientRect();
+                return {logo: r('.hero-logo'), title: r('.hero h1'), photo: r('.hero-photo img')};
+            }""")
+            assert hero['logo']['top'] < height and hero['logo']['bottom'] > 0
+            assert hero['title']['top'] < height and hero['title']['bottom'] > 0
+            assert hero['photo']['top'] < height * 1.2
+
+            # Six sections in the approved order, with exact titles and quick index.
+            headings = page.locator('main section[id] .section-head h2').all_inner_texts()
+            assert headings[:6] == spec['labels'], (page_name, headings[:6])
+            section_ids = page.locator('main section[id]').evaluate_all('(els)=>els.map(e=>e.id)')
+            assert section_ids[:6] == SECTION_IDS, (page_name, section_ids[:6])
+            assert section_ids.index('map') > section_ids.index('routes'), 'map must come after journeys'
+            index_links = page.locator('.theme-index a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
+            assert index_links == ['#' + i for i in SECTION_IDS], (page_name, index_links)
+            for anchor in page.locator('a[href^="#"]').all():
+                target = anchor.get_attribute('href')[1:]
+                assert page.locator('#' + target).count() == 1, f'{page_name}: broken anchor #{target}'
+
+            # Every photograph loads and none is stretched.
+            for img in page.locator('main img').all():
+                img.scroll_into_view_if_needed()
+                img.evaluate("(img)=>{img.loading='eager'}")
+                src = img.get_attribute('src')
+                page.wait_for_function(
+                    """src=>Array.from(document.images).some(i=>i.getAttribute('src')===src && i.complete && i.naturalWidth>0)""",
+                    arg=src, timeout=15000)
+                assert img.evaluate('(img)=>img.naturalWidth>0'), src
+                assert img.evaluate('(img)=>getComputedStyle(img).objectFit') != 'fill', src
+
+            # Embedded atlas is non-interactive by default and can be activated.
+            page.locator('#map').scroll_into_view_if_needed()
+            frame = page.frame_locator('#map-preview')
+            frame.locator('.leaflet-container').wait_for(timeout=20000)
+            valid_ids = set(frame.locator('#map').evaluate('(el)=>Object.keys(ATLAS_EN).map(Number)'))
+            linked_ids = page.evaluate("""Array.from(document.querySelectorAll('a[href*="museum="]'))
+                .map(a=>Number(new URL(a.href).searchParams.get('museum')))""")
+            assert linked_ids and set(linked_ids) <= valid_ids, 'invalid museum deep link'
+            assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents') == 'none'
+            page.locator('#map-toggle').click()
+            assert page.locator('#map-toggle').get_attribute('aria-pressed') == 'true'
+            assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents') == 'auto'
+            page.locator('#map-toggle').click()
+            assert page.locator('#map-toggle').get_attribute('aria-pressed') == 'false'
+
+            # Language switch keeps the current section anchor.
+            assert page.locator('header a[href="' + spec['switch'] + '"]').count() == 1
+            page.goto(base + '/' + page_name + '#discover', wait_until='domcontentloaded')
+            assert page.locator('header a[href="' + spec['switch'] + '#discover"]').count() == 1
+            assert not errors, (page_name, width, errors)
+
+            if width == 1440:
+                page.screenshot(path=str(out / f'{spec["tag"]}-desktop-1440.png'), full_page=True)
+                page.evaluate('window.scrollTo(0,0)')
+                page.wait_for_timeout(300)
+                page.screenshot(path=str(out / f'{spec["tag"]}-desktop-1440-hero.png'))
+            if width in (390, 320):
+                page.evaluate('window.scrollTo(0,0)')
+                page.wait_for_timeout(300)
+                page.screenshot(path=str(out / f'{spec["tag"]}-mobile-{width}.png'), full_page=True)
+            ctx.close()
+            print(f'PASS {page_name} {width}x{height}: logo, six sections, images, map, language switch', flush=True)
+    br.close()
+print('V2 HOME ALL PASSED', flush=True)
