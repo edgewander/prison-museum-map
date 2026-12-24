@@ -50,3 +50,28 @@ window.addEventListener('pageshow',()=>setMapActive(false));
   box.addEventListener('mouseleave',restart);
   restart();
 })();
+
+/* PRISON ART merchandise: click any thumbnail to enlarge. */
+(function(){
+  var shop=document.getElementById('merch-shop');
+  if(!shop) return;
+  var lb=document.createElement('div');
+  lb.className='merch-lightbox';
+  lb.hidden=true;
+  var big=document.createElement('img');
+  big.alt='';
+  lb.appendChild(big);
+  document.body.appendChild(lb);
+  function close(){lb.hidden=true;big.removeAttribute('src');}
+  shop.addEventListener('click',function(e){
+    var b=e.target.closest('.merch-thumb');
+    if(!b) return;
+    var im=b.querySelector('img');
+    if(!im) return;
+    big.src=im.getAttribute('src');
+    big.alt=im.alt;
+    lb.hidden=false;
+  });
+  lb.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close();});
+})();

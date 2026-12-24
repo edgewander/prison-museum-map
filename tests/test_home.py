@@ -136,6 +136,21 @@ with sync_playwright() as pw:
                 for article_id in ids:
                     assert page.locator(f'#{section} a[href*="article={article_id}"]').count() >= 1, \
                         f'{page_name}: essay {article_id} missing from #{section}'
+            # PRISON ART merchandise: four categories, 23 small images, no outbound link.
+            cats = ['服装', '手机壳', '台历', '器物·摆件'] if spec['lang'] == 'zh-CN' else \
+                   ['Apparel', 'Phone cases', 'Desk calendar', 'Objects & ornaments']
+            assert page.locator('#merch .merch-cat h4').evaluate_all(
+                '(els)=>els.map(e=>e.firstChild.textContent.trim())') == cats, 'merch categories mismatch'
+            assert page.locator('#merch .merch-cat h4 span').all_inner_texts() == ['5', '8', '5', '5']
+            assert page.locator('#merch-shop .merch-thumb').count() == 23, 'expected 23 merch thumbnails'
+            assert page.locator('#merch-shop a').count() == 0, 'merch gallery should not link out'
+            assert '前往狱望主站' not in page.locator('#merch').inner_text()
+            assert '与「玩转监狱」同源' not in page.locator('#merch').inner_text()
+            page.locator('#merch-shop .merch-thumb').first.scroll_into_view_if_needed()
+            page.locator('#merch-shop .merch-thumb').first.click()
+            assert page.locator('.merch-lightbox').is_visible(), 'merch lightbox did not open'
+            page.keyboard.press('Escape')
+            assert not page.locator('.merch-lightbox').is_visible(), 'merch lightbox did not close'
             footer_text = page.locator('footer').inner_text()
             if spec['lang'] == 'zh-CN':
                 assert '狱望发起的监狱主题旅行项目。' in footer_text
