@@ -135,7 +135,7 @@ with sync_playwright() as pw:
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
             assert page.locator('#eat a[href*="article=12"]').count() == 1, 'prison brew essay missing'
-            assert page.locator('#routes .route-notes .brief').count() == 3
+            assert page.locator('#routes .route-notes .brief').count() == 5
             assert page.locator('#routes a[href*="panel=travel&article=5"]').count() >= 1
             assert page.locator('#routes a[href*="panel=travel&article=6"]').count() >= 1
             for section, ids in ESSAY_LINKS.items():
@@ -192,13 +192,48 @@ with sync_playwright() as pw:
             assert page.locator('#eat [data-shared-id="55"]').count() == 1
             assert page.locator('#heritage [data-shared-id="55"]').count() == 1
             main_text = page.locator('main').inner_text()
-            for banned in ('同属', 'Also in:', '地点档案 #', 'Place record #', '展开全部', '上传的监狱', 'Uploaded photographs', 'gallery-label'):
+            for banned in ('同属', 'Also in:', '地点档案 #', 'Place record #', '展开全部', '上传的监狱', 'Uploaded photographs', 'gallery-label',
+                           '狱望长文', '狱望原文', '读全文', '还有这些', '全部亲历长文', '全部住宿',
+                           'PRISON ART essays', 'Original Chinese ↗', 'Read the essay', 'Read the full', 'All first-hand', 'All stays'):
                 assert banned not in main_text, (page_name, 'low-end label still present', banned)
+            # Explanatory one-liners under section titles are removed site-wide (editorial sections).
+            for sec in ('discover', 'reimagined', 'heritage', 'eat', 'stay', 'museums', 'stories', 'routes'):
+                assert page.locator(f'#{sec} .section-head > p').count() == 0, (page_name, sec, 'explanatory standfirst still present')
             if spec['lang'] == 'zh-CN':
                 assert '不必把整趟旅行变成监狱打卡' not in main_text
+                for gone in ('从牢房到文化空间', '建筑、消失的监狱，以及需要认真面对的历史记忆', '狱中餐食、旧监狱里的餐厅',
+                             '把一夜交给旧牢房', '从殖民时期旧址到现代记忆场馆', '循着文学、艺术与人的故事',
+                             'English stays guide', '全球 24 处旧监狱住宿指南', '旧监狱里的特别住宿'):
+                    assert gone not in main_text, ('zh copy should be removed', gone)
+                assert '24 处由旧监狱改造的酒店与旅舍' in main_text
+                assert page.locator('#routes .route-notes h3').inner_text().strip() == '线路推荐'
+                assert page.locator('#routes .route-notes .more-line b').inner_text().strip() == '更多游记'
+                assert page.locator('#stay .more-line b').inner_text().strip() == '更多'
+                route_note_text = page.locator('#routes .route-notes').inner_text()
+                for title in ('俄罗斯暗黑之旅', '东南亚监狱旅游流水账', '五嶽归来不看山，青海归来不看狱', '安徽监狱旅游线路提要', '雷马屏及大堡走访简报'):
+                    assert title in route_note_text, ('route card missing', title)
+                for a in page.locator('#routes .route-notes .brief .card-meta a').all():
+                    assert a.inner_text().strip() == '全文 ↗', ('route card link label', a.inner_text())
+                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 5
+                assert page.locator('#routes a[href*="prison-art.cn"]').count() == 0, 'outbound original-article links should be removed'
+                route_more = page.locator('#routes .route-notes .more-line').inner_text()
+                for title in ('作为旅游主题的监狱', '监狱旅游开发初探', '监狱游记：喻井'):
+                    assert title in route_more
+                for moved in ('五嶽归来不看山，青海归来不看狱', '安徽监狱旅游线路提要', '雷马屏及大堡走访简报', '俄罗斯暗黑之旅', '东南亚监狱旅游流水账'):
+                    assert moved not in route_more, ('route titles belong to the route cards, not the notes list', moved)
+                assert page.locator('a[href*="stays-en.html"]').count() == 0, 'English stays guide should not appear on the Chinese page'
             else:
-                assert 'There is no need to skip the ordinary sights' not in main_text
-            assert page.locator('#routes .section-head > p').count() == 0, 'routes editorial intro should be removed'
+                assert 'Discover the new lives of former prisons' not in main_text
+                assert 'Architecture, prisons that disappeared' not in main_text
+                assert 'Prison meals, restaurants inside former prisons' not in main_text
+                assert 'Spend a night behind old walls' not in main_text
+                assert 'From colonial sites to museums of memory' not in main_text
+                assert 'Follow literature, art and personal histories' not in main_text
+                assert page.locator('#routes .route-notes h3').inner_text().strip() == 'Recommended routes'
+                assert page.locator('#routes .route-notes .more-line b').inner_text().strip() == 'More travel notes'
+                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 5
+                assert page.locator('#routes .route-notes .brief .card-meta a').first.inner_text().strip() == 'Full text ↗'
+                assert page.locator('a[href*="stays.html"]').count() == 0, 'Chinese stays guide should not appear on the English page'
             assert page.locator('.gallery-label').count() == 0
             # Map links are represented by an icon rather than verbose place-record text.
             assert page.locator('main a.map-link').count() >= 12

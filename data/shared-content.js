@@ -274,18 +274,13 @@ window.PRISON_SHARED = {
     "eat": [
       {
         "articleId": 12,
-        "place": "监狱精酿 · 狱望长文",
+        "place": "监狱精酿",
         "title": "监狱私酿，走一个？",
         "text": "从《肖申克的救赎》里的一箱冰啤酒，到英语中的 Pruno「马桶酒」、意大利戈尔格纳监狱葡萄园、日本网走监狱啤酒——酿得好，可能就是自由的味道。",
         "links": [
           {
-            "label": "读全文 ↗",
+            "label": "全文 ↗",
             "href": "atlas.html?panel=history&article=12"
-          },
-          {
-            "label": "狱望原文 ↗",
-            "href": "https://prison-art.cn/5.1",
-            "external": true
           }
         ]
       },
