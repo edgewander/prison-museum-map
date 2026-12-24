@@ -65,24 +65,24 @@ with sync_playwright() as pw:
             assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), \
                 f'{page_name} {width}: horizontal overflow'
 
-            # Real logo in both header and hero; temporary PP monogram is gone.
+            # Real logo appears once in the header only; no duplicate in the hero, no PP monogram.
             assert page.locator('.brand-mark').count() == 0, 'PP placeholder still present'
             assert page.locator('header .brand-logo').count() == 1
-            assert page.locator('.hero .hero-logo').count() == 1
-            for sel in ['header .brand-logo', '.hero .hero-logo']:
-                info = page.locator(sel).evaluate("""(img)=>({
-                    ok: img.complete && img.naturalWidth > 0,
-                    ratio: img.naturalWidth / img.naturalHeight,
-                    fit: getComputedStyle(img).objectFit
-                })""")
-                assert info['ok'], f'{page_name} {sel}: logo failed to load'
-                assert abs(info['ratio'] - 1.5) < 0.01, f'{sel}: unexpected logo ratio {info["ratio"]}'
-                assert info['fit'] == 'contain', f'{sel}: logo must not be cropped'
+            assert page.locator('.hero-logo').count() == 0, 'duplicate hero logo still present'
+            assert page.locator('header .brand-logo, .hero .hero-logo').count() == 1
+            info = page.locator('header .brand-logo').evaluate("""(img)=>({
+                ok: img.complete && img.naturalWidth > 0,
+                ratio: img.naturalWidth / img.naturalHeight,
+                fit: getComputedStyle(img).objectFit
+            })""")
+            assert info['ok'], f'{page_name}: header logo failed to load'
+            assert abs(info['ratio'] - 1.5) < 0.01, f'header logo: unexpected ratio {info["ratio"]}'
+            assert info['fit'] == 'contain', 'header logo must not be cropped'
 
-            # First screen presents the logo, headline and lead photograph.
+            # First screen presents the header logo, headline and lead photograph.
             hero = page.evaluate("""() => {
                 const r = s => document.querySelector(s).getBoundingClientRect();
-                return {logo: r('.hero-logo'), title: r('.hero h1'), photo: r('.hero-photo img')};
+                return {logo: r('header .brand-logo'), title: r('.hero h1'), photo: r('.hero-photo img')};
             }""")
             assert hero['logo']['top'] < height and hero['logo']['bottom'] > 0
             assert hero['title']['top'] < height and hero['title']['bottom'] > 0
