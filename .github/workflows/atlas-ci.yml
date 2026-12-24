@@ -3,6 +3,11 @@ on:
   pull_request:
     paths:
       - index.html
+      - en.html
+      - home.css
+      - english.css
+      - home.js
+      - prison-planet-logo.webp
       - atlas-ui.css
       - atlas-ui.js
       - atlas-world.js
@@ -27,6 +32,7 @@ jobs:
           curl -fL --retry 3 https://unpkg.com/leaflet@1.9.4/dist/leaflet.js -o /tmp/map-leaflet.js
           curl -fL --retry 3 https://unpkg.com/leaflet@1.9.4/dist/leaflet.css -o /tmp/map-leaflet.css
       - run: python tests/test_atlas.py
+      - run: python tests/test_home.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
