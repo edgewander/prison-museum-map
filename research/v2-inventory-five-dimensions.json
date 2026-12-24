@@ -1,0 +1,4477 @@
+{
+  "source_blob": "b9ee744554b0a775264ebeaaa89338bc056654ac",
+  "scope": "Static array plus literal push records before STATE; name-only candidate tags; empty means unknown, not absent. No external verification.",
+  "count": 268,
+  "unique_ids": 268,
+  "country_labels": 70,
+  "tag_counts": {
+    "museum": 134,
+    "exhibition": 134,
+    "historical_memory": 26,
+    "camp": 16,
+    "arts_culture": 5,
+    "retail": 1,
+    "shopping": 1,
+    "remnant_candidate": 19,
+    "vanished_candidate": 2,
+    "literature_candidate": 2,
+    "castle_fortress": 13
+  },
+  "records": [
+    {
+      "id": 1,
+      "name": "满洲里沙俄监狱陈列馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "抚顺战犯管理所旧址陈列馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "沈阳二战盟军战俘营旧址陈列馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 4,
+      "name": "旅顺日俄监狱旧址博物馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 5,
+      "name": "德令哈农垦文化博物馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 6,
+      "name": "潍县乐道院侨民集中营",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 7,
+      "name": "苏三监狱",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 8,
+      "name": "青岛德国监狱旧址博物馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 9,
+      "name": "明潞简王陵",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 10,
+      "name": "新密县衙",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 11,
+      "name": "合柴1972 文创园",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "arts_culture"
+        ],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 12,
+      "name": "芜湖模范监狱",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 13,
+      "name": "饮马塘监狱旧址",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 14,
+      "name": "白公馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 15,
+      "name": "渣滓洞",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 16,
+      "name": "雷马屏监狱陈列馆",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 17,
+      "name": "上饶集中营",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 18,
+      "name": "息烽集中营",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 19,
+      "name": "福州梅园监狱",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 20,
+      "name": "白色恐怖景美纪念园区",
+      "region": "东亚",
+      "country": "中国台湾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 21,
+      "name": "狱政博物馆（嘉义旧监狱）",
+      "region": "东亚",
+      "country": "中国台湾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 22,
+      "name": "白色恐怖绿岛纪念园区",
+      "region": "东亚",
+      "country": "中国台湾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 23,
+      "name": "香港大馆",
+      "region": "东亚",
+      "country": "中国香港",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "arts_culture"
+        ],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 24,
+      "name": "网走监狱博物馆：北疆苦役见证",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 25,
+      "name": "CAPIC狱中制品商店",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "retail"
+        ],
+        "experience": [
+          "shopping"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 26,
+      "name": "江户传马町牢屋敷",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 27,
+      "name": "明治博物馆村",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 28,
+      "name": "奈良少年刑务所",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 29,
+      "name": "广岛拘置役外墙壁画",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 30,
+      "name": "福冈旧三池集治监外墙",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 31,
+      "name": "浦上分局遗址",
+      "region": "东亚",
+      "country": "日本",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 32,
+      "name": "韩国·西大门刑务所历史馆",
+      "region": "东亚",
+      "country": "韩国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 33,
+      "name": "益山监狱拍摄基地",
+      "region": "东亚",
+      "country": "韩国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 34,
+      "name": "韩国巨济岛战俘营",
+      "region": "东亚",
+      "country": "韩国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 35,
+      "name": "5・18 自由公园",
+      "region": "东亚",
+      "country": "韩国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 36,
+      "name": "雅加达历史博物馆",
+      "region": "东南亚",
+      "country": "印尼",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 37,
+      "name": "布鲁岛",
+      "region": "东南亚",
+      "country": "印度尼西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 38,
+      "name": "万隆班丘伊监狱遗址",
+      "region": "东南亚",
+      "country": "印度尼西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 39,
+      "name": "泗水古城penjara监狱",
+      "region": "东南亚",
+      "country": "印度尼西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 40,
+      "name": "努萨康邦甘岛",
+      "region": "东南亚",
+      "country": "印度尼西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 41,
+      "name": "日惹Wirogunan监狱",
+      "region": "东南亚",
+      "country": "印度尼西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 42,
+      "name": "新加坡樟宜礼拜堂与博物馆",
+      "region": "东南亚",
+      "country": "新加坡",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 43,
+      "name": "柬埔寨·吐斯廉屠杀博物馆",
+      "region": "东南亚",
+      "country": "柬埔寨",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 44,
+      "name": "琼邑克杀戮场",
+      "region": "东南亚",
+      "country": "柬埔寨",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 45,
+      "name": "泰国女子监狱按摩",
+      "region": "东南亚",
+      "country": "泰国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 46,
+      "name": "泰国惩教博物馆",
+      "region": "东南亚",
+      "country": "泰国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 47,
+      "name": "缅甸“过去的记忆”博物馆",
+      "region": "东南亚",
+      "country": "缅甸",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 48,
+      "name": "维甘旧监狱博物馆",
+      "region": "东南亚",
+      "country": "菲律宾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 49,
+      "name": "圣迭戈古堡",
+      "region": "东南亚",
+      "country": "菲律宾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 50,
+      "name": "索尔索贡省博物馆",
+      "region": "东南亚",
+      "country": "菲律宾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 51,
+      "name": "西维萨亚斯国家博物馆分馆",
+      "region": "东南亚",
+      "country": "菲律宾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 52,
+      "name": "菲律宾·宿务省博物馆（旧监狱）",
+      "region": "东南亚",
+      "country": "菲律宾",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 53,
+      "name": "越南·火炉监狱博物馆",
+      "region": "东南亚",
+      "country": "越南",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 54,
+      "name": "富国岛监狱",
+      "region": "东南亚",
+      "country": "越南",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 55,
+      "name": "吉隆坡半山芭监狱遗址",
+      "region": "东南亚",
+      "country": "马来西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "vanished_candidate",
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 56,
+      "name": "马来西亚监狱博物馆",
+      "region": "东南亚",
+      "country": "马来西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 57,
+      "name": "哥打监狱博物馆",
+      "region": "东南亚",
+      "country": "马来西亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 58,
+      "name": "达格沙伊中央监狱博物馆",
+      "region": "南亚",
+      "country": "印度",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 59,
+      "name": "比尔萨·蒙达监狱公园",
+      "region": "南亚",
+      "country": "印度",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 60,
+      "name": "桑加雷迪遗产监狱博物馆",
+      "region": "南亚",
+      "country": "印度",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 61,
+      "name": "印度·蜂窝监狱纪念馆",
+      "region": "南亚",
+      "country": "印度",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 62,
+      "name": "康提博甘巴拉监狱旧址",
+      "region": "南亚",
+      "country": "斯里兰卡",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 63,
+      "name": "Rajasinha Guard / King’s Prison Cell",
+      "region": "南亚",
+      "country": "斯里兰卡",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 64,
+      "name": "科伦坡港航海博物馆",
+      "region": "南亚",
+      "country": "斯里兰卡",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 65,
+      "name": "乌兹别克斯坦·布哈拉监狱遗址",
+      "region": "中亚",
+      "country": "乌兹别克斯坦",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 66,
+      "name": "阿尔日尔博物馆",
+      "region": "中亚",
+      "country": "哈萨克斯坦",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 67,
+      "name": "哈萨克斯坦·卡拉格博物馆",
+      "region": "中亚",
+      "country": "哈萨克斯坦",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 68,
+      "name": "兰卡兰老监狱",
+      "region": "中亚",
+      "country": "阿塞拜疆",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 69,
+      "name": "以色列·耶路撒冷地下囚徒博物馆",
+      "region": "西亚",
+      "country": "以色列",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 70,
+      "name": "伊拉克·阿姆纳·索拉卡博物馆",
+      "region": "西亚",
+      "country": "伊拉克",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 71,
+      "name": "伊朗·卡萨尔监狱博物馆",
+      "region": "西亚",
+      "country": "伊朗",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 72,
+      "name": "德黑兰埃博拉特博物馆",
+      "region": "西亚",
+      "country": "伊朗",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 73,
+      "name": "锡诺普堡垒监狱博物馆",
+      "region": "西亚",
+      "country": "土耳其",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 75,
+      "name": "土耳其·乌鲁贾拉尔监狱博物馆",
+      "region": "西亚",
+      "country": "土耳其",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 76,
+      "name": "格鲁吉亚·苏联占领博物馆",
+      "region": "西亚",
+      "country": "格鲁吉亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 77,
+      "name": "阿塞拜疆·政治压迫受害者博物馆",
+      "region": "西亚",
+      "country": "阿塞拜疆",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 79,
+      "name": "丹麦·霍尔森斯监狱博物馆",
+      "region": "欧洲",
+      "country": "丹麦",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 80,
+      "name": "乌克兰·兰茨基街监狱国家纪念博物馆",
+      "region": "欧洲",
+      "country": "乌克兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 81,
+      "name": "诺里尔斯克古拉格纪念馆",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 82,
+      "name": "沃库塔古拉格遗址",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 83,
+      "name": "因塔古拉格遗址",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 84,
+      "name": "白海- 波罗的海运河遗址",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 85,
+      "name": "乌赫塔古拉格遗址",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 86,
+      "name": "尸骨之路",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 87,
+      "name": "布坦达营遗址",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 88,
+      "name": "杜涅普罗夫斯基营遗址",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 89,
+      "name": "特鲁别茨科伊棱堡监狱博物馆",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 90,
+      "name": "十字监狱（Kresty）",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "literature_candidate"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 91,
+      "name": "基里洛- 别洛泽尔斯基修道院博物馆",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 92,
+      "name": "科雷马地区遗址：远东的死亡冰原",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 93,
+      "name": "马加丹地方博物馆",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 94,
+      "name": "彼尔姆-36 监狱博物馆",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 95,
+      "name": "莫斯科古拉格历史博物馆",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 96,
+      "name": "俄罗斯·索洛韦茨基修道院",
+      "region": "欧洲",
+      "country": "俄罗斯",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 97,
+      "name": "保加利亚·大特尔诺沃监狱博物馆",
+      "region": "欧洲",
+      "country": "保加利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 98,
+      "name": "克罗地亚·戈利岛",
+      "region": "欧洲",
+      "country": "克罗地亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 99,
+      "name": "冰岛·赫宁加胡斯监狱博物馆",
+      "region": "欧洲",
+      "country": "冰岛",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 100,
+      "name": "匈牙利·监狱服务博物馆",
+      "region": "欧洲",
+      "country": "匈牙利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 101,
+      "name": "塞尔维亚·斯雷姆斯卡米特罗维察监狱博物馆",
+      "region": "欧洲",
+      "country": "塞尔维亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 102,
+      "name": "奥地利·毛特豪森纪念馆",
+      "region": "欧洲",
+      "country": "奥地利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 103,
+      "name": "安德烈亚斯街纪念和教育中心",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 104,
+      "name": "霍恩施豪森纪念馆",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 105,
+      "name": "布痕瓦尔德集中营纪念馆",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 107,
+      "name": "弗洛森堡集中营纪念馆",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 108,
+      "name": "拉文斯布吕克集中营纪念馆",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 109,
+      "name": "萨赫森豪森集中营纪念馆",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 110,
+      "name": "德国·达豪集中营纪念馆",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 111,
+      "name": "贝尔根- 贝尔森集中营纪念馆",
+      "region": "欧洲",
+      "country": "德国",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 113,
+      "name": "圣天使堡监狱",
+      "region": "欧洲",
+      "country": "意大利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 114,
+      "name": "意大利·圣利奥堡垒",
+      "region": "欧洲",
+      "country": "意大利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 115,
+      "name": "威尼斯总督宫秘密监狱",
+      "region": "欧洲",
+      "country": "意大利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 116,
+      "name": "意大利·马梅尔蒂诺监狱",
+      "region": "欧洲",
+      "country": "意大利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 117,
+      "name": "拉脱维亚·卡罗斯塔海军监狱博物馆",
+      "region": "欧洲",
+      "country": "拉脱维亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 119,
+      "name": "斯洛文尼亚·斯塔里- 皮斯卡监狱博物馆",
+      "region": "欧洲",
+      "country": "斯洛文尼亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 122,
+      "name": "比利时·布兰登克堡",
+      "region": "欧洲",
+      "country": "比利时",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 123,
+      "name": "梅克斯普拉斯监狱博物馆",
+      "region": "欧洲",
+      "country": "比利时",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 124,
+      "name": "蓬莱韦克监狱博物馆",
+      "region": "欧洲",
+      "country": "法国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 125,
+      "name": "法国·巴黎古监狱",
+      "region": "欧洲",
+      "country": "法国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 126,
+      "name": "蒙卢克监狱",
+      "region": "欧洲",
+      "country": "法国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 127,
+      "name": "圣米歇尔监狱",
+      "region": "欧洲",
+      "country": "法国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 128,
+      "name": "伊夫堡监狱",
+      "region": "欧洲",
+      "country": "法国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "literature_candidate"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 129,
+      "name": "新喀里多尼亚监狱",
+      "region": "欧洲",
+      "country": "法国（新喀里多尼亚）",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 130,
+      "name": "救赎群岛",
+      "region": "欧洲",
+      "country": "法国（法属圭亚那）",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 131,
+      "name": "Pawiak监狱博物馆",
+      "region": "欧洲",
+      "country": "波兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 132,
+      "name": "索比堡灭绝营遗址",
+      "region": "欧洲",
+      "country": "波兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 133,
+      "name": "华沙莫科图夫监狱旧址（Muzeum Żołnierzy Wyklętych i Więźniów Politycznych PRL）",
+      "region": "欧洲",
+      "country": "波兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 134,
+      "name": "马伊达内克集中营纪念馆",
+      "region": "欧洲",
+      "country": "波兰",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 135,
+      "name": "特雷布林卡灭绝营遗址",
+      "region": "欧洲",
+      "country": "波兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 136,
+      "name": "贝乌泽克灭绝营遗址",
+      "region": "欧洲",
+      "country": "波兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 137,
+      "name": "波兰·奥斯维辛集中营",
+      "region": "欧洲",
+      "country": "波兰",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 138,
+      "name": "爱尔兰·凯尔梅尼监狱",
+      "region": "欧洲",
+      "country": "爱尔兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 139,
+      "name": "爱沙尼亚·帕塔雷监狱博物馆",
+      "region": "欧洲",
+      "country": "爱沙尼亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 141,
+      "name": "瑞典监狱博物馆",
+      "region": "欧洲",
+      "country": "瑞典",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 142,
+      "name": "瑞典·朗霍尔门监狱博物馆",
+      "region": "欧洲",
+      "country": "瑞典",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 144,
+      "name": "第九堡监狱博物馆",
+      "region": "欧洲",
+      "country": "立陶宛",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 145,
+      "name": "马奇凯战俘与古拉格集中营博物馆",
+      "region": "欧洲",
+      "country": "立陶宛",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 146,
+      "name": "立陶宛·占领与自由斗争博物馆",
+      "region": "欧洲",
+      "country": "立陶宛",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 147,
+      "name": "Lukiškių kalėjimas 2.0",
+      "region": "欧洲",
+      "country": "立陶宛",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 149,
+      "name": "芬兰·赫梅林纳监狱博物馆",
+      "region": "欧洲",
+      "country": "芬兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 150,
+      "name": "彼得黑德监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 151,
+      "name": "阿伯丁托尔布斯博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 152,
+      "name": "爱丁堡城堡监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 153,
+      "name": "杰德堡城堡监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 154,
+      "name": "赫克瑟姆旧监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 155,
+      "name": "圣约翰城堡博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 156,
+      "name": "伊甸营现代历史博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 157,
+      "name": "兰开斯特城堡",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 158,
+      "name": "约克债务人监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 159,
+      "name": "约克女子监狱",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 161,
+      "name": "博马里斯监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 162,
+      "name": "英国国家司法博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 163,
+      "name": "林肯城堡博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 164,
+      "name": "因弗雷监狱",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 165,
+      "name": "鲁辛监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 166,
+      "name": "牛津城堡与监狱",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 167,
+      "name": "克鲁姆林路监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 168,
+      "name": "德比监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 169,
+      "name": "莱斯特市政厅",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 170,
+      "name": "诺里奇城堡博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 171,
+      "name": "温德姆布赖德韦尔遗产博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 172,
+      "name": "白金汉旧监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 176,
+      "name": "伦敦塔",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 177,
+      "name": "伦敦克林克监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 178,
+      "name": "米尔班克监狱",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "vanished_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 179,
+      "name": "西门塔博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 180,
+      "name": "谢普顿马利特监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 181,
+      "name": "达特穆尔监狱博物馆",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 182,
+      "name": "英国波德明监狱",
+      "region": "欧洲",
+      "country": "英国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 188,
+      "name": "荷兰·海牙监狱博物馆",
+      "region": "欧洲",
+      "country": "荷兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 189,
+      "name": "哈勒姆圆顶监狱",
+      "region": "欧洲",
+      "country": "荷兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 190,
+      "name": "布里尔历史博物馆",
+      "region": "欧洲",
+      "country": "荷兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 191,
+      "name": "芬赫伊曾国家监狱博物馆",
+      "region": "欧洲",
+      "country": "荷兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 193,
+      "name": "葡萄牙·佩尼谢堡垒监狱博物馆",
+      "region": "欧洲",
+      "country": "葡萄牙",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 194,
+      "name": "西班牙·莫雷利亚监狱",
+      "region": "欧洲",
+      "country": "西班牙",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 195,
+      "name": "阿尔巴尼亚·见证与记忆遗址博物馆",
+      "region": "欧洲",
+      "country": "阿尔巴尼亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 196,
+      "name": "加纳·开普海岸城堡",
+      "region": "非洲",
+      "country": "加纳",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 197,
+      "name": "南非·罗本岛与曼德拉",
+      "region": "非洲",
+      "country": "南非",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 198,
+      "name": "塞内加尔·戈雷岛奴隶之家",
+      "region": "非洲",
+      "country": "塞内加尔",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 199,
+      "name": "自由公园",
+      "region": "非洲",
+      "country": "尼日利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 200,
+      "name": "尼日利亚·巴达格里奴隶监狱",
+      "region": "非洲",
+      "country": "尼日利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 201,
+      "name": "摩洛哥·卡斯巴当代艺术博物馆",
+      "region": "非洲",
+      "country": "摩洛哥",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum",
+          "arts_culture"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 202,
+      "name": "多切斯特监狱（Dorchester Jail）民宿",
+      "region": "北美",
+      "country": "加拿大",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 203,
+      "name": "皮耶杜库朗监狱",
+      "region": "北美",
+      "country": "加拿大",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 205,
+      "name": "加拿大·金斯顿监狱博物馆",
+      "region": "北美",
+      "country": "加拿大",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 206,
+      "name": "休伦监狱博物馆",
+      "region": "北美",
+      "country": "加拿大",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 207,
+      "name": "布兰普顿监狱",
+      "region": "北美",
+      "country": "加拿大",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 208,
+      "name": "古巴·青年岛模范监狱",
+      "region": "北美",
+      "country": "古巴",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 209,
+      "name": "墨西哥·黑宫监狱",
+      "region": "北美",
+      "country": "墨西哥",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 210,
+      "name": "尼加拉瓜·传统与传说博物馆",
+      "region": "北美",
+      "country": "尼加拉瓜",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 211,
+      "name": "法拉格特州立公园布里格博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 212,
+      "name": "黄石艺术博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum",
+          "arts_culture"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 213,
+      "name": "五橡树博物馆（原华盛顿县博物馆）",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 214,
+      "name": "1897克拉克县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 215,
+      "name": "1811林肯县博物馆及旧监狱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 216,
+      "name": "老爱达荷州教养所",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 217,
+      "name": "赫基默县1834年监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 218,
+      "name": "迪比克县老监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 220,
+      "name": "爱荷华州松鼠笼监狱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 221,
+      "name": "老纽盖特监狱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 222,
+      "name": "布拉德福德县博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 223,
+      "name": "怀俄明边疆监狱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 224,
+      "name": "布里斯托尔县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 225,
+      "name": "旧朱丽叶监狱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 227,
+      "name": "波特县博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 228,
+      "name": "约翰逊岛相关博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 229,
+      "name": "科西阿斯科县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 230,
+      "name": "卡本县老监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 231,
+      "name": "曼斯菲尔德感化院：肖申克的救赎",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 232,
+      "name": "卡萨奇监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 233,
+      "name": "东州监狱：改革先驱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 234,
+      "name": "西弗吉尼亚州立监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 235,
+      "name": "1859杰克逊县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 236,
+      "name": "夏延县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 237,
+      "name": "露西·伯恩斯博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 238,
+      "name": "密苏里州立监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 239,
+      "name": "蒙哥马利县旋转监狱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 240,
+      "name": "圣昆廷州立监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 241,
+      "name": "阿尔卡特兹监狱：恶魔岛",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 242,
+      "name": "加勒德县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 243,
+      "name": "卡姆登县历史监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 244,
+      "name": "老威尔克斯县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 245,
+      "name": "切罗基国家监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 246,
+      "name": "国家犯罪与惩罚博物馆（阿尔卡特拉斯东）",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 247,
+      "name": "旧交易所与教务长地牢博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 248,
+      "name": "科罗拉多州监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 249,
+      "name": "尤马领地监狱州立历史公园",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 250,
+      "name": "安德森维尔国家历史遗址博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 251,
+      "name": "德州之心历史博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 252,
+      "name": "路易斯安那州立监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 253,
+      "name": "安哥拉监狱牛仔竞技",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 254,
+      "name": "德克萨斯监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 255,
+      "name": "卡比维尔卡拉布斯博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 256,
+      "name": "圣哈辛托县老监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 257,
+      "name": "圣奥古斯丁旧监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 258,
+      "name": "老圣约翰斯县监狱博物馆",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 259,
+      "name": "威尔逊县法院与监狱",
+      "region": "北美",
+      "country": "美国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 260,
+      "name": "哥伦比亚国家博物馆",
+      "region": "南美洲",
+      "country": "哥伦比亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 261,
+      "name": "戈尔戈纳岛监狱遗址",
+      "region": "南美洲",
+      "country": "哥伦比亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 262,
+      "name": "巴西·圣保罗州刑博物馆",
+      "region": "南美洲",
+      "country": "巴西",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 263,
+      "name": "瓦尔帕莱索文化公园",
+      "region": "南美洲",
+      "country": "智利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "arts_culture"
+        ],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 264,
+      "name": "智利·记忆与人权博物馆",
+      "region": "南美洲",
+      "country": "智利",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 265,
+      "name": "阿根廷·ESMA 博物馆和纪念遗址",
+      "region": "南美洲",
+      "country": "阿根廷",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 266,
+      "name": "世界尽头的监狱博物馆——乌斯怀亚监狱博物馆",
+      "region": "南美洲",
+      "country": "阿根廷",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 268,
+      "name": "纳皮尔监狱",
+      "region": "大洋洲",
+      "country": "新西兰",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 269,
+      "name": "特赖尔湾监狱",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 270,
+      "name": "圣赫勒拿岛国家公园",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 271,
+      "name": "金斯顿和亚瑟谷历史区",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 272,
+      "name": "墨尔本旧监狱",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 274,
+      "name": "弗里曼特尔监狱",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 275,
+      "name": "老达博监狱",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 276,
+      "name": "卡图岛囚犯遗址",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [
+          "remnant_candidate"
+        ],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 277,
+      "name": "澳大利亚司法与警察博物馆",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 278,
+      "name": "比奇沃思监狱",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 279,
+      "name": "J 号病房：从淘金监狱到疯人院的暗黑传奇",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 281,
+      "name": "海德公园兵营",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 283,
+      "name": "罗斯女子工厂",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 284,
+      "name": "澳大利亚里士满监狱",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 285,
+      "name": "亚瑟港监狱",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 286,
+      "name": "尼什红十字集中营纪念馆（Crveni Krst）",
+      "region": "欧洲",
+      "country": "塞尔维亚",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 287,
+      "name": "贝尔格莱德班尼察集中营博物馆（Banjica）",
+      "region": "欧洲",
+      "country": "塞尔维亚",
+      "dimensions": {
+        "original_type": [
+          "camp"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": [
+          "historical_memory"
+        ]
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 288,
+      "name": "拉萨雪监狱（布达拉宫雪城）",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 289,
+      "name": "朗孜厦陈列馆（朗孜夏，Nangtseshar）",
+      "region": "东亚",
+      "country": "中国",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 290,
+      "name": "康提旧还押监狱／Ehelepola Walawwa 蜡像馆",
+      "region": "南亚",
+      "country": "斯里兰卡",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 291,
+      "name": "伊尔比德达尔萨拉亚考古博物馆（Dar Al Saraya）",
+      "region": "西亚",
+      "country": "约旦",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 292,
+      "name": "尼什城堡旧监狱（Niš Fortress）",
+      "region": "欧洲",
+      "country": "塞尔维亚",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 293,
+      "name": "地拉那 Bunk’Art 2 地堡博物馆（监狱与政治迫害展）",
+      "region": "欧洲",
+      "country": "阿尔巴尼亚",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 294,
+      "name": "吉诺卡斯特城堡旧监狱与武器博物馆",
+      "region": "欧洲",
+      "country": "阿尔巴尼亚",
+      "dimensions": {
+        "original_type": [
+          "castle_fortress"
+        ],
+        "survival": [],
+        "current_use": [
+          "museum"
+        ],
+        "experience": [
+          "exhibition"
+        ],
+        "culture": []
+      },
+      "review_status": "pending"
+    },
+    {
+      "id": 295,
+      "name": "波德戈里察尤索瓦察旧监狱（Jusovača）",
+      "region": "欧洲",
+      "country": "黑山",
+      "dimensions": {
+        "original_type": [],
+        "survival": [],
+        "current_use": [],
+        "experience": [],
+        "culture": []
+      },
+      "review_status": "pending"
+    }
+  ]
+}
