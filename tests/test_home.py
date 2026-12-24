@@ -95,6 +95,12 @@ with sync_playwright() as pw:
 
             # First screen presents the header logo, headline and three-photo slideshow.
             assert page.locator('.hero h1').text_content() == spec['headline']
+            assert page.locator('.hero-copy .eyebrow').count() == 0, f'{page_name}: hero eyebrow should be removed'
+            assert page.locator('.hero-slogan').text_content().strip() == 'Make Prison Tourism Great Again!'
+            page.wait_for_function("""()=>{
+                const m=document.querySelector('.hero-measure'), s=document.querySelector('.hero-slogan');
+                return m && s && Math.abs(m.getBoundingClientRect().width - s.getBoundingClientRect().width) <= 2;
+            }""", timeout=10000)
             hero = page.evaluate("""() => {
                 const r = s => document.querySelector(s).getBoundingClientRect();
                 return {logo: r('header .brand-logo'), title: r('.hero h1'), photo: r('.hero-slider')};

@@ -85,3 +85,24 @@ window.addEventListener('pageshow',()=>setMapActive(false));
     else if(!panel.hidden) closePanel();
   });
 })();
+
+/* Hero slogan: fit its width to the headline's second line. */
+(function(){
+  var measure=document.querySelector('.hero h1 .hero-measure'), slogan=document.querySelector('.hero-slogan');
+  if(!measure||!slogan) return;
+  function fit(){
+    var target=measure.getBoundingClientRect().width;
+    if(!target) return;
+    var size=16;
+    slogan.style.fontSize=size+'px';
+    for(var k=0;k<3;k++){
+      var w=slogan.getBoundingClientRect().width;
+      if(!w) break;
+      size=size*target/w;
+      slogan.style.fontSize=size.toFixed(2)+'px';
+    }
+  }
+  fit();
+  window.addEventListener('resize',fit);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+})();
