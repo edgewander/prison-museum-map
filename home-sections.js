@@ -1,0 +1,108 @@
+/* PRISON ART · shared content renderer
+ * Reads data/shared-content.js so destinations and articles can belong to several sections.
+ */
+(function () {
+  var shared = window.PRISON_SHARED;
+  if (!shared) return;
+  var en = document.documentElement.lang === 'en';
+  var names = (en ? shared.sectionsEn : shared.sections) || shared.sections || {};
+
+  function otherSections(ids, current) {
+    if (!Array.isArray(ids)) return [];
+    return ids.filter(function (id) { return id !== current && names[id]; });
+  }
+
+  function tagHtml(ids, current) {
+    var others = otherSections(ids, current);
+    if (!others.length) return '';
+    return '<div class="shared-tags">' + others.map(function (id) {
+      return '<span class="shared-tag">' + (en ? 'Also in: ' : '同属：') + names[id] + '</span>';
+    }).join('') + '</div>';
+  }
+
+  function imgSrc(file) {
+    return encodeURIComponent(file).replace(/!/g, '%21').replace(/'/g, '%27');
+  }
+
+  function linkHtml(link) {
+    var ext = link.external ? ' target="_blank" rel="noopener noreferrer"' : '';
+    return '<a href="' + link.href + '"' + ext + '>' + link.label + '</a>';
+  }
+
+  function renderCards(container) {
+    var key = container.getAttribute('data-shared-cards');
+    var items = (shared.cards || {})[key] || [];
+    container.innerHTML = items.map(function (item) {
+      var id = item.placeId != null ? item.placeId : (item.articleId != null ? 'a' + item.articleId : '');
+      var registry = item.placeId != null ? shared.places[String(item.placeId)]
+        : (item.articleId != null ? shared.articles[String(item.articleId)] : null);
+      var tags = registry ? registry.sections : [];
+      var photo = item.image
+        ? '<img class="brief-photo" src="' + imgSrc(item.image) + '" alt="' + item.title + '" loading="lazy" decoding="async">'
+        : '';
+      return '<article class="brief" data-shared-id="' + id + '" data-shared-sections="' + tags.join(',') + '">'
+        + photo
+        + '<p class="card-place">' + item.place + '</p>'
+        + '<h4>' + item.title + '</h4>'
+        + '<p>' + item.text + '</p>'
+        + '<div class="card-meta">' + (item.links || []).map(linkHtml).join(' · ') + '</div>'
+        + tagHtml(tags, key)
+        + '</article>';
+    }).join('');
+  }
+
+  function renderGallery(container) {
+    var key = container.getAttribute('data-shared-gallery');
+    var items = (shared.galleries || {})[key] || [];
+    var exclude = (container.getAttribute('data-exclude') || '').split(',').filter(Boolean);
+    if (exclude.length) items = items.filter(function (item) { return exclude.indexOf(String(item.placeId)) < 0; });
+    var limit = parseInt(container.getAttribute('data-limit') || '0', 10);
+    var shown = limit > 0 ? Math.min(limit, items.length) : items.length;
+
+    function cardHtml(item) {
+      var registry = shared.places[String(item.placeId)] || {};
+      var tags = registry.sections || [];
+      return '<a class="photo-card" href="atlas.html?museum=' + item.placeId + (en ? '&lang=en' : '') + '"'
+        + ' data-place-id="' + item.placeId + '" data-shared-sections="' + tags.join(',') + '">'
+        + '<img src="' + imgSrc(item.image) + '" alt="' + item.name + '" loading="lazy" decoding="async">'
+        + '<strong>' + item.name + '</strong>'
+        + '<span>' + item.country + (item.hint ? ' · ' + item.hint : '') + '</span>'
+        + tagHtml(tags, key)
+        + '</a>';
+    }
+
+    container.innerHTML = items.slice(0, shown).map(cardHtml).join('');
+    if (shown < items.length) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'gallery-expand';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.textContent = en ? 'Show all ' + items.length + ' photos' : '展开全部 ' + items.length + ' 张照片';
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') !== 'true';
+        container.innerHTML = items.slice(0, open ? items.length : shown).map(cardHtml).join('');
+        container.appendChild(btn);
+        btn.setAttribute('aria-expanded', String(open));
+        btn.textContent = open
+          ? (en ? 'Show fewer photos' : '收起照片')
+          : (en ? 'Show all ' + items.length + ' photos' : '展开全部 ' + items.length + ' 张照片');
+      });
+      container.appendChild(btn);
+    }
+  }
+
+  document.querySelectorAll('[data-shared-cards]').forEach(renderCards);
+  document.querySelectorAll('[data-shared-gallery]').forEach(renderGallery);
+
+  // Static cards can also declare a shared place/article id to display the same tags.
+  document.querySelectorAll('[data-shared-tags]').forEach(function (el) {
+    var ids = el.getAttribute('data-shared-tags').split(',');
+    var current = el.getAttribute('data-current-section') || '';
+    var tags = [];
+    ids.forEach(function (id) {
+      var registry = (id.charAt(0) === 'a' ? shared.articles : shared.places)[id.charAt(0) === 'a' ? id.slice(1) : id];
+      if (registry) tags = tags.concat(registry.sections);
+    });
+    el.innerHTML = tagHtml(tags, current);
+  });
+})();

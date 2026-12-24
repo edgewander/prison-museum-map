@@ -116,7 +116,9 @@ with sync_playwright() as pw:
   assert page.evaluate('document.documentElement.scrollHeight > innerHeight * 3'), 'homepage must scroll naturally'
   assert page.locator('#discover .brief').count()==3
   assert page.locator('#eat .brief').count()==3
-  assert page.locator('#stay .brief').count()==3
+  assert page.locator('#stay .brief').count()==6
+  assert page.locator('#stay .photo-card').count()==12
+  assert page.locator('#museums .photo-card').count()==12
   assert page.locator('#museums .brief').count()==3
   assert page.locator('.hero-slider img').count()==3
   assert page.locator('.merch-item').count()>=2
@@ -147,6 +149,8 @@ with sync_playwright() as pw:
   page.wait_for_url('**/atlas.html?museum=55',timeout=12000)
   page.wait_for_function('window.floatingVisible === true && typeof activeMarkerId !== "undefined" && activeMarkerId===55',timeout=12000)
   assert '半山芭' in page.locator('.floating-popup .popup-name').inner_text()
+  shared_labels = page.locator('.floating-popup .popup-shared').inner_text()
+  assert '消失的监狱' in shared_labels and '吃在监狱' in shared_labels
   page.locator('.floating-popup-close').click()
   page.locator('#header h1 a').click()
   page.wait_for_url('**/index.html')
