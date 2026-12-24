@@ -184,7 +184,7 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
 .planet-v2 .section-actions .section-note{margin-top:0;flex:1;min-width:240px}
 .planet-v2 .more{margin-top:36px;margin-bottom:0}
 
-/* Atlas stays at the bottom as a practical tool */
+/* Atlas as a practical tool; prison-made section closes the page */
 .planet-v2 .map-section{background:#edf4f3;border-block:1px solid #d5d7cb;padding:48px 0 52px}
 .planet-v2 #map-preview{height:clamp(320px,38vw,480px)}
 

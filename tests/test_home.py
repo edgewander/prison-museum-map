@@ -18,21 +18,23 @@ EDITIONS = {
     'index.html': {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
-        'labels': ['监狱可以这么玩', '把一段经历带回家', '高墙内外的故事',
-                   '当监狱不再是监狱', '寻找历史上的监狱', '跟着监狱去旅行', '世界监狱地图'],
+        'labels': ['监狱可以这么玩', '高墙内外的故事',
+                   '当监狱不再是监狱', '寻找历史上的监狱', '跟着监狱去旅行',
+                   '世界监狱博物馆地图', '把一段经历带回家'],
         'switch': 'en.html',
         'tag': 'zh',
     },
     'en.html': {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
-        'labels': ['Ways to play', 'Take a story home', 'Stories behind the walls',
-                   'Prisons reimagined', 'Prison heritage', 'Journeys', 'World prison map'],
+        'labels': ['Ways to play', 'Stories behind the walls',
+                   'Prisons reimagined', 'Prison heritage', 'Journeys',
+                   'World prison museums map', 'Take a story home'],
         'switch': 'index.html',
         'tag': 'en',
     },
 }
-SECTION_IDS = ['discover', 'merch', 'stories', 'reimagined', 'heritage', 'routes', 'map']
+SECTION_IDS = ['discover', 'stories', 'reimagined', 'heritage', 'routes', 'map', 'merch']
 
 def mock_route(r):
     u = r.request.url
@@ -109,6 +111,10 @@ with sync_playwright() as pw:
             section_ids = page.locator('main section[id]').evaluate_all('(els)=>els.map(e=>e.id)')
             assert section_ids == SECTION_IDS, (page_name, section_ids)
             assert section_ids.index('map') > section_ids.index('routes'), 'map must come after journeys'
+            assert section_ids.index('merch') > section_ids.index('map'), 'prison-made must be the final section'
+            expected_map = '世界监狱博物馆地图' if spec['lang'] == 'zh-CN' else 'World prison museums map'
+            assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
+            assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             index_links = page.locator('.theme-index a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert index_links == ['#' + i for i in SECTION_IDS], (page_name, index_links)
             for anchor in page.locator('a[href^="#"]').all():
