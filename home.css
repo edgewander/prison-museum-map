@@ -115,3 +115,9 @@ footer{background:var(--green);color:#e6e5d9;padding:36px 0 40px}
   #discover .story-grid{grid-template-columns:1fr;gap:30px}
   #discover .story-image img{aspect-ratio:1.65}
 }
+
+/* Prison Planet V2: warm editorial palette, scoped to landing pages. */
+body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--rule:#e4d8c8;--muted:#58636a;--white:#fffdf8}
+.planet-v2 .brand-mark{border:2px solid #07546a;border-radius:50%;background:#ffb34e;color:#07546a;font-weight:bold;letter-spacing:-.05em}
+.planet-v2 .hero h1{color:#07546a}.planet-v2 .statement span{color:var(--accent);font-weight:bold}.planet-v2 .map-section{background:#edf4f3}.planet-v2 .primary:hover{background:#164459}.planet-v2 .theme-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-block:24px}.planet-v2 .theme-index a{border:1px solid var(--rule);padding:16px;background:var(--white);font-weight:650}.planet-v2 .theme-index a:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:700px){.planet-v2 .theme-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.planet-v2 .theme-index a{padding:12px;font-size:14px}}
