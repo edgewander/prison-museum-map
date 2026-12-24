@@ -419,11 +419,18 @@
     } else {
       const museumId = Number(params.get('museum'));
       const panel = params.get('panel');
+      const articleId = Number(params.get('article'));
       if (museumId > 0 && MUSEUMS.some(m => m.id === museumId)) {
         // Wait for the responsive map layout before opening a specific pin.
         setTimeout(() => flyToMuseum(museumId), 100);
       } else if (panel && panelNames[panel]) {
         setAtlasPanel(panel);
+        if (articleId > 0) {
+          setTimeout(() => {
+            if (panel === 'travel' && typeof showTravelArticle === 'function') showTravelArticle(articleId);
+            if (panel === 'history' && typeof showHistoryArticle === 'function') showHistoryArticle(articleId);
+          }, 150);
+        }
       }
     }
   };

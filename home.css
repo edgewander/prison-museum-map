@@ -305,3 +305,19 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
  .planet-v2 .section.merch{padding-block:36px}
 }
 @media(prefers-reduced-motion:reduce){.planet-v2 .hero-slider img{transition:none}}
+
+/* V4: ten-section editorial index and first-hand travel essays inside Journeys. */
+.planet-v2 nav.theme-index{grid-template-columns:repeat(5,minmax(0,1fr))}
+.planet-v2 nav.theme-index a:last-child{grid-column:auto}
+.planet-v2 .route-notes{margin-bottom:38px}
+.planet-v2 .route-notes h3{font:700 21px/1.4 var(--serif);color:var(--green);margin:0 0 18px}
+.planet-v2 .route-notes .brief-grid{gap:28px}
+@media(max-width:980px){
+ .planet-v2 nav.theme-index{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .planet-v2 .route-notes{margin-bottom:30px}
+}
+@media(max-width:700px){
+ .planet-v2 nav.theme-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .planet-v2 .route-notes h3{font-size:19px;margin-bottom:14px}
+ .planet-v2 .route-notes .brief-grid{gap:22px}
+}

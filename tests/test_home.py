@@ -18,23 +18,25 @@ EDITIONS = {
     'index.html': {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
-        'labels': ['监狱可以这么玩', '高墙内外的故事',
-                   '当监狱不再是监狱', '寻找历史上的监狱', '跟着监狱去旅行',
-                   '世界监狱博物馆地图', '把一段经历带回家'],
+        'labels': ['监狱可以这么玩', '当监狱不再是监狱', '消失的监狱',
+                   '吃在监狱', '住在监狱', '监狱博物馆', '高墙内外的故事',
+                   '跟着监狱去旅行', '世界监狱博物馆地图', '把一段经历带回家'],
         'switch': 'en.html',
         'tag': 'zh',
     },
     'en.html': {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
-        'labels': ['Ways to play', 'Stories behind the walls',
-                   'Prisons reimagined', 'Prison heritage', 'Journeys',
+        'labels': ['Ways to play', 'Prisons reimagined', 'Vanished prisons',
+                   'Eating in prison', 'Staying in prison', 'Prison museums',
+                   'Stories behind the walls', 'Journeys',
                    'World prison museums map', 'Take a story home'],
         'switch': 'index.html',
         'tag': 'en',
     },
 }
-SECTION_IDS = ['discover', 'stories', 'reimagined', 'heritage', 'routes', 'map', 'merch']
+SECTION_IDS = ['discover', 'reimagined', 'heritage', 'eat', 'stay',
+               'museums', 'stories', 'routes', 'map', 'merch']
 
 def mock_route(r):
     u = r.request.url
@@ -98,7 +100,7 @@ with sync_playwright() as pw:
             assert page.locator('.hero-slider img').count() == 3
             assert page.locator('.slider-dots button').count() == 3
             assert page.locator('.hero-slider img.on').count() == 1
-            assert page.locator('.hero-actions').evaluate('(el)=>getComputedStyle(el).display') == ('none' if width < 701 else 'flex')
+            assert page.locator('.hero-actions').count() == 0, 'hero CTA should be removed'
             first_caption = page.locator('#slide-place').inner_text()
             page.locator('.slider-dots button').nth(1).click()
             assert page.locator('#slide-place').inner_text() != first_caption, 'slideshow caption did not change'
@@ -110,11 +112,22 @@ with sync_playwright() as pw:
             assert headings == spec['labels'], (page_name, headings)
             section_ids = page.locator('main section[id]').evaluate_all('(els)=>els.map(e=>e.id)')
             assert section_ids == SECTION_IDS, (page_name, section_ids)
+            assert section_ids.index('reimagined') < section_ids.index('stories'), 'reimagined must be promoted'
+            assert section_ids.index('heritage') < section_ids.index('stories'), 'vanished prisons must be promoted'
             assert section_ids.index('map') > section_ids.index('routes'), 'map must come after journeys'
             assert section_ids.index('merch') > section_ids.index('map'), 'prison-made must be the final section'
             expected_map = '世界监狱博物馆地图' if spec['lang'] == 'zh-CN' else 'World prison museums map'
             assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
+            assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
+            assert page.locator('#eat a[href*="article=12"]').count() == 1, 'prison brew essay missing'
+            assert page.locator('#routes .route-notes .brief').count() == 3
+            assert page.locator('#routes a[href*="panel=travel&article=5"]').count() == 1
+            assert page.locator('#routes a[href*="panel=travel&article=6"]').count() == 1
+            footer_text = page.locator('footer').inner_text()
+            if spec['lang'] == 'zh-CN':
+                assert '狱望发起的监狱主题旅行项目。' in footer_text
+                assert '一个由狱望 PRISON ART 发起' not in footer_text
             index_links = page.locator('.theme-index a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert index_links == ['#' + i for i in SECTION_IDS], (page_name, index_links)
             for anchor in page.locator('a[href^="#"]').all():
