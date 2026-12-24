@@ -37,6 +37,14 @@ EDITIONS = {
 }
 SECTION_IDS = ['discover', 'reimagined', 'heritage', 'eat', 'stay',
                'museums', 'stories', 'routes', 'map', 'merch']
+# All 17 archived PRISON ART essays, grouped under their relevant homepage category.
+ESSAY_LINKS = {
+    'discover': [13, 35],
+    'heritage': [27, 29, 31],
+    'museums': [4],
+    'stories': [10, 36, 25],
+    'routes': [7, 8, 1, 3, 4, 5, 6, 9],
+}
 
 def mock_route(r):
     u = r.request.url
@@ -122,8 +130,12 @@ with sync_playwright() as pw:
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
             assert page.locator('#eat a[href*="article=12"]').count() == 1, 'prison brew essay missing'
             assert page.locator('#routes .route-notes .brief').count() == 3
-            assert page.locator('#routes a[href*="panel=travel&article=5"]').count() == 1
-            assert page.locator('#routes a[href*="panel=travel&article=6"]').count() == 1
+            assert page.locator('#routes a[href*="panel=travel&article=5"]').count() >= 1
+            assert page.locator('#routes a[href*="panel=travel&article=6"]').count() >= 1
+            for section, ids in ESSAY_LINKS.items():
+                for article_id in ids:
+                    assert page.locator(f'#{section} a[href*="article={article_id}"]').count() >= 1, \
+                        f'{page_name}: essay {article_id} missing from #{section}'
             footer_text = page.locator('footer').inner_text()
             if spec['lang'] == 'zh-CN':
                 assert '狱望发起的监狱主题旅行项目。' in footer_text

@@ -357,14 +357,28 @@ with sync_playwright() as pw:
  assert 'access=' not in page.url
  ctx.close()
  print('PASS shareable access filter',flush=True)
- # Article deep links used by the homepage (travel essays and prison brew essay).
+ # All 17 archived essays linked from the homepage, plus the prison brew essay.
  ctx=br.new_context(viewport={'width':1440,'height':900})
  ctx.route('**/*',route)
  page=ctx.new_page()
- for panel,article,needle in [('travel',5,'北方之星航线'),('travel',6,'二十天打卡了十处监狱博物馆'),('history',12,'Pruno')]:
+ ESSAYS=[('history',4,'阿尔卡特兹岛'),('history',10,'约翰·霍华德'),('history',13,'安哥拉监狱'),
+   ('history',25,'科斯特勒'),('history',27,'霍姆斯堡监狱'),('history',29,'半山芭监狱'),
+   ('history',31,'饮马塘监狱'),('history',35,'Happy Jail'),('history',36,'帕拉杰诺夫'),
+   ('travel',1,'青海'),('travel',3,'安徽'),('travel',4,'雷马屏'),('travel',5,'北方之星航线'),
+   ('travel',6,'二十天打卡了十处监狱博物馆'),('travel',7,'作为自由'),('travel',8,'监狱旅游'),
+   ('travel',9,'喻家碥'),('history',12,'Pruno')]
+ for panel,article,needle in ESSAYS:
   page.goto(url+'?panel='+panel+'&article='+str(article),wait_until='domcontentloaded')
   page.locator('.ha-overlay').wait_for(timeout=15000)
-  assert needle in page.locator('.ha-overlay').inner_text(), (panel,article)
+  text=page.locator('.ha-overlay').inner_text()
+  assert needle in text, (panel,article)
+  assert len(text)>200, (panel,article,'empty body')
+  for img in page.locator('.ha-overlay img').all():
+   src=img.get_attribute('src')
+   if src.startswith('http'): continue  # Older essays reference the external PRISON ART image host.
+   img.evaluate("(img)=>{img.loading='eager'}")
+   page.wait_for_function("src=>Array.from(document.images).some(i=>i.getAttribute('src')===src && i.complete && i.naturalWidth>0)",arg=src,timeout=15000)
+   assert img.evaluate('(img)=>img.naturalWidth>0'), (panel,article,src)
   page.locator('.ha-overlay-back').first.click()
   assert page.locator('.ha-overlay').count()==0
  ctx.close()
