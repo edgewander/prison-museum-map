@@ -111,12 +111,14 @@ with sync_playwright() as pw:
   errors=[]
   page.on('pageerror',lambda e: errors.append(str(e)))
   page.goto(url.replace('atlas.html','index.html'),wait_until='domcontentloaded',timeout=20000)
-  page.locator('.hero-photo img').evaluate('(img)=>img.decode()')
+  page.locator('.hero-slider img').first.evaluate('(img)=>img.decode()')
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} homepage overflow'
   assert page.evaluate('document.documentElement.scrollHeight > innerHeight * 3'), 'homepage must scroll naturally'
-  assert page.locator('.story').count()==6
+  assert page.locator('.brief').count()==3
+  assert page.locator('.hero-slider img').count()==3
+  assert page.locator('.merch-item').count()>=2
   assert page.locator('.route-card').count()==3
-  for img in page.locator('.story-image img').all():
+  for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
    img.evaluate('(img)=>img.decode()')
    assert img.evaluate('(img)=>img.naturalWidth>0')
@@ -217,7 +219,9 @@ with sync_playwright() as pw:
   page.goto(url.replace('atlas.html','en.html'),wait_until='domcontentloaded')
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English home overflow'
-  assert page.locator('.story').count()==6
+  assert page.locator('.brief').count()==3
+  assert page.locator('.hero-slider img').count()==3
+  assert page.locator('.merch-item').count()>=2
   assert page.locator('.route-card').count()==7
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
