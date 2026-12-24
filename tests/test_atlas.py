@@ -114,7 +114,10 @@ with sync_playwright() as pw:
   page.locator('.hero-slider img').first.evaluate('(img)=>img.decode()')
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} homepage overflow'
   assert page.evaluate('document.documentElement.scrollHeight > innerHeight * 3'), 'homepage must scroll naturally'
-  assert page.locator('.brief').count()==3
+  assert page.locator('#discover .brief').count()==3
+  assert page.locator('#eat .brief').count()==3
+  assert page.locator('#stay .brief').count()==3
+  assert page.locator('#museums .brief').count()==3
   assert page.locator('.hero-slider img').count()==3
   assert page.locator('.merch-item').count()>=2
   assert page.locator('.route-card').count()==3
@@ -219,7 +222,10 @@ with sync_playwright() as pw:
   page.goto(url.replace('atlas.html','en.html'),wait_until='domcontentloaded')
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English home overflow'
-  assert page.locator('.brief').count()==3
+  assert page.locator('#discover .brief').count()==3
+  assert page.locator('#eat .brief').count()==3
+  assert page.locator('#stay .brief').count()==3
+  assert page.locator('#museums .brief').count()==3
   assert page.locator('.hero-slider img').count()==3
   assert page.locator('.merch-item').count()>=2
   assert page.locator('.route-card').count()==7
@@ -347,6 +353,18 @@ with sync_playwright() as pw:
  assert 'access=' not in page.url
  ctx.close()
  print('PASS shareable access filter',flush=True)
+ # Article deep links used by the homepage (travel essays and prison brew essay).
+ ctx=br.new_context(viewport={'width':1440,'height':900})
+ ctx.route('**/*',route)
+ page=ctx.new_page()
+ for panel,article,needle in [('travel',5,'北方之星航线'),('travel',6,'二十天打卡了十处监狱博物馆'),('history',12,'Pruno')]:
+  page.goto(url+'?panel='+panel+'&article='+str(article),wait_until='domcontentloaded')
+  page.locator('.ha-overlay').wait_for(timeout=15000)
+  assert needle in page.locator('.ha-overlay').inner_text(), (panel,article)
+  page.locator('.ha-overlay-back').first.click()
+  assert page.locator('.ha-overlay').count()==0
+ ctx.close()
+ print('PASS article deep links',flush=True)
  br.close()
 print('ALL PASSED',flush=True)
 
