@@ -22,6 +22,11 @@
 - 登记NSW State Library、NLA、Libraries Tasmania、英国国家档案馆及AIATSIS等档案入口。
 - 登记NLA、SLNSW、Libraries Tasmania、SLV、NAA的版权规则入口。尚无图片获得出版许可。
 
+
+- 第三轮新增 third-batch-findings.md：直接阅读官方Australian Convict Sites项目News页面，确认数字手册存在且覆盖11处遗址；记录官方列出的各遗址时间段，强调Fremantle监狱整体运营期与流放犯阶段不可混为一谈。
+- 进一步确认官方申报文件页面提供Contents及Part 1–9拆分PDF，可按部分精读，避免一次性处理整份大文件。
+- 新增官方路线细节：Convict Trail为20处地点，有统一黄色标识，至少半天；路线将Pydairrerme原住民历史与具体景观并置。
+- 研究判断进一步明确：11处UNESCO系列遗产不是全国全部流放遗址；官方指出仍有3,000多处其他流放相关遗址。
 ## 下一步
 A：扩充中英文书目，进一步检查区域旅行指南/官方路线目录和公开内页。
 B：按悉尼、塔斯马尼亚、诺福克岛、西澳等区域整理档案系列，并补充原住民作者、地方组织和语言群体资料。
