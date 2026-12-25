@@ -84,3 +84,10 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 - 发现Coal Mines有临时步道关闭限制，路线图不可把沿岸步道标为开放。
 - 本轮GitHub提交：verification-batch-v0.4.md a09e99a7f9022c84da967d17c5687d4b29cfc8ea。
 - 尚待完成：Beechworth Gaol当前运营核实、Old Great North Road具体步道分段与开放状态；其余地点逐项图片版权/分辨率登记。达到V0.3验收条件前，不开始批量正文。
+
+## 2026-12-25｜访问核查V0.5：Beechworth与Old Great North Road
+- 已核实Old Beechworth Gaol运营方官网：每日导览10:00、11:00、12:00、13:30，成人32澳元；Ned Kelly及家人/支持者曾在此羁押。镇区Courthouse、Kelly Trials Exhibition、Burke Museum等可步行组合，但各项目独立收费。
+- 已核实Old Great North Road Devines Hill World Heritage Walk：9公里环线、约3.5–4.5小时、Grade 4、标识有限、陡坡及大量台阶；Wisemans Ferry停车有限，建议停车后步行渡河；不是可连续自驾路线。2022保护管理计划对车辆通行段有明确限制。
+- Beechworth Gorge Walk因Spring Creek Bridge关闭，完整环线不能通行；应采用折返路线，避免把旧环线推荐为可走。
+- 新增 verification-batch-v0.5.md，commit 1c7cc31604656d0d3a664caf2dba8eb16528400e。
+- 目前全国核心地点访问核查已覆盖主要高价值点；尚余少量地点状态复核与图片逐张版权/印刷许可台账。全国地点清单、路线方案、分镜和目录需整合为一个验收包。
