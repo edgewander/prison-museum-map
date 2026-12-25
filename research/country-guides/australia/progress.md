@@ -70,3 +70,10 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 - 新增 contents-v0.3.md：形成旅行地理结构12章目录，正文预算约5–6.5万字；以区域为章，实用信息轻量，主线和独立支线分开。
 - 本轮新增GitHub提交：verification-batch-v0.2.md c1f48be4e2e7caf5a48709efd3cf901fe78fa6f7；transition-storyboard-v0.1.md 7d1e454ea8de998703ad45fa1b5e47dc701ce169；contents-v0.3.md ada675f25290a3b5e18dfebc3ed1419c847221e2；source-crosswalk-v0.1.md 7d2aadfcba16a5080071c5d0e3e393a10eb11909。
 - 尚未完成：把缺失UNESCO地点逐个补入研究地点主表（不修改网站前端/主分支）；核实J Ward、Beechworth、Richmond、Old Dubbo、Cooma、Old Government House、Old Great North Road、Coal Mines、Maria Island、Brickendon/Woolmers、Norfolk Island当前开放/预约/交通；核实住宿体验经营状态；视觉素材版权/分辨率逐项登记。V0.3是编辑草案，待完成这些核验后提交用户验收版。
+
+## 2026-12-25｜访问核查V0.3与线路分镜V0.2
+- 新增 verification-batch-v0.3.md：核实Hobart Convict Penitentiary夏季周三至周日开放、四场导览与预约建议；Richmond Gaol每日9–17自助参观；Ross Female Factory遗址型开放、位于Midlands Highway；Brickendon与Woolmers可组合购票并有2.8公里Convict Farm Walk；Maria Island须Triabunna渡轮约45分钟、无车辆上岛；J Ward约1–1.5小时导览、Discovery Centre不是导览；Old Dubbo每日9–17；Cooma官方页面开放7天8:30–15:30但不同政府页面收费口径不一；KAVHA免费、建议至少半天、Qantas航班服务协议至2028年3月。
+- 新增 transition-storyboard-v0.2.md：重排塔斯马尼亚内部线路为Hobart→Richmond→Tasman Peninsula→Triabunna/Maria Island→Ross→Longford/Launceston；强调岛屿渡轮限制、庄园之间的真实步行连接，以及不同制度/不同群体不得虚构为同一批囚犯。
+- 本轮GitHub提交：verification-batch-v0.3.md a1592d3b823431725b78f936135820e8b4f33fe8；transition-storyboard-v0.2.md 3554af9f8a86f211462d214dc28c5811035c09d4。
+- 目前已核实原书/地图对照及多数重点地点的官方访问条件；尚欠：Beechworth、Old Government House、Old Great North Road、Coal Mines、Fremantle Prison YHA与Mount Gambier Gaol住宿运营状态；Norfolk Island具体班次仍须按出行日期核对；北领地/原住民历史专题仍需补充当地认可资料。
+- 视觉素材方面仍未形成逐张出版可用图像清单；已有的版权来源台账是机构入口与少量样本，不等于图片许可完成。最终验收前必须明确哪些图片可用、哪些需申请、哪些仅作研究参考。
