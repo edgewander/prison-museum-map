@@ -97,3 +97,9 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 - 核心版权规则已依据NLA、NAA、UNESCO及澳大利亚司法部公开说明整理：NLA低清数字图通常只供研究/学习，出版需声明意图并确认版权；NLA说明1955年前照片一般已过版权期，但具体馆藏权利协议仍须查看；NAA网站自有材料一般CC BY 4.0但第三方材料例外；UNESCO的Port Arthur示例明确All Rights Reserved且须许可。
 - 目前尚未逐张选择具体图片或取得任何出版授权，因此没有任何图像被标记green-cleared。后续必须逐张登记摄影者、权利人、许可、改图条件、印刷像素与授权凭证。
 - GitHub提交：image-rights-register-v0.1.md 7cd26480f910921edac0e61401922a11e5431883。
+
+## 2026-12-25｜全国总表与地图底稿V0.1
+- 新增 master-place-inventory-v0.1.md：将NSW、Victoria、Tasmania、South Australia、Western Australia、Queensland、Northern Territory、Norfolk Island地点按主线锚点/支线/专题卡/HOLD分级；把司法博物馆、监狱主题住宿与监狱遗址分开分类；明确关闭、预约、渡轮和徒步限制。
+- 新增 national-route-atlas-v0.1.md：全国航空/长途衔接与区域内线路分层，给出Sydney/Parramatta、NSW海岸/内陆、Victoria、Tasmania、South Australia、WA、Queensland及Norfolk/Darwin独立模块；地图采用主线实线、支线虚线、渡轮/航空符号与访问状态图例。
+- 本轮GitHub提交：master-place-inventory-v0.1.md 799f33566aba915324d990637761517b3edad503；national-route-atlas-v0.1.md 018f0981b0eda786d32fba8c0cc81f3f5f217c9e。
+- 图片版权台账已建立但未逐张选图/授权；尚未把全部来源图像标记为可出版。下一步整合验收包，列出确切未决项，不无限扩大地点。
