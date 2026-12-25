@@ -94,17 +94,74 @@ def first_image(content):
     return m.group(1) if m else ''
 
 
-def optimize_content(content):
-    # Lazy-load remote photographs; keep existing inline sizing for the article column.
+IMG_MAP_FILE = ROOT / 'data' / 'essay-images.json'
+IMG_TAG_RE = re.compile(r'<img\b[^>]*>')
+
+
+def load_image_map():
+    """Legacy image name (e.g. "9.62.1") -> current hashed asset URL on prison-art.cn."""
+    if IMG_MAP_FILE.exists():
+        return json.loads(IMG_MAP_FILE.read_text(encoding='utf-8'))
+    return {}
+
+
+def optimize_content(content, title, image_map):
+    """Prepare inline photos for the standalone /essays/ page.
+
+    - legacy https://prison-art.cn/images/<name> URLs become the current hashed assets on the main site;
+    - repo-local files (stories-media/..., 2.24.7.webp) become root-absolute so they resolve from /essays/;
+    - photos that no longer exist are dropped instead of shipping broken <img> tags;
+    - every remaining photo is lazy-loaded and gets a non-empty alt (article title + figure number).
+    """
     content = content.replace('\u200b', '').replace('\ufeff', '')
-    return content.replace('<img ', '<img loading="lazy" decoding="async" ')
+    count = 0
+
+    def repl(m):
+        nonlocal count
+        tag = m.group(0)
+        src_m = re.search(r'\bsrc="([^"]*)"', tag)
+        src = src_m.group(1) if src_m else ''
+        if src.startswith('https://prison-art.cn/images/'):
+            stem = src.rsplit('/', 1)[1].replace(' ', '').rsplit('.', 1)[0]
+            new_src = image_map.get(stem)
+        elif src.startswith(('http://', 'https://', '//', 'data:', '/')):
+            new_src = src
+        else:
+            local = ROOT / src
+            if not local.is_file() and (ROOT / 'essays' / src).is_file():
+                local = ROOT / 'essays' / src
+            new_src = '/' + src if local.is_file() else None
+        if not new_src:
+            return ''
+        count += 1
+        alt_m = re.search(r'\balt="([^"]*)"', tag)
+        if alt_m and alt_m.group(1).strip():
+            new_tag = tag
+        elif alt_m:
+            new_tag = tag.replace(alt_m.group(0), f'alt="{esc(title + "（配图 " + str(count) + "）")}"', 1)
+        else:
+            new_tag = tag.replace('<img', f'<img alt="{esc(title + "（配图 " + str(count) + "）")}"', 1)
+        if src_m:
+            new_tag = new_tag.replace(src_m.group(0), f'src="{new_src}"', 1)
+        else:
+            new_tag = new_tag.replace('<img', f'<img src="{new_src}"', 1)
+        if 'loading=' not in new_tag:
+            new_tag = new_tag.replace('<img', '<img loading="lazy"', 1)
+        if 'decoding=' not in new_tag:
+            new_tag = new_tag.replace('<img', '<img decoding="async"', 1)
+        return new_tag
+
+    out = IMG_TAG_RE.sub(repl, content)
+    out = re.sub(r'[ \t]*<p>\s*</p>\s*', '', out)
+    out = re.sub(r'[ \t]*<figure>\s*</figure>\s*', '', out)
+    return out
 
 
 def json_ld(obj):
     return json.dumps(obj, ensure_ascii=False, indent=1).replace('</', '<\\/')
 
 
-def page_html(article, section, summary, minutes, related):
+def page_html(article, section, summary, minutes, related, image_map):
     meta = SECTION_META[section]
     slug = SLUGS[(section, article['id'])]
     title = clean(article['title'])
@@ -156,6 +213,8 @@ def page_html(article, section, summary, minutes, related):
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="zh-CN" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="玩转监狱 · Prison Planet">
 <meta property="og:locale" content="zh_CN">
@@ -165,6 +224,7 @@ def page_html(article, section, summary, minutes, related):
 <meta property="og:image" content="{image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(title)}">
 <meta property="article:published_time" content="{article['date']}">
 <meta property="article:section" content="{meta['zh']}">
 <meta name="twitter:card" content="summary_large_image">
@@ -199,7 +259,7 @@ def page_html(article, section, summary, minutes, related):
   <p>{meta['note']} <a href="../atlas.html?panel={meta['panel']}&amp;article={article['id']}">在地图中查看相关条目与资料来源 ↗</a></p>
  </aside>
  <article class="essay-body">
-{optimize_content(article['content'])}
+{optimize_content(article['content'], title, image_map)}
  </article>
  <footer class="essay-end">
   <p class="essay-end-brand">玩转监狱 · Prison Planet <span>Make Prison Tourism Great Again!</span></p>
@@ -311,6 +371,7 @@ def main():
 
     (ROOT / 'essays').mkdir(exist_ok=True)
     write_css()
+    image_map = load_image_map()
     manifest = {}
     by_section = {'history': [], 'travel': []}
     for a, section in articles:
@@ -326,7 +387,7 @@ def main():
         related = (peers[idx + 1:] + peers[:idx])[:4]
         slug = SLUGS[(section, a['id'])]
         out = ROOT / 'essays' / f'{slug}.html'
-        out.write_text(page_html(dict(a, title=title), section, summary, minutes, related), encoding='utf-8')
+        out.write_text(page_html(dict(a, title=title), section, summary, minutes, related, image_map), encoding='utf-8')
         manifest[f'{section}-{a["id"]}'] = {
             'id': a['id'], 'slug': slug, 'title': title, 'section': section,
             'panel': SECTION_META[section]['panel'], 'date': a['date'],

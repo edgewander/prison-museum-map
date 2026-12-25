@@ -7,6 +7,11 @@ on:
       - en/**
       - stays/**
       - stays.css
+      - places.html
+      - places/**
+      - assets/places/**
+      - robots.txt
+      - sitemap.xml
       - atlas.html
       - prison-planet-logo.webp
       - home.css
@@ -45,6 +50,7 @@ jobs:
         run: |
           curl -fL --retry 3 https://unpkg.com/leaflet@1.9.4/dist/leaflet.js -o /tmp/map-leaflet.js
           curl -fL --retry 3 https://unpkg.com/leaflet@1.9.4/dist/leaflet.css -o /tmp/map-leaflet.css
+      - run: python tests/test_seo.py
       - run: python tests/test_pages.py
       - run: python tests/test_atlas.py
       - run: python tests/test_home.py

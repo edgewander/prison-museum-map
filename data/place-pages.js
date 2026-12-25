@@ -1,0 +1,2660 @@
+/* 地点静态页面映射（id → 中文站路径；英文站加 /en 前缀）与中英文名称。由 tools/build_places.py 生成，请勿手改。 */
+window.PLACE_PAGES = {
+"1": "/places/manzhouli-russian-imperial-prison-museum.html",
+"2": "/places/fushun-war-criminals-management-centre-museum.html",
+"3": "/places/shenyang-wwii-allied-pow-camp-museum.html",
+"4": "/places/lushun-russo-japanese-prison-museum.html",
+"5": "/places/delingha-land-reclamation-culture-museum.html",
+"6": "/places/weihsien-internment-camp-ledaoyuan.html",
+"7": "/places/su-san-prison.html",
+"8": "/places/qingdao-german-prison-museum.html",
+"9": "/places/mausoleum-of-prince-lujian-of-the-ming-dynasty.html",
+"10": "/places/xinmi-county-yamen.html",
+"11": "/places/hechai-1972-creative-park.html",
+"12": "/places/wuhu-model-prison.html",
+"13": "/places/former-yinmatang-prison.html",
+"14": "/places/baigongguan-white-mansion.html",
+"15": "/places/zhazidong-detention-centre.html",
+"16": "/places/leimaping-prison-exhibition-hall.html",
+"17": "/places/shangrao-concentration-camp-memorial.html",
+"18": "/places/xifeng-concentration-camp-memorial.html",
+"19": "/places/meiyuan-prison-maxian-prison.html",
+"20": "/places/white-terror-jing-mei-memorial-park.html",
+"21": "/places/chiayi-old-prison-prison-administration-museum.html",
+"22": "/places/white-terror-green-island-memorial-park.html",
+"23": "/places/tai-kwun-centre-for-heritage-and-arts.html",
+"24": "/places/abashiri-prison-museum.html",
+"25": "/places/capic-prison-products-shop.html",
+"26": "/places/former-tenmacho-prison-site.html",
+"27": "/places/museum-meiji-mura.html",
+"28": "/places/former-nara-prison.html",
+"29": "/places/hiroshima-detention-house-murals.html",
+"30": "/places/former-miike-penal-institution-wall.html",
+"31": "/places/former-urakami-prison-branch-site.html",
+"32": "/places/seodaemun-prison-history-hall.html",
+"33": "/places/iksan-prison-film-set.html",
+"34": "/places/geoje-pow-camp-historic-park.html",
+"35": "/places/may-18-liberty-park.html",
+"36": "/places/jakarta-history-museum.html",
+"37": "/places/buru-island.html",
+"38": "/places/banceuy-prison-memorial.html",
+"39": "/places/former-penjara-prison-surabaya.html",
+"40": "/places/nusa-kambangan-island.html",
+"41": "/places/wirogunan-prison-murals.html",
+"42": "/places/changi-chapel-and-museum.html",
+"43": "/places/tuol-sleng-genocide-museum.html",
+"44": "/places/choeung-ek-genocidal-centre.html",
+"45": "/places/chiang-mai-women-s-correctional-massage-programme.html",
+"46": "/places/thailand-corrections-museum.html",
+"47": "/places/memory-of-the-past-museum.html",
+"48": "/places/old-vigan-jail-museum.html",
+"49": "/places/fort-santiago.html",
+"50": "/places/sorsogon-provincial-museum.html",
+"51": "/places/national-museum-of-the-philippines-western-visayas.html",
+"52": "/places/museo-sugbo-cebu-provincial-museum.html",
+"53": "/places/hoa-lo-prison-museum.html",
+"54": "/places/phu-quoc-prison-coconut-tree-prison.html",
+"55": "/places/pudu-prison-gate-at-lalaport.html",
+"56": "/places/malaysia-prison-museum.html",
+"57": "/places/kota-jail-former-ayer-molek-prison.html",
+"58": "/places/dagshai-central-jail-museum.html",
+"59": "/places/birsa-munda-memorial-park-and-freedom-fighters-museum.html",
+"60": "/places/sangareddy-heritage-jail-museum.html",
+"61": "/places/cellular-jail-national-memorial.html",
+"62": "/places/former-bogambara-prison.html",
+"63": "/places/rajasinha-guard-king-s-prison-cell.html",
+"64": "/places/colombo-port-maritime-museum.html",
+"65": "/places/bukhara-zindan-museum-of-legal-and-judicial-history.html",
+"66": "/places/alzhir-memorial-museum.html",
+"67": "/places/karlag-museum.html",
+"68": "/places/former-lankaran-prison.html",
+"69": "/places/museum-of-underground-prisoners-jerusalem.html",
+"70": "/places/amna-suraka-museum.html",
+"71": "/places/qasr-prison-museum-and-garden.html",
+"72": "/places/ebrat-museum.html",
+"73": "/places/sinop-fortress-prison.html",
+"74": "/stays/four-seasons-sultanahmet.html",
+"75": "/places/ulucanlar-prison-museum.html",
+"76": "/places/museum-of-soviet-occupation.html",
+"77": "/places/museum-of-political-repression-victims.html",
+"78": "/stays/sleepin-faengslet.html",
+"79": "/places/fngslet-horsens-prison-museum.html",
+"80": "/places/prison-on-lontskoho-street-national-memorial-museum.html",
+"81": "/places/norilsk-gulag-memorial-sites.html",
+"82": "/places/vorkuta-gulag-sites.html",
+"83": "/places/inta-gulag-sites.html",
+"84": "/places/white-seabaltic-canal-sites.html",
+"85": "/places/ukhta-gulag-sites.html",
+"86": "/places/kolyma-highway-road-of-bones.html",
+"87": "/places/butugychag-camp-ruins.html",
+"88": "/places/dneprovsky-camp-ruins.html",
+"89": "/places/trubetskoy-bastion-prison-museum.html",
+"90": "/places/kresty-prison.html",
+"91": "/places/kirillo-belozersky-monastery-museum.html",
+"92": "/places/kolyma-gulag-heritage-sites.html",
+"93": "/places/magadan-regional-museum-of-local-lore.html",
+"94": "/places/perm-36-memorial-museum.html",
+"95": "/places/gulag-history-museum.html",
+"96": "/places/solovetsky-monastery-and-gulag-memorial-sites.html",
+"97": "/places/veliko-tarnovo-prison-museum.html",
+"98": "/places/goli-otok.html",
+"99": "/places/hegningarhusi-former-reykjavik-prison.html",
+"100": "/places/hungarian-prison-service-museum.html",
+"101": "/places/sremska-mitrovica-prison-museum.html",
+"102": "/places/mauthausen-memorial.html",
+"103": "/places/andreasstrae-memorial-and-educational-centre.html",
+"104": "/places/berlin-hohenschonhausen-memorial.html",
+"105": "/places/buchenwald-memorial.html",
+"106": "/stays/wilmina.html",
+"107": "/places/flossenburg-concentration-camp-memorial.html",
+"108": "/places/ravensbruck-memorial.html",
+"109": "/places/sachsenhausen-memorial-and-museum.html",
+"110": "/places/dachau-concentration-camp-memorial-site.html",
+"111": "/places/bergen-belsen-memorial.html",
+"112": "/stays/alcatraz-hotel.html",
+"113": "/places/castel-santangelo.html",
+"114": "/places/forte-di-san-leo.html",
+"115": "/places/doge-s-palace-prisons.html",
+"116": "/places/mamertine-prison-carcer-tullianum.html",
+"117": "/places/karosta-naval-prison-museum.html",
+"118": "/stays/karosta-prison-hotel.html",
+"119": "/places/stari-pisker-prison-museum.html",
+"120": "/stays/hostel-celica.html",
+"121": "/places/alcatraz-jail-hostel.html",
+"122": "/places/fort-breendonk-national-memorial.html",
+"123": "/places/merksplas-prison-museum.html",
+"124": "/places/la-joyeuse-prison-pont-leveque.html",
+"125": "/places/conciergerie.html",
+"126": "/places/montluc-prison-national-memorial.html",
+"127": "/places/former-saint-michel-prison.html",
+"128": "/places/chateau-dif.html",
+"129": "/places/new-caledonia-penal-colony-sites.html",
+"130": "/places/iles-du-salut-salvation-islands.html",
+"131": "/places/pawiak-prison-museum.html",
+"132": "/places/sobibor-memorial-and-museum.html",
+"133": "/places/former-mokotow-prison-museum-of-cursed-soldiers-and-political-prisoners.html",
+"134": "/places/state-museum-at-majdanek.html",
+"135": "/places/treblinka-memorial-and-museum.html",
+"136": "/places/bezec-museum-and-memorial.html",
+"137": "/places/auschwitz-birkenau-state-museum.html",
+"138": "/places/kilmainham-gaol.html",
+"139": "/places/patarei-sea-fortress-and-prison.html",
+"140": "/stays/langholmen-hotell-vandrarhem.html",
+"141": "/places/swedish-prison-museum.html",
+"142": "/places/langholmen-prison-museum.html",
+"143": "/stays/barabas-hotel-luzern.html",
+"144": "/places/ninth-fort-museum.html",
+"145": "/places/macikai-pow-and-gulag-camps-museum.html",
+"146": "/places/museum-of-occupations-and-freedom-fights.html",
+"147": "/places/lukiskes-prison-2-0.html",
+"148": "/stays/home-hotel-katajanokka.html",
+"149": "/places/the-prison-museum-hameenlinna.html",
+"150": "/places/peterhead-prison-museum.html",
+"151": "/places/the-tolbooth-museum.html",
+"152": "/places/edinburgh-castle-prisons-of-war.html",
+"153": "/places/jedburgh-castle-jail-and-museum.html",
+"154": "/places/hexham-old-gaol.html",
+"155": "/places/castle-of-st-john.html",
+"156": "/places/eden-camp-modern-history-museum.html",
+"157": "/places/lancaster-castle.html",
+"158": "/places/york-castle-museum-debtors-prison.html",
+"159": "/places/york-castle-museum-female-prison.html",
+"160": "/places/bridewell-accommodation.html",
+"161": "/places/beaumaris-gaol.html",
+"162": "/places/national-justice-museum.html",
+"163": "/places/lincoln-castle-victorian-prison.html",
+"164": "/places/inveraray-jail.html",
+"165": "/places/ruthin-gaol-museum.html",
+"166": "/places/oxford-castle-prison.html",
+"167": "/places/crumlin-road-gaol.html",
+"168": "/places/derby-gaol.html",
+"169": "/places/leicester-guildhall.html",
+"170": "/places/norwich-castle-museum.html",
+"171": "/places/wymondham-heritage-museum.html",
+"172": "/places/buckingham-old-gaol-museum.html",
+"173": "/stays/malmaison-oxford.html",
+"174": "/stays/clink-78.html",
+"175": "/stays/courthouse-hotel-london.html",
+"176": "/places/tower-of-london.html",
+"177": "/places/the-clink-prison-museum.html",
+"178": "/places/former-millbank-penitentiary-site.html",
+"179": "/places/westgate-towers-museum.html",
+"180": "/places/shepton-mallet-prison.html",
+"181": "/places/dartmoor-prison-museum.html",
+"182": "/places/bodmin-jail.html",
+"183": "/stays/bodmin-jail-hotel.html",
+"184": "/stays/alibi-hostel.html",
+"185": "/stays/the-fallon-hotel.html",
+"186": "/places/lloyd-hotel-former-detention-centre.html",
+"187": "/stays/huis-van-bewaring.html",
+"188": "/places/museum-de-gevangenpoort.html",
+"189": "/places/de-koepel-haarlem-dome-prison.html",
+"190": "/places/historisch-museum-den-briel.html",
+"191": "/places/national-prison-museum-veenhuizen.html",
+"192": "/stays/het-arresthuis.html",
+"193": "/places/national-museum-of-resistance-and-freedom.html",
+"194": "/places/morella-historic-prison.html",
+"195": "/places/site-of-witness-and-memory.html",
+"196": "/places/cape-coast-castle.html",
+"197": "/places/robben-island-museum.html",
+"198": "/places/house-of-slaves-goree-island.html",
+"199": "/places/freedom-park-lagos.html",
+"200": "/places/badagry-slave-trade-heritage-sites.html",
+"201": "/places/kasbah-museum-of-contemporary-art.html",
+"202": "/places/dorchester-jail-accommodation.html",
+"203": "/places/pied-du-courant-prison-prison-des-patriotes.html",
+"204": "/stays/saintlo-ottawa-jail-hostel.html",
+"205": "/places/kingston-penitentiary.html",
+"206": "/places/huron-historic-gaol.html",
+"207": "/places/peel-art-gallery-museum-and-archives-former-brampton-jail.html",
+"208": "/places/presidio-modelo.html",
+"209": "/places/palacio-de-lecumberri-black-palace.html",
+"210": "/places/museum-of-traditions-and-legends.html",
+"211": "/places/farragut-state-park-museum-at-the-brig.html",
+"212": "/places/yellowstone-art-museum.html",
+"213": "/places/five-oaks-museum.html",
+"214": "/places/1897-clark-county-jail-museum.html",
+"215": "/places/1811-old-jail-lincoln-county-historical-association.html",
+"216": "/places/old-idaho-penitentiary.html",
+"217": "/places/1834-herkimer-county-jail.html",
+"218": "/places/former-dubuque-county-jail.html",
+"219": "/stays/the-liberty-hotel.html",
+"220": "/places/squirrel-cage-jail.html",
+"221": "/places/old-new-gate-prison-and-copper-mine.html",
+"222": "/places/bradford-county-museum.html",
+"223": "/places/wyoming-frontier-prison.html",
+"224": "/places/bristol-county-jail-museum.html",
+"225": "/places/old-joliet-prison.html",
+"226": "/stays/jailhouse-inn.html",
+"227": "/places/porter-county-museum.html",
+"228": "/places/johnson-s-island-civil-war-pow-heritage.html",
+"229": "/places/kosciusko-county-jail-museum.html",
+"230": "/places/old-jail-museum-jim-thorpe.html",
+"231": "/places/ohio-state-reformatory.html",
+"232": "/places/carthage-jail.html",
+"233": "/places/eastern-state-penitentiary.html",
+"234": "/places/west-virginia-penitentiary.html",
+"235": "/places/1859-jail-marshal-s-home-and-museum.html",
+"236": "/places/cheyenne-county-jail-museum.html",
+"237": "/places/lucy-burns-museum.html",
+"238": "/places/missouri-state-penitentiary.html",
+"239": "/places/rotary-jail-museum.html",
+"240": "/places/san-quentin-prison-museum.html",
+"241": "/places/alcatraz-island.html",
+"242": "/places/garrard-county-jail-museum.html",
+"243": "/places/camden-county-jail-museum.html",
+"244": "/places/old-wilkes-jail-museum.html",
+"245": "/places/cherokee-national-prison-museum.html",
+"246": "/places/alcatraz-east-crime-museum.html",
+"247": "/places/old-exchange-and-provost-dungeon.html",
+"248": "/places/museum-of-colorado-prisons.html",
+"249": "/places/yuma-territorial-prison-state-historic-park.html",
+"250": "/places/andersonville-national-historic-site-and-national-prisoner-of-war-museum.html",
+"251": "/places/heart-of-texas-historical-museum.html",
+"252": "/places/louisiana-state-penitentiary-museum.html",
+"253": "/places/angola-prison-rodeo.html",
+"254": "/places/texas-prison-museum.html",
+"255": "/places/kirbyville-calaboose-museum.html",
+"256": "/places/old-san-jacinto-county-jail-museum.html",
+"257": "/places/old-jail-museum-st-augustine.html",
+"258": "/places/old-st-johns-county-jail.html",
+"259": "/places/wilson-county-courthouse-and-old-jail.html",
+"260": "/places/national-museum-of-colombia.html",
+"261": "/places/gorgona-island-prison-ruins.html",
+"262": "/places/sao-paulo-penitentiary-museum.html",
+"263": "/places/valparaiso-cultural-park-ex-carcel.html",
+"264": "/places/museum-of-memory-and-human-rights.html",
+"265": "/places/esma-museum-and-site-of-memory.html",
+"266": "/places/maritime-and-prison-museum-of-ushuaia.html",
+"267": "/stays/jailhouse-accommodation.html",
+"268": "/places/napier-prison.html",
+"269": "/places/trial-bay-gaol.html",
+"270": "/places/st-helena-island-national-park.html",
+"271": "/places/kingston-and-arthur-s-vale-historic-area.html",
+"272": "/places/old-melbourne-gaol.html",
+"273": "/stays/fremantle-prison-yha.html",
+"274": "/places/fremantle-prison.html",
+"275": "/places/old-dubbo-gaol.html",
+"276": "/places/cockatoo-island-convict-site.html",
+"277": "/places/justice-and-police-museum.html",
+"278": "/places/old-beechworth-gaol.html",
+"279": "/places/j-ward-museum.html",
+"280": "/stays/pentridge-the-interlude-adina.html",
+"281": "/places/hyde-park-barracks.html",
+"282": "/stays/old-mount-gambier-gaol.html",
+"283": "/places/ross-female-factory.html",
+"284": "/places/richmond-gaol.html",
+"285": "/places/port-arthur-historic-site.html",
+"286": "/places/crveni-krst-concentration-camp-memorial-nis.html",
+"287": "/places/banjica-concentration-camp-museum.html",
+"288": "/places/shol-prison-potala-palace-shol-village.html",
+"289": "/places/nangtseshar-exhibition-hall.html",
+"290": "/places/ehelepola-walawwa-wax-museum-former-kandy-remand-prison.html",
+"291": "/places/dar-al-saraya-archaeological-museum.html",
+"292": "/places/former-prison-at-nis-fortress.html",
+"293": "/places/bunkart-2.html",
+"294": "/places/gjirokaster-castle-former-prison-and-arms-museum.html",
+"295": "/places/former-jusovaca-prison.html"
+};
+window.PLACE_INFO = {
+"1": {
+"zh": "满洲里沙俄监狱陈列馆",
+"en": "Manzhouli Russian Imperial Prison Museum",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"2": {
+"zh": "抚顺战犯管理所旧址陈列馆",
+"en": "Fushun War Criminals Management Centre Museum",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"3": {
+"zh": "沈阳二战盟军战俘营旧址陈列馆",
+"en": "Shenyang WWII Allied POW Camp Museum",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"4": {
+"zh": "旅顺日俄监狱旧址博物馆",
+"en": "Lüshun Russo-Japanese Prison Museum",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"5": {
+"zh": "德令哈农垦文化博物馆",
+"en": "Delingha Land Reclamation Culture Museum",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"6": {
+"zh": "潍县乐道院侨民集中营",
+"en": "Weihsien Internment Camp (Ledaoyuan)",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"7": {
+"zh": "苏三监狱",
+"en": "Su San Prison",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"8": {
+"zh": "青岛德国监狱旧址博物馆",
+"en": "Qingdao German Prison Museum",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"9": {
+"zh": "明潞简王陵",
+"en": "Mausoleum of Prince Lujian of the Ming Dynasty",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"10": {
+"zh": "新密县衙",
+"en": "Xinmi County Yamen",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"11": {
+"zh": "合柴1972 文创园",
+"en": "Hechai 1972 Creative Park",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"12": {
+"zh": "芜湖模范监狱",
+"en": "Wuhu Model Prison",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"13": {
+"zh": "饮马塘监狱旧址",
+"en": "Former Yinmatang Prison",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"14": {
+"zh": "白公馆",
+"en": "Baigongguan (White Mansion)",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"15": {
+"zh": "渣滓洞",
+"en": "Zhazidong Detention Centre",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"16": {
+"zh": "雷马屏监狱陈列馆",
+"en": "Leimaping Prison Exhibition Hall",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"17": {
+"zh": "上饶集中营",
+"en": "Shangrao Concentration Camp Memorial",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"18": {
+"zh": "息烽集中营",
+"en": "Xifeng Concentration Camp Memorial",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"19": {
+"zh": "福州梅园监狱",
+"en": "Meiyuan Prison (Maxian Prison)",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"20": {
+"zh": "白色恐怖景美纪念园区",
+"en": "White Terror Jing-Mei Memorial Park",
+"country_zh": "中国台湾",
+"country_en": "Taiwan, China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"21": {
+"zh": "狱政博物馆（嘉义旧监狱）",
+"en": "Chiayi Old Prison (Prison Administration Museum)",
+"country_zh": "中国台湾",
+"country_en": "Taiwan, China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"22": {
+"zh": "白色恐怖绿岛纪念园区",
+"en": "White Terror Green Island Memorial Park",
+"country_zh": "中国台湾",
+"country_en": "Taiwan, China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"23": {
+"zh": "香港大馆",
+"en": "Tai Kwun – Centre for Heritage and Arts",
+"country_zh": "中国香港",
+"country_en": "Hong Kong, China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"24": {
+"zh": "网走监狱博物馆：北疆苦役见证",
+"en": "Abashiri Prison Museum",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"25": {
+"zh": "CAPIC狱中制品商店",
+"en": "CAPIC Prison Products Shop",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"26": {
+"zh": "江户传马町牢屋敷",
+"en": "Former Tenmachō Prison Site",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"27": {
+"zh": "明治博物馆村",
+"en": "Museum Meiji-Mura",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"28": {
+"zh": "奈良少年刑务所",
+"en": "Former Nara Prison",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"29": {
+"zh": "广岛拘置役外墙壁画",
+"en": "Hiroshima Detention House Murals",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"30": {
+"zh": "福冈旧三池集治监外墙",
+"en": "Former Miike Penal Institution Wall",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"31": {
+"zh": "浦上分局遗址",
+"en": "Former Urakami Prison Branch Site",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"32": {
+"zh": "韩国·西大门刑务所历史馆",
+"en": "Seodaemun Prison History Hall",
+"country_zh": "韩国",
+"country_en": "South Korea",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"33": {
+"zh": "益山监狱拍摄基地",
+"en": "Iksan Prison Film Set",
+"country_zh": "韩国",
+"country_en": "South Korea",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"34": {
+"zh": "韩国巨济岛战俘营",
+"en": "Geoje POW Camp Historic Park",
+"country_zh": "韩国",
+"country_en": "South Korea",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"35": {
+"zh": "5・18 自由公园",
+"en": "May 18 Liberty Park",
+"country_zh": "韩国",
+"country_en": "South Korea",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"36": {
+"zh": "雅加达历史博物馆",
+"en": "Jakarta History Museum",
+"country_zh": "印尼",
+"country_en": "Indonesia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"37": {
+"zh": "布鲁岛",
+"en": "Buru Island",
+"country_zh": "印度尼西亚",
+"country_en": "Indonesia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"38": {
+"zh": "万隆班丘伊监狱遗址",
+"en": "Banceuy Prison Memorial",
+"country_zh": "印度尼西亚",
+"country_en": "Indonesia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"39": {
+"zh": "泗水古城penjara监狱",
+"en": "Former Penjara Prison, Surabaya",
+"country_zh": "印度尼西亚",
+"country_en": "Indonesia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"40": {
+"zh": "努萨康邦甘岛",
+"en": "Nusa Kambangan Island",
+"country_zh": "印度尼西亚",
+"country_en": "Indonesia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"41": {
+"zh": "日惹Wirogunan监狱",
+"en": "Wirogunan Prison Murals",
+"country_zh": "印度尼西亚",
+"country_en": "Indonesia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"42": {
+"zh": "新加坡樟宜礼拜堂与博物馆",
+"en": "Changi Chapel and Museum",
+"country_zh": "新加坡",
+"country_en": "Singapore",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"43": {
+"zh": "柬埔寨·吐斯廉屠杀博物馆",
+"en": "Tuol Sleng Genocide Museum",
+"country_zh": "柬埔寨",
+"country_en": "Cambodia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"44": {
+"zh": "琼邑克杀戮场",
+"en": "Choeung Ek Genocidal Centre",
+"country_zh": "柬埔寨",
+"country_en": "Cambodia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"45": {
+"zh": "泰国女子监狱按摩",
+"en": "Chiang Mai Women's Correctional Massage Programme",
+"country_zh": "泰国",
+"country_en": "Thailand",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"46": {
+"zh": "泰国惩教博物馆",
+"en": "Thailand Corrections Museum",
+"country_zh": "泰国",
+"country_en": "Thailand",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"47": {
+"zh": "缅甸“过去的记忆”博物馆",
+"en": "Memory of the Past Museum",
+"country_zh": "缅甸",
+"country_en": "Myanmar",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"48": {
+"zh": "维甘旧监狱博物馆",
+"en": "Old Vigan Jail Museum",
+"country_zh": "菲律宾",
+"country_en": "Philippines",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"49": {
+"zh": "圣迭戈古堡",
+"en": "Fort Santiago",
+"country_zh": "菲律宾",
+"country_en": "Philippines",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"50": {
+"zh": "索尔索贡省博物馆",
+"en": "Sorsogon Provincial Museum",
+"country_zh": "菲律宾",
+"country_en": "Philippines",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"51": {
+"zh": "西维萨亚斯国家博物馆分馆",
+"en": "National Museum of the Philippines – Western Visayas",
+"country_zh": "菲律宾",
+"country_en": "Philippines",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"52": {
+"zh": "菲律宾·宿务省博物馆（旧监狱）",
+"en": "Museo Sugbo (Cebu Provincial Museum)",
+"country_zh": "菲律宾",
+"country_en": "Philippines",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"53": {
+"zh": "越南·火炉监狱博物馆",
+"en": "Hỏa Lò Prison Museum",
+"country_zh": "越南",
+"country_en": "Vietnam",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"54": {
+"zh": "富国岛监狱",
+"en": "Phú Quốc Prison (Coconut Tree Prison)",
+"country_zh": "越南",
+"country_en": "Vietnam",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"55": {
+"zh": "吉隆坡半山芭监狱遗址",
+"en": "Pudu Prison Gate at LaLaport",
+"country_zh": "马来西亚",
+"country_en": "Malaysia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"56": {
+"zh": "马来西亚监狱博物馆",
+"en": "Malaysia Prison Museum",
+"country_zh": "马来西亚",
+"country_en": "Malaysia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"57": {
+"zh": "哥打监狱博物馆",
+"en": "Kota Jail (Former Ayer Molek Prison)",
+"country_zh": "马来西亚",
+"country_en": "Malaysia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"58": {
+"zh": "达格沙伊中央监狱博物馆",
+"en": "Dagshai Central Jail Museum",
+"country_zh": "印度",
+"country_en": "India",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"59": {
+"zh": "比尔萨·蒙达监狱公园",
+"en": "Birsa Munda Memorial Park and Freedom Fighters Museum",
+"country_zh": "印度",
+"country_en": "India",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"60": {
+"zh": "桑加雷迪遗产监狱博物馆",
+"en": "Sangareddy Heritage Jail Museum",
+"country_zh": "印度",
+"country_en": "India",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"61": {
+"zh": "印度·蜂窝监狱纪念馆",
+"en": "Cellular Jail National Memorial",
+"country_zh": "印度",
+"country_en": "India",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"62": {
+"zh": "康提博甘巴拉监狱旧址",
+"en": "Former Bogambara Prison",
+"country_zh": "斯里兰卡",
+"country_en": "Sri Lanka",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"63": {
+"zh": "Rajasinha Guard / King’s Prison Cell",
+"en": "Rajasinha Guard / King's Prison Cell",
+"country_zh": "斯里兰卡",
+"country_en": "Sri Lanka",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"64": {
+"zh": "科伦坡港航海博物馆",
+"en": "Colombo Port Maritime Museum",
+"country_zh": "斯里兰卡",
+"country_en": "Sri Lanka",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"65": {
+"zh": "乌兹别克斯坦·布哈拉监狱遗址",
+"en": "Bukhara Zindan (Museum of Legal and Judicial History)",
+"country_zh": "乌兹别克斯坦",
+"country_en": "Uzbekistan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"66": {
+"zh": "阿尔日尔博物馆",
+"en": "ALZHIR Memorial Museum",
+"country_zh": "哈萨克斯坦",
+"country_en": "Kazakhstan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"67": {
+"zh": "哈萨克斯坦·卡拉格博物馆",
+"en": "KarLag Museum",
+"country_zh": "哈萨克斯坦",
+"country_en": "Kazakhstan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"68": {
+"zh": "兰卡兰老监狱",
+"en": "Former Lankaran Prison",
+"country_zh": "阿塞拜疆",
+"country_en": "Azerbaijan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"69": {
+"zh": "以色列·耶路撒冷地下囚徒博物馆",
+"en": "Museum of Underground Prisoners, Jerusalem",
+"country_zh": "以色列",
+"country_en": "Israel",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"70": {
+"zh": "伊拉克·阿姆纳·索拉卡博物馆",
+"en": "Amna Suraka Museum",
+"country_zh": "伊拉克",
+"country_en": "Iraq",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"71": {
+"zh": "伊朗·卡萨尔监狱博物馆",
+"en": "Qasr Prison Museum and Garden",
+"country_zh": "伊朗",
+"country_en": "Iran",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"72": {
+"zh": "德黑兰埃博拉特博物馆",
+"en": "Ebrat Museum",
+"country_zh": "伊朗",
+"country_en": "Iran",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"73": {
+"zh": "锡诺普堡垒监狱博物馆",
+"en": "Sinop Fortress Prison",
+"country_zh": "土耳其",
+"country_en": "Türkiye",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"74": {
+"zh": "土耳其四季酒店",
+"en": "Four Seasons Hotel Istanbul at Sultanahmet",
+"country_zh": "土耳其",
+"country_en": "Türkiye",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"75": {
+"zh": "土耳其·乌鲁贾拉尔监狱博物馆",
+"en": "Ulucanlar Prison Museum",
+"country_zh": "土耳其",
+"country_en": "Türkiye",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"76": {
+"zh": "格鲁吉亚·苏联占领博物馆",
+"en": "Museum of Soviet Occupation",
+"country_zh": "格鲁吉亚",
+"country_en": "Georgia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"77": {
+"zh": "阿塞拜疆·政治压迫受害者博物馆",
+"en": "Museum of Political Repression Victims",
+"country_zh": "阿塞拜疆",
+"country_en": "Azerbaijan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"78": {
+"zh": "霍尔森斯监狱酒店",
+"en": "SleepIn FÆNGSLET (Horsens Prison accommodation)",
+"country_zh": "丹麦",
+"country_en": "Denmark",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"79": {
+"zh": "丹麦·霍尔森斯监狱博物馆",
+"en": "FÆNGSLET – Horsens Prison Museum",
+"country_zh": "丹麦",
+"country_en": "Denmark",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"80": {
+"zh": "乌克兰·兰茨基街监狱国家纪念博物馆",
+"en": "Prison on Lontskoho Street National Memorial Museum",
+"country_zh": "乌克兰",
+"country_en": "Ukraine",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"81": {
+"zh": "诺里尔斯克古拉格纪念馆",
+"en": "Norilsk Gulag Memorial Sites",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"82": {
+"zh": "沃库塔古拉格遗址",
+"en": "Vorkuta Gulag Sites",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"83": {
+"zh": "因塔古拉格遗址",
+"en": "Inta Gulag Sites",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"84": {
+"zh": "白海- 波罗的海运河遗址",
+"en": "White Sea–Baltic Canal Sites",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"85": {
+"zh": "乌赫塔古拉格遗址",
+"en": "Ukhta Gulag Sites",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"86": {
+"zh": "尸骨之路",
+"en": "Kolyma Highway (Road of Bones)",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"87": {
+"zh": "布坦达营遗址",
+"en": "Butugychag Camp Ruins",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"88": {
+"zh": "杜涅普罗夫斯基营遗址",
+"en": "Dneprovsky Camp Ruins",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"89": {
+"zh": "特鲁别茨科伊棱堡监狱博物馆",
+"en": "Trubetskoy Bastion Prison Museum",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"90": {
+"zh": "十字监狱（Kresty）",
+"en": "Kresty Prison",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"91": {
+"zh": "基里洛- 别洛泽尔斯基修道院博物馆",
+"en": "Kirillo-Belozersky Monastery Museum",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"92": {
+"zh": "科雷马地区遗址：远东的死亡冰原",
+"en": "Kolyma Gulag Heritage Sites",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"93": {
+"zh": "马加丹地方博物馆",
+"en": "Magadan Regional Museum of Local Lore",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"94": {
+"zh": "彼尔姆-36 监狱博物馆",
+"en": "Perm-36 Memorial Museum",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"95": {
+"zh": "莫斯科古拉格历史博物馆",
+"en": "Gulag History Museum",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"96": {
+"zh": "俄罗斯·索洛韦茨基修道院",
+"en": "Solovetsky Monastery and Gulag Memorial Sites",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"97": {
+"zh": "保加利亚·大特尔诺沃监狱博物馆",
+"en": "Veliko Tarnovo Prison Museum",
+"country_zh": "保加利亚",
+"country_en": "Bulgaria",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"98": {
+"zh": "克罗地亚·戈利岛",
+"en": "Goli Otok",
+"country_zh": "克罗地亚",
+"country_en": "Croatia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"99": {
+"zh": "冰岛·赫宁加胡斯监狱博物馆",
+"en": "Hegningarhúsið (Former Reykjavík Prison)",
+"country_zh": "冰岛",
+"country_en": "Iceland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"100": {
+"zh": "匈牙利·监狱服务博物馆",
+"en": "Hungarian Prison Service Museum",
+"country_zh": "匈牙利",
+"country_en": "Hungary",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"101": {
+"zh": "塞尔维亚·斯雷姆斯卡米特罗维察监狱博物馆",
+"en": "Sremska Mitrovica Prison Museum",
+"country_zh": "塞尔维亚",
+"country_en": "Serbia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"102": {
+"zh": "奥地利·毛特豪森纪念馆",
+"en": "Mauthausen Memorial",
+"country_zh": "奥地利",
+"country_en": "Austria",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"103": {
+"zh": "安德烈亚斯街纪念和教育中心",
+"en": "Andreasstraße Memorial and Educational Centre",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"104": {
+"zh": "霍恩施豪森纪念馆",
+"en": "Berlin-Hohenschönhausen Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"105": {
+"zh": "布痕瓦尔德集中营纪念馆",
+"en": "Buchenwald Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"106": {
+"zh": "威尔米娜酒店（Wilmina Hotel）",
+"en": "Wilmina Hotel",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"107": {
+"zh": "弗洛森堡集中营纪念馆",
+"en": "Flossenbürg Concentration Camp Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"108": {
+"zh": "拉文斯布吕克集中营纪念馆",
+"en": "Ravensbrück Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"109": {
+"zh": "萨赫森豪森集中营纪念馆",
+"en": "Sachsenhausen Memorial and Museum",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"110": {
+"zh": "德国·达豪集中营纪念馆",
+"en": "Dachau Concentration Camp Memorial Site",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"111": {
+"zh": "贝尔根- 贝尔森集中营纪念馆",
+"en": "Bergen-Belsen Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"112": {
+"zh": "恶魔岛酒店（Alcatraz Hotel）",
+"en": "Alcatraz Hotel",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"113": {
+"zh": "圣天使堡监狱",
+"en": "Castel Sant’Angelo",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"114": {
+"zh": "意大利·圣利奥堡垒",
+"en": "Forte di San Leo",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"115": {
+"zh": "威尼斯总督宫秘密监狱",
+"en": "Doge's Palace Prisons",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"116": {
+"zh": "意大利·马梅尔蒂诺监狱",
+"en": "Mamertine Prison (Carcer Tullianum)",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"117": {
+"zh": "拉脱维亚·卡罗斯塔海军监狱博物馆",
+"en": "Karosta Naval Prison Museum",
+"country_zh": "拉脱维亚",
+"country_en": "Latvia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"118": {
+"zh": "卡罗斯塔酒店（Karosta Prison Hotel）",
+"en": "Karosta Prison Hotel",
+"country_zh": "拉脱维亚",
+"country_en": "Latvia",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"119": {
+"zh": "斯洛文尼亚·斯塔里- 皮斯卡监狱博物馆",
+"en": "Stari Pisker Prison Museum",
+"country_zh": "斯洛文尼亚",
+"country_en": "Slovenia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"120": {
+"zh": "塞丽卡酒店（Hostel Celica）",
+"en": "Hostel Celica",
+"country_zh": "斯洛文尼亚",
+"country_en": "Slovenia",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"121": {
+"zh": "阿尔卡特兹监狱青旅（Alcatraz Jail Hostel）",
+"en": "Alcatraz Jail Hostel",
+"country_zh": "格鲁吉亚",
+"country_en": "Georgia",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"122": {
+"zh": "比利时·布兰登克堡",
+"en": "Fort Breendonk National Memorial",
+"country_zh": "比利时",
+"country_en": "Belgium",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"123": {
+"zh": "梅克斯普拉斯监狱博物馆",
+"en": "Merksplas Prison Museum",
+"country_zh": "比利时",
+"country_en": "Belgium",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"124": {
+"zh": "蓬莱韦克监狱博物馆",
+"en": "La Joyeuse Prison, Pont-l’Évêque",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"125": {
+"zh": "法国·巴黎古监狱",
+"en": "Conciergerie",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"126": {
+"zh": "蒙卢克监狱",
+"en": "Montluc Prison National Memorial",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"127": {
+"zh": "圣米歇尔监狱",
+"en": "Former Saint-Michel Prison",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"128": {
+"zh": "伊夫堡监狱",
+"en": "Château d’If",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"129": {
+"zh": "新喀里多尼亚监狱",
+"en": "New Caledonia Penal Colony Sites",
+"country_zh": "法国（新喀里多尼亚）",
+"country_en": "New Caledonia (France)",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"130": {
+"zh": "救赎群岛",
+"en": "Îles du Salut (Salvation Islands)",
+"country_zh": "法国（法属圭亚那）",
+"country_en": "French Guiana (France)",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"131": {
+"zh": "Pawiak监狱博物馆",
+"en": "Pawiak Prison Museum",
+"country_zh": "波兰",
+"country_en": "Poland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"132": {
+"zh": "索比堡灭绝营遗址",
+"en": "Sobibór Memorial and Museum",
+"country_zh": "波兰",
+"country_en": "Poland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"133": {
+"zh": "华沙莫科图夫监狱旧址（Muzeum Żołnierzy Wyklętych i Więźniów Politycznych PRL）",
+"en": "Former Mokotów Prison (Museum of Cursed Soldiers and Political Prisoners)",
+"country_zh": "波兰",
+"country_en": "Poland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"134": {
+"zh": "马伊达内克集中营纪念馆",
+"en": "State Museum at Majdanek",
+"country_zh": "波兰",
+"country_en": "Poland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"135": {
+"zh": "特雷布林卡灭绝营遗址",
+"en": "Treblinka Memorial and Museum",
+"country_zh": "波兰",
+"country_en": "Poland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"136": {
+"zh": "贝乌泽克灭绝营遗址",
+"en": "Bełżec Museum and Memorial",
+"country_zh": "波兰",
+"country_en": "Poland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"137": {
+"zh": "波兰·奥斯维辛集中营",
+"en": "Auschwitz-Birkenau State Museum",
+"country_zh": "波兰",
+"country_en": "Poland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"138": {
+"zh": "爱尔兰·凯尔梅尼监狱",
+"en": "Kilmainham Gaol",
+"country_zh": "爱尔兰",
+"country_en": "Ireland",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"139": {
+"zh": "爱沙尼亚·帕塔雷监狱博物馆",
+"en": "Patarei Sea Fortress and Prison",
+"country_zh": "爱沙尼亚",
+"country_en": "Estonia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"140": {
+"zh": "兰霍尔曼酒店（Långholmen Hotell）",
+"en": "Långholmen Hotel",
+"country_zh": "瑞典",
+"country_en": "Sweden",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"141": {
+"zh": "瑞典监狱博物馆",
+"en": "Swedish Prison Museum",
+"country_zh": "瑞典",
+"country_en": "Sweden",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"142": {
+"zh": "瑞典·朗霍尔门监狱博物馆",
+"en": "Långholmen Prison Museum",
+"country_zh": "瑞典",
+"country_en": "Sweden",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"143": {
+"zh": "巴拉巴斯酒店（Barabas Hotel Luzern）",
+"en": "Barabas Hotel Luzern",
+"country_zh": "瑞士",
+"country_en": "Switzerland",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"144": {
+"zh": "第九堡监狱博物馆",
+"en": "Ninth Fort Museum",
+"country_zh": "立陶宛",
+"country_en": "Lithuania",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"145": {
+"zh": "马奇凯战俘与古拉格集中营博物馆",
+"en": "Macikai POW and Gulag Camps Museum",
+"country_zh": "立陶宛",
+"country_en": "Lithuania",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"146": {
+"zh": "立陶宛·占领与自由斗争博物馆",
+"en": "Museum of Occupations and Freedom Fights",
+"country_zh": "立陶宛",
+"country_en": "Lithuania",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"147": {
+"zh": "Lukiškių kalėjimas 2.0",
+"en": "Lukiškės Prison 2.0",
+"country_zh": "立陶宛",
+"country_en": "Lithuania",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"148": {
+"zh": "卡塔亚诺卡监狱主题酒店（Katajanokka Hotel）",
+"en": "Hotel Katajanokka",
+"country_zh": "芬兰",
+"country_en": "Finland",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"149": {
+"zh": "芬兰·赫梅林纳监狱博物馆",
+"en": "The Prison Museum, Hämeenlinna",
+"country_zh": "芬兰",
+"country_en": "Finland",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"150": {
+"zh": "彼得黑德监狱博物馆",
+"en": "Peterhead Prison Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"151": {
+"zh": "阿伯丁托尔布斯博物馆",
+"en": "The Tolbooth Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"152": {
+"zh": "爱丁堡城堡监狱博物馆",
+"en": "Edinburgh Castle – Prisons of War",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"153": {
+"zh": "杰德堡城堡监狱博物馆",
+"en": "Jedburgh Castle Jail and Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"154": {
+"zh": "赫克瑟姆旧监狱博物馆",
+"en": "Hexham Old Gaol",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"155": {
+"zh": "圣约翰城堡博物馆",
+"en": "Castle of St John",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"156": {
+"zh": "伊甸营现代历史博物馆",
+"en": "Eden Camp Modern History Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"157": {
+"zh": "兰开斯特城堡",
+"en": "Lancaster Castle",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"158": {
+"zh": "约克债务人监狱博物馆",
+"en": "York Castle Museum – Debtors' Prison",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"159": {
+"zh": "约克女子监狱",
+"en": "York Castle Museum – Female Prison",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"160": {
+"zh": "布赖德韦尔卡罗短租公寓",
+"en": "Bridewell Accommodation",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"161": {
+"zh": "博马里斯监狱博物馆",
+"en": "Beaumaris Gaol",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"162": {
+"zh": "英国国家司法博物馆",
+"en": "National Justice Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"163": {
+"zh": "林肯城堡博物馆",
+"en": "Lincoln Castle – Victorian Prison",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"164": {
+"zh": "因弗雷监狱",
+"en": "Inveraray Jail",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"165": {
+"zh": "鲁辛监狱博物馆",
+"en": "Ruthin Gaol Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"166": {
+"zh": "牛津城堡与监狱",
+"en": "Oxford Castle & Prison",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"167": {
+"zh": "克鲁姆林路监狱博物馆",
+"en": "Crumlin Road Gaol",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"168": {
+"zh": "德比监狱博物馆",
+"en": "Derby Gaol",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"169": {
+"zh": "莱斯特市政厅",
+"en": "Leicester Guildhall",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"170": {
+"zh": "诺里奇城堡博物馆",
+"en": "Norwich Castle Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"171": {
+"zh": "温德姆布赖德韦尔遗产博物馆",
+"en": "Wymondham Heritage Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"172": {
+"zh": "白金汉旧监狱博物馆",
+"en": "Buckingham Old Gaol Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"173": {
+"zh": "牛津马尔梅森监狱酒店（Malmaison Oxford）",
+"en": "Malmaison Oxford",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"174": {
+"zh": "Clink 78旅馆",
+"en": "Clink78 Hostel (former courthouse)",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"175": {
+"zh": "法院大楼酒店（Courthouse Hotel London）",
+"en": "Courthouse Hotel London",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"176": {
+"zh": "伦敦塔",
+"en": "Tower of London",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"177": {
+"zh": "伦敦克林克监狱博物馆",
+"en": "The Clink Prison Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"178": {
+"zh": "米尔班克监狱",
+"en": "Former Millbank Penitentiary Site",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"179": {
+"zh": "西门塔博物馆",
+"en": "Westgate Towers Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"180": {
+"zh": "谢普顿马利特监狱博物馆",
+"en": "Shepton Mallet Prison",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"181": {
+"zh": "达特穆尔监狱博物馆",
+"en": "Dartmoor Prison Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"182": {
+"zh": "英国波德明监狱",
+"en": "Bodmin Jail",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"183": {
+"zh": "波德明监狱酒店（Bodmin Jail Hotel）",
+"en": "Bodmin Jail Hotel",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"184": {
+"zh": "阿里比青年旅舍（Alibi Hostel）",
+"en": "Alibi Hostel",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"185": {
+"zh": "法伦酒店（The Fallon Hotel）",
+"en": "The Fallon Hotel",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"186": {
+"zh": "劳埃德酒店（Lloyd Hotel）",
+"en": "Lloyd Hotel (former detention centre)",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"187": {
+"zh": "看守所酒店（Huis van Bewaring Hotel）",
+"en": "Hotel Huis van Bewaring",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"188": {
+"zh": "荷兰·海牙监狱博物馆",
+"en": "Museum de Gevangenpoort",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"189": {
+"zh": "哈勒姆圆顶监狱",
+"en": "De Koepel (Haarlem Dome Prison)",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"190": {
+"zh": "布里尔历史博物馆",
+"en": "Historisch Museum Den Briel",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"191": {
+"zh": "芬赫伊曾国家监狱博物馆",
+"en": "National Prison Museum, Veenhuizen",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"192": {
+"zh": "赫塔利耶监狱酒店（Hotel Het Arresthuis）",
+"en": "Het Arresthuis",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"193": {
+"zh": "葡萄牙·佩尼谢堡垒监狱博物馆",
+"en": "National Museum of Resistance and Freedom",
+"country_zh": "葡萄牙",
+"country_en": "Portugal",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"194": {
+"zh": "西班牙·莫雷利亚监狱",
+"en": "Morella Historic Prison",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"195": {
+"zh": "阿尔巴尼亚·见证与记忆遗址博物馆",
+"en": "Site of Witness and Memory",
+"country_zh": "阿尔巴尼亚",
+"country_en": "Albania",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"196": {
+"zh": "加纳·开普海岸城堡",
+"en": "Cape Coast Castle",
+"country_zh": "加纳",
+"country_en": "Ghana",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"197": {
+"zh": "南非·罗本岛与曼德拉",
+"en": "Robben Island Museum",
+"country_zh": "南非",
+"country_en": "South Africa",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"198": {
+"zh": "塞内加尔·戈雷岛奴隶之家",
+"en": "House of Slaves, Gorée Island",
+"country_zh": "塞内加尔",
+"country_en": "Senegal",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"199": {
+"zh": "自由公园",
+"en": "Freedom Park Lagos",
+"country_zh": "尼日利亚",
+"country_en": "Nigeria",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"200": {
+"zh": "尼日利亚·巴达格里奴隶监狱",
+"en": "Badagry Slave Trade Heritage Sites",
+"country_zh": "尼日利亚",
+"country_en": "Nigeria",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"201": {
+"zh": "摩洛哥·卡斯巴当代艺术博物馆",
+"en": "Kasbah Museum of Contemporary Art",
+"country_zh": "摩洛哥",
+"country_en": "Morocco",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"202": {
+"zh": "多切斯特监狱（Dorchester Jail）民宿",
+"en": "Dorchester Jail Accommodation",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"203": {
+"zh": "皮耶杜库朗监狱",
+"en": "Pied-du-Courant Prison (Prison des Patriotes)",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"204": {
+"zh": "渥太华监狱酒店（HI Ottawa Jail Hostel）",
+"en": "Ottawa Jail Hostel",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"205": {
+"zh": "加拿大·金斯顿监狱博物馆",
+"en": "Kingston Penitentiary",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"206": {
+"zh": "休伦监狱博物馆",
+"en": "Huron Historic Gaol",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"207": {
+"zh": "布兰普顿监狱",
+"en": "Peel Art Gallery, Museum and Archives – Former Brampton Jail",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"208": {
+"zh": "古巴·青年岛模范监狱",
+"en": "Presidio Modelo",
+"country_zh": "古巴",
+"country_en": "Cuba",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"209": {
+"zh": "墨西哥·黑宫监狱",
+"en": "Palacio de Lecumberri (Black Palace)",
+"country_zh": "墨西哥",
+"country_en": "Mexico",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"210": {
+"zh": "尼加拉瓜·传统与传说博物馆",
+"en": "Museum of Traditions and Legends",
+"country_zh": "尼加拉瓜",
+"country_en": "Nicaragua",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"211": {
+"zh": "法拉格特州立公园布里格博物馆",
+"en": "Farragut State Park – Museum at the Brig",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"212": {
+"zh": "黄石艺术博物馆",
+"en": "Yellowstone Art Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"213": {
+"zh": "五橡树博物馆（原华盛顿县博物馆）",
+"en": "Five Oaks Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"214": {
+"zh": "1897克拉克县监狱博物馆",
+"en": "1897 Clark County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"215": {
+"zh": "1811林肯县博物馆及旧监狱",
+"en": "1811 Old Jail, Lincoln County Historical Association",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"216": {
+"zh": "老爱达荷州教养所",
+"en": "Old Idaho Penitentiary",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"217": {
+"zh": "赫基默县1834年监狱博物馆",
+"en": "1834 Herkimer County Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"218": {
+"zh": "迪比克县老监狱博物馆",
+"en": "Former Dubuque County Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"219": {
+"zh": "自由酒店（The Liberty Hotel）",
+"en": "The Liberty Hotel",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"220": {
+"zh": "爱荷华州松鼠笼监狱",
+"en": "Squirrel Cage Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"221": {
+"zh": "老纽盖特监狱",
+"en": "Old New-Gate Prison and Copper Mine",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"222": {
+"zh": "布拉德福德县博物馆",
+"en": "Bradford County Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"223": {
+"zh": "怀俄明边疆监狱",
+"en": "Wyoming Frontier Prison",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"224": {
+"zh": "布里斯托尔县监狱博物馆",
+"en": "Bristol County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"225": {
+"zh": "旧朱丽叶监狱",
+"en": "Old Joliet Prison",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"226": {
+"zh": "新港监狱酒店（Jailhouse Inn）",
+"en": "Jailhouse Inn",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"227": {
+"zh": "波特县博物馆",
+"en": "Porter County Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"228": {
+"zh": "约翰逊岛相关博物馆",
+"en": "Johnson's Island Civil War POW Heritage",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"229": {
+"zh": "科西阿斯科县监狱博物馆",
+"en": "Kosciusko County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"230": {
+"zh": "卡本县老监狱博物馆",
+"en": "Old Jail Museum, Jim Thorpe",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"231": {
+"zh": "曼斯菲尔德感化院：肖申克的救赎",
+"en": "Ohio State Reformatory",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"232": {
+"zh": "卡萨奇监狱博物馆",
+"en": "Carthage Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"233": {
+"zh": "东州监狱：改革先驱",
+"en": "Eastern State Penitentiary",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"234": {
+"zh": "西弗吉尼亚州立监狱博物馆",
+"en": "West Virginia Penitentiary",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"235": {
+"zh": "1859杰克逊县监狱博物馆",
+"en": "1859 Jail, Marshal's Home and Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"236": {
+"zh": "夏延县监狱博物馆",
+"en": "Cheyenne County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"237": {
+"zh": "露西·伯恩斯博物馆",
+"en": "Lucy Burns Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"238": {
+"zh": "密苏里州立监狱博物馆",
+"en": "Missouri State Penitentiary",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"239": {
+"zh": "蒙哥马利县旋转监狱",
+"en": "Rotary Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"240": {
+"zh": "圣昆廷州立监狱博物馆",
+"en": "San Quentin Prison Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"241": {
+"zh": "阿尔卡特兹监狱：恶魔岛",
+"en": "Alcatraz Island",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"242": {
+"zh": "加勒德县监狱博物馆",
+"en": "Garrard County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"243": {
+"zh": "卡姆登县历史监狱博物馆",
+"en": "Camden County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"244": {
+"zh": "老威尔克斯县监狱博物馆",
+"en": "Old Wilkes Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"245": {
+"zh": "切罗基国家监狱博物馆",
+"en": "Cherokee National Prison Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"246": {
+"zh": "国家犯罪与惩罚博物馆（阿尔卡特拉斯东）",
+"en": "Alcatraz East Crime Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"247": {
+"zh": "旧交易所与教务长地牢博物馆",
+"en": "Old Exchange and Provost Dungeon",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"248": {
+"zh": "科罗拉多州监狱博物馆",
+"en": "Museum of Colorado Prisons",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"249": {
+"zh": "尤马领地监狱州立历史公园",
+"en": "Yuma Territorial Prison State Historic Park",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"250": {
+"zh": "安德森维尔国家历史遗址博物馆",
+"en": "Andersonville National Historic Site and National Prisoner of War Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"251": {
+"zh": "德州之心历史博物馆",
+"en": "Heart of Texas Historical Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"252": {
+"zh": "路易斯安那州立监狱博物馆",
+"en": "Louisiana State Penitentiary Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"253": {
+"zh": "安哥拉监狱牛仔竞技",
+"en": "Angola Prison Rodeo",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"254": {
+"zh": "德克萨斯监狱博物馆",
+"en": "Texas Prison Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"255": {
+"zh": "卡比维尔卡拉布斯博物馆",
+"en": "Kirbyville Calaboose Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"256": {
+"zh": "圣哈辛托县老监狱博物馆",
+"en": "Old San Jacinto County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"257": {
+"zh": "圣奥古斯丁旧监狱博物馆",
+"en": "Old Jail Museum, St Augustine",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"258": {
+"zh": "老圣约翰斯县监狱博物馆",
+"en": "Old St Johns County Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"259": {
+"zh": "威尔逊县法院与监狱",
+"en": "Wilson County Courthouse and Old Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"260": {
+"zh": "哥伦比亚国家博物馆",
+"en": "National Museum of Colombia",
+"country_zh": "哥伦比亚",
+"country_en": "Colombia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"261": {
+"zh": "戈尔戈纳岛监狱遗址",
+"en": "Gorgona Island Prison Ruins",
+"country_zh": "哥伦比亚",
+"country_en": "Colombia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"262": {
+"zh": "巴西·圣保罗州刑博物馆",
+"en": "São Paulo Penitentiary Museum",
+"country_zh": "巴西",
+"country_en": "Brazil",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"263": {
+"zh": "瓦尔帕莱索文化公园",
+"en": "Valparaíso Cultural Park (Ex Cárcel)",
+"country_zh": "智利",
+"country_en": "Chile",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"264": {
+"zh": "智利·记忆与人权博物馆",
+"en": "Museum of Memory and Human Rights",
+"country_zh": "智利",
+"country_en": "Chile",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"265": {
+"zh": "阿根廷·ESMA 博物馆和纪念遗址",
+"en": "ESMA Museum and Site of Memory",
+"country_zh": "阿根廷",
+"country_en": "Argentina",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"266": {
+"zh": "世界尽头的监狱博物馆——乌斯怀亚监狱博物馆",
+"en": "Maritime and Prison Museum of Ushuaia",
+"country_zh": "阿根廷",
+"country_en": "Argentina",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"267": {
+"zh": "新西兰监狱青旅（Jailhouse Accommodation）",
+"en": "Jailhouse Accommodation",
+"country_zh": "新西兰",
+"country_en": "New Zealand",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"268": {
+"zh": "纳皮尔监狱",
+"en": "Napier Prison",
+"country_zh": "新西兰",
+"country_en": "New Zealand",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"269": {
+"zh": "特赖尔湾监狱",
+"en": "Trial Bay Gaol",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"270": {
+"zh": "圣赫勒拿岛国家公园",
+"en": "St Helena Island National Park",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"271": {
+"zh": "金斯顿和亚瑟谷历史区",
+"en": "Kingston and Arthur's Vale Historic Area",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"272": {
+"zh": "墨尔本旧监狱",
+"en": "Old Melbourne Gaol",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"273": {
+"zh": "弗里曼特尔监狱青年旅舍（Fremantle Prison YHA）",
+"en": "Fremantle Prison YHA",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"274": {
+"zh": "弗里曼特尔监狱",
+"en": "Fremantle Prison",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"275": {
+"zh": "老达博监狱",
+"en": "Old Dubbo Gaol",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"276": {
+"zh": "卡图岛囚犯遗址",
+"en": "Cockatoo Island Convict Site",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"277": {
+"zh": "澳大利亚司法与警察博物馆",
+"en": "Justice and Police Museum",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"278": {
+"zh": "比奇沃思监狱",
+"en": "Old Beechworth Gaol",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"279": {
+"zh": "J 号病房：从淘金监狱到疯人院的暗黑传奇",
+"en": "J Ward Museum",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"280": {
+"zh": "艾迪娜公寓酒店（Adina Apartment Hotel Pentridge）",
+"en": "Adina Apartment Hotel Pentridge",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"281": {
+"zh": "海德公园兵营",
+"en": "Hyde Park Barracks",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"282": {
+"zh": "老甘比亚山监狱酒店",
+"en": "Old Mount Gambier Gaol Accommodation",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"283": {
+"zh": "罗斯女子工厂",
+"en": "Ross Female Factory",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"284": {
+"zh": "澳大利亚里士满监狱",
+"en": "Richmond Gaol",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"285": {
+"zh": "亚瑟港监狱",
+"en": "Port Arthur Historic Site",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"286": {
+"zh": "尼什红十字集中营纪念馆（Crveni Krst）",
+"en": "Crveni Krst Concentration Camp Memorial (Niš)",
+"country_zh": "塞尔维亚",
+"country_en": "Serbia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"287": {
+"zh": "贝尔格莱德班尼察集中营博物馆（Banjica）",
+"en": "Banjica Concentration Camp Museum",
+"country_zh": "塞尔维亚",
+"country_en": "Serbia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"288": {
+"zh": "拉萨雪监狱（布达拉宫雪城）",
+"en": "Shol Prison (Potala Palace Shol Village)",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"289": {
+"zh": "朗孜厦陈列馆（朗孜夏，Nangtseshar）",
+"en": "Nangtseshar Exhibition Hall",
+"country_zh": "中国",
+"country_en": "China",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"290": {
+"zh": "康提旧还押监狱／Ehelepola Walawwa 蜡像馆",
+"en": "Ehelepola Walawwa Wax Museum (Former Kandy Remand Prison)",
+"country_zh": "斯里兰卡",
+"country_en": "Sri Lanka",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"291": {
+"zh": "伊尔比德达尔萨拉亚考古博物馆（Dar Al Saraya）",
+"en": "Dar Al Saraya Archaeological Museum",
+"country_zh": "约旦",
+"country_en": "Jordan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"292": {
+"zh": "尼什城堡旧监狱（Niš Fortress）",
+"en": "Former Prison at Niš Fortress",
+"country_zh": "塞尔维亚",
+"country_en": "Serbia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"293": {
+"zh": "地拉那 Bunk’Art 2 地堡博物馆（监狱与政治迫害展）",
+"en": "Bunk’Art 2",
+"country_zh": "阿尔巴尼亚",
+"country_en": "Albania",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"294": {
+"zh": "吉诺卡斯特城堡旧监狱与武器博物馆",
+"en": "Gjirokastër Castle – Former Prison and Arms Museum",
+"country_zh": "阿尔巴尼亚",
+"country_en": "Albania",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"295": {
+"zh": "波德戈里察尤索瓦察旧监狱（Jusovača）",
+"en": "Former Jusovača Prison",
+"country_zh": "黑山",
+"country_en": "Montenegro",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+}
+};

@@ -233,6 +233,28 @@ def esc(value):
     return html.escape(value or '', quote=True)
 
 
+META_LIMIT = 158
+
+
+def meta_from(lead, extras, limit=META_LIMIT):
+    """Build a search-snippet description: the lead sentence first, then only the extras that fit."""
+    out = re.sub(r'\s+', ' ', lead or '').strip()
+    for extra in extras:
+        extra = re.sub(r'\s+', ' ', extra or '').strip()
+        if not extra:
+            continue
+        cjk_end = out and (ord(out[-1]) > 0x2E7F or out[-1] in '。！？…')
+        cand = out + ('' if (not out or cjk_end) else ' ') + extra
+        if len(cand) <= limit:
+            out = cand
+    if len(out) > limit:
+        cut = out[:limit - 1]
+        if re.match(r'[A-Za-z0-9]', cut[-1]) and ' ' in cut:
+            cut = cut.rsplit(' ', 1)[0]
+        out = cut.rstrip(' ,;:.-–，。、') + '…'
+    return out
+
+
 def related_entries(entry, entries):
     others = [e for e in entries if e['id'] != entry['id']]
 
@@ -263,13 +285,13 @@ def detail_graph(entry, lang):
     price = entry['price_zh'] if is_zh else entry['price_en']
     if is_zh:
         page_name = f'{name}｜住在监狱'
-        meta_desc = f'{lead} 地址：{address}。价格参考：{price}。{TRUST_LONG[entry["status"]][0]}'
+        meta_desc = meta_from(lead, [f'地址：{address}。', f'价格参考：{price}。', TRUST_LONG[entry["status"]][0]])
         in_lang = 'zh-CN'
         crumb_home = '玩转监狱 · Prison Planet'
         crumb_section = '住在监狱'
     else:
         page_name = f'{name}｜Staying in Prison'
-        meta_desc = f'{lead} Address: {address}. Price guide: {price}. {TRUST_LONG[entry["status"]][1]}'
+        meta_desc = meta_from(lead, [f'Price guide: {price}.', f'Address: {address}.', TRUST_LONG[entry["status"]][1]])
         in_lang = 'en'
         crumb_home = 'Prison Planet'
         crumb_section = 'Staying in prison'
@@ -344,7 +366,7 @@ def page_html(entry, lang, entries):
     lang_href = alt_url.replace(SITE, '')
     if is_zh:
         title = f'{name}｜住在监狱 · 玩转监狱'
-        meta_desc = f'{lead} 地址：{address}。价格参考：{price}。{trust_long}'
+        meta_desc = meta_from(lead, [f'地址：{address}。', f'价格参考：{price}。', trust_long])
         page_name = f'{name}｜住在监狱'
         eyebrow = f'住在监狱 · {cat} · {country}'
         meta = f'<span>{city} · {country}</span><span class="stay-badge" data-status="{entry["status"]}">{badge}</span><span>资料日期 {entry["date"]}</span>'
@@ -366,7 +388,7 @@ def page_html(entry, lang, entries):
         related_label = '住宿'
     else:
         title = f'{name}｜Staying in Prison · Prison Planet'
-        meta_desc = f'{lead} Address: {address}. Price guide: {price}. {trust_long}'
+        meta_desc = meta_from(lead, [f'Price guide: {price}.', f'Address: {address}.', trust_long])
         page_name = f'{name}｜Staying in Prison'
         eyebrow = f'Staying in prison · {cat} · {country}'
         meta = f'<span>{city} · {country}</span><span class="stay-badge" data-status="{entry["status"]}">{badge}</span><span>Research date {entry["date"]}</span>'

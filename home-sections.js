@@ -76,14 +76,28 @@
     var limit = parseInt(container.getAttribute('data-limit') || '0', 10);
     var shown = limit > 0 ? Math.min(limit, items.length) : items.length;
 
+    function placeInfo(item) {
+      return (window.PLACE_INFO || {})[String(item.placeId)] || null;
+    }
+
+    function placeHref(id) {
+      var p = (window.PLACE_PAGES || {})[String(id)];
+      if (!p) return (en ? '/en/atlas.html?museum=' : '/atlas.html?museum=') + id;
+      return en ? '/en' + p : p;
+    }
+
     function cardHtml(item) {
       var registry = shared.places[String(item.placeId)] || {};
       var tags = registry.sections || [];
-      return '<a class="photo-card" href="' + (en ? '/en/atlas.html?museum=' : '/atlas.html?museum=') + item.placeId + '"'
+      var info = placeInfo(item);
+      var name = en && info ? info.en : item.name;
+      var country = en && info ? info.country_en : item.country;
+      var hint = en ? (info ? info.type_en : '') : (item.hint || '');
+      return '<a class="photo-card" href="' + placeHref(item.placeId) + '"'
         + ' data-place-id="' + item.placeId + '" data-shared-sections="' + tags.join(',') + '">'
-        + '<img src="' + imgSrc(item.image) + '" alt="' + item.name + '" loading="lazy" decoding="async">'
-        + '<strong>' + item.name + '</strong>'
-        + '<span>' + item.country + (item.hint ? ' · ' + item.hint : '') + '</span>'
+        + '<img src="' + imgSrc(item.image) + '" alt="' + name + '" loading="lazy" decoding="async">'
+        + '<strong>' + name + '</strong>'
+        + '<span>' + country + (hint ? ' · ' + hint : '') + '</span>'
         + tagHtml(tags, key)
         + '</a>';
     }
