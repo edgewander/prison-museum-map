@@ -1,0 +1,262 @@
+{
+  "source": "main/data/search-index.js",
+  "sourceGenerated": "2026-12-25",
+  "notes": "Website editorial status is not independent visitor verification.",
+  "places": [
+    {
+      "id": 269,
+      "name": "特赖尔湾监狱",
+      "en": "Trial Bay Gaol",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "73 Trial Bay Gaol Road, Arakoon, NSW",
+      "address": "73 Trial Bay Gaol Road, Arakoon, NSW 2431, Australia",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": 270,
+      "name": "圣赫勒拿岛国家公园",
+      "en": "St Helena Island National Park",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Moreton Bay, Brisbane, Queensland",
+      "address": "昆士兰州布里斯班莫顿湾（Moreton Bay）",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 271,
+      "name": "金斯顿和亚瑟谷历史区",
+      "en": "Kingston and Arthur's Vale Historic Area",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Southern Norfolk Island",
+      "address": "诺福克岛南部沿海平原",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 272,
+      "name": "墨尔本旧监狱",
+      "en": "Old Melbourne Gaol",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "377 Russell Street, Melbourne",
+      "address": "377 Russell Street, Melbourne, VIC 3000, Australia",
+      "purpose": [
+        "museum"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": 273,
+      "name": "弗里曼特尔监狱青年旅舍（Fremantle Prison YHA）",
+      "en": "Fremantle Prison YHA",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "1 The Terrace, Fremantle",
+      "address": "弗里曼特尔市梯台街1号",
+      "purpose": [
+        "stay"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 274,
+      "name": "弗里曼特尔监狱",
+      "en": "Fremantle Prison",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "1 The Terrace, Fremantle",
+      "address": "弗里曼特尔市露台街1 号（1 The Terrace, Fremantle）",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": 275,
+      "name": "老达博监狱",
+      "en": "Old Dubbo Gaol",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "90 Macquarie Street, Dubbo, NSW",
+      "address": "新南威尔士州西部重镇达博市中心（90 MacquarieStreet）",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 276,
+      "name": "卡图岛囚犯遗址",
+      "en": "Cockatoo Island Convict Site",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Sydney Harbour",
+      "address": "悉尼港中心的独特历史遗迹",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 277,
+      "name": "澳大利亚司法与警察博物馆",
+      "en": "Justice and Police Museum",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "4–8 Phillip Street, Sydney",
+      "address": "悉尼市菲利普街与阿尔伯特街交汇处（4-8 PhillipStreet），周六、周日10:00-17:00 开放（一月延长至周四）",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 278,
+      "name": "比奇沃思监狱",
+      "en": "Old Beechworth Gaol",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Beechworth, Victoria",
+      "address": "维多利亚东北部的比奇沃思镇",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 279,
+      "name": "J 号病房：从淘金监狱到疯人院的暗黑传奇",
+      "en": "J Ward Museum",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Girdlestone Street, Ararat, Victoria",
+      "address": "Girdlestone Street Ararat VIC 3377",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 280,
+      "name": "艾迪娜公寓酒店（Adina Apartment Hotel Pentridge）",
+      "en": "Adina Apartment Hotel Pentridge",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Pentridge, Melbourne",
+      "address": "墨尔本彭特里奇",
+      "purpose": [
+        "stay"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 281,
+      "name": "海德公园兵营",
+      "en": "Hyde Park Barracks",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Queens Square, Macquarie Street, Sydney",
+      "address": "Queens Square, Macquarie Street, Sydney NSW 2000, Australia",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": 282,
+      "name": "老甘比亚山监狱酒店",
+      "en": "Old Mount Gambier Gaol Accommodation",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "25 Margaret Street, Mount Gambier",
+      "address": "芒特甘比尔市25 Margaret Street",
+      "purpose": [
+        "stay"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 283,
+      "name": "罗斯女子工厂",
+      "en": "Ross Female Factory",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Portugal Street, Ross, Tasmania",
+      "address": "澳大利亚塔斯马尼亚州罗斯镇近郊的葡萄牙路",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 284,
+      "name": "澳大利亚里士满监狱",
+      "en": "Richmond Gaol",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "37 Bathurst Street, Richmond, Tasmania",
+      "address": "风景如画的里士满镇",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    },
+    {
+      "id": 285,
+      "name": "亚瑟港监狱",
+      "en": "Port Arthur Historic Site",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "大洋洲",
+      "regionEn": "Oceania",
+      "location": "Arthur Highway, Port Arthur, Tasmania",
+      "address": "澳大利亚塔斯马尼亚州亚瑟港亚瑟高速公路边",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unconfirmed"
+    }
+  ]
+}
