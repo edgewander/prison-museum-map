@@ -27,6 +27,11 @@
 - 进一步确认官方申报文件页面提供Contents及Part 1–9拆分PDF，可按部分精读，避免一次性处理整份大文件。
 - 新增官方路线细节：Convict Trail为20处地点，有统一黄色标识，至少半天；路线将Pydairrerme原住民历史与具体景观并置。
 - 研究判断进一步明确：11处UNESCO系列遗产不是全国全部流放遗址；官方指出仍有3,000多处其他流放相关遗址。
+- 第四轮实读官方124页《Australian Convict Sites – World Heritage Property》图文手册，新增 fourth-batch-official-booklet-analysis.md。确认其全国地图、11处遗址章节、人物故事、遗址图/平面图、现代照片与历史图像的模板；抽查Parramatta、Hyde Park Barracks、Old Great North Road、Cascades、Port Arthur、Coal Mines、Cockatoo Island、Fremantle等章节。
+- 关键口径修正：Fremantle 1852–1886是流放犯营房/殖民管理阶段，囚犯服刑至1906，监狱整体羁押用途至1991；不能混为一谈。
+- 发现统计口径差异：澳大利亚Convict Sites系列通常称11处；Heritage Tasmania页面称12个individual sites，其中5处在塔州，涉及组成属性计数差异，需在最终资料中解释口径。
+- AIATSIS版权规则已进一步核实：Collections Online图像仅供个人/教育查看，不得复制、再制作或传播；出版可能同时需要版权人与相关原住民个人/家庭/社区许可。已更新视觉素材版权台账。
+- NAA版权说明已直接阅读：研究副本不等于出版许可；政府版权、私人第三方材料和照片适用规则不同，出版需逐件确认权利人及授权。
 ## 下一步
 A：扩充中英文书目，进一步检查区域旅行指南/官方路线目录和公开内页。
 B：按悉尼、塔斯马尼亚、诺福克岛、西澳等区域整理档案系列，并补充原住民作者、地方组织和语言群体资料。
