@@ -18,25 +18,25 @@ EDITIONS = {
     'index.html': {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
-        'labels': ['监狱可以这么玩', '当监狱不再是监狱', '消失的监狱',
-                   '吃在监狱', '住在监狱', '监狱博物馆', '高墙内外的故事',
-                   '跟着监狱去旅行', '世界监狱博物馆地图', '把一段经历带回家'],
+        'labels': ['监狱可以这么玩', '博物馆与文化空间', '住在监狱',
+                   '吃在监狱', '跟着监狱去旅行', '消失的监狱', '高墙内外的故事',
+                   '世界监狱博物馆地图', '监狱文创&纪念品'],
         'switch': 'en.html',
         'tag': 'zh',
     },
     'en.html': {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
-        'labels': ['Ways to play', 'Prisons reimagined', 'Vanished prisons',
-                   'Eating in prison', 'Staying in prison', 'Prison museums',
-                   'Stories behind the walls', 'Journeys',
-                   'World prison museums map', 'Take a story home'],
+        'labels': ['Ways to play', 'Museums & cultural spaces', 'Staying in prison',
+                   'Eating in prison', 'Journeys', 'Vanished prisons',
+                   'Stories behind the walls', 'World prison museums map',
+                   'Prison creative goods & souvenirs'],
         'switch': 'index.html',
         'tag': 'en',
     },
 }
-SECTION_IDS = ['discover', 'reimagined', 'heritage', 'eat', 'stay',
-               'museums', 'stories', 'routes', 'map', 'merch']
+SECTION_IDS = ['discover', 'museums', 'stay', 'eat', 'routes', 'heritage',
+               'stories', 'map', 'merch']
 # All 17 archived PRISON ART essays now live at standalone /essays/<slug>.html pages.
 ESSAY_LINKS = {
     'discover': ['angola-prison-rodeo', 'cebu-prison-dancing'],
@@ -129,10 +129,14 @@ with sync_playwright() as pw:
             assert headings == spec['labels'], (page_name, headings)
             section_ids = page.locator('main section[id]').evaluate_all('(els)=>els.map(e=>e.id)')
             assert section_ids == SECTION_IDS, (page_name, section_ids)
-            assert section_ids.index('reimagined') < section_ids.index('stories'), 'reimagined must be promoted'
-            assert section_ids.index('heritage') < section_ids.index('stories'), 'vanished prisons must be promoted'
-            assert section_ids.index('map') > section_ids.index('routes'), 'map must come after journeys'
-            assert section_ids.index('merch') > section_ids.index('map'), 'prison-made must be the final section'
+            assert section_ids.index('museums') == 1, 'museums & cultural spaces must be the second section'
+            assert section_ids.index('stay') == 2 and section_ids.index('eat') == 3, 'stays and food must follow museums'
+            assert section_ids.index('routes') == 4, 'journeys must be the fifth section'
+            assert section_ids.index('heritage') == 5, 'vanished prisons must be the sixth section'
+            assert section_ids.index('stories') == 6, 'stories must be the seventh section'
+            assert section_ids.index('map') == 7, 'map must be the eighth section'
+            assert section_ids.index('merch') == 8, 'creative goods must be the final section'
+            assert 'reimagined' not in section_ids and page.locator('#reimagined').count() == 0
             expected_map = '世界监狱博物馆地图' if spec['lang'] == 'zh-CN' else 'World prison museums map'
             assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
@@ -241,13 +245,38 @@ with sync_playwright() as pw:
             assert shared and shared['places']['55']['sections'] == ['heritage', 'eat'], (page_name, 'Pudu shared tags missing')
             assert page.locator('#eat [data-shared-id="55"]').count() == 1
             assert page.locator('#heritage [data-shared-id="55"]').count() == 1
+
+            # Vanished prisons: interactive before/after comparison for Pudu Prison.
+            assert page.locator('#heritage .gone-compare').count() == 1
+            assert page.locator('#heritage .gone-frame img').count() == 2
+            assert page.locator('#heritage .gone-more a').count() == 3
+            assert '当监狱不再是监狱' not in page.locator('main').inner_text()
+            assert '把一段经历带回家' not in page.locator('main').inner_text()
+            assert '去过一座监狱，带走的不只是照片' not in page.locator('main').inner_text()
+            assert page.locator('#heritage .gone-copy h3').inner_text().strip() == (
+                '消失在购物中心里的半山芭监狱' if spec['lang'] == 'zh-CN' else 'Pudu Prison, gone beneath a shopping mall')
+            assert page.locator('#heritage [href*="creativecommons.org/licenses/by-sa/3.0"]').count() == 1
+            gone = page.locator('#heritage .gone-frame')
+            clip_before = gone.evaluate('(el)=>getComputedStyle(el).getPropertyValue("--gone").trim()')
+            assert clip_before == '56%', clip_before
+            rng = page.locator('#heritage .gone-range')
+            assert rng.input_value() == '56'
+            rng.focus()
+            page.keyboard.press('ArrowLeft')
+            assert rng.input_value() == '55'
+            assert gone.evaluate('(el)=>getComputedStyle(el).getPropertyValue("--gone").trim()') == '55%'
+            page.keyboard.press('End')
+            assert rng.input_value() == '100'
+            assert gone.evaluate('(el)=>getComputedStyle(el).getPropertyValue("--gone").trim()') == '100%'
+            page.keyboard.press('Home')
+            assert rng.input_value() == '0'
             main_text = page.locator('main').inner_text()
             for banned in ('同属', 'Also in:', '地点档案 #', 'Place record #', '展开全部', '上传的监狱', 'Uploaded photographs', 'gallery-label',
                            '狱望长文', '狱望原文', '读全文', '还有这些', '全部亲历长文', '全部住宿',
                            'PRISON ART essays', 'Original Chinese ↗', 'Read the essay', 'Read the full', 'All first-hand', 'All stays'):
                 assert banned not in main_text, (page_name, 'low-end label still present', banned)
             # Explanatory one-liners under section titles are removed site-wide (editorial sections).
-            for sec in ('discover', 'reimagined', 'heritage', 'eat', 'stay', 'museums', 'stories', 'routes'):
+            for sec in ('discover', 'museums', 'stay', 'eat', 'routes', 'heritage', 'stories'):
                 assert page.locator(f'#{sec} .section-head > p').count() == 0, (page_name, sec, 'explanatory standfirst still present')
             if spec['lang'] == 'zh-CN':
                 assert '不必把整趟旅行变成监狱打卡' not in main_text

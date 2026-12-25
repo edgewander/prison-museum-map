@@ -9,15 +9,14 @@
 window.PRISON_SHARED = {
   "sections": {
     "discover": "监狱可以这么玩",
-    "reimagined": "当监狱不再是监狱",
-    "heritage": "消失的监狱",
-    "eat": "吃在监狱",
+    "museums": "博物馆与文化空间",
     "stay": "住在监狱",
-    "museums": "监狱博物馆",
-    "stories": "高墙内外的故事",
+    "eat": "吃在监狱",
     "routes": "跟着监狱去旅行",
+    "heritage": "消失的监狱",
+    "stories": "高墙内外的故事",
     "map": "世界监狱博物馆地图",
-    "merch": "监狱文创"
+    "merch": "监狱文创&纪念品"
   },
   "places": {
     "55": {
@@ -29,15 +28,13 @@ window.PRISON_SHARED = {
     "219": {
       "sections": [
         "stay",
-        "eat",
-        "reimagined"
+        "eat"
       ]
     },
     "173": {
       "sections": [
         "stay",
-        "eat",
-        "reimagined"
+        "eat"
       ]
     },
     "185": {
@@ -62,8 +59,7 @@ window.PRISON_SHARED = {
     "106": {
       "sections": [
         "stay",
-        "eat",
-        "reimagined"
+        "eat"
       ]
     },
     "118": {
@@ -86,21 +82,18 @@ window.PRISON_SHARED = {
     },
     "263": {
       "sections": [
-        "reimagined",
         "discover",
         "museums"
       ]
     },
     "25": {
       "sections": [
-        "reimagined",
         "merch"
       ]
     },
     "27": {
       "sections": [
-        "museums",
-        "reimagined"
+        "museums"
       ]
     },
     "57": {
@@ -170,8 +163,7 @@ window.PRISON_SHARED = {
     },
     "264": {
       "sections": [
-        "museums",
-        "reimagined"
+        "museums"
       ]
     },
     "60": {
@@ -217,8 +209,7 @@ window.PRISON_SHARED = {
     },
     "25": {
       "sections": [
-        "stories",
-        "reimagined"
+        "stories"
       ]
     },
     "5": {
@@ -254,8 +245,7 @@ window.PRISON_SHARED = {
     },
     "8": {
       "sections": [
-        "routes",
-        "reimagined"
+        "routes"
       ]
     },
     "35": {
@@ -883,14 +873,13 @@ window.PRISON_SHARED = {
   },
   "sectionsEn": {
     "discover": "Ways to play",
-    "reimagined": "Prisons reimagined",
-    "heritage": "Vanished prisons",
-    "eat": "Eating in prison",
+    "museums": "Museums & cultural spaces",
     "stay": "Staying in prison",
-    "museums": "Prison museums",
-    "stories": "Stories behind the walls",
+    "eat": "Eating in prison",
     "routes": "Journeys",
+    "heritage": "Vanished prisons",
+    "stories": "Stories behind the walls",
     "map": "World prison museums map",
-    "merch": "Prison-made & souvenirs"
+    "merch": "Creative goods & souvenirs"
   }
 };

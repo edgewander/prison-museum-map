@@ -12,6 +12,7 @@ on:
       - data/**
       - essays/**
       - assets/share/**
+      - assets/heritage/**
       - stays*.html
       - stories*.html
       - routes*.html

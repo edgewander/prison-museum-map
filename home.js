@@ -106,3 +106,15 @@ window.addEventListener('pageshow',()=>setMapActive(false));
   window.addEventListener('resize',fit);
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
 })();
+
+
+/* Vanished prisons: draggable before/after comparison. */
+(function(){
+  document.querySelectorAll('[data-gone-compare]').forEach(function(root){
+    var frame=root.querySelector('.gone-frame'), range=root.querySelector('.gone-range');
+    if(!frame||!range) return;
+    function sync(){ frame.style.setProperty('--gone', range.value + '%'); }
+    range.addEventListener('input', sync);
+    sync();
+  });
+})();
