@@ -54,3 +54,10 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 - 初步发现地理覆盖缺口：南澳、北领地较弱；Parramatta Female Factory、Cooma、Pentridge、Boggo Road、Adelaide/Redruth、Fannie Bay/Old Gaol Alice Springs等为候选补充项，尚未逐点确认。
 - 本轮GitHub实际提交：commit 0a8b979482503516c85da9365a4fdf7e65405a9e。
 - 尚未完成：地图数据库逐项合并、现状/开放/交通复核、全国主线与区域支线、转场分镜、目录V0.3。自动任务最近一次输出仍只是少数补充线索，尚未交付完整路线与目录。
+
+## 2026-12-25｜全国线路骨架 V0.1
+- 新增 route-plan-v0.1.md：建立全国候选地点合并台账、六个区域模块与两个独立飞行支线的路线结构；明确不强行做全国连续自驾环线。
+- 初步路线判断：塔斯马尼亚（7–10天）和Sydney/NSW（6–9天）作为主打；维多利亚、Fremantle/Perth为重要模块；Brisbane、Adelaide/Burra、Norfolk Island为目的地支线；Northern Territory未完成开放状态核查前不进入主目录。
+- 新增官方访问状态核实：Adelaide Gaol官网当前列每日10:00–16:00开放，施工期间须从Bonython Park进入；NSW State Correctional Museum官方列Cooma地址、每日开放时间及由最低安全级别服刑人员提供导览；Tasmania官方Convict Trail建议4天并连接Hobart、Richmond、Tasman Peninsula/Port Arthur；Maria Island只能步行/骑行且依赖Triabunna渡轮。
+- 本轮GitHub实际提交：route-plan-v0.1.md commit 9939d48a70bfee3a820130b664f24b68255b6d8e。
+- 地图数据库程序级对照仍未完成：GitHub代码搜索未返回结果，不能声称已与现有地图数据合并。下一轮需通过仓库文件树/数据文件定位解决；并核实Pentridge、Boggo Road、Fannie Bay、Redruth、Parramatta Female Factory、Trial Bay、Old Great North Road及St Helena Island现行访问条件。
