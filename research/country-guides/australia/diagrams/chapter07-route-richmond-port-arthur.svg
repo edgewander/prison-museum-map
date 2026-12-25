@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+<rect width="1400" height="1000" fill="#F6F4EE"/>
+<text x="90" y="95" font-family="Arial,sans-serif" font-size="30" fill="#26312F" letter-spacing="3">TASMANIA / CHAPTER 07</text>
+<text x="90" y="155" font-family="Arial,sans-serif" font-size="54" fill="#26312F">Richmond to the Tasman Peninsula</text>
+<text x="90" y="205" font-family="Arial,sans-serif" font-size="24" fill="#65716D">Route relationship diagram · not to scale · not for navigation</text>
+<path d="M170 300 C380 250 570 350 700 470 S980 680 1120 780" fill="none" stroke="#A65F43" stroke-width="15" stroke-linecap="round"/>
+<path d="M700 470 C610 570 510 650 380 730" fill="none" stroke="#687B6A" stroke-width="10" stroke-dasharray="18 15" stroke-linecap="round"/>
+<g fill="#DCE7E5" opacity=".8"><path d="M900 250 C1120 220 1330 400 1280 600 C1240 770 1100 900 930 850 C830 820 800 700 840 570 C870 470 800 340 900 250Z"/></g>
+<g fill="#A65F43">
+<circle cx="170" cy="300" r="18"/><circle cx="390" cy="330" r="18"/><circle cx="590" cy="405" r="18"/><circle cx="700" cy="470" r="18"/><circle cx="1120" cy="780" r="18"/>
+</g><circle cx="380" cy="730" r="18" fill="#687B6A"/>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" fill="#26312F">
+<text x="170" y="260" font-size="32">Hobart</text><text x="170" y="350" font-size="22" fill="#65716D">Start / city base</text>
+<text x="390" y="290" font-size="32">Richmond</text><text x="390" y="380" font-size="22" fill="#65716D">Gaol + convict-built bridge</text>
+<text x="590" y="360" font-size="28">Sorell / Dunalley</text><text x="590" y="440" font-size="21" fill="#65716D">Highway transition</text>
+<text x="700" y="525" font-size="30">Eaglehawk Neck</text><text x="700" y="560" font-size="21" fill="#65716D">Natural isthmus / Dogline history</text>
+<text x="1120" y="735" font-size="34">Port Arthur</text><text x="1120" y="825" font-size="22" fill="#65716D">Historic Site</text>
+<text x="380" y="690" font-size="30">Coal Mines</text><text x="380" y="770" font-size="22" fill="#65716D">Saltwater River · branch route</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="20" fill="#65716D"><text x="90" y="925">Solid line: principal road sequence   ·   Dashed line: Coal Mines branch (via B37 / C341)</text><text x="90" y="960">Use official road maps and current local conditions for navigation. Distances and drive times are not encoded here.</text></g>
+</svg>
