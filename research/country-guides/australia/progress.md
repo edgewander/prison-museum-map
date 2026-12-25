@@ -103,3 +103,9 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 - 新增 national-route-atlas-v0.1.md：全国航空/长途衔接与区域内线路分层，给出Sydney/Parramatta、NSW海岸/内陆、Victoria、Tasmania、South Australia、WA、Queensland及Norfolk/Darwin独立模块；地图采用主线实线、支线虚线、渡轮/航空符号与访问状态图例。
 - 本轮GitHub提交：master-place-inventory-v0.1.md 799f33566aba915324d990637761517b3edad503；national-route-atlas-v0.1.md 018f0981b0eda786d32fba8c0cc81f3f5f217c9e。
 - 图片版权台账已建立但未逐张选图/授权；尚未把全部来源图像标记为可出版。下一步整合验收包，列出确切未决项，不无限扩大地点。
+
+## 2026-12-25｜阶段一策划验收包V0.1
+- 新增 stage1-acceptance-pack-v0.1.md，整合项目定位、读者用途、11个区域章节结构、全国/区域路线原则、访问状态图例、视觉与版权规范、地点待核项、单篇写作模板及阶段验收清单。
+- 明确当前工作已足以提交作者验收，但不声称图片授权已完成，也不声称原始PDF逐页抽取已最终复核。将这两项列为后续正式制作的前置核查。
+- 给作者的验收决策压缩为三项：定位、章节结构、样章选择。若认可，下一阶段做完整样章与版式小样；不继续无边界扩张研究。
+- GitHub提交：stage1-acceptance-pack-v0.1.md b18d1423ba8464bd312a3ec108a4459e5aace662。
