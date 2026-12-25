@@ -61,3 +61,12 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 - 新增官方访问状态核实：Adelaide Gaol官网当前列每日10:00–16:00开放，施工期间须从Bonython Park进入；NSW State Correctional Museum官方列Cooma地址、每日开放时间及由最低安全级别服刑人员提供导览；Tasmania官方Convict Trail建议4天并连接Hobart、Richmond、Tasman Peninsula/Port Arthur；Maria Island只能步行/骑行且依赖Triabunna渡轮。
 - 本轮GitHub实际提交：route-plan-v0.1.md commit 9939d48a70bfee3a820130b664f24b68255b6d8e。
 - 地图数据库程序级对照仍未完成：GitHub代码搜索未返回结果，不能声称已与现有地图数据合并。下一轮需通过仓库文件树/数据文件定位解决；并核实Pentridge、Boggo Road、Fannie Bay、Redruth、Parramatta Female Factory、Trial Bay、Old Great North Road及St Helena Island现行访问条件。
+
+## 2026-12-25｜继续制作：数据库对照、访问状态与目录V0.3
+- 已实际读取map-index-extract.json，确认网站地图澳大利亚现有17条记录：与原书14个独立篇目全部对应（部分条目以住宿体验形式延伸），并非此前所说只“有待读取”。地图额外有Fremantle Prison YHA、Adina Apartment Hotel Pentridge、Old Mount Gambier Gaol Accommodation三项住宿体验。
+- 新增 source-crosswalk-v0.1.md：对照原书14篇、UNESCO 11处组成遗址、网站地图17条，列出重合、地图遗漏与新增体验；UNESCO中应补地图独立记录的包括Old Government House、Old Great North Road、Cascades Female Factory、Brickendon、Woolmers、Darlington Probation Station、Coal Mines Historic Site。
+- 新增 verification-batch-v0.2.md：本轮核实Boggo Road当前关闭且无重开日期；Pentridge监狱导览已于2026-11-29结束但公共街区仍可进入；Fannie Bay Gaol官方管理、周三至周日10–14免费并提供Larrakia长者音频；St Helena Island监狱遗址需导览、乘船约45分钟；Trial Bay每日9–16:30、成人11澳元、约1小时自助参观；Parramatta Female Factory导览需提前预订；Redruth Gaol需Burra Heritage Passport。
+- 新增 transition-storyboard-v0.1.md：设计Sydney/NSW、Victoria、Tasmania、Queensland、South Australia、WA、Norfolk Island、Darwin等区域的转场分镜；明确地理距离和历史断层，不虚构囚犯跨地流转。
+- 新增 contents-v0.3.md：形成旅行地理结构12章目录，正文预算约5–6.5万字；以区域为章，实用信息轻量，主线和独立支线分开。
+- 本轮新增GitHub提交：verification-batch-v0.2.md c1f48be4e2e7caf5a48709efd3cf901fe78fa6f7；transition-storyboard-v0.1.md 7d1e454ea8de998703ad45fa1b5e47dc701ce169；contents-v0.3.md ada675f25290a3b5e18dfebc3ed1419c847221e2；source-crosswalk-v0.1.md 7d2aadfcba16a5080071c5d0e3e393a10eb11909。
+- 尚未完成：把缺失UNESCO地点逐个补入研究地点主表（不修改网站前端/主分支）；核实J Ward、Beechworth、Richmond、Old Dubbo、Cooma、Old Government House、Old Great North Road、Coal Mines、Maria Island、Brickendon/Woolmers、Norfolk Island当前开放/预约/交通；核实住宿体验经营状态；视觉素材版权/分辨率逐项登记。V0.3是编辑草案，待完成这些核验后提交用户验收版。
