@@ -1,0 +1,29 @@
+# 透过监狱看澳大利亚｜第二阶段断点
+
+更新：2026-12-25
+仓库：edgewander/prison-museum-map
+分支：research/australia-stage2
+
+## 范围
+仅做A竞品/书目、B国家档案与原住民历史、C图像地图版画来源及逐项版权。暂不写正式正文、封面或其他国家内容。
+
+## 既有成果盘点
+- Library中已有《世界监狱博物馆巡礼.pdf》，含澳大利亚章节，印刷页码约351–356，涵盖第一舰队、流放制度、11处遗址及若干监狱地点。该书稿只能作为既有线索，不作为权威依据。
+- 现有监狱数据库已有Fremantle Prison、Port Arthur、KAVHA、Hyde Park Barracks、Cockatoo Island、Ross Female Factory、Old Melbourne Gaol、St Helena Island、Beechworth Gaol、Justice and Police Museum、Richmond Gaol、Trial Bay Gaol等条目。
+- 需复核既有书稿中“库克发现澳大利亚”“1822年正式定为流放殖民地”“1853年英国议会废除流放政策”等表述，并区分各殖民地运输终止时间。
+- 已在GitHub仓库建立独立分支 research/australia-stage2，未修改主分支和前端。
+
+## 本轮进展
+- 发现并登记Michael Nash《Convict Places》(2020)；176页，ISBN 9780992366032。公开书商页显示覆盖塔斯马尼亚知名及较少为人知的遗址，并有少量样页。尚未取得全书/完整目录，未通读。
+- 登记2008年澳大利亚政府世界遗产申报文件及UNESCO文档页，包含11处遗址、ICOMOS评估、地图、管理计划与定期报告。
+- 登记NSW State Library、NLA、Libraries Tasmania、英国国家档案馆及AIATSIS等档案入口。
+- 登记NLA、SLNSW、Libraries Tasmania、SLV、NAA的版权规则入口。尚无图片获得出版许可。
+
+## 下一步
+A：扩充中英文书目，进一步检查区域旅行指南/官方路线目录和公开内页。
+B：按悉尼、塔斯马尼亚、诺福克岛、西澳等区域整理档案系列，并补充原住民作者、地方组织和语言群体资料。
+C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、许可、署名、文化限制及出版批准。
+最终交付竞品报告、核心研究库、视觉素材来源库、差异化定位报告。完成后停止并等待验收。
+
+## 研究纪律
+每项标注来源、用途、核查程度；没有读原文不称已读；可浏览不等于可出版；版权未知不得列为可用。
