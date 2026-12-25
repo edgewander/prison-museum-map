@@ -113,3 +113,96 @@ Gladstone Gaol经历了又一次关闭。它于2022年再次停止对游客开�
 - Redruth Gaol是南澳第一座Adelaide以外的监狱；女子感化院时期为1897—1922年。
 - 《Breaker Morant》在Redruth拍摄不等于真实审判或事件发生于此。
 - Gladstone Gaol于2026年11月重新开放。历史导览、鬼故事导览、住宿与咖啡馆的运营进度不同，出版前逐项复核。
+
+
+## 5. Mount Gambier：住进一座旧监狱
+
+从Adelaide向东南行驶约450公里，来到南澳大利亚东南角的Mount Gambier。这里以火山地貌、蓝湖和石灰岩洞穴闻名，但对于监狱旅行者来说，还有一处不太寻常的住宿选择：The Old Mount Gambier Gaol。
+
+### 一座地方监狱的历史
+
+Mount Gambier的监狱历史始于十九世纪。南澳政府监狱史将Mount Gambier Prison的使用起点记为1866年。今天保存下来的Old Mount Gambier Gaol，是一座十九世纪的地方监狱建筑，1980年列入南澳州遗产名录。
+
+市政府的城市遗产步行资料记载，这座监狱曾关押过不同年龄的囚犯，其中最年轻的一名是1895年入狱的九岁男孩。监狱于1980年关闭，之后建筑被重新利用。
+
+这里值得注意的不是猎奇，而是十九世纪地方司法制度对儿童的处理方式。一个九岁的孩子进入监狱，今天看来难以想象；但在当时，贫困、流浪、盗窃和所谓少年违法行为，可能让儿童进入惩罚机构。具体个案仍需档案支持，不能仅凭一个年龄数字推断他的罪名和经历。
+
+### 从牢房到床铺
+
+今天的Old Mount Gambier Gaol已经改造成特色住宿。
+
+它保留了原有牢房和部分历史空间，旅客可以选择在旧牢房改造的房间里过夜。住宿类型包括多人宿舍、双人房和带独立设施的房间；整栋建筑还可以接待团体和学校活动。
+
+这里的吸引力很直接：你不只是参观一座监狱，而是在夜里真正住进这座建筑。
+
+不过，不能把它理解为原样保存的监狱生活体验。牢房已经经过现代住宿改造，床铺、卫生设施和公共空间都是为了接待旅客而设置的。它是一种历史建筑再利用，而不是对囚犯生活的复刻。
+
+### 今天怎样安排？
+
+Old Mount Gambier Gaol位于25 Margaret Street，距离市中心不远。南澳旅游局将其列为特色住宿，官方介绍显示可提供多人床位、双人牢房及家庭单元，整体接待能力约55人。
+
+建议把它与Mount Gambier的蓝湖、Umpherston Sinkhole和洞穴景观组合成两天行程。对本书而言，住宿本身就是体验，不需要再把普通酒店和餐馆罗列一遍。
+
+预订前应确认具体房型、卫生间配置、团体活动日期及当前运营情况。
+
+## 6. Kyeema：森林里的小型监狱营地
+
+从Adelaide向南，进入Mount Lofty Ranges，在Kyeema Conservation Park里，有一处很容易被忽略的监狱历史地点。
+
+这里没有高墙，没有牢房，也没有完整建筑。它曾经是一座小型劳役营地。
+
+### 1932年：把囚犯送进森林
+
+Kyeema Prison Camp于1932年设立，位于今天保护区西端。
+
+它与Yatala Labour Prison有直接的制度联系：营地主要接收表现良好的低风险囚犯，让他们参与林地和松树种植等工作。
+
+营地规模很小，通常约有13名囚犯，由两名看守人员管理。囚犯被要求遵守纪律，管理方式带有一定的信任和开放性。
+
+这与传统高墙监狱形成鲜明对照。它不是要把囚犯长期隔绝在建筑里，而是利用较开放的环境安排劳动。
+
+### 监狱消失以后
+
+Kyeema Prison Camp在1950年代中期关闭。
+
+今天，原营地没有保存完整的牢房或监狱建筑，只剩下一片经过清理的空地，提醒人们这里曾经存在过劳役营地。
+
+保护区还有另一段值得了解的历史。1983年Ash Wednesday森林大火几乎烧毁整个公园，此后当地志愿者和自然保护组织持续参与植被恢复。
+
+因此，来到Kyeema，不应只寻找监狱遗址。森林、火灾、植树和土地恢复，也是这片地方的历史。
+
+### 今天怎样去？
+
+Kyeema Conservation Park位于Adelaide以南的Mount Lofty Ranges地区，可从Kangarilla一带经道路抵达。
+
+公园内有步行和自然观察机会，但原监狱营地只是遗址地面，不是有解说员值守的博物馆。进入前应查看公园官方地图、步道及火险或封闭通知。
+
+这处地点不值得为了监狱单独远道而来，但如果正在南澳南部自驾，或者对开放式劳役营地和监狱劳动制度感兴趣，可以作为一处有意义的停留。
+
+## 南澳大利亚路线补充
+
+- **Adelaide—Yatala：**市区向北的短途历史支线；监狱不开放入内，可结合档案研究，不安排监狱参观。
+- **Adelaide—Kyeema：**向南进入Mount Lofty Ranges，可结合自然公园和乡村道路安排半日行程。
+- **Adelaide—Mount Gambier：**约450公里，适合分段自驾，建议至少安排两天；可住进Old Mount Gambier Gaol。
+- **Mount Gambier—Victoria：**可继续向东进入维多利亚州，形成跨州旅行转场。
+
+## 来源与编辑核查
+1. State Records of South Australia, Gaols and Prisons：Yatala、Mount Gambier、Port Augusta、Kyeema等监狱档案。https://www.archives.sa.gov.au/finding-information/discover-our-collection/police%2C-courts-and-gaols/gaols-and-prisons
+2. ArchivesSearch, Yatala Labour Prison agency record：1854年启用、Dry Creek Stockade、囚犯采石及劳动、A/B Division。https://catalogue.archives.sa.gov.au/agency?id=GA2554
+3. ArchivesSearch, Yatala Prisoner Register GRG54/41：囚犯登记内容、1883年起照片记录。https://catalogue.archives.sa.gov.au/series/GRG54-41
+4. South Australia Heritage Places, B Division Cell Block：单独监禁制度与B Division遗产价值。https://maps.sa.gov.au/heritagesearch/HeritageItem.aspx?p_heritageno=2958
+5. Department for Correctional Services, Yatala Labour Prison：现役状态、地址、访问限制。https://corrections.sa.gov.au/prison/prison-locations/yatala-labour-prison
+6. South Australian Department for Correctional Services, Our history：全州监狱时间线，包括Mount Gambier Prison 1866—1995及现行体系。https://www.corrections.sa.gov.au/about/what-we-do/our-history
+7. South Australia Heritage Places, The Old Mount Gambier Gaol：州遗产名录记录。https://maps.sa.gov.au/heritagesearch/HeritageItem.aspx?p_heritageno=13689
+8. City of Mount Gambier, City Heritage Walk：Her Majesty's Gaol、1980年关闭、现为住宿设施。https://cdn.mountgambier.sa.gov.au/docs/COMG-heritage-walk-brochure-210920-compressed.pdf
+9. South Australia Tourism, The Old Mount Gambier Gaol：住宿地址、牢房住宿、房型和接待能力。https://southaustralia.com/products/limestone-coast/accommodation/the-old-mount-gambier-gaol
+10. National Parks and Wildlife Service South Australia, Kyeema Conservation Park：1932年营地、约13名囚犯和两名看守、1950年代关闭、现存地面遗迹及Ash Wednesday火灾。https://www.parks.sa.gov.au/parks/kyeema-conservation-park
+
+编辑提醒：
+- Yatala于1854年启用，今天仍是现役监狱；历史遗产B Division不等于公众可进入。
+- “Stockade”最初指采石场劳动场所，不应将它误写成Yatala全部监狱建筑的正式名称。
+- Yatala档案登记册可用于寻找具体人物，但在选取个案前必须阅读原始记录，不从登记字段臆测个人心理或社会背景。
+- Mount Gambier需区分旧监狱建筑（现为住宿）与1995年重建的现代Mount Gambier Prison，后者不是旅游景点。
+- 市政府资料提及1895年入狱的九岁男孩，但罪名、姓名和具体个案仍需档案核实。
+- Kyeema Prison Camp约13名囚犯、两名看守的资料来自州公园管理部门；现存为清理空地，不是完整建筑遗址。
+- Yatala、Mount Gambier和Kyeema三者不应为了“监狱地图”而被写成同等的旅游景点：分别是现役监狱、可住宿旧监狱和森林中的消失营地。
