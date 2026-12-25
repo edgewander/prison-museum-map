@@ -46,3 +46,11 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 
 ## 研究纪律
 每项标注来源、用途、核查程度；没有读原文不称已读；可浏览不等于可出版；版权未知不得列为可用。
+## 2026-12-25｜转入旅行指南制作后的实际进展
+- 已重新读取Library《世界监狱博物馆巡礼.pdf》PDF页360–391（书内印刷页352–383），完成澳大利亚总论、11处UNESCO系列遗址清单及14个独立地点篇目的提取，保存为 book-source-extraction.md。
+- 明确纠错：原书页384的Napier Prison位于新西兰，不属于澳大利亚，不能纳入澳大利亚地点统计。
+- 原书独立介绍的14个澳大利亚地点：Fremantle Prison、Port Arthur、KAVHA、Hyde Park Barracks、Cockatoo Island、Ross Female Factory、Old Melbourne Gaol、St Helena Island、Beechworth Gaol、Justice and Police Museum、Richmond Gaol、Trial Bay Gaol、J Ward、Old Dubbo Gaol。
+- 原书11处UNESCO系列遗址名单已另行结构化提取。原书总论若干历史表述存在过度简化/口径问题，新书须重新核实，不直接照搬。
+- 初步发现地理覆盖缺口：南澳、北领地较弱；Parramatta Female Factory、Cooma、Pentridge、Boggo Road、Adelaide/Redruth、Fannie Bay/Old Gaol Alice Springs等为候选补充项，尚未逐点确认。
+- 本轮GitHub实际提交：commit 0a8b979482503516c85da9365a4fdf7e65405a9e。
+- 尚未完成：地图数据库逐项合并、现状/开放/交通复核、全国主线与区域支线、转场分镜、目录V0.3。自动任务最近一次输出仍只是少数补充线索，尚未交付完整路线与目录。
