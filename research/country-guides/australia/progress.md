@@ -14,6 +14,9 @@
 - 已在GitHub仓库建立独立分支 research/australia-stage2，未修改主分支和前端。
 
 ## 本轮进展
+- 已新增第二轮成果文件 second-batch-findings.md：登记Heritage Tasmania州级手册、Libraries Tasmania互动地图与时间线、Convict Trail 20处路线；新增David Hill、Stuart Macintyre、Kay Daniels、Henry Reynolds、Richard Broome、Bain Attwood、Darrell Lewis等书目。
+- 已新增四类研究文件：competitors-bibliography.md、archives-and-history-sources.md、visual-sources-rights-register.md、second-batch-findings.md。
+- 初步判断：已有官方11处世界遗产数字手册、塔斯马尼亚区域指南和20处Convict Trail路线；我们的差异不能仅是“把11处遗址做成指南”，应发展全国跨州、超越世界遗产清单的地理探索叙事。
 - 发现并登记Michael Nash《Convict Places》(2020)；176页，ISBN 9780992366032。公开书商页显示覆盖塔斯马尼亚知名及较少为人知的遗址，并有少量样页。尚未取得全书/完整目录，未通读。
 - 登记2008年澳大利亚政府世界遗产申报文件及UNESCO文档页，包含11处遗址、ICOMOS评估、地图、管理计划与定期报告。
 - 登记NSW State Library、NLA、Libraries Tasmania、英国国家档案馆及AIATSIS等档案入口。
