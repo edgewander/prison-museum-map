@@ -77,3 +77,10 @@ C：逐件建立图片台账，记录馆藏号、作者、日期、分辨率、�
 - 本轮GitHub提交：verification-batch-v0.3.md a1592d3b823431725b78f936135820e8b4f33fe8；transition-storyboard-v0.2.md 3554af9f8a86f211462d214dc28c5811035c09d4。
 - 目前已核实原书/地图对照及多数重点地点的官方访问条件；尚欠：Beechworth、Old Government House、Old Great North Road、Coal Mines、Fremantle Prison YHA与Mount Gambier Gaol住宿运营状态；Norfolk Island具体班次仍须按出行日期核对；北领地/原住民历史专题仍需补充当地认可资料。
 - 视觉素材方面仍未形成逐张出版可用图像清单；已有的版权来源台账是机构入口与少量样本，不等于图片许可完成。最终验收前必须明确哪些图片可用、哪些需申请、哪些仅作研究参考。
+
+## 2026-12-25｜访问核查V0.4：Parramatta、Coal Mines与Fremantle住宿
+- 新增 verification-batch-v0.4.md：Old Government House官方访客信息、公共交通到达、建议停留2小时；Coal Mines免费每日开放但foreshore沿岸步道目前关闭，且最后约400米未铺装；Fremantle Prison YHA运营方仍显示全年开放并可预订，位于原Women's Division。
+- 进一步把Old Government House作为Parramatta章节核心锚点，和Female Factory、Parramatta Park、Dharug/Burramatta土地历史并置；注意Female Factory预约与OGH常规开放不同。
+- 发现Coal Mines有临时步道关闭限制，路线图不可把沿岸步道标为开放。
+- 本轮GitHub提交：verification-batch-v0.4.md a09e99a7f9022c84da967d17c5687d4b29cfc8ea。
+- 尚待完成：Beechworth Gaol当前运营核实、Old Great North Road具体步道分段与开放状态；其余地点逐项图片版权/分辨率登记。达到V0.3验收条件前，不开始批量正文。
