@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。探索全球监狱主题旅行地图、实地故事和线路。">
 <link rel="canonical" href="https://map.prison-art.cn/">
+<link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/">
+<link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/">
+<link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="玩转监狱 · Prison Planet">
 <meta property="og:locale" content="zh_CN">
@@ -30,12 +33,17 @@
    "name": "玩转监狱 · Prison Planet",
    "alternateName": "Prison Planet",
    "url": "https://map.prison-art.cn/",
-   "inLanguage": ["zh-CN", "en"],
+   "inLanguage": "zh-CN",
    "description": "从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。",
-   "publisher": {"@id": "https://map.prison-art.cn/#organization"},
+   "publisher": {
+    "@id": "https://map.prison-art.cn/#organization"
+   },
    "potentialAction": {
     "@type": "SearchAction",
-    "target": {"@type": "EntryPoint", "urlTemplate": "https://map.prison-art.cn/?q={search_term_string}"},
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://map.prison-art.cn/?q={search_term_string}"
+    },
     "query-input": "required name=search_term_string"
    }
   },
@@ -43,25 +51,40 @@
    "@type": "Organization",
    "@id": "https://map.prison-art.cn/#organization",
    "name": "狱望 PRISON ART",
+   "alternateName": "Prison Planet",
    "url": "https://prison-art.cn/",
-   "logo": {"@type": "ImageObject", "url": "https://map.prison-art.cn/prison-planet-logo.webp"}
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://map.prison-art.cn/prison-planet-logo.webp"
+   }
   },
   {
    "@type": "WebPage",
    "@id": "https://map.prison-art.cn/#webpage",
    "url": "https://map.prison-art.cn/",
    "name": "玩转监狱 · Prison Planet｜发现世界的另一面",
-   "isPartOf": {"@id": "https://map.prison-art.cn/#website"},
-   "primaryImageOfPage": "https://map.prison-art.cn/assets/share/home.jpg",
-   "about": {"@type": "Thing", "name": "监狱主题旅行"}
+   "description": "从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。探索全球监狱主题旅行地图、实地故事和线路。",
+   "inLanguage": "zh-CN",
+   "isPartOf": {
+    "@id": "https://map.prison-art.cn/#website"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "监狱主题旅行"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://map.prison-art.cn/assets/share/home.jpg"
+   },
+   "publisher": {
+    "@id": "https://map.prison-art.cn/#organization"
+   }
   }
  ]
 }
 </script>
 <title>玩转监狱 · Prison Planet｜发现世界的另一面</title>
 <link rel="stylesheet" href="home.css">
-<link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en.html">
-<link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/">
 </head>
 <body class="planet-v2">
 <a class="skip" href="#main">跳到正文</a>
@@ -73,7 +96,7 @@
   </a>
   <nav aria-label="主要导航"><a href="#discover">发现</a><a href="#museums">博物馆与文化空间</a><a href="#stay">住在监狱</a><a href="#eat">吃在监狱</a><a href="#routes">线路</a><a href="#heritage">消失的监狱</a><a href="#stories">高墙内外</a><a href="#map">地图</a><a href="#merch">文创</a></nav>
   <div class="header-tools">
-   <a class="lang-switch" href="en.html" lang="en" hreflang="en">EN</a>
+   <a class="lang-switch" href="/en/" lang="en" hreflang="en">EN</a>
    <a class="header-atlas" href="atlas.html">打开地图 <span aria-hidden="true">↗</span></a>
   </div>
  </div>
@@ -287,5 +310,5 @@
 <script src="home-sections.js" defer></script>
 <script src="home-search.js" defer></script>
 <script src="home.js" defer></script>
-<script>(()=>{const link=document.querySelector('header a[href="en.html"]');if(!link)return;const sync=()=>{const id=location.hash.slice(1);link.href='en.html'+(id&&document.getElementById(id)?location.hash:'');};window.addEventListener('hashchange',sync);sync();})();</script></body>
+<script>(()=>{const link=document.querySelector('header a[hreflang="en"]');if(!link)return;const sync=()=>{const id=location.hash.slice(1);link.href='/en/'+(id&&document.getElementById(id)?location.hash:'');};window.addEventListener('hashchange',sync);sync();})();</script></body>
 </html>

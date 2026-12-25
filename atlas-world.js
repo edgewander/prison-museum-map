@@ -6,7 +6,7 @@ window.ATLAS_WORLD_LAND={"type":"FeatureCollection","features":[{"type":"Feature
  * never removes the underlying geography or the user's museum markers.
  */
 window.initAtlasBasemap = function (map) {
-  const english = new URLSearchParams(location.search).get('lang') === 'en';
+  const english = document.documentElement.lang === 'en' || new URLSearchParams(location.search).get('lang') === 'en';
   const localPane = map.createPane('atlas-world');
   localPane.style.zIndex = '190';
   localPane.style.pointerEvents = 'none';

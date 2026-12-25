@@ -21,16 +21,29 @@
     + '<path d="M9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
 
   function imgSrc(file) {
-    return encodeURIComponent(file).replace(/!/g, '%21').replace(/'/g, '%27');
+    return '/' + encodeURIComponent(file).replace(/!/g, '%21').replace(/'/g, '%27');
+  }
+
+  // Internal links are root-absolute so the same registry works on / and /en/.
+  function localizeHref(href) {
+    if (!href || /^(https?:|mailto:|tel:|#|\/\/)/.test(href)) return href;
+    var path = href.charAt(0) === '/' ? href : '/' + href;
+    if (en) {
+      path = path.replace(/^\/atlas\.html/, '/en/atlas.html')
+        .replace(/^\/stays\.html/, '/en/stays.html')
+        .replace(/^\/stories\.html/, '/en/stories.html')
+        .replace(/^\/routes\.html/, '/en/routes.html');
+    }
+    return path;
   }
 
   function linkHtml(link) {
     if (link.mapId != null) {
       var tip = en ? 'View on map' : '在地图中查看';
-      return '<a class="map-link" href="' + link.href + '" aria-label="' + tip + '" title="' + tip + '">' + MAP_ICON + '</a>';
+      return '<a class="map-link" href="' + localizeHref(link.href) + '" aria-label="' + tip + '" title="' + tip + '">' + MAP_ICON + '</a>';
     }
     var ext = link.external ? ' target="_blank" rel="noopener noreferrer"' : '';
-    return '<a href="' + link.href + '"' + ext + '>' + link.label + '</a>';
+    return '<a href="' + localizeHref(link.href) + '"' + ext + '>' + link.label + '</a>';
   }
 
   function renderCards(container) {
@@ -66,7 +79,7 @@
     function cardHtml(item) {
       var registry = shared.places[String(item.placeId)] || {};
       var tags = registry.sections || [];
-      return '<a class="photo-card" href="atlas.html?museum=' + item.placeId + (en ? '&lang=en' : '') + '"'
+      return '<a class="photo-card" href="' + (en ? '/en/atlas.html?museum=' : '/atlas.html?museum=') + item.placeId + '"'
         + ' data-place-id="' + item.placeId + '" data-shared-sections="' + tags.join(',') + '">'
         + '<img src="' + imgSrc(item.image) + '" alt="' + item.name + '" loading="lazy" decoding="async">'
         + '<strong>' + item.name + '</strong>'

@@ -1,0 +1,59 @@
+/* Standalone stay pages: editorial hotel record in the site's cream / ink palette. */
+:root{--paper:#f6f3eb;--ink:#243b32;--teal:#1f5c66;--accent:#c2542a;--muted:#5d6f66;--line:rgba(36,59,50,.18);--card:#fffdf7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "Noto Serif SC","Songti SC","STSong","Source Han Serif SC",Georgia,serif}
+html[lang="en"] body{font-family:Georgia,"Times New Roman","Noto Serif SC","Songti SC",serif}
+a{color:var(--teal);text-underline-offset:4px}
+a:hover{color:var(--accent)}
+.stay-skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:8px 14px;z-index:10}
+.stay-skip:focus{left:12px;top:12px}
+.stay-header{border-bottom:1px solid var(--line)}
+.stay-header-inner{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.stay-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.stay-brand img{height:44px;width:auto;object-fit:contain;display:block}
+.stay-brand strong{display:block;font:700 17px/1.1 "Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:.06em}
+.stay-brand small{display:block;font:600 10px/1.4 "Microsoft YaHei",sans-serif;letter-spacing:.2em;color:var(--muted)}
+.stay-header nav{display:flex;gap:22px;flex-wrap:wrap;font:14px/1.5 "Microsoft YaHei","PingFang SC",sans-serif}
+.stay-header nav a{text-decoration:none}
+.stay{max-width:960px;margin:0 auto;padding:44px 24px 72px}
+.stay-eyebrow{margin:0 0 12px;font:600 12px/1.4 "Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.stay h1{margin:0 0 12px;font:700 clamp(29px,4.6vw,44px)/1.25 Georgia,"Songti SC","STSong",serif;overflow-wrap:anywhere}
+.stay-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 24px;color:var(--muted);font:13px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+.stay-badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;font:600 12px/1.5 "Microsoft YaHei","PingFang SC",sans-serif;white-space:nowrap}
+.stay-badge[data-status="verified"]{background:#e3efe6;color:#245c3a}
+.stay-badge[data-status="unconfirmed"]{background:#ece8dd;color:#5c5a48}
+.stay-badge[data-status="closed"]{background:var(--accent);color:#fff}
+.stay-photo{margin:0 0 26px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#e6e1d6}
+.stay-photo img{display:block;width:100%;height:auto;max-height:540px;object-fit:cover}
+.stay-lead{font-size:clamp(19px,2.2vw,23px);line-height:1.75;margin:0 0 28px;color:var(--ink)}
+.stay-columns{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:clamp(22px,4vw,44px);align-items:start;padding-top:22px;border-top:1px solid var(--line)}
+.stay h2{margin:0 0 12px;font:700 21px/1.4 Georgia,"Songti SC",serif;letter-spacing:.01em}
+.stay-about p{margin:0 0 1em}
+.stay-facts{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px}
+.stay-facts h2{font-size:19px}
+.stay-facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0 0 14px;font:14px/1.7 "Microsoft YaHei","PingFang SC",sans-serif}
+.stay-facts dt{color:var(--muted);white-space:nowrap}
+.stay-facts dd{margin:0;overflow-wrap:anywhere}
+.stay-verify{margin:0 0 12px;font:13px/1.75 "Microsoft YaHei","PingFang SC",sans-serif;color:var(--muted)}
+.stay-verify .stay-badge{margin-right:6px}
+.stay-links{margin:0;font:14px/1.8 "Microsoft YaHei","PingFang SC",sans-serif;display:flex;flex-wrap:wrap;gap:6px 14px}
+.stay-note{margin:26px 0 0;padding:12px 16px;border-left:3px solid var(--teal);background:rgba(31,92,102,.06);font:13px/1.75 "Microsoft YaHei","PingFang SC",sans-serif;color:#33473e}
+.stay-related{margin-top:40px}
+.stay-related ul{list-style:none;margin:0;padding:0}
+.stay-related li{border-top:1px solid var(--line)}
+.stay-related li:last-child{border-bottom:1px solid var(--line)}
+.stay-related a{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:12px 2px;text-decoration:none;color:var(--ink);font:16px/1.55 Georgia,"Songti SC",serif}
+.stay-related a:hover{color:var(--accent)}
+.stay-related small{flex:none;color:var(--muted);font:12px/1.5 "Microsoft YaHei","PingFang SC",sans-serif}
+.stay-actions{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:34px;font:14px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+.stay-footer{border-top:1px solid var(--line);padding:22px 24px 36px;color:var(--muted);font:12px/1.7 "Microsoft YaHei","PingFang SC",sans-serif}
+.stay-footer p{max-width:960px;margin:0 auto}
+@media(max-width:720px){
+ .stay{padding:30px 18px 52px}
+ .stay-columns{grid-template-columns:1fr}
+ .stay-photo img{max-height:none}
+ .stay-header-inner{padding:10px 18px}
+ .stay-brand img{height:36px}
+ .stay-related a{flex-direction:column;gap:2px}
+}

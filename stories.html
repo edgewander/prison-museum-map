@@ -4,9 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>旅途与建筑｜世界监狱博物馆</title>
 <meta name="description" content="狱望的监狱主题旅行笔记与监狱建筑研究，从亲身走过的城市到尚未到访的历史建筑。">
-<link rel="alternate" hreflang="en" href="https://map.prison-art.cn/stories-en.html">
 <link rel="stylesheet" href="home.css"><link rel="stylesheet" href="stories.css">
 <link rel="canonical" href="https://map.prison-art.cn/stories.html">
+<link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/stories.html">
+<link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/stories.html">
+<link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/stories.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="玩转监狱 · Prison Planet">
 <meta property="og:locale" content="zh_CN">
@@ -26,6 +28,29 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "WebSite",
+   "@id": "https://map.prison-art.cn/#website",
+   "name": "玩转监狱 · Prison Planet",
+   "alternateName": "Prison Planet",
+   "url": "https://map.prison-art.cn/",
+   "inLanguage": "zh-CN",
+   "description": "从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。",
+   "publisher": {
+    "@id": "https://map.prison-art.cn/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://map.prison-art.cn/#organization",
+   "name": "狱望 PRISON ART",
+   "alternateName": "Prison Planet",
+   "url": "https://prison-art.cn/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://map.prison-art.cn/prison-planet-logo.webp"
+   }
+  },
+  {
    "@type": "CollectionPage",
    "@id": "https://map.prison-art.cn/stories.html#webpage",
    "url": "https://map.prison-art.cn/stories.html",
@@ -35,11 +60,12 @@
    "isPartOf": {
     "@id": "https://map.prison-art.cn/#website"
    },
-   "primaryImageOfPage": "https://map.prison-art.cn/assets/share/stories.jpg",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://map.prison-art.cn/assets/share/stories.jpg"
+   },
    "publisher": {
-    "@type": "Organization",
-    "name": "狱望 PRISON ART",
-    "url": "https://prison-art.cn/"
+    "@id": "https://map.prison-art.cn/#organization"
    }
   },
   {
@@ -67,7 +93,7 @@
 <a class="skip" href="#main">跳到正文</a>
 <header class="site-header"><div class="shell header-inner">
 <a class="brand" href="index.html"><span class="brand-mark">PA</span><span><strong>世界监狱博物馆</strong><small>PRISON ART · WORLD ATLAS</small></span></a>
-<nav aria-label="主要导航"><a href="index.html">首页</a><a href="#field">亲历游记</a><a href="#architecture">建筑研究</a><a href="#new-destinations">新线索</a><a href="stories-en.html" lang="en" hreflang="en">EN</a></nav>
+<nav aria-label="主要导航"><a href="index.html">首页</a><a href="#field">亲历游记</a><a href="#architecture">建筑研究</a><a href="#new-destinations">新线索</a><a href="/en/stories.html" lang="en" hreflang="en">EN</a></nav>
 <a class="header-atlas" href="atlas.html">打开地图 ↗</a>
 </div></header>
 <main id="main" class="shell">

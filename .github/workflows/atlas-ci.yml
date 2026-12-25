@@ -4,6 +4,11 @@ on:
     paths:
       - index.html
       - en.html
+      - en/**
+      - stays/**
+      - stays.css
+      - atlas.html
+      - prison-planet-logo.webp
       - home.css
       - english.css
       - home.js
@@ -16,7 +21,6 @@ on:
       - stays*.html
       - stories*.html
       - routes*.html
-      - prison-planet-logo.webp
       - atlas-ui.css
       - atlas-ui.js
       - atlas-world.js

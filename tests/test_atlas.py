@@ -161,7 +161,7 @@ with sync_playwright() as pw:
   assert '消失的监狱' in shared_labels and '吃在监狱' in shared_labels
   page.locator('.floating-popup-close').click()
   page.locator('#header h1 a').click()
-  page.wait_for_url('**/index.html')
+  page.wait_for_url(url.replace('atlas.html',''))
   page.locator('a[href="stories.html"]').first.click()
   page.wait_for_url('**/stories.html')
   assert page.locator('#field article').count()==10
@@ -194,6 +194,7 @@ with sync_playwright() as pw:
   errors=[]
   page.on('pageerror',lambda e: errors.append(str(e)))
   page.goto(url+'?lang=en',wait_until='load')
+  page.wait_for_url('**/en/atlas.html',timeout=12000)
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.locator('#total-count').inner_text()=='295'
   if width<769: page.locator('#hamburger-btn').click()
@@ -237,7 +238,7 @@ with sync_playwright() as pw:
   page=ctx.new_page()
   errors=[]
   page.on('pageerror',lambda e: errors.append(str(e)))
-  page.goto(url.replace('atlas.html','en.html'),wait_until='domcontentloaded')
+  page.goto(url.replace('atlas.html','en/'),wait_until='domcontentloaded')
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English home overflow'
   assert page.locator('#discover .brief').count()==3
@@ -272,8 +273,8 @@ with sync_playwright() as pw:
    return page.evaluate("""Array.from(document.querySelectorAll('a[href*="museum="]')).map(a=>Number(new URL(a.href).searchParams.get('museum')))""")
   assert set(ids_on_page()) <= set(valid_ids)
   if width in [1440,390]: page.screenshot(path=str(out/f'en-home-{width}.png'),full_page=True)
-  page.locator('a[href="routes-en.html#malaysia"]').first.click()
-  page.wait_for_url('**/routes-en.html#malaysia')
+  page.locator('a[href="/en/routes.html#malaysia"]').first.click()
+  page.wait_for_url('**/en/routes.html#malaysia')
   assert page.locator('.itinerary').count()==7
   assert page.locator('.visit-facts a[href^="https://"]').count()==14
   assert '¥3,500' in page.locator('#japan').inner_text()
@@ -285,11 +286,11 @@ with sync_playwright() as pw:
   for link in page.locator('.notebook-index a').all():
    assert page.locator(link.get_attribute('href')).count()==1
   if width in [1440,390]: page.screenshot(path=str(out/f'en-routes-{width}.png'),full_page=True)
-  page.locator('#malaysia a[href="atlas.html?lang=en&museum=55"]').click()
-  page.wait_for_url('**/atlas.html?lang=en&museum=55',timeout=12000)
+  page.locator('#malaysia a[href="/en/atlas.html?museum=55"]').click()
+  page.wait_for_url('**/en/atlas.html?museum=55',timeout=12000)
   page.wait_for_function('typeof floatingVisible !== "undefined" && floatingVisible && typeof activeMarkerId !== "undefined" && activeMarkerId===55',timeout=12000)
   assert 'Pudu Prison Gate' in page.locator('.popup-name').inner_text()
-  page.goto(url.replace('atlas.html','stories-en.html'),wait_until='domcontentloaded')
+  page.goto(url.replace('atlas.html','en/stories.html'),wait_until='domcontentloaded')
   assert page.locator('#field article').count()==12
   assert page.locator('#architecture article').count()==2
   assert page.locator('#new-destinations article').count()==4
@@ -305,10 +306,10 @@ with sync_playwright() as pw:
    page.wait_for_function("""src=>Array.from(document.images).some(img=>img.getAttribute('src')===src && img.complete && img.naturalWidth>0)""",arg=src,timeout=15000)
    assert img.evaluate('(img)=>img.naturalWidth>0'), src
   if width in [1440,390]: page.screenshot(path=str(out/f'en-journal-{width}.png'),full_page=True)
-  page.locator('nav a[href="stories.html"]').click()
+  page.locator('nav a[href="/stories.html"]').click()
   page.wait_for_url('**/stories.html')
-  page.locator('nav a[href="stories-en.html"]').click()
-  page.wait_for_url('**/stories-en.html')
+  page.locator('nav a[href="/en/stories.html"]').click()
+  page.wait_for_url('**/en/stories.html')
   assert not errors, (width,errors)
   ctx.close()
   print(f'PASS {width}x{height}: English homepage, embedded map, 7 itineraries, 12 field notes, language switch and atlas links',flush=True)
@@ -317,10 +318,10 @@ with sync_playwright() as pw:
   ctx=br.new_context(viewport={'width':width,'height':height})
   ctx.route('**/*',route)
   page=ctx.new_page()
-  for name,home in [('stays.html','index.html'),('stays-en.html','en.html')]:
+  for name,home,target in [('stays.html','index.html','**/stays.html'),('/en/stays.html','en/index.html','**/en/stays.html')]:
    page.goto(url.replace('atlas.html',home),wait_until='domcontentloaded')
    page.locator(f'a[href="{name}"]').first.click()
-   page.wait_for_url('**/'+name)
+   page.wait_for_url(target)
    assert page.locator('article').count()==24
    assert page.locator('.photo-feature figure').count()==3
    for img in page.locator('.photo-feature img').all():
@@ -345,7 +346,7 @@ with sync_playwright() as pw:
  ctx=br.new_context(viewport={'width':390,'height':844})
  ctx.route('**/*',route)
  page=ctx.new_page()
- for src,dst,section in [('index.html','en.html','discover'),('en.html','index.html','map'),('routes.html','routes-en.html','japan'),('routes-en.html','routes.html','malaysia')]:
+ for src,dst,section in [('index.html','/en/','discover'),('en/index.html','/','map'),('routes.html','/en/routes.html','japan'),('en/routes.html','/routes.html','malaysia')]:
   page.goto(url.replace('atlas.html',src)+'#'+section,wait_until='domcontentloaded')
   assert page.locator('header a[href="'+dst+'#'+section+'"]').count()==1
   assert page.locator('#'+section).count()==1
@@ -365,7 +366,7 @@ with sync_playwright() as pw:
  assert 'status=verified' in page.locator('a[aria-label="Switch to English"]').get_attribute('href')
  page.reload(wait_until='domcontentloaded')
  assert page.locator('#access-select').input_value()=='verified'
- assert page.locator('#sidebar-header a[href="routes.html"]').count()==1
+ assert page.locator('#sidebar-header a[href="/routes.html"]').count()==1
  page.locator('button[aria-label="清除核验状态筛选"]').evaluate('(el)=>el.click()')
  assert page.locator('#access-select').input_value()=='all'
  assert 'status=' not in page.url and 'access=' not in page.url
@@ -387,9 +388,9 @@ with sync_playwright() as pw:
   text=page.locator('.ha-overlay').inner_text()
   assert needle in text, (panel,article)
   if (panel,article)==('history',4):
-   assert page.locator('.ha-overlay .ha-essay-link').get_attribute('href')=='essays/occupation-of-alcatraz.html'
+   assert page.locator('.ha-overlay .ha-essay-link').get_attribute('href')=='/essays/occupation-of-alcatraz.html'
   if (panel,article)==('travel',1):
-   assert page.locator('.ha-overlay .ha-essay-link').get_attribute('href')=='essays/qinghai-prison-road-trip.html'
+   assert page.locator('.ha-overlay .ha-essay-link').get_attribute('href')=='/essays/qinghai-prison-road-trip.html'
   assert len(text)>200, (panel,article,'empty body')
   for img in page.locator('.ha-overlay img').all():
    src=img.get_attribute('src')

@@ -21,17 +21,17 @@ EDITIONS = {
         'labels': ['监狱可以这么玩', '博物馆与文化空间', '住在监狱',
                    '吃在监狱', '跟着监狱去旅行', '消失的监狱', '高墙内外的故事',
                    '世界监狱博物馆地图', '监狱文创&纪念品'],
-        'switch': 'en.html',
+        'switch': '/en/',
         'tag': 'zh',
     },
-    'en.html': {
+    'en/index.html': {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
         'labels': ['Ways to play', 'Museums & cultural spaces', 'Staying in prison',
                    'Eating in prison', 'Journeys', 'Vanished prisons',
                    'Stories behind the walls', 'World prison museums map',
                    'Prison creative goods & souvenirs'],
-        'switch': 'index.html',
+        'switch': '/',
         'tag': 'en',
     },
 }
@@ -121,7 +121,7 @@ with sync_playwright() as pw:
             first_caption = page.locator('#slide-place').inner_text()
             page.locator('.slider-dots button').nth(1).click()
             assert page.locator('#slide-place').inner_text() != first_caption, 'slideshow caption did not change'
-            assert page.locator('.hero-slider img.on').get_attribute('src') == 'cebu-jail.webp'
+            assert page.locator('.hero-slider img.on').get_attribute('src').lstrip('/') == 'cebu-jail.webp'
             page.locator('.slider-dots button').nth(0).click()
 
             # Sections in the approved order, with exact titles and quick index.
@@ -141,13 +141,13 @@ with sync_playwright() as pw:
             assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
-            assert page.locator('#eat a[href="essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
+            assert page.locator('#eat a[href="essays/prison-pruno.html"], #eat a[href="/essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
             assert page.locator('#routes .route-notes .brief').count() == 5
-            assert page.locator('#routes a[href="essays/russia-dark-tour.html"]').count() >= 1
-            assert page.locator('#routes a[href="essays/southeast-asia-prison-trip.html"]').count() >= 1
+            for route_slug in ('russia-dark-tour', 'southeast-asia-prison-trip'):
+                assert page.locator(f'#routes a[href="essays/{route_slug}.html"], #routes a[href="/essays/{route_slug}.html"]').count() >= 1, route_slug
             for section, slugs in ESSAY_LINKS.items():
                 for slug in slugs:
-                    assert page.locator(f'#{section} a[href="essays/{slug}.html"]').count() >= 1, \
+                    assert page.locator(f'#{section} a[href="essays/{slug}.html"], #{section} a[href="/essays/{slug}.html"]').count() >= 1, \
                         f'{page_name}: essay {slug} missing from #{section}'
             assert page.locator('a[href*="panel=history"][href*="article="]').count() == 0, 'essays must use standalone URLs'
             assert page.locator('a[href*="panel=travel"][href*="article="]').count() == 0, 'essays must use standalone URLs'
@@ -170,10 +170,11 @@ with sync_playwright() as pw:
             assert page.locator('.search-result[href*="museum="]').count() == stays
             assert page.locator('.purpose-chip[data-purpose="stay"]').get_attribute('aria-pressed') == 'true'
             href0 = page.locator('.search-result').first.get_attribute('href')
+            assert 'lang=en' not in href0, (page_name, href0)
             if spec['lang'] == 'zh-CN':
-                assert 'lang=en' not in href0
+                assert href0.startswith('/atlas.html?museum='), href0
             else:
-                assert 'lang=en' in href0
+                assert href0.startswith('/en/atlas.html?museum='), href0
             page.locator('#home-search-input').fill('zzzz-no-such-place')
             page.wait_for_timeout(120)
             assert page.locator('.search-result').count() == 0
@@ -195,7 +196,14 @@ with sync_playwright() as pw:
             ld_data = json.loads(ld)
             assert any(n.get('@type') == 'WebSite' for n in ld_data['@graph']), 'WebSite JSON-LD missing'
             assert page.locator('link[rel="canonical"]').get_attribute('href') == (
-                'https://map.prison-art.cn/' if spec['lang'] == 'zh-CN' else 'https://map.prison-art.cn/en.html')
+                'https://map.prison-art.cn/' if spec['lang'] == 'zh-CN' else 'https://map.prison-art.cn/en/')
+            hl = page.locator('link[rel="alternate"][hreflang]').evaluate_all('(els)=>els.map(e=>[e.hreflang,e.getAttribute("href")])')
+            assert hl == [['zh-CN', 'https://map.prison-art.cn/'], ['en', 'https://map.prison-art.cn/en/'], ['x-default', 'https://map.prison-art.cn/']], (page_name, hl)
+            ld_nodes = ld_data['@graph']
+            site_node = next(n for n in ld_nodes if n.get('@type') == 'WebSite')
+            assert site_node['url'] == ('https://map.prison-art.cn/' if spec['lang'] == 'zh-CN' else 'https://map.prison-art.cn/en/'), (page_name, site_node)
+            assert site_node['potentialAction']['target']['urlTemplate'] == (
+                'https://map.prison-art.cn/?q={search_term_string}' if spec['lang'] == 'zh-CN' else 'https://map.prison-art.cn/en/?q={search_term_string}')
             # PRISON ART merchandise: compact entry card, categories open in a dialog.
             cats = ['服装', '手机壳', '台历', '器物·摆件'] if spec['lang'] == 'zh-CN' else \
                    ['Apparel', 'Phone cases', 'Desk calendar', 'Objects & ornaments']
@@ -300,7 +308,7 @@ with sync_playwright() as pw:
                     assert title in route_more
                 for moved in ('五嶽归来不看山，青海归来不看狱', '安徽监狱旅游线路提要', '雷马屏及大堡走访简报', '俄罗斯暗黑之旅', '东南亚监狱旅游流水账'):
                     assert moved not in route_more, ('route titles belong to the route cards, not the notes list', moved)
-                assert page.locator('a[href*="stays-en.html"]').count() == 0, 'English stays guide should not appear on the Chinese page'
+                assert page.locator('a[href*="stays-en.html"]').count() == 0, 'legacy English stays URL should not appear on the Chinese page'
             else:
                 assert 'Discover the new lives of former prisons' not in main_text
                 assert 'Architecture, prisons that disappeared' not in main_text
@@ -312,7 +320,7 @@ with sync_playwright() as pw:
                 assert page.locator('#routes .route-notes .more-line b').inner_text().strip() == 'More travel notes'
                 assert page.locator('#routes .route-notes .brief .card-meta a').count() == 5
                 assert page.locator('#routes .route-notes .brief .card-meta a').first.inner_text().strip() == 'Full text ↗'
-                assert page.locator('a[href*="stays.html"]').count() == 0, 'Chinese stays guide should not appear on the English page'
+                assert page.locator('a[href="/stays.html"]').count() == 0, 'Chinese stays guide should not appear on the English page'
             assert page.locator('.gallery-label').count() == 0
             # Map links are represented by an icon rather than verbose place-record text.
             assert page.locator('main a.map-link').count() >= 12
@@ -362,9 +370,9 @@ with sync_playwright() as pw:
             assert page.locator('#map-toggle').get_attribute('aria-pressed') == 'false'
 
             # Language switch keeps the current section anchor.
-            assert page.locator('header a[href="' + spec['switch'] + '"]').count() == 1
+            assert page.locator('header a[href="' + spec['switch'] + '"]').count() == 1, (page_name, spec['switch'])
             page.goto(base + '/' + page_name + '#discover', wait_until='domcontentloaded')
-            assert page.locator('header a[href="' + spec['switch'] + '#discover"]').count() == 1
+            assert page.locator('header a[href="' + spec['switch'] + '#discover"]').count() == 1, (page_name, spec['switch'])
             assert not errors, (page_name, width, errors)
 
             if width == 1440:

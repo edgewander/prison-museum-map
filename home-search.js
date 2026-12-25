@@ -79,7 +79,7 @@
   }
 
   function resultHref(p) {
-    return 'atlas.html?' + (en ? 'lang=en&' : '') + 'museum=' + p.id;
+    return (en ? '/en/atlas.html?' : '/atlas.html?') + 'museum=' + p.id;
   }
 
   function popularCountries() {

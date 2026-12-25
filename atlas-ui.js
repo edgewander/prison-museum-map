@@ -5,22 +5,26 @@
   const embedded = params.get('embed') === '1';
   document.documentElement.classList.toggle('atlas-embed', embedded);
 
-  const english = params.get('lang') === 'en';
+  const english = document.documentElement.lang === 'en' || params.get('lang') === 'en';
+  function atlasLangTarget(url, toEnglish) {
+    const target = new URL(url);
+    target.pathname = toEnglish ? '/en/atlas.html' : '/atlas.html';
+    target.searchParams.delete('lang');
+    return target;
+  }
   const regions = {'全部':'All','东亚':'East Asia','东南亚':'Southeast Asia','南亚':'South Asia','西亚':'West Asia','中亚':'Central Asia','欧洲':'Europe','大洋洲':'Oceania','非洲':'Africa','北美':'North America','南美洲':'South America'};
   const countries = {'中国':'China','中国台湾':'Taiwan','中国香港':'Hong Kong','日本':'Japan','韩国':'South Korea','印尼':'Indonesia','印度尼西亚':'Indonesia','新加坡':'Singapore','柬埔寨':'Cambodia','泰国':'Thailand','缅甸':'Myanmar','菲律宾':'Philippines','越南':'Vietnam','马来西亚':'Malaysia','印度':'India','斯里兰卡':'Sri Lanka','乌兹别克斯坦':'Uzbekistan','哈萨克斯坦':'Kazakhstan','阿塞拜疆':'Azerbaijan','以色列':'Israel','伊拉克':'Iraq','伊朗':'Iran','土耳其':'Türkiye','格鲁吉亚':'Georgia','丹麦':'Denmark','乌克兰':'Ukraine','俄罗斯':'Russia','保加利亚':'Bulgaria','克罗地亚':'Croatia','冰岛':'Iceland','匈牙利':'Hungary','塞尔维亚':'Serbia','奥地利':'Austria','德国':'Germany','意大利':'Italy','拉脱维亚':'Latvia','斯洛文尼亚':'Slovenia','比利时':'Belgium','法国':'France','法国（新喀里多尼亚）':'New Caledonia','法国（法属圭亚那）':'French Guiana','法属圭亚那':'French Guiana','波兰':'Poland','爱尔兰':'Ireland','爱沙尼亚':'Estonia','瑞典':'Sweden','瑞士':'Switzerland','立陶宛':'Lithuania','芬兰':'Finland','英国':'United Kingdom','荷兰':'Netherlands','葡萄牙':'Portugal','西班牙':'Spain','阿尔巴尼亚':'Albania','加纳':'Ghana','南非':'South Africa','塞内加尔':'Senegal','尼日利亚':'Nigeria','摩洛哥':'Morocco','加拿大':'Canada','古巴':'Cuba','墨西哥':'Mexico','尼加拉瓜':'Nicaragua','美国':'United States','哥伦比亚':'Colombia','巴西':'Brazil','智利':'Chile','阿根廷':'Argentina','新西兰':'New Zealand','澳大利亚':'Australia','黑山':'Montenegro','约旦':'Jordan'};
   const catalogue = window.ATLAS_EN || {};
   const names = Object.fromEntries(Object.entries(catalogue).map(([id, record]) => [id, record.name]));
   if (!embedded) {
     const switcher = document.createElement('a');
-    const next = new URL(location.href);
-    if (english) next.searchParams.delete('lang'); else next.searchParams.set('lang','en');
-    switcher.href = next.href;
+    switcher.href = atlasLangTarget(location.href, !english).href;
     switcher.textContent = english ? '中文' : 'EN';
     switcher.style.cssText = 'color:inherit;font-size:12px;white-space:nowrap;margin-left:6px';
     switcher.setAttribute('aria-label',english?'Switch to Chinese':'Switch to English');
     document.querySelector('#header .title-wrap').append(switcher);
     const guide=document.createElement('a');
-    guide.href=english?'routes-en.html':'routes.html';
+    guide.href=english?'/en/routes.html':'/routes.html';
     guide.textContent=english?'Travel guide':'旅行指南';
     guide.style.cssText='display:block;color:inherit;font-size:12px;margin-top:4px;text-decoration:underline;text-underline-offset:3px';
     document.querySelector('#sidebar-header').append(guide);
@@ -139,7 +143,7 @@
     if(accessFilter==='all')next.searchParams.delete('status');else next.searchParams.set('status',accessFilter);
     history.replaceState(history.state,'',next);
     const switcher=document.querySelector('#header .title-wrap a[aria-label^="Switch to"]');
-    if(switcher){const target=new URL(next);if(english)target.searchParams.delete('lang');else target.searchParams.set('lang','en');switcher.href=target.href;}
+    if(switcher){switcher.href=atlasLangTarget(next.href,!english).href;}
     if(floatingVisible)hideFloatingPopup();
     renderList();
   });
@@ -160,7 +164,7 @@
   const title = document.querySelector('#header h1');
   if (title && !embedded) {
     const link = document.createElement('a');
-    link.href = english ? 'en.html' : 'index.html';
+    link.href = english ? '/en/' : '/';
     link.textContent = title.textContent;
     link.title = english ? 'Back to World Prison Museums' : '返回世界监狱博物馆首页';
     link.setAttribute('aria-label', link.title);

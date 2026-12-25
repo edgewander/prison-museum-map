@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script>(function(){var p=new URLSearchParams(location.search);if(p.get("lang")==="en"&&location.pathname.indexOf("/en/")!==0){p.delete("lang");location.replace("/en/atlas.html"+(p.toString()?"?"+p.toString():"")+location.hash);}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>世界监狱博物馆地图</title>
@@ -21,11 +22,35 @@
 <meta name="twitter:description" content="世界监狱博物馆地图：收录 295 处监狱博物馆、旧址、艺术空间与监狱改造住宿，可按地区、目的与资料核验状态筛选，并标记已到访地点。">
 <meta name="twitter:image" content="https://map.prison-art.cn/assets/share/atlas.jpg">
 <link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/atlas.html">
-<link rel="alternate" hreflang="en" href="https://map.prison-art.cn/atlas.html?lang=en">
+<link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/atlas.html">
+<link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/atlas.html">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://map.prison-art.cn/#website",
+   "name": "玩转监狱 · Prison Planet",
+   "alternateName": "Prison Planet",
+   "url": "https://map.prison-art.cn/",
+   "inLanguage": "zh-CN",
+   "description": "从监狱博物馆、旧址、艺术空间到旅宿与城市历史，换一个角度认识世界。",
+   "publisher": {
+    "@id": "https://map.prison-art.cn/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://map.prison-art.cn/#organization",
+   "name": "狱望 PRISON ART",
+   "alternateName": "Prison Planet",
+   "url": "https://prison-art.cn/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://map.prison-art.cn/prison-planet-logo.webp"
+   }
+  },
   {
    "@type": "CollectionPage",
    "@id": "https://map.prison-art.cn/atlas.html#webpage",
@@ -36,11 +61,16 @@
    "isPartOf": {
     "@id": "https://map.prison-art.cn/#website"
    },
-   "primaryImageOfPage": "https://map.prison-art.cn/assets/share/atlas.jpg",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://map.prison-art.cn/assets/share/atlas.jpg"
+   },
    "publisher": {
-    "@type": "Organization",
-    "name": "狱望 PRISON ART",
-    "url": "https://prison-art.cn/"
+    "@id": "https://map.prison-art.cn/#organization"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "世界监狱博物馆"
    }
   },
   {
@@ -1458,12 +1488,13 @@ function showPopup(museum) {
   var imageHtml = museum.image
     ? '<div class="popup-image-wrap"><img src="' + museum.image + '" alt="' + museum.name + '" onerror="this.parentElement.style.display=\'none\'"></div>' : '';
 
+  var atlasEn = document.documentElement.lang === 'en' || window.location.search.indexOf('lang=en') >= 0;
   var sharedEntry = window.PRISON_SHARED && window.PRISON_SHARED.places[String(museum.id)];
   var sharedHtml = sharedEntry && sharedEntry.sections && sharedEntry.sections.length
-    ? '<div class="popup-shared"><strong>' + (window.location.search.indexOf('lang=en') >= 0 ? 'Also in' : '首页栏目') + '</strong>'
+    ? '<div class="popup-shared"><strong>' + (atlasEn ? 'Also in' : '首页栏目') + '</strong>'
       + sharedEntry.sections.map(function(k) {
-          var label = ((window.location.search.indexOf('lang=en') >= 0 ? window.PRISON_SHARED.sectionsEn : window.PRISON_SHARED.sections) || {})[k] || k;
-          return '<a href="index.html#' + k + '">' + label + ' ↗</a>';
+          var label = ((atlasEn ? window.PRISON_SHARED.sectionsEn : window.PRISON_SHARED.sections) || {})[k] || k;
+          return '<a href="' + (atlasEn ? '/en/#' : '/#') + k + '">' + label + ' ↗</a>';
         }).join('') + '</div>'
     : '';
   var content = '<div class="popup-header" style="background:linear-gradient(135deg,#1a1a2e,' + color + ')">' +
@@ -4678,7 +4709,7 @@ function showTravelArticle(id) {
 
   // Full-page overlay same as history articles
   var essay = window.PRISON_ESSAYS && window.PRISON_ESSAYS['travel-' + id];
-  var essayLink = essay ? '<a class="ha-essay-link" href="essays/' + essay.slug + '.html">在独立页面阅读 / 分享 ↗</a>' : '';
+  var essayLink = essay ? '<a class="ha-essay-link" href="/essays/' + essay.slug + '.html">在独立页面阅读 / 分享 ↗</a>' : '';
   var overlay = document.createElement('div');
   overlay.className = 'ha-overlay';
   overlay.id = 'ha-overlay';
@@ -4731,7 +4762,7 @@ function showHistoryArticle(id) {
 
   // Create full-page overlay
   var essay = window.PRISON_ESSAYS && window.PRISON_ESSAYS['history-' + id];
-  var essayLink = essay ? '<a class="ha-essay-link" href="essays/' + essay.slug + '.html">在独立页面阅读 / 分享 ↗</a>' : '';
+  var essayLink = essay ? '<a class="ha-essay-link" href="/essays/' + essay.slug + '.html">在独立页面阅读 / 分享 ↗</a>' : '';
   var overlay = document.createElement('div');
   overlay.className = 'ha-overlay';
   overlay.id = 'ha-overlay';
