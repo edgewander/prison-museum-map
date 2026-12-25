@@ -318,11 +318,16 @@ with sync_playwright() as pw:
   ctx=br.new_context(viewport={'width':width,'height':height})
   ctx.route('**/*',route)
   page=ctx.new_page()
-  for name,home,target in [('stays.html','index.html','**/stays.html'),('/en/stays.html','en/index.html','**/en/stays.html')]:
+  for name,home,target,tag in [('stays.html','index.html','**/stays.html','stays'),('/en/stays.html','en/index.html','**/en/stays.html','stays-en')]:
    page.goto(url.replace('atlas.html',home),wait_until='domcontentloaded')
    page.locator(f'a[href="{name}"]').first.click()
    page.wait_for_url(target)
    assert page.locator('article').count()==24
+   assert page.locator('a.stay-detail-link').count()==24, 'every stay card needs a detail link'
+   detail_prefix='/en/stays/' if tag=='stays-en' else '/stays/'
+   hrefs=page.locator('a.stay-detail-link').evaluate_all('(els)=>els.map(a=>a.getAttribute("href"))')
+   assert all(h.startswith(detail_prefix) and h.endswith('.html') for h in hrefs), (tag, hrefs[:3])
+   assert page.locator(f'#country').count()==1
    assert page.locator('.photo-feature figure').count()==3
    for img in page.locator('.photo-feature img').all():
     img.scroll_into_view_if_needed()
@@ -339,7 +344,7 @@ with sync_playwright() as pw:
    page.select_option('#country','')
    page.select_option('#category','')
    assert page.locator('article:visible').count()==24
-   page.screenshot(path=str(out/f'{name}-{width}.png'),full_page=True)
+   page.screenshot(path=str(out/f'{tag}-{width}.png'),full_page=True)
   ctx.close()
   print(f'PASS {width}: bilingual stays, home links, atlas IDs, combined filters',flush=True)
  # Verify homepage and itinerary language switches preserve section anchors.
