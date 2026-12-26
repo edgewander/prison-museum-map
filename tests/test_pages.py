@@ -113,10 +113,10 @@ for page, (url, lang, zh_url, en_url) in MAIN_PAGES.items():
         assert all(SITE + '/en.html' not in i['item'] for i in items), (page, 'stale en.html breadcrumb')
     if 'stays' in page:
         lst = page_node['mainEntity']
-        assert lst['@type'] == 'ItemList' and lst['numberOfItems'] == 24 and len(lst['itemListElement']) == 24, page
+        assert lst['@type'] == 'ItemList' and lst['numberOfItems'] == 25 and len(lst['itemListElement']) == 25, page
         base = SITE + ('/en/stays/' if lang == 'en' else '/stays/')
         urls = [i['url'] for i in lst['itemListElement']]
-        assert len(set(urls)) == 24 and all(u.startswith(base) and u.endswith('.html') and i['name'] for u, i in zip(urls, lst['itemListElement'])), page
+        assert len(set(urls)) == 25 and all(u.startswith(base) and u.endswith('.html') and i['name'] for u, i in zip(urls, lst['itemListElement'])), page
 print('PASS share metadata + hreflang + JSON-LD on', len(MAIN_PAGES), 'main pages')
 
 # 1b) Legacy English URLs are permanent redirect stubs to the /en/ directory.
@@ -135,9 +135,9 @@ for page, target in REDIRECTS.items():
     assert '<h1' not in h, (page, 'redirect stub should not compete for indexing')
 print('PASS redirect stubs for', len(REDIRECTS), 'legacy English URLs')
 
-# 1c) 24 lodging detail pages per language, each with Hotel/Hostel schema, address, geo and price range.
+# 1c) 25 lodging detail pages per language, each with Hotel/Hostel schema, address, geo and price range.
 STAY_SLUGS = sorted(Path(p).stem for p in re.findall(r'class="stay-detail-link" href="/stays/([a-z0-9-]+)\.html"', read('stays.html')))
-assert len(STAY_SLUGS) == len(set(STAY_SLUGS)) == 24, STAY_SLUGS
+assert len(STAY_SLUGS) == len(set(STAY_SLUGS)) == 25, STAY_SLUGS
 assert sorted(Path(p).stem for p in re.findall(r'class="stay-detail-link" href="/en/stays/([a-z0-9-]+)\.html"', read('en/stays.html'))) == STAY_SLUGS
 for slug in STAY_SLUGS:
     zh_url, en_url = f'{SITE}/stays/{slug}.html', f'{SITE}/en/stays/{slug}.html'
@@ -235,7 +235,7 @@ print('PASS homepage essay links')
 src = read('data/search-index.js')
 idx = json.loads(src[src.index('{'):src.rindex('};') + 1])
 ids = [p['id'] for p in idx['places']]
-assert len(ids) == 294 and len(set(ids)) == 294
+assert len(ids) == 295 and len(set(ids)) == 295
 assert [p['id'] for p in idx['purposes']] == ['all', 'museum', 'heritage', 'merch', 'stay', 'eat', 'other']
 valid = set(p['id'] for p in idx['purposes'])
 for p in idx['places']:
@@ -243,8 +243,8 @@ for p in idx['places']:
     assert p['status'] in ('verified', 'unconfirmed', 'closed'), p
     assert p['name'] and p['en'] and p['country'] and p['region'], p
 counts = {s: sum(1 for p in idx['places'] if p['status'] == s) for s in ('verified', 'unconfirmed', 'closed')}
-assert counts == {'verified': 23, 'unconfirmed': 266, 'closed': 5}, counts
-print('PASS search index 294 places', counts)
+assert counts == {'verified': 24, 'unconfirmed': 266, 'closed': 5}, counts
+print('PASS search index 295 places', counts)
 
 # 6) Light browser check: essay layout at desktop and narrow widths.
 @contextmanager

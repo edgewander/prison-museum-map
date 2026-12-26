@@ -27,7 +27,7 @@ window.PLACE_PAGES = {
 "25": "/places/capic-prison-products-shop.html",
 "26": "/places/former-tenmacho-prison-site.html",
 "27": "/places/museum-meiji-mura.html",
-"28": "/places/former-nara-prison.html",
+"28": "/stays/hoshinoya-nara-prison.html",
 "29": "/places/hiroshima-detention-house-murals.html",
 "30": "/places/former-miike-penal-institution-wall.html",
 "31": "/places/former-urakami-prison-branch-site.html",
@@ -293,7 +293,8 @@ window.PLACE_PAGES = {
 "292": "/places/former-prison-at-nis-fortress.html",
 "293": "/places/bunkart-2.html",
 "294": "/places/gjirokaster-castle-former-prison-and-arms-museum.html",
-"295": "/places/former-jusovaca-prison.html"
+"295": "/places/former-jusovaca-prison.html",
+"296": "/places/prison-park-bogambara-by-laksam-kandy.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -513,12 +514,12 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "28": {
-"zh": "奈良少年刑务所",
-"en": "Former Nara Prison",
+"zh": "奈良少年刑务所（虹夕诺雅 奈良监狱）",
+"en": "HOSHINOYA Nara Prison (Former Nara Prison)",
 "country_zh": "日本",
 "country_en": "Japan",
-"type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
 },
 "29": {
 "zh": "广岛拘置役外墙壁画",
@@ -2645,6 +2646,14 @@ window.PLACE_INFO = {
 "en": "Former Jusovača Prison",
 "country_zh": "黑山",
 "country_en": "Montenegro",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"296": {
+"zh": "康提博甘巴拉监狱旁餐厅（Prison Park Bogambara by Laksam）",
+"en": "Prison Park Bogambara by Laksam (Kandy)",
+"country_zh": "斯里兰卡",
+"country_en": "Sri Lanka",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site"
 }

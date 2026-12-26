@@ -31,7 +31,7 @@
   var LIMIT = 48;
   var TEXT = en ? {
     found: function (n, total) { return n + ' of ' + total + ' places'; },
-    idle: '294 places. Search a country, region or city, or choose a purpose above.',
+    idle: '295 places. Search a country, region or city, or choose a purpose above.',
     more: function (shown, total) { return 'Showing the first ' + shown + ' of ' + total + ' places — refine your search.'; },
     empty: 'No matching places. Try a country or city name, or switch the purpose back to All.',
     popular: 'Browse by destination',

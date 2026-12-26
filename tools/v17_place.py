@@ -181,11 +181,11 @@ def experience_links(entry, lang, shared_sections, extra=()):
         out.append((label, href))
     if not out:
         if entry.get('type') == 'hotel':
-            out.append(('住在监狱：全部 24 处住宿清单' if is_zh else 'Staying in prison: all 24 stays',
+            out.append(('住在监狱：全部 25 处住宿清单' if is_zh else 'Staying in prison: all 25 stays',
                         '/stays.html' if is_zh else '/en/stays.html'))
         out.append(('在首页看精选体验' if is_zh else 'Ways to play on the homepage',
                     '/#discover' if is_zh else '/en/#discover'))
-        out.append(('全部 294 处地点目录' if is_zh else 'All 294 places',
+        out.append(('全部 295 处地点目录' if is_zh else 'All 295 places',
                     '/places.html' if is_zh else '/en/places.html'))
     seen, uniq = set(), []
     for label, href in out:
@@ -248,7 +248,7 @@ def same_type_block(entry, entries, lang, limit=6):
 
 
 def same_stay_block(entry, entries, lang, limit=6):
-    """Same-type block for the 24 reviewed stay pages (entries built by load_entries)."""
+    """Same-type block for the 25 reviewed stay pages (entries built by load_entries)."""
     is_zh = lang == 'zh'
     cc = entry.get('country_code')
     others = [o for o in entries if o['id'] != entry['id']]

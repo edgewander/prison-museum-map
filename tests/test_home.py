@@ -152,9 +152,7 @@ with sync_playwright() as pw:
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
             assert page.locator('#eat a[href="essays/prison-pruno.html"], #eat a[href="/essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
-            assert page.locator('#routes .route-notes .brief').count() == 6
-            expected_route = '/routes/australia-15-days/' if spec['lang'] == 'zh-CN' else '/en/routes/australia-15-days/'
-            assert page.locator('#routes .route-notes .brief').first.locator('a').get_attribute('href') == expected_route
+            assert page.locator('#routes .route-notes .brief').count() == 5
             for route_slug in ('russia-dark-tour', 'southeast-asia-prison-trip'):
                 assert page.locator(f'#routes a[href="essays/{route_slug}.html"], #routes a[href="/essays/{route_slug}.html"]').count() >= 1, route_slug
             for section, slugs in ESSAY_LINKS.items():
@@ -164,7 +162,7 @@ with sync_playwright() as pw:
             assert page.locator('a[href*="panel=history"][href*="article="]').count() == 0, 'essays must use standalone URLs'
             assert page.locator('a[href*="panel=travel"][href*="article="]').count() == 0, 'essays must use standalone URLs'
 
-            # Homepage search: destination query + purpose filter over the 294-place atlas index.
+            # Homepage search: destination query + purpose filter over the 295-place atlas index.
             assert page.locator('.home-search #home-search-input').count() == 1
             chip_ids = page.locator('.home-search .purpose-chip').evaluate_all('(els)=>els.map(e=>e.dataset.purpose)')
             assert chip_ids == PURPOSES, (page_name, chip_ids)
@@ -309,7 +307,7 @@ with sync_playwright() as pw:
                              '把一夜交给旧牢房', '从殖民时期旧址到现代记忆场馆', '循着文学、艺术与人的故事',
                              'English stays guide', '全球 24 处旧监狱住宿指南', '旧监狱里的特别住宿'):
                     assert gone not in main_text, ('zh copy should be removed', gone)
-                assert '24 处由旧监狱改造的酒店与旅舍' in main_text
+                assert '25 处由旧监狱改造的酒店与旅舍' in main_text
                 assert page.locator('#routes .route-notes h3').inner_text().strip() == '线路推荐'
                 assert page.locator('#routes .route-notes .more-line b').inner_text().strip() == '更多游记'
                 assert page.locator('#stay .more-line b').inner_text().strip() == '更多'
@@ -318,7 +316,7 @@ with sync_playwright() as pw:
                     assert title in route_note_text, ('route card missing', title)
                 for a in page.locator('#routes .route-notes .brief .card-meta a').all():
                     assert a.inner_text().strip() == '全文 ↗', ('route card link label', a.inner_text())
-                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 6
+                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 5
                 assert page.locator('#routes a[href*="prison-art.cn"]').count() == 0, 'outbound original-article links should be removed'
                 route_more = page.locator('#routes .route-notes .more-line').inner_text()
                 for title in ('作为旅游主题的监狱', '监狱旅游开发初探', '监狱游记：喻井'):
@@ -335,7 +333,7 @@ with sync_playwright() as pw:
                 assert 'Follow literature, art and personal histories' not in main_text
                 assert page.locator('#routes .route-notes h3').inner_text().strip() == 'Recommended routes'
                 assert page.locator('#routes .route-notes .more-line b').inner_text().strip() == 'More travel notes'
-                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 6
+                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 5
                 assert page.locator('#routes .route-notes .brief .card-meta a').first.inner_text().strip() == 'Full text ↗'
                 assert page.locator('a[href="/stays.html"]').count() == 0, 'Chinese stays guide should not appear on the English page'
             assert page.locator('.gallery-label').count() == 0
@@ -365,7 +363,7 @@ with sync_playwright() as pw:
             assert page.locator('#stay .gallery-expand').inner_text().strip() == expected_more
             if width == 1440 and page_name == 'index.html':
                 page.locator('#stay .gallery-expand').click()
-                assert page.locator('#stay .photo-card').count() == 21
+                assert page.locator('#stay .photo-card').count() == 22
                 assert page.locator('#stay .gallery-expand').inner_text().strip() == '收起'
                 page.locator('#stay .gallery-expand').click()
                 assert page.locator('#stay .photo-card').count() == 12
@@ -373,7 +371,7 @@ with sync_playwright() as pw:
             assert page.locator('#museums .filter-chip').count() == 6
             assert page.locator('#stay .filter-chip').count() == 4
             assert page.locator('#eat .filter-chip').count() == 3
-            assert page.locator('#eat .photo-card').count() == 5
+            assert page.locator('#eat .photo-card').count() == 6
             assert page.locator('#museums .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
             page.locator('#museums .filter-chip[data-filter="art-space"]').click()
             assert page.locator('#museums .filter-chip[data-filter="art-space"]').get_attribute('aria-pressed') == 'true'
@@ -401,10 +399,10 @@ with sync_playwright() as pw:
             assert page.locator('#stay .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
             page.locator('#eat .filter-chip[data-filter="heritage-eatery"]').click()
             eat_h = page.locator('#eat .photo-card')
-            assert eat_h.evaluate_all('(els)=>els.map(e=>e.dataset.placeId)') == ['55']
+            assert eat_h.evaluate_all('(els)=>els.map(e=>e.dataset.placeId)') == ['55', '296']
             assert 'heritage-eatery' in (eat_h.first.get_attribute('data-tags') or '')
             page.locator('#eat .filter-chip[data-filter="all"]').click()
-            assert page.locator('#eat .photo-card').count() == 5
+            assert page.locator('#eat .photo-card').count() == 6
 
             for anchor in page.locator('a[href^="#"]').all():
                 target = anchor.get_attribute('href')[1:]

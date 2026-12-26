@@ -119,12 +119,12 @@ def stay_card_text(ctx, mid):
 # --------------------------------------------------------------------------- guides
 
 def body_hotels(ctx):
-    stays = [ctx.by_id[i] for i in [219, 226, 204, 173, 175, 174, 183, 106, 112, 143, 140, 78, 148, 185, 192, 187, 184, 74, 120, 118, 280, 273, 282, 267] if i in ctx.by_id]
+    stays = [ctx.by_id[i] for i in [219, 226, 204, 173, 175, 174, 183, 106, 112, 143, 140, 78, 148, 185, 192, 187, 184, 74, 120, 118, 280, 273, 282, 267, 28] if i in ctx.by_id]
     extra = ctx.pick([186, 160, 121])
     out = [h2('What a prison hotel actually is')]
     out.append(p('Most properties in this guide occupy real prisons, remand centres or courthouses with detention rooms. Developers usually keep the outer walls, landings and cell doors and rebuild the interiors as rooms; a few preserve whole wings as they were. What changes is everything else — lighting, plumbing, mattress, breakfast.'))
     out.append(p('A small number of places borrow the look without the history. Alcatraz Jail Hostel in Tbilisi, listed further down, is prison-themed rather than a former prison, and the catalogue marks it that way.'))
-    out.append(h2(f'24 stays in former prisons'))
+    out.append(h2(f'25 stays in former prisons'))
     cards_html = []
     for e in stays:
         s = ctx.stays.get(e['id'])
@@ -132,7 +132,7 @@ def body_hotels(ctx):
         cards_html.append(card(e, ctx, text=text, more='Stay details →', eyebrow=f"{s['city_en']} · {s['country_en']}" if s else None))
     out.append('<ul class="cards">' + ''.join(cards_html) + '</ul>')
     out.append(h2('More lodging in old detention buildings'))
-    out.append(p('Three further lodging entries sit in the catalogue outside the 24 reviewed stays above: two converted institutions and one themed hostel.'))
+    out.append(p('Three further lodging entries sit in the catalogue outside the 25 reviewed stays above: two converted institutions and one themed hostel.'))
     out.append(cards(extra, ctx))
     out.append(h2('What to check before you book'))
     out.append('<ul class="steps">'
@@ -141,7 +141,7 @@ def body_hotels(ctx):
                '<li><strong>Allow time for the history.</strong> Several stays sit inside or beside museums and heritage tours — Fremantle Prison, Karosta, Långholmen and FÆNGSLET in Horsens among them — so the building is more than a bed.</li>'
                '<li><strong>Check the status label.</strong> A few entries are marked Closed or To confirm; the label is on every stay and place page.</li></ul>')
     out.append(note_html(
-        f'<p>Browse all 24 stays with prices and research dates in the {link("/en/stays.html", "staying-in-prison guide")}, '
+        f'<p>Browse all 25 stays with prices and research dates in the {link("/en/stays.html", "staying-in-prison guide")}, '
         f'see {link("/en/guides/former-prisons-reimagined.html", "how former prisons are reused")} or read '
         f'{link("/en/guides/prison-experiences.html", "prison experiences beyond sleeping")}. '
         f'The full catalogue sits in the {link("/en/places.html", "A–Z place directory")}.</p>'))
@@ -166,7 +166,7 @@ def body_museums(ctx):
         f'<p>Related: {link("/en/guides/prison-tourism-guide.html", "Prison Tourism Guide")} · '
         f'{link("/en/guides/former-prisons-you-can-visit.html", "Former Prisons You Can Visit")} · '
         f'{link("/en/guides/prison-architecture.html", "Prison Architecture")} · '
-        f'{link("/en/places.html", "All 294 places by country")}</p>'))
+        f'{link("/en/places.html", "All 295 places by country")}</p>'))
     return ''.join(out), [233, 241, 43, 24, 138, 102]
 
 
@@ -204,7 +204,7 @@ def body_tourism(ctx):
     out.append(p('Eastern State Penitentiary and Alcatraz in the United States, Robben Island in South Africa, Tuol Sleng in Cambodia, Hỏa Lò in Hanoi and The Liberty Hotel in Boston cover the range: a vast cell block museum, an island prison, a memorial, a city jail and a hotel room in a former jail.'))
     out.append(cards(ctx.pick([233, 241, 197, 43, 53, 219]), ctx))
     out.append(note_html(
-        f'<p>Next: {link("/en/places.html", "browse all 294 places")} · '
+        f'<p>Next: {link("/en/places.html", "browse all 295 places")} · '
         f'{link("/en/routes.html", "prison travel itineraries")} · '
         f'{link("/en/stories.html", "field notes and prison architecture essays")} · '
         f'{link("/en/guides.html", "all guides")}</p>'))
@@ -216,7 +216,7 @@ def body_visit(ctx):
     out = [h2('Where to start: 18 former prisons worth planning a trip around')]
     out.append(p('This short list spans six continents and several kinds of site: a federal penitentiary on a rocky island, a Pennsylvania reformatory that became a museum of punishment, a Dublin gaol tied to Irish independence, a Nazi camp memorial, a Cambodian security prison, Meiji-era brick cell wings in Japan and a Tasmanian convict station. Each links to its place page for address, coordinates and recorded visiting details.'))
     out.append(cards(featured, ctx))
-    out.append(h2('Browse all 294 places by region and country'))
+    out.append(h2('Browse all 295 places by region and country'))
     out.append(p('Every country in the catalogue is listed below with its number of entries. Countries with four or more places have their own guide; the rest open at their section of the directory.'))
     by_region = {}
     for g in ctx.groups:
@@ -234,7 +234,7 @@ def body_visit(ctx):
                 chips.append(f'<li><a href="/en/places.html#country-{g["slug"]}">{esc(g["en"])} <span>{g["count"]}</span></a></li>')
         out.append('<ul class="chip-row">' + ''.join(chips) + '</ul>')
     out.append(h2('Closed or restricted sites in the catalogue'))
-    out.append(p('Not every story ends at a ticket desk. Five entries are marked Closed — among them the former Bogambara Prison in Kandy, Napier Prison in New Zealand and the Jusovača prison in Podgorica — because the site is shut, under construction or no longer standing. Others are exterior-only or restricted: the former Penjara in Surabaya is not publicly open, Nusa Kambangan is a working prison island, and the Presidio Modelo advises confirming access. Check the badge on each place page before you build a day around it.'))
+    out.append(p('Not every story ends at a ticket desk. Five entries are marked Closed — among them the former Bogambara Prison in Kandy (again an operating prison since 2026, so closed to visitors), Napier Prison in New Zealand and the Jusovača prison in Podgorica — because the site is shut, under construction or no longer standing. Others are exterior-only or restricted: the former Penjara in Surabaya is not publicly open, Nusa Kambangan is a working prison island, and the Presidio Modelo advises confirming access. Check the badge on each place page before you build a day around it.'))
     out.append(note_html(
         f'<p>Go deeper: {link("/en/guides/prison-museums.html", "Prison Museums Around the World")} · '
         f'{link("/en/guides/prison-architecture.html", "Prison Architecture")} · '
@@ -292,10 +292,10 @@ def body_experiences(ctx):
         stays.append(card(e, ctx, text=clip(s['lead_en'], 128) if s else None, more='Stay details →', eyebrow=f"{s['city_en']} · {s['country_en']}" if s else None))
     out.append('<ul class="cards">' + ''.join(stays) + '</ul>')
     out.append(h2('Eat and drink in old detention buildings'))
-    out.append(p('Food has become one of the most visible ways former prisons re-enter city life. In Kuala Lumpur the surviving gate of Pudu Prison frames a modern bakery and café, CHEF KECIK, at LaLaport — the prison itself was largely demolished for the mall, and the prisoners’ original long mural no longer survives. In Boston, the Liberty Hotel keeps the central atrium and ironwork of the former Charles Street Jail, with the old jail’s iron bars framing its restaurant. Several other stays, including Het Arresthuis in Roermond and The Fallon in Alkmaar, retain cell doors and galleries around their public rooms.'))
-    out.append(cards(ctx.pick([55, 219]), ctx))
+    out.append(p('Food has become one of the most visible ways former prisons re-enter city life. In Kuala Lumpur the surviving gate of Pudu Prison frames a modern bakery and café, CHEF KECIK, at LaLaport — the prison itself was largely demolished for the mall, and the prisoners’ original long mural no longer survives. In Boston, the Liberty Hotel keeps the central atrium and ironwork of the former Charles Street Jail, with the old jail’s iron bars framing its restaurant. Several other stays, including Het Arresthuis in Roermond and The Fallon in Alkmaar, retain cell doors and galleries around their public rooms. In Kandy, Prison Park by Laksam sits outside the walls of Bogambara Prison, which returned to service as a working prison in 2026, so the restaurant can be visited without entering the prison.'))
+    out.append(cards(ctx.pick([55, 219, 296]), ctx))
     out.append(h2('Tours that go beyond the display case'))
-    out.append(p('A number of sites programme visits that differ from the standard walk-through. Hỏa Lò Prison Museum in Hanoi lists an evening tour on Fridays to Sundays, with advance booking. The White Terror Jing-Mei Memorial Park in New Taipei runs guided tours at fixed times. Former Nara Prison reopened as a museum on 27 April 2026, with timed reservations for its central guard station. At Karosta Prison Hotel in Liepāja you can book staged prison-themed experiences alongside accommodation, and Iksan Prison Film Set in Korea, built in 2005 for the film Holiday, rents costumes for about KRW 2,000.'))
+    out.append(p('A number of sites programme visits that differ from the standard walk-through. Hỏa Lò Prison Museum in Hanoi lists an evening tour on Fridays to Sundays, with advance booking. The White Terror Jing-Mei Memorial Park in New Taipei runs guided tours at fixed times. The Former Nara Prison now holds both the Nara Prison Museum, opened on 27 April 2026 with timed reservations for its central guard station, and HOSHINOYA Nara Prison, a 48-suite hotel that opened on 25 June 2026. At Karosta Prison Hotel in Liepāja you can book staged prison-themed experiences alongside accommodation, and Iksan Prison Film Set in Korea, built in 2005 for the film Holiday, rents costumes for about KRW 2,000.'))
     out.append(compact(ctx.pick([53, 20, 28, 118, 33]), ctx))
     out.append(h2('Rodeos, massage and prison-made goods'))
     out.append(p('Some of the best-known prison experiences are public programmes rather than heritage displays. The Angola Prison Rodeo in Louisiana is a public event held at the operating Louisiana State Penitentiary, listed at about USD 20 per person in the catalogue; it is an event, not a museum, and visitors should think about its context in correctional labour and prison life. In Chiang Mai, the Women’s Correctional Massage Programme began in 2008 as vocational training for women in custody and formerly offered a walk-in service — confirm current arrangements before you go. In Tokyo, the CAPIC Prison Products Shop sells woodwork, textiles and household goods made in Japanese prisons.'))
@@ -306,8 +306,8 @@ def body_experiences(ctx):
         f'<p>Related: {link("/en/guides/prison-hotels.html", "Prison Hotels Around the World")} · '
         f'{link("/en/guides/former-prisons-reimagined.html", "Former Prisons Reimagined")} · '
         f'{link("/en/guides/prison-tourism-guide.html", "Prison Tourism Guide")} · '
-        f'{link("/en/stays.html", "all 24 reviewed stays")}</p>'))
-    return ''.join(out), [219, 204, 118, 148, 55, 53, 253, 45, 33]
+        f'{link("/en/stays.html", "all 25 reviewed stays")}</p>'))
+    return ''.join(out), [219, 204, 118, 148, 55, 53, 253, 45, 33, 296]
 
 
 def body_reimagined(ctx):
@@ -341,7 +341,7 @@ GUIDES = {
     'prison-hotels': {
         'title': 'Prison Hotels Around the World: Sleep in a Former Jail | Prison Planet',
         'h1': 'Prison Hotels Around the World',
-        'meta': "From Boston's Charles Street Jail to Helsinki's county prison, 24 hotels and hostels let you stay in original cell blocks. See where they are and what to check.",
+        'meta': "From Boston's Charles Street Jail to Helsinki's county prison, 25 hotels and hostels let you stay in original cell blocks. See where they are and what to check.",
         'lead': 'Sleeping in a former prison is one of the most direct ways to feel the scale of these buildings: the galleries, the cell doors and the long corridors are still there, even if the mattress and the bathroom are new.',
         'eyebrow': 'Prison stays · Guide',
         'body': body_hotels,
@@ -363,9 +363,9 @@ GUIDES = {
         'body': body_tourism,
     },
     'former-prisons-you-can-visit': {
-        'title': 'Former Prisons You Can Visit: 294 Sites Around the World | Prison Planet',
+        'title': 'Former Prisons You Can Visit: 295 Sites Around the World | Prison Planet',
         'h1': 'Former Prisons You Can Visit',
-        'meta': 'From Alcatraz and Eastern State to Kilmainham Gaol, Robben Island and Port Arthur: browse 294 former prisons, museums and memorials by region and country.',
+        'meta': 'From Alcatraz and Eastern State to Kilmainham Gaol, Robben Island and Port Arthur: browse 295 former prisons, museums and memorials by region and country.',
         'lead': 'Hundreds of former prisons are open to the public in some form — as museums, memorials, ruins you can walk around, or hotels and arts centres. This page picks out places to start and shows where to browse the rest.',
         'eyebrow': 'Heritage sites · Guide',
         'body': body_visit,
@@ -457,10 +457,10 @@ COUNTRY_COPY = {
     },
     'japan': {
         'h1': 'Prison Museums and Former Prisons in Japan',
-        'meta': '8 prison museums and former prison sites in Japan, including Abashiri Prison Museum, Meiji-Mura, the reopened Former Nara Prison and Tokyo’s Tenmachō site.',
+        'meta': '8 entries in Japan: Abashiri Prison Museum, Meiji-Mura, the former Nara Prison — now a hotel and prison museum — and Tokyo’s Tenmachō site.',
         'paras': [
             'Japan’s eight entries span the Meiji era to the present. Abashiri Prison Museum in Hokkaido reassembles historic prison buildings near Lake Abashiri and recalls the role of penal labour in settling the north; Museum Meiji-Mura in Aichi preserves Kanazawa Prison’s central guardhouse and cells among relocated Meiji architecture.',
-            'The Former Nara Prison, completed in 1908 with red-brick walls and five radiating cell wings, reopened as a museum on 27 April 2026 with timed reservations. In Tokyo, the Former Tenmachō Prison Site marks the Tokugawa shogunate’s Edo prison in Nihonbashi, while the CAPIC shop in Nakano sells goods made in Japanese prisons. Smaller records include the Former Miike wall in Omuta, murals at the Hiroshima Detention House and the Urakami site in Nagasaki.',
+            'The Former Nara Prison, completed in 1908 with red-brick walls and five radiating cell wings, reopened in 2026: the Nara Prison Museum opened on 27 April with timed reservations, and on 25 June the building also became HOSHINOYA Nara Prison, a 48-suite hotel. In Tokyo, the Former Tenmachō Prison Site marks the Tokugawa shogunate’s Edo prison in Nihonbashi, while the CAPIC shop in Nakano sells goods made in Japanese prisons. Smaller records include the Former Miike wall in Omuta, murals at the Hiroshima Detention House and the Urakami site in Nagasaki.',
         ],
     },
     'poland': {
@@ -545,9 +545,9 @@ COUNTRY_COPY = {
     },
     'sri-lanka': {
         'h1': 'Prison Museums and Former Prisons in Sri Lanka',
-        'meta': '4 prison-history sites in Sri Lanka: Bogambara Prison in Kandy, Rajasinha’s prison cell in Colombo, the Ehelepola Walawwa museum and a Colombo maritime museum.',
+        'meta': '5 entries in Sri Lanka: Bogambara Prison in Kandy, again a working prison, the Prison Park restaurant just outside its walls, and three prison-history leads.',
         'paras': [
-            'Sri Lanka’s entries are a mixture of confirmed sites and open questions. The Former Bogambara Prison in Kandy opened in 1876 under British rule and closed in 2014; plans for cultural reuse have stalled, and the catalogue does not recommend it as an open attraction. The Ehelepola Walawwa Wax Museum in Kandy occupies an aristocratic residence later used as a remand prison.',
+            'Sri Lanka’s five entries mix a working prison, a restaurant and visitor sites. The Former Bogambara Prison in Kandy opened in 1876 under British rule and closed in 2014; in July 2026 a gazette re-established it as a working prison and transfers began on 27 September, so the prison itself is closed to visitors. Just outside its walls, Prison Park by Laksam serves Sri Lankan and Western dishes and needs no prison visit. The Ehelepola Walawwa Wax Museum in Kandy occupies an aristocratic residence later used as a remand prison.',
             'In Colombo, the Rajasinha Guard / King’s Prison Cell in the Fort district and the Port Maritime Museum are both recorded as prison-history leads whose detailed history and visiting arrangements remain unconfirmed.',
         ],
     },
@@ -681,7 +681,7 @@ def write_guide(slug, spec, ctx, cards_made):
         f'<p class="hub-lead">{esc(spec["lead"])}</p>'
         + body +
         related_guides_html(slug) +
-        f'<div class="stay-actions"><a href="/en/places.html">← All 294 places</a>'
+        f'<div class="stay-actions"><a href="/en/places.html">← All 295 places</a>'
         f'<a href="/en/guides.html">All guides</a></div>'
     )
     html_out = page_shell(spec['title'], spec['meta'], share, main_html, crumbs, nodes)
@@ -713,7 +713,7 @@ def write_guides_index(ctx, cards_made):
         crumbs_html(crumbs) +
         '<p class="stay-eyebrow">Guides · Prison Planet</p>'
         '<h1>Prison Travel Guides</h1>'
-        '<p class="hub-lead">Seven editorial guides to prison travel, each built on the same 294-place catalogue: where to sleep in a former prison, which museums to prioritise, how prisons are designed, and how to visit with care.</p>'
+        '<p class="hub-lead">Seven editorial guides to prison travel, each built on the same 295-place catalogue: where to sleep in a former prison, which museums to prioritise, how prisons are designed, and how to visit with care.</p>'
         '<h2>Theme guides</h2>'
         '<ul class="cards">' + ''.join(cards_html) + '</ul>'
         '<h2>Country guides</h2>'
@@ -722,7 +722,7 @@ def write_guides_index(ctx, cards_made):
         '<h2>City guides</h2>'
         '<p>Short guides to cities with at least two entries in the atlas.</p>'
         '<ul class="chip-row">' + city_chips + '</ul>'
-        '<div class="stay-actions"><a href="/en/places.html">← All 294 places</a><a href="/en/atlas.html">Open the map</a></div>'
+        '<div class="stay-actions"><a href="/en/places.html">← All 295 places</a><a href="/en/atlas.html">Open the map</a></div>'
     )
     nodes = [
         {'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': title, 'description': meta,
@@ -767,7 +767,7 @@ def write_country(group, ctx, cards_made):
         '<ul class="chip-row">' +
         ''.join(f'<li><a href="/en/guides/{g}.html">{esc(GUIDE_TITLES[g][0])}</a></li>' for g in GUIDE_ORDER) +
         '</ul>' +
-        '<div class="stay-actions"><a href="/en/places.html">← All 294 places</a><a href="/en/places.html#country-' + slug + '">Directory entry</a></div>'
+        '<div class="stay-actions"><a href="/en/places.html">← All 295 places</a><a href="/en/places.html#country-' + slug + '">Directory entry</a></div>'
     )
     nodes = [
         {'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': copy['h1'], 'description': meta,
@@ -817,7 +817,7 @@ def write_city(city, ctx, cards_made):
         (f'<li><a href="/en/countries/{country["slug"]}.html">{esc(country["en"])} guide</a></li>' if country['slug'] in ctx.hub_slugs else '') +
         ''.join(f'<li><a href="/en/cities/{c["slug"]}.html">{esc(c["name"])}</a></li>' for c in ctx.cities if c['slug'] != slug) +
         '</ul>' +
-        '<div class="stay-actions"><a href="/en/places.html">← All 294 places</a><a href="/en/guides.html">All guides</a></div>'
+        '<div class="stay-actions"><a href="/en/places.html">← All 295 places</a><a href="/en/guides.html">All guides</a></div>'
     )
     nodes = [
         {'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': h1, 'description': meta,

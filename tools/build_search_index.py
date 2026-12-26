@@ -52,7 +52,7 @@ PURPOSES = [
 ]
 
 # Shared registry: a former prison turned hotel with a restaurant is stay + eat.
-EAT_PLACES = {55, 106, 140, 173, 185, 192, 219}
+EAT_PLACES = {55, 106, 140, 173, 185, 192, 219, 296}
 MERCH_PLACES = {11, 23, 25}
 EXTRA_MUSEUMS = {103, 132, 135, 136, 233, 272}
 EXTRA_OTHER = {147}
@@ -121,7 +121,7 @@ def main():
         })
     counts = Counter(p for place in places for p in place['purpose'])
     payload = {
-        'generated': '2026-12-25',
+        'generated': '2026-12-27',
         'purposes': [{'id': pid, 'zh': zh, 'en': en, 'count': len(places) if pid == 'all' else counts.get(pid, 0)}
                      for pid, zh, en in PURPOSES],
         'places': places,

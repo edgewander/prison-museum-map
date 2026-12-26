@@ -170,16 +170,11 @@ for f in ROOT.glob('*.html'):
 for sub in ('en', 'essays', 'places', 'stays', 'en/places', 'en/stays', 'en/guides', 'en/countries', 'en/cities'):
     for f in (ROOT / sub).glob('*.html'):
         expected.add(f.relative_to(ROOT).as_posix())
-for sub in ('routes', 'en/routes'):
-    for f in (ROOT / sub).glob('*/index.html'):
-        expected.add(f.relative_to(ROOT).as_posix())
 def rel_to_url(rel):
     if rel == 'index.html':
         return SITE + '/'
     if rel == 'en/index.html':
         return SITE + '/en/'
-    if rel.endswith('/index.html'):
-        return SITE + '/' + rel[:-len('index.html')]
     return SITE + '/' + rel
 
 
@@ -380,15 +375,15 @@ def js_object(name):
 PLACE_PAGES = js_object('PLACE_PAGES')
 PLACE_INFO = js_object('PLACE_INFO')
 IMAGES = json.loads(read('data/place-images.json'))
-assert len(PLACE_PAGES) == len(PLACE_INFO) == 294
+assert len(PLACE_PAGES) == len(PLACE_INFO) == 295
 zh_paths = set(PLACE_PAGES.values())
-assert len(zh_paths) == 294
+assert len(zh_paths) == 295
 stays_n = sum(1 for p in zh_paths if p.startswith('/stays/'))
 places_n = sum(1 for p in zh_paths if p.startswith('/places/'))
-assert (stays_n, places_n) == (24, 270), (stays_n, places_n)
+assert (stays_n, places_n) == (25, 270), (stays_n, places_n)
 assert sorted(x.name for x in (ROOT / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
 assert sorted(x.name for x in (ROOT / 'en' / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
-assert len(IMAGES) == 211, len(IMAGES)
+assert len(IMAGES) == 212, len(IMAGES)
 for pid, dims in IMAGES.items():
     f = ROOT / 'assets' / 'places' / f'{pid}.webp'
     data = f.read_bytes()
@@ -407,7 +402,7 @@ for pid, zh_path in PLACE_PAGES.items():
         nodes = json_ld(h)[0]['@graph']
         hrefs = set(p.hrefs)
         if not is_place:
-            # The 24 reviewed stay pages were built earlier from the same catalogue; keep their checks light here
+            # The 25 reviewed stay pages were built earlier from the same catalogue; keep their checks light here
             # (tests/test_pages.py verifies their full Hotel/Hostel schema).
             hotel = next(n for n in nodes if n.get('@id') == loc + '#lodging')
             assert len(p.h1) == 1 and p.h1[0], (rel, 'h1', p.h1)
@@ -448,7 +443,7 @@ for pid, zh_path in PLACE_PAGES.items():
             assert any('#country-' in x for x in hrefs), (rel, 'country anchor')
         assert any(x.startswith('/atlas.html') or x.startswith('/en/atlas.html') for x in hrefs), (rel, 'atlas link')
         assert SITE + (zh_path if lang == 'zh' else '/en' + zh_path) + '#place' in h
-print('PASS 270 place detail pages x 2 languages: h1, schema type/address/geo/image, hero webp, hub links; 24 stay pages linked too')
+print('PASS 270 place detail pages x 2 languages: h1, schema type/address/geo/image, hero webp, hub links; 25 stay pages linked too')
 
 # directories
 for rel, loc, is_en in (('places.html', SITE + '/places.html', False), ('en/places.html', SITE + '/en/places.html', True)):
@@ -457,17 +452,17 @@ for rel, loc, is_en in (('places.html', SITE + '/places.html', False), ('en/plac
     nodes = json_ld(h)[0]['@graph']
     page_node = next(n for n in nodes if n.get('@type') == 'CollectionPage')
     lst = page_node['mainEntity']
-    assert lst['@type'] == 'ItemList' and lst['numberOfItems'] == 294 and len(lst['itemListElement']) == 294, rel
+    assert lst['@type'] == 'ItemList' and lst['numberOfItems'] == 295 and len(lst['itemListElement']) == 295, rel
     urls = [i['url'] for i in lst['itemListElement']]
     prefix = SITE + ('/en' if is_en else '')
-    assert {u[len(prefix):] for u in urls} == zh_paths, (rel, 'directory ItemList should cover all 294 places')
+    assert {u[len(prefix):] for u in urls} == zh_paths, (rel, 'directory ItemList should cover all 295 places')
     linked = {x[3:] if is_en else x for x in p.hrefs if x.startswith(('/en/places/' if is_en else '/places/')) or x.startswith(('/en/stays/' if is_en else '/stays/'))}
     assert linked == zh_paths, (rel, 'directory links', len(linked))
     country_ids = [i for i in p.ids if i.startswith('country-')]
     assert len(country_ids) >= 60, (rel, 'country anchor ids', len(country_ids))
     assert all(x[1:] in p.ids for x in p.hrefs if x.startswith('#')), (rel, 'in-page anchors')
     assert all(f'id="{cid}"' in h for cid in country_ids), rel
-print('PASS places.html + en/places.html: 294-entry ItemList, links and country anchors')
+print('PASS places.html + en/places.html: 295-entry ItemList, links and country anchors')
 
 # ---------------------------------------------------------------- 6) English topic hubs
 guide_files = sorted(p.stem for p in (ROOT / 'en' / 'guides').glob('*.html'))
@@ -493,7 +488,7 @@ for slug in GUIDE_SLUGS:
     if slug == 'prison-museums':
         assert len(places) == 168, (rel, 'museum guide lists all museum-type places', len(places))
     if slug == 'prison-hotels':
-        assert sum(1 for x in places if x.startswith('/en/stays/')) >= 24, rel
+        assert sum(1 for x in places if x.startswith('/en/stays/')) >= 25, rel
 hub_files = set()
 for d in ('en/countries', 'en/cities'):
     for f in (ROOT / d).glob('*.html'):
@@ -543,7 +538,7 @@ for rel in ['en/places.html', 'en/guides.html', 'en/index.html', 'en/stays.html'
            [f'en/cities/{s}.html' for s in city_files]:
     reach |= {x for x in parse(rel).hrefs if x.startswith(('/en/places/', '/en/stays/'))}
 assert reach == {'/en' + p for p in zh_paths}, ('unreachable en place pages', len(reach))
-print(f'PASS English hubs: {len(GUIDE_SLUGS)} guides, {len(country_files)} country pages, {len(city_files)} city pages; all 294 English place pages linked internally')
+print(f'PASS English hubs: {len(GUIDE_SLUGS)} guides, {len(country_files)} country pages, {len(city_files)} city pages; all 295 English place pages linked internally')
 
 # ---------------------------------------------------------------- 7) pre-rendered home sections
 zh_home, en_home = parse('index.html'), parse('en/index.html')

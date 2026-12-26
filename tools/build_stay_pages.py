@@ -1,7 +1,7 @@
 """Build standalone stay pages (zh + en) and link the listing cards to them.
 
 Sources of truth:
-- stays.html / en/stays.html: the 24 reviewed accommodation cards (photo, lead, source, date).
+- stays.html / en/stays.html: the 25 reviewed accommodation cards (photo, lead, source, date).
 - atlas.html runtime data: name, address, coordinates, price snapshot, description, English copy.
 
 Outputs:
@@ -50,6 +50,7 @@ SLUGS = {
     273: 'fremantle-prison-yha',
     282: 'old-mount-gambier-gaol',
     267: 'jailhouse-accommodation',
+    28: 'hoshinoya-nara-prison',
 }
 
 CLOSED_IDS = {62, 268, 174, 295, 178}
@@ -185,7 +186,7 @@ def trust_status(museum, en):
 def load_entries():
     zh_cards = parse_cards(ROOT / 'stays.html')
     en_cards = parse_cards(ROOT / 'en' / 'stays.html')
-    assert len(zh_cards) == len(en_cards) == 24, (len(zh_cards), len(en_cards))
+    assert len(zh_cards) == len(en_cards) == 25, (len(zh_cards), len(en_cards))
     assert [c['id'] for c in zh_cards] == [c['id'] for c in en_cards]
     assert set(SLUGS) == {c['id'] for c in zh_cards}
     data = read_atlas()

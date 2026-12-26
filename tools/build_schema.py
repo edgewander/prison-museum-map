@@ -8,7 +8,7 @@ rich results:
   * WebPage / CollectionPage - the page itself, with its own language and URL
   * BreadcrumbList - home in the page's own language, then the page
 
-The two stays listing pages additionally carry an ItemList of the 24 lodging
+The two stays listing pages additionally carry an ItemList of the 25 lodging
 detail pages (which themselves expose Hotel/Hostel JSON-LD, built by
 tools/build_stay_pages.py).
 
@@ -55,7 +55,7 @@ PAGES = {
     },
     'stays.html': {
         'lang': 'zh-CN', 'kind': 'collection', 'url': SITE + '/stays.html', 'site': SITE + '/',
-        'name': '住在监狱｜24 处由旧监狱改造的住宿', 'image': 'assets/share/stays.jpg',
+        'name': '住在监狱｜25 处由旧监狱改造的住宿', 'image': 'assets/share/stays.jpg',
         'stays': True,
     },
     'en/stays.html': {
@@ -129,7 +129,7 @@ def website_node(spec):
 def stay_items(lang):
     path = ROOT / ('stays.html' if lang == 'zh-CN' else 'en/stays.html')
     cards = parse_cards(path)
-    assert len(cards) == 24, (path, len(cards))
+    assert len(cards) == 25, (path, len(cards))
     base = f'{SITE}/stays/' if lang == 'zh-CN' else f'{SITE}/en/stays/'
     return [
         {'@type': 'ListItem', 'position': i, 'url': base + SLUGS[c['id']] + '.html', 'name': c['card_name']}
@@ -173,7 +173,7 @@ def build_graph(spec, description):
         page['mainEntity'] = {
             '@type': 'ItemList',
             'name': spec['name'],
-            'numberOfItems': 24,
+            'numberOfItems': 25,
             'itemListElement': stay_items(spec['lang']),
         }
     graph.append(page)

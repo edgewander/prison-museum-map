@@ -16,6 +16,16 @@ window.PRISON_SHARED = {
   "merch": "监狱文创&纪念品"
  },
  "places": {
+  "28": {
+   "sections": [
+    "stay"
+   ]
+  },
+  "296": {
+   "sections": [
+    "eat"
+   ]
+  },
   "55": {
    "sections": [
     "heritage",
@@ -596,6 +606,13 @@ window.PRISON_SHARED = {
     "name": "看守所酒店（Huis van Bewaring Hotel）",
     "country": "荷兰",
     "hint": "32 间客房 · 监区主题房型"
+   },
+   {
+    "placeId": 28,
+    "image": "奈良少年刑务所.jpg",
+    "name": "虹夕诺雅 奈良监狱（HOSHINOYA Nara Prison）",
+    "country": "日本",
+    "hint": "旧奈良监狱 · 48 间套房由独居牢房改造"
    }
   ],
   "museums": [
@@ -619,13 +636,6 @@ window.PRISON_SHARED = {
     "name": "江户传马町牢屋敷",
     "country": "日本",
     "hint": "江户时代牢屋敷遗址"
-   },
-   {
-    "placeId": 28,
-    "image": "奈良少年刑务所.jpg",
-    "name": "奈良少年刑务所",
-    "country": "日本",
-    "hint": "近代监狱建筑"
    },
    {
     "placeId": 34,
@@ -940,6 +950,18 @@ window.PRISON_SHARED = {
     ],
     "hookZh": "在牛津城堡里吃一顿酒店晚餐",
     "hookEn": "A castle dinner in Oxford"
+   },
+   {
+    "placeId": 296,
+    "image": "assets/places/296.webp",
+    "name": "在康提博甘巴拉监狱旁吃一顿",
+    "country": "斯里兰卡 · 康提",
+    "hint": "Prison Park Bogambara · Laksam 经营，不在监区内",
+    "tags": [
+     "heritage-eatery"
+    ],
+    "hookZh": "在康提博甘巴拉监狱旁吃一顿",
+    "hookEn": "Lunch beside Bogambara Prison, Kandy"
    }
   ]
  },
@@ -1054,7 +1076,8 @@ window.PRISON_SHARED = {
    "prison-museum"
   ],
   "28": [
-   "prison-museum"
+   "luxury-hotel",
+   "original-cell"
   ],
   "75": [
    "prison-museum"
@@ -1097,6 +1120,9 @@ window.PRISON_SHARED = {
   ],
   "55": [
    "cultural-space",
+   "heritage-eatery"
+  ],
+  "296": [
    "heritage-eatery"
   ],
   "26": [

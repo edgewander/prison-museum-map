@@ -1,9 +1,9 @@
 """Generate bilingual static place pages and the browsable place directories.
 
 Every catalogue entry in atlas.html gets a stable, indexable URL:
-- the 24 reviewed stays keep /stays/<slug>.html and /en/stays/<slug>.html (already built);
+- the 25 reviewed stays keep /stays/<slug>.html and /en/stays/<slug>.html (already built);
 - the other 271 entries get /places/<slug>.html (zh) and /en/places/<slug>.html (en);
-- /places.html and /en/places.html list all 294 entries grouped by region and country;
+- /places.html and /en/places.html list all 295 entries grouped by region and country;
 - data/place-pages.js maps id -> zh path so the atlas popup can link to the full page.
 
 Outputs: 542 place pages, 2 directory pages, 1 JS map.
@@ -375,7 +375,7 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
     chips = []
     if is_zh:
         chips.append(f'<li><a href="/places.html#country-{e["country_slug"]}">{esc(e["country_zh"])}其他地点</a></li>')
-        chips.append('<li><a href="/places.html">全部 294 处地点</a></li>')
+        chips.append('<li><a href="/places.html">全部 295 处地点</a></li>')
         if e['type'] == 'hotel':
             chips.append('<li><a href="/stays.html">住在监狱</a></li>')
         chips.append(f'<li><a href="{e["en_path"]}" hreflang="en" lang="en">English page</a></li>')
@@ -589,7 +589,7 @@ def directory_html(lang, entries, manifest, hub_slugs):
 
     chips = ''
     if is_zh:
-        chips = ('<li><a href="/atlas.html">打开互动地图</a></li><li><a href="/stays.html">住在监狱：24 处住宿</a></li>'
+        chips = ('<li><a href="/atlas.html">打开互动地图</a></li><li><a href="/stays.html">住在监狱：25 处住宿</a></li>'
                  '<li><a href="/routes.html">推荐线路</a></li><li><a href="/stories.html">旅途与建筑</a></li>')
         chips_h = '换个方式逛'
     else:

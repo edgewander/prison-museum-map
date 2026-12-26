@@ -2,13 +2,13 @@
  * 字段 purpose 为可多选的访问目的；status 为编辑核验状态（verified / unconfirmed / closed）。
  */
 window.PRISON_SEARCH = {
- "generated": "2026-12-25",
+ "generated": "2026-12-27",
  "purposes": [
   {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 294
+   "count": 295
   },
   {
    "id": "museum",
@@ -20,7 +20,7 @@ window.PRISON_SEARCH = {
    "id": "heritage",
    "zh": "遗址",
    "en": "Sites",
-   "count": 94
+   "count": 93
   },
   {
    "id": "merch",
@@ -32,13 +32,13 @@ window.PRISON_SEARCH = {
    "id": "stay",
    "zh": "住宿",
    "en": "Stays",
-   "count": 28
+   "count": 29
   },
   {
    "id": "eat",
    "zh": "餐饮",
    "en": "Food",
-   "count": 7
+   "count": 8
   },
   {
    "id": "other",
@@ -457,8 +457,8 @@ window.PRISON_SEARCH = {
   },
   {
    "id": 28,
-   "name": "奈良少年刑务所",
-   "en": "Former Nara Prison",
+   "name": "奈良少年刑务所（虹夕诺雅 奈良监狱）",
+   "en": "HOSHINOYA Nara Prison (Former Nara Prison)",
    "country": "日本",
    "countryEn": "Japan",
    "region": "东亚",
@@ -466,7 +466,7 @@ window.PRISON_SEARCH = {
    "location": "18 Hannyaji-cho, Nara",
    "address": "奈良县奈良市般若寺町 18",
    "purpose": [
-    "heritage"
+    "stay"
    ],
    "status": "verified"
   },
@@ -4465,6 +4465,21 @@ window.PRISON_SEARCH = {
     "heritage"
    ],
    "status": "closed"
+  },
+  {
+   "id": 296,
+   "name": "康提博甘巴拉监狱旁餐厅（Prison Park Bogambara by Laksam）",
+   "en": "Prison Park Bogambara by Laksam (Kandy)",
+   "country": "斯里兰卡",
+   "countryEn": "Sri Lanka",
+   "region": "南亚",
+   "regionEn": "South Asia",
+   "location": "Ahalepola Kumarihami Mawatha, Bogambara, Kandy",
+   "address": "Ahalepola Kumarihami Mawatha, Bogambara, Kandy 20000, Sri Lanka",
+   "purpose": [
+    "eat"
+   ],
+   "status": "verified"
   }
  ]
 };

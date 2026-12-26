@@ -166,13 +166,13 @@ window.ATLAS_EN = Object.freeze({
     "visitSourceLabel": "Nagoya official visitor guide"
   },
   "28": {
-    "name": "Former Nara Prison",
+    "name": "HOSHINOYA Nara Prison (Former Nara Prison)",
     "location": "18 Hannyaji-cho, Nara",
-    "desc": "Completed in 1908, this remarkably intact Meiji-era prison features red brick and five radiating cell wings. The Nara Prison Museum opened on 27 April 2026, interpreting penal history, art and freedom; a separate hotel also operates within the reused complex.",
-    "travel": "Museum open since 27 April 2026. General adult ¥3,500; regular hours 09:00–17:00 (last entry 16:00). Reserve admission; central guard station requires a separate timed reservation. Hotel booking separate.",
-    "visitChecked": "2026-12-23",
-    "visitSource": "https://hoshinoresorts.com/nara-prison-museum/en/visit/",
-    "visitSourceLabel": "Museum reservations & visitor information"
+    "desc": "Completed in 1908, the Former Nara Prison is the only fully surviving building of the Meiji-era Five Great Prisons and a nationally designated Important Cultural Property, with red-brick walls and radial cell wings. HOSHINOYA Nara Prison opened here on 25 June 2026 with 48 all-suite rooms formed from joined cells, from ¥147,000 per room per night; the Nara Prison Museum opened on 27 April 2026.",
+    "travel": "Hotel open since 25 June 2026; check-in 15:00, check-out 12:00. Nara Prison Museum 09:00–17:00 (last entry 16:00), general admission ¥3,500, advance booking required; hotel guests enter free without a reservation. Confirm current rates and museum hours before visiting.",
+    "visitChecked": "2026-12-27",
+    "visitSource": "https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/",
+    "visitSourceLabel": "HOSHINOYA Nara Prison official site"
   },
   "29": {
     "name": "Hiroshima Detention House Murals",
@@ -381,8 +381,8 @@ window.ATLAS_EN = Object.freeze({
   "62": {
     "name": "Former Bogambara Prison",
     "location": "Kandy, Sri Lanka",
-    "desc": "Built during British colonial rule and opened in 1876. Closed in 2014, it was intended for cultural reuse but returned to the prison authority in 2026. The author was refused entry in August 2026; actual resumption of detention is not confirmed.",
-    "travel": "Not recommended as an open attraction; author denied entry in August 2026; verify official status"
+    "desc": "Built during British colonial rule and opened in 1876, closed in 2014 and long earmarked for cultural reuse. An extraordinary gazette in July 2026 re-established it as a working prison, and the first inmates were transferred on 27 September 2026. The author was refused entry in August 2026. The prison itself is not open to visitors.",
+    "travel": "Not open to visitors: re-established as a working prison in 2026; do not attempt to enter"
   },
   "63": {
     "name": "Rajasinha Guard / King's Prison Cell",
@@ -1805,5 +1805,14 @@ window.ATLAS_EN = Object.freeze({
     "location": "Podgorica, Montenegro",
     "desc": "A nineteenth-century prison scheduled for reuse as a creative centre. The author recently found the building derelict and under construction; it is not open to the public.",
     "travel": "Under construction, not open; do not enter the construction site"
+  },
+  "296": {
+    "name": "Prison Park Bogambara by Laksam (Kandy)",
+    "location": "Ahalepola Kumarihami Mawatha, Bogambara, Kandy",
+    "desc": "A restaurant just outside the walls of Bogambara Prison in Kandy, run by Laksam and also listed as Prison Park Bogambara By Laksam and PRISON PARK Restaurant Kandy. It is not inside the prison compound, so no prison visit is needed to eat there; the site was visited in August 2026 and was open. Reviews describe Sri Lankan, Indian and Western dishes served in earthenware with a view of the old prison building. Bogambara Prison opened in 1876, closed in 2014, was re-established as a working prison by extraordinary gazette in July 2026 and began receiving inmates on 27 September 2026 - the prison is operating again and is closed to visitors, while the restaurant outside its walls serves the public.",
+    "travel": "Just outside Bogambara Prison, within walking distance of Kandy railway station and Kandy Lake. The prison itself has been active again since 2026 and is closed to visitors; the restaurant is outside the walls and does not require entering the prison. Hours vary by platform.",
+    "visitChecked": "2026-12-27",
+    "visitSource": "https://wanderlog.com/place/details/7090071/prison-park-bogambara-by-laksam",
+    "visitSourceLabel": "Wanderlog listing and visitor reports"
   }
 });

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "V17 样板地点编辑资料。仅收录有公开资料可对照的内容；不确定处写明待核实。动态信息（票价、时间、房型、预约）以官方为准。"
  },
  "status": {
@@ -604,6 +604,102 @@
     "en": "No booking needed — walk in. Listed hours are Tuesday to Saturday 09:30–17:00; check notices for holidays."
    },
    "essays": []
+  },
+  "28": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyanarakangoku/",
+   "sourceLabel": {
+    "zh": "虹夕诺雅 奈良监狱官网",
+    "en": "HOSHINOYA Nara Prison official site"
+   },
+   "see": {
+    "zh": [
+     "全馆 48 间客房均为套房，由多间原独居牢房横向连通：The 9-Cell、The 10-Cell（由 10 间独居牢房连通，保留约 3.5 米高的拱形天花与红砖墙）和面积最大的 The 11-Cell Deluxe（另设更衣休息区）。",
+     "Main Lounge 由挑高大空间改造，全天分时段提供饮品与点心，陈列旅行与建筑类藏书；餐厅位于独立楼栋，由原独居房与接见室改造，设半开放雅座。",
+     "园内的奈良监狱博物馆（2026 年 4 月 27 日开馆）展示监狱历史与艺术；中央看守所参观需另行预约。"
+    ],
+    "en": [
+     "All 48 rooms are suites formed by joining original single cells: The 9-Cell, The 10-Cell (ten cells combined, keeping vaulted ceilings about 3.5 m high and brick walls) and the largest, The 11-Cell Deluxe, with its own dressing lounge.",
+     "The Main Lounge occupies a lofty hall and serves drinks and sweets through the day alongside travel and architecture books; the restaurant sits in a separate building converted from solitary cells and interview rooms, with semi-private seating.",
+     "The Nara Prison Museum (opened 27 April 2026) interprets penal history and art on site; the central guard station is visited by separate reservation."
+    ]
+   },
+   "history": {
+    "zh": [
+     "旧奈良监狱 1908 年（明治 41）竣工，属明治政府规划的「五大监狱」，由英国式红砖与放射状「哈维兰系统」构成，是五大监狱中唯一完整保存至今的建筑。",
+     "1946 年改称奈良少年刑务所，2017 年关闭，同年被指定为国家重要文化财；2026 年 4 月 27 日奈良监狱博物馆开馆，6 月 25 日虹夕诺雅 奈良监狱开业。"
+    ],
+    "en": [
+     "The Former Nara Prison was completed in 1908 as one of the Meiji government’s Five Great Prisons, built in red brick on the radial Haviland plan; it is the only one to survive intact.",
+     "Renamed Nara Juvenile Prison in 1946, it closed in 2017 and was designated a National Important Cultural Property the same year. The Nara Prison Museum opened on 27 April 2026 and HOSHINOYA Nara Prison on 25 June 2026."
+    ]
+   },
+   "transport": {
+    "zh": "奈良县奈良市般若寺町 18；距 JR 奈良站车程约 10 分钟、近铁奈良站约 6 分钟；官网列有无接驳班车、免费户外停车场。",
+    "en": "18 Hannyaji-cho, Nara; about 10 minutes by car from JR Nara Station and 6 minutes from Kintetsu Nara Station. No shuttle; free outdoor parking."
+   },
+   "booking": {
+    "zh": "客房在官网预订。非住客参观奈良监狱博物馆需提前购票（9:00–17:00，最终入馆 16:00；成人 3,500 日元）；住客免费且无需预约。",
+    "en": "Book rooms on the official site. Non-guests need an advance museum ticket (09:00–17:00, last entry 16:00; general admission ¥3,500); hotel guests enter free without a reservation."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "全馆 48 间套房，由原独居牢房横向打通：The 9-Cell、The 10-Cell、The 11-Cell Deluxe（面积最大，带更衣休息区）。官网房价 147,000 日元起/晚（每间，含税及服务费、不含餐）。",
+     "en": "48 suites made by joining former single cells: The 9-Cell, The 10-Cell and The 11-Cell Deluxe (the largest, with a dressing lounge). Official rates from ¥147,000 per room per night, tax and service included, meals excluded."
+    },
+    "preserved": {
+     "zh": "红砖外墙、拱形天花与中央看守所向五条舍房放射的「哈维兰系统」格局；客房内露出修缮后重现的手砌红砖与加固钢柱，并保留原天花线脚。",
+     "en": "Red-brick walls, vaulted ceilings and the radial Haviland plan from the central guard station; guest rooms expose the restored hand-laid brickwork, steel reinforcement and original ceiling mouldings."
+    },
+    "nonGuest": {
+     "zh": "非住客可购票参观奈良监狱博物馆（需预约；中央看守所另需预约）；酒店餐厅、客房与住客专属通道仅供住客使用。",
+     "en": "Non-guests can visit the Nara Prison Museum by advance ticket (the central guard station needs another reservation); guest rooms, the restaurant and guest-only museum entry are for hotel guests."
+    },
+    "bookingUrl": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyanarakangoku/",
+    "bookingLabel": {
+     "zh": "虹夕诺雅官网预订",
+     "en": "Book on the HOSHINOYA site"
+    }
+   },
+   "essays": []
+  },
+  "296": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://wanderlog.com/place/details/7090071/prison-park-bogambara-by-laksam",
+   "sourceLabel": {
+    "zh": "Wanderlog 商户页（Google 评论汇总）与作者 2026-08 实地到访",
+    "en": "Wanderlog listing (Google reviews) and an August 2026 visit"
+   },
+   "see": {
+    "zh": [
+     "餐厅在博甘巴拉监狱围墙之外，不在监区内，无需进入监狱即可用餐；可望见旧监狱建筑。",
+     "咖喱、Kottu 等斯里兰卡餐点与意面、汉堡等西式餐食以陶制餐具盛装；周边是康提湖与康提火车站一带。"
+    ],
+    "en": [
+     "The restaurant stands outside the walls of Bogambara Prison, not inside the compound; no prison visit is needed to eat there, and the old prison building can be seen nearby.",
+     "Sri Lankan dishes such as curry and kottu alongside Western options are served in earthenware. It lies near Kandy Lake and the railway station."
+    ]
+   },
+   "history": {
+    "zh": [
+     "博甘巴拉监狱 1876 年在英国殖民统治下启用，2014 年关闭并迁往 Pallekele；围墙外的 Prison Park 餐厅由 Laksam 经营，作者 2026 年 8 月到访时正常营业。",
+     "2026 年 7 月政府特别公报重新将该监狱列为运行中的监狱，9 月 27 日起转移首批在押人员，改造后的监狱可容纳约 750 人；监狱恢复运营并不影响墙外餐厅对外营业。"
+    ],
+    "en": [
+     "Bogambara Prison opened in 1876 under British colonial rule and closed in 2014 when inmates moved to Pallekele. Prison Park, run by Laksam, sits outside the prison walls and was open when visited in August 2026.",
+     "In July 2026 an extraordinary gazette re-established the prison as a working facility, and inmate transfers began on 27 September 2026; the renovated prison can hold about 750 people. Its return to service does not affect the restaurant outside the walls."
+    ]
+   },
+   "transport": {
+    "zh": "康提 Ahalepola Kumarihami Mawatha，博甘巴拉监狱围墙外；靠近康提火车站与康提湖，步行可达。",
+    "en": "Ahalepola Kumarihami Mawatha in the Bogambara area of Kandy, just outside the prison walls and within walking distance of Kandy railway station and Kandy Lake."
+   },
+   "booking": {
+    "zh": "餐厅对外营业，无需购票或预约；营业时间各平台记录不一，以现场为准。",
+    "en": "Open to the public with no ticket or booking needed; opening hours differ between platforms."
+   }
   }
  }
 }

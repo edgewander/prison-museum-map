@@ -42,7 +42,7 @@
     search.placeholder='Search names, countries or regions';
     search.setAttribute('aria-label','Search places');
     const note=document.createElement('p');
-    note.textContent='294 places · English summaries and visitor notes.';
+    note.textContent='295 places · English summaries and visitor notes.';
     note.style.cssText='font-size:11px;color:#adb5bd;margin:6px 0';
     search.after(note);
     const originalFilter=getFilteredMuseums;
