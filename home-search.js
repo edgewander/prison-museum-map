@@ -78,7 +78,10 @@
     return node;
   }
 
+  // V17: results open the place's own guide page first; the atlas is the fallback / secondary view.
   function resultHref(p) {
+    var path = (window.PLACE_PAGES || {})[String(p.id)];
+    if (path) return en ? '/en' + path : path;
     return (en ? '/en/atlas.html?' : '/atlas.html?') + 'museum=' + p.id;
   }
 

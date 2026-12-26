@@ -27,7 +27,11 @@ def esc(text):
 
 
 def img_src(file):
-    return '/' + urllib.parse.quote(file, safe='-_.~')
+    if not file:
+        return ''
+    if re.match(r'^(https?:)?//', file):
+        return file
+    return '/' + '/'.join(urllib.parse.quote(seg, safe='-_.~') for seg in str(file).lstrip('/').split('/'))
 
 
 def localize_href(href, en):
@@ -54,7 +58,7 @@ def load_js_object(text, marker):
     return json.JSONDecoder().raw_decode(text, start)[0]
 
 
-def render_cards(shared, key):
+def render_cards(shared, key, en=False, pages=None):
     out = []
     for item in (shared.get('cards') or {}).get(key, []):
         pid = item.get('placeId')
@@ -62,9 +66,14 @@ def render_cards(shared, key):
         ident = str(pid) if pid is not None else ('a' + str(aid) if aid is not None else '')
         reg = (shared.get('places') or {}).get(str(pid)) if pid is not None else (shared.get('articles') or {}).get(str(aid))
         tags = (reg or {}).get('sections', [])
+        path = (pages or {}).get(str(pid)) if pid is not None else None
+        detail = ('/en' + path if en and path else path) if path else ''
         photo = ''
         if item.get('image'):
-            photo = f'<img class="brief-photo" src="{img_src(item["image"])}" alt="{esc(item.get("title"))}" loading="lazy" decoding="async">'
+            img = f'<img class="brief-photo" src="{img_src(item["image"])}" alt="{esc(item.get("title"))}" loading="lazy" decoding="async">'
+            photo = (f'<a class="brief-detail" href="{esc(detail)}" tabindex="-1" aria-hidden="true">{img}</a>'
+                     if detail else img)
+        title_html = f'<a href="{esc(detail)}">{esc(item.get("title"))}</a>' if detail else esc(item.get("title"))
         links = []
         for link in item.get('links', []):
             if link.get('mapId') is not None:
@@ -75,7 +84,7 @@ def render_cards(shared, key):
                 links.append(f'<a href="{esc(localize_href(link.get("href"), False))}"{ext}>{esc(link.get("label"))}</a>')
         meta = ' · '.join(links)
         out.append(f'<article class="brief" data-shared-id="{esc(ident)}" data-shared-sections="{esc(",".join(tags))}">'
-                   f'{photo}<p class="card-place">{esc(item.get("place"))}</p><h4>{esc(item.get("title"))}</h4>'
+                   f'{photo}<p class="card-place">{esc(item.get("place"))}</p><h4>{title_html}</h4>'
                    f'<p>{esc(item.get("text"))}</p><div class="card-meta">{meta}</div></article>')
     return ''.join(out)
 
@@ -85,20 +94,43 @@ def render_gallery(shared, key, limit, exclude, en, pages, info):
     if exclude:
         items = [it for it in items if str(it.get('placeId')) not in exclude]
     shown = min(limit, len(items)) if limit else len(items)
+    place_tags = shared.get('placeTags') or {}
     out = []
     for item in items[:shown]:
         pid = str(item.get('placeId'))
-        tags = ((shared.get('places') or {}).get(pid) or {}).get('sections', [])
-        pinfo = info.get(pid)
-        name = pinfo['en'] if (en and pinfo) else item.get('name')
-        country = pinfo['country_en'] if (en and pinfo) else item.get('country')
-        hint = pinfo['type_en'] if (en and pinfo) else (item.get('hint') or '')
+        tags = item.get('tags') or place_tags.get(pid) or []
+        pinfo = info.get(pid) or {}
+        name = pinfo.get('en' if en else 'zh') or item.get('name')
+        country = pinfo.get('country_en' if en else 'country_zh') or item.get('country')
+        hint = pinfo.get('type_en') if en else (item.get('hint') or '')
+        hook = item.get('hookEn') if en else item.get('hookZh')
         path = pages.get(pid)
         href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
         span = country + (' · ' + hint if hint else '')
-        out.append(f'<a class="photo-card" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-sections="{esc(",".join(tags))}">'
+        hook_html = f'<em class="card-hook">{esc(hook)}</em>' if hook else ''
+        out.append(f'<a class="photo-card" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}" data-tags="{esc(" ".join(tags))}" data-shared-sections="{esc(",".join(tags))}">'
                    f'<img src="{img_src(item["image"])}" alt="{esc(name)}" loading="lazy" decoding="async">'
-                   f'<strong>{esc(name)}</strong><span>{esc(span)}</span></a>')
+                   f'<strong>{esc(name)}</strong>{hook_html}<span>{esc(span)}</span></a>')
+    return ''.join(out)
+
+
+def render_featured(shared, en, pages, info):
+    out = []
+    for idx, item in enumerate(shared.get('featured') or []):
+        pid = str(item.get('placeId'))
+        pinfo = info.get(pid) or {}
+        where = item.get('whereEn') if en and item.get('whereEn') else item.get('whereZh', pinfo.get('country_zh', ''))
+        title = item.get('en') if en else item.get('zh')
+        text = item.get('textEn') if en else item.get('textZh')
+        cta = (item.get('ctaEn') if en else item.get('ctaZh')) or ('See this place' if en else '查看这处地点')
+        path = pages.get(pid)
+        href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
+        big = ' exp-card-big' if idx < 2 else ''
+        out.append(f'<a class="exp-card{big}" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}">'
+                   f'<span class="exp-media"><img src="{img_src(item.get("image"))}" alt="{esc(title)}" loading="lazy" decoding="async"></span>'
+                   f'<span class="exp-body"><span class="exp-where">{esc(where)}</span>'
+                   f'<strong>{esc(title)}</strong><span class="exp-text">{esc(text)}</span>'
+                   f'<span class="exp-cta">{esc(cta)} →</span></span></a>')
     return ''.join(out)
 
 
@@ -107,7 +139,7 @@ def fill(path, shared, en, pages, info):
 
     def cards_repl(m):
         open_tag, key = m.group(1), m.group(2)
-        return open_tag + render_cards(shared, key) + '</div>'
+        return open_tag + render_cards(shared, key, en, pages) + '</div>'
 
     def gallery_repl(m):
         open_tag, key = m.group(1), m.group(2)
@@ -116,8 +148,13 @@ def fill(path, shared, en, pages, info):
         exclude = set(filter(None, excl.group(1).split(','))) if excl else set()
         return open_tag + render_gallery(shared, key, int(limit.group(1)) if limit else 0, exclude, en, pages, info) + '</div>'
 
-    src = re.sub(r'(<div[^>]*data-shared-cards="([^"]+)"[^>]*>).*?</div>', cards_repl, src, flags=re.S)
+    def featured_repl(m):
+        return m.group(1) + render_featured(shared, en, pages, info) + '</div>'
+
+    # Brief cards contain a nested <div class="card-meta">, so match whole <article> children instead of .*?</div>.
+    src = re.sub(r'(<div[^>]*data-shared-cards="([^"]+)"[^>]*>)(?:\s*<article\b.*?</article>)*\s*</div>', cards_repl, src, flags=re.S)
     src = re.sub(r'(<div[^>]*data-shared-gallery="([^"]+)"[^>]*>).*?</div>', gallery_repl, src, flags=re.S)
+    src = re.sub(r'(<div[^>]*data-v17-featured[^>]*>).*?</div>', featured_repl, src, flags=re.S)
     tag = '<script src="/data/place-pages.js" defer></script>' if en else '<script src="data/place-pages.js" defer></script>'
     if 'place-pages.js' not in src:
         anchor = '/data/shared-content.js" defer></script>' if en else 'data/shared-content.js" defer></script>'

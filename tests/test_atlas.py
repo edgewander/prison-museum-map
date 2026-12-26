@@ -122,14 +122,14 @@ with sync_playwright() as pw:
   page.locator('.hero-slider img').first.evaluate('(img)=>img.decode()')
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} homepage overflow'
   assert page.evaluate('document.documentElement.scrollHeight > innerHeight * 3'), 'homepage must scroll naturally'
-  assert page.locator('#discover .brief').count()==3
-  assert page.locator('#eat .brief').count()==3
+  assert page.locator('#discover .exp-card').count()==6
+  assert page.locator('#eat .photo-card').count()==5
   assert page.locator('#stay .brief').count()==6
   assert page.locator('#stay .photo-card').count()==12
   assert page.locator('#museums .photo-card').count()==12
-  assert page.locator('#museums .brief').count()==3
+  assert page.locator('#museums .filter-chip').count()==6
   assert page.locator('.hero-slider img').count()==3
-  assert page.locator('.merch-item').count()>=2
+  assert page.locator('#merch .merch-cat-card').count()==3
   assert page.locator('.route-card').count()==3
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
@@ -241,12 +241,13 @@ with sync_playwright() as pw:
   page.goto(url.replace('atlas.html','en/'),wait_until='domcontentloaded')
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English home overflow'
-  assert page.locator('#discover .brief').count()==3
-  assert page.locator('#eat .brief').count()==3
+  assert page.locator('#discover .exp-card').count()==6
+  assert page.locator('#eat .photo-card').count()==5
   assert page.locator('#stay .brief').count()==3
-  assert page.locator('#museums .brief').count()==3
+  assert page.locator('#stay .photo-card').count()==12
+  assert page.locator('#museums .photo-card').count()==12
   assert page.locator('.hero-slider img').count()==3
-  assert page.locator('.merch-item').count()>=2
+  assert page.locator('#merch .merch-cat-card').count()==3
   assert page.locator('.route-card').count()==7
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()

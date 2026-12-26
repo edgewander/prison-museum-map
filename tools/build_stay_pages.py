@@ -18,6 +18,10 @@ import urllib.parse
 from pathlib import Path
 
 from atlas_runtime import ROOT, read_atlas
+from v17_place import (
+    depth_blocks, essay_links, experience_links, links_block, rec_for,
+    same_stay_block, shared_sections, stay_block, visit_block, visit_info,
+)
 
 SITE = 'https://map.prison-art.cn'
 
@@ -197,6 +201,11 @@ def load_entries():
             name_zh = f'{name_zh}（{zc["card_name"]}）'
         name_en = ec['card_name']
         status = trust_status(m, er)
+        rec = rec_for(mid)
+        if rec.get('status') in ('open', 'reservation', 'specific-days'):
+            status = 'verified'
+        elif rec.get('status') in ('closed', 'demolished'):
+            status = 'closed'
         entries.append({
             'order': order,
             'id': mid,
@@ -222,7 +231,7 @@ def load_entries():
             'img_url': SITE + '/' + zc['img_src'].lstrip('/'),
             'share': f'assets/share/stay-{SLUGS[mid]}.jpg',
             'source': zc['source'] or ec['source'],
-            'date': zc['date'] or ec['date'],
+            'date': rec.get('checked') or zc['date'] or ec['date'],
             'zh_url': f'{SITE}/stays/{SLUGS[mid]}.html',
             'en_url': f'{SITE}/en/stays/{SLUGS[mid]}.html',
         })
@@ -408,18 +417,22 @@ def page_html(entry, lang, entries):
         brand_html = '<strong>Prison Planet</strong><small>PLACES · STORIES · EXPERIENCES</small>'
         nav_aria = 'Site navigation'
         related_label = 'Stays'
+    rec = rec_for(entry['id'])
+    tr = (rec.get('transport') or {}).get(lang) or ''
+    if tr:
+        dt.insert(3, '交通' if is_zh else 'Getting there')
+        dd.insert(3, tr)
     facts = ''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k, v in zip(dt, dd))
-    related = ''
-    for other in related_entries(entry, entries):
-        if is_zh:
-            href = f'/stays/{other["slug"]}.html'
-            label = other['name_zh']
-            small = f'{other["city_zh"]} · {other["country_zh"]}'
-        else:
-            href = f'/en/stays/{other["slug"]}.html'
-            label = other['name_en']
-            small = f'{other["city_en"]} · {other["country_en"]}'
-        related += f'<li><a href="{href}"><span>{esc(label)}</span><small>{esc(small)}</small></a></li>'
+    info = visit_info(entry['id'], entry['status'], {'visit_checked': entry['date'], 'visit_source': entry['source']})
+    visit_html = visit_block(info, lang)
+    depth_html = depth_blocks(entry['id'], lang)
+    stay_html = stay_block(entry['id'], lang, entry['source']) if rec.get('stay') else ''
+    exp_html = links_block('相关体验' if is_zh else 'Related experiences',
+                           experience_links({'type': 'hotel'}, lang, shared_sections(entry['id'])), 'place-experiences')
+    essay_items = essay_links(entry['id'], lang)
+    essay_html = (links_block('关联原创文章' if is_zh else 'Related stories', essay_items, 'place-essays')
+                  if essay_items else '')
+    same_html = same_stay_block(entry, entries, lang, 6)
     graph = detail_graph(entry, lang)
     img_alt = f'{name} · {city}'
     return f'''<!doctype html>
@@ -466,6 +479,9 @@ def page_html(entry, lang, entries):
 <p class="stay-meta">{meta}</p>
 <figure class="stay-photo"><img src="/{entry['img_src']}" alt="{esc(img_alt)}" loading="eager" decoding="async"></figure>
 <p class="stay-lead">{esc(lead)}</p>
+{visit_html}
+{depth_html}
+{stay_html}
 <div class="stay-columns">
 <section class="stay-about">
 <h2>{about_h}</h2>
@@ -479,10 +495,9 @@ def page_html(entry, lang, entries):
 </aside>
 </div>
 <p class="stay-note">{esc(note)}</p>
-<nav class="stay-related" aria-label="{related_h}">
-<h2>{related_h}</h2>
-<ul>{related}</ul>
-</nav>
+{essay_html}
+{exp_html}
+{same_html}
 <div class="stay-actions"><a href="{list_href}">{back_label}</a><a href="{atlas_href}">{atlas_label}</a></div>
 </main>
 <footer class="stay-footer"><p>{esc(footer)}</p></footer>

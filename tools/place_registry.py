@@ -200,6 +200,13 @@ def build_registry(data):
         country_en, country_slug, region_en = COUNTRIES[country_zh]
         kind = place_type(m, en)
         status = trust_status(m, en)
+        from v17_place import rec_for
+        rec = rec_for(mid)
+        level = {'open': 'verified', 'reservation': 'verified', 'specific-days': 'verified',
+                 'closed': 'closed', 'demolished': 'closed'}.get(rec.get('status') or '')
+        if level:
+            status = level
+        verified_at = ((rec.get('checked') or '') if level == 'verified' else '') or (m.get('verifiedAt') or '').strip()
         zh_path = f'/stays/{slug}.html' if stay_slug else f'/places/{slug}.html'
         en_path = f'/en/stays/{slug}.html' if stay_slug else f'/en/places/{slug}.html'
         entries.append({
@@ -226,12 +233,14 @@ def build_registry(data):
             'lat': m.get('lat') if m.get('lat') else None,
             'lng': m.get('lng') if m.get('lng') else None,
             'website': (m.get('website') or '').strip(),
-            'verified_at': (m.get('verifiedAt') or '').strip(),
+            'verified_at': verified_at,
             'sources': m.get('sources') or [],
             'status': status,
             'image_url': (m.get('image') or '').strip(),
             'image_file': image_filename(m.get('image') or ''),
             'visit_checked': (en.get('visitChecked') or '').strip(),
+            'visit_source': (en.get('visitSource') or '').strip(),
+            'visit_source_label': (en.get('visitSourceLabel') or '').strip(),
             'zh_path': zh_path,
             'en_path': en_path,
             'zh_url': SITE + zh_path,

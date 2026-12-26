@@ -164,7 +164,8 @@ assert len(entries) == len(url_nodes)
 # Expected coverage: every indexable HTML file and nothing else.
 expected = set()
 for f in ROOT.glob('*.html'):
-    if f.name not in STUB_FILES:
+    # Google Search Console verification files are not indexable pages.
+    if f.name not in STUB_FILES and not re.fullmatch(r'google[0-9a-f]+\.html', f.name):
         expected.add(f.name)
 for sub in ('en', 'essays', 'places', 'stays', 'en/places', 'en/stays', 'en/guides', 'en/countries', 'en/cities'):
     for f in (ROOT / sub).glob('*.html'):
@@ -182,7 +183,7 @@ assert set(entries) == expected_urls, ('sitemap mismatch', sorted(set(entries) -
 n_pairs = sum(1 for v in entries.values() if any(h == 'zh-CN' for h, _ in v) and any(h == 'en' for h, _ in v))
 n_zh_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['zh-CN', 'x-default'])
 n_en_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['en', 'x-default'])
-assert (n_pairs, n_zh_only, n_en_only) == (602, 44, 38), (n_pairs, n_zh_only, n_en_only)
+assert (n_pairs, n_zh_only, n_en_only) == (604, 44, 38), (n_pairs, n_zh_only, n_en_only)
 for stub in STUB_FILES:
     assert SITE + '/' + stub not in entries, stub
 assert not any('?' in u or '#' in u for u in entries), 'sitemap must contain clean canonical URLs only'
@@ -541,11 +542,13 @@ print(f'PASS English hubs: {len(GUIDE_SLUGS)} guides, {len(country_files)} count
 
 # ---------------------------------------------------------------- 7) pre-rendered home sections
 zh_home, en_home = parse('index.html'), parse('en/index.html')
-for key, kind, minimum in (('cards:museums', 'brief', 3), ('cards:stay', 'brief', 3), ('cards:eat', 'brief', 3),
-                           ('gallery:museums', 'photo', 12), ('gallery:stay', 'photo', 12)):
+for key, kind, minimum in (('cards:stay', 'brief', 3), ('gallery:museums', 'photo', 12),
+                           ('gallery:stay', 'photo', 12), ('gallery:eat', 'photo', 5)):
     assert zh_home.shared[f'{key}:{kind}'] >= minimum, ('index.html', key, zh_home.shared)
-for key, minimum in (('gallery:museums', 12), ('gallery:stay', 12)):
-    assert en_home.shared[f'{key}:photo'] >= minimum, ('en/index.html', key, en_home.shared)
+for key, minimum in (('gallery:museums', 12), ('gallery:stay', 12), ('gallery:eat', 5)):
+    assert en_home.shared[f'{key}:photo'] >= minimum, ('en/index.html', en_home.shared)
+for rel in ('index.html', 'en/index.html'):
+    assert read(rel).count('class="exp-card') == 6, (rel, 'six pre-rendered featured experience cards expected')
 
 reverse = {p: pid for pid, p in PLACE_PAGES.items()}
 for rel in ('index.html', 'en/index.html'):

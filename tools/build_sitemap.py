@@ -2,7 +2,7 @@
 
 The sitemap lists every indexable page the site actually serves:
 - bilingual pairs (zh + en) with zh-CN / en / x-default alternates:
-  home, atlas, stays, stories, routes, places directories,
+  home, atlas, stays, stories, routes, places directories, the vanished-prisons feature,
   24 stay detail pages and 271 place detail pages (295 places in total);
 - Chinese-only essays (44): hreflang zh-CN + x-default -> itself;
 - English-only guides (index + 7), 19 country hubs and 11 city hubs:
@@ -30,6 +30,7 @@ BASE_PAIRS = [
     ('/stories.html', '/en/stories.html'),
     ('/routes.html', '/en/routes.html'),
     ('/places.html', '/en/places.html'),
+    ('/vanished.html', '/en/vanished.html'),
 ]
 
 
