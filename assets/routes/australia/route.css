@@ -54,3 +54,16 @@
 .au-route .route-steps,.au-route .route-steps a{white-space:normal;min-width:0;overflow-wrap:anywhere}
 .au-route .route-main,.au-route .route-overview,.au-route .route-stats,.au-route .day-list,.au-route .city-section>*{min-width:0}
 @media(max-width:700px){.au-route .header-inner{grid-template-columns:minmax(0,1fr);}.au-route .brand{min-width:0;white-space:normal}.au-route .brand strong,.au-route .brand small{overflow-wrap:anywhere}.au-route .header-inner nav{grid-column:1;white-space:normal;min-width:0}.au-route .route-steps a{padding:12px}}
+
+/* Bilingual geographic itinerary overview; static and accessible without JS. */
+.itinerary-map{margin:1.5rem 0;padding:1rem;background:#f8f6f0;border:1px solid #d5d0c3;border-radius:6px}
+.itinerary-map h3{margin:0 0 .75rem;font-size:1.25rem}
+.itinerary-map-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:1rem;align-items:start}
+.itinerary-map-grid>a{display:block;min-width:0}
+.itinerary-map img{display:block;width:100%;height:auto;border-radius:3px}
+.map-key{list-style:none;padding:0!important;margin:0!important;display:grid;gap:.45rem}
+.map-key li{display:flex;align-items:baseline;gap:.45rem;margin:0!important;font-size:.86rem;line-height:1.45}
+.map-key b{flex:0 0 1.65rem;display:inline-grid;place-items:center;min-height:1.65rem;border-radius:50%;background:#943b2b;color:white;font-size:.8rem}
+.map-key small{color:#665b51;white-space:nowrap}
+.itinerary-map figcaption{font-size:.77rem;line-height:1.6;margin-top:.8rem;color:#615b50}
+@media(max-width:680px){.itinerary-map-grid{grid-template-columns:1fr}.map-key{grid-template-columns:repeat(2,minmax(0,1fr))}.itinerary-map{padding:.75rem}.map-key li{font-size:.8rem}}
