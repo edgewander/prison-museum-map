@@ -4,6 +4,7 @@ on:
     paths:
       - index.html
       - en.html
+      - vanished.html
       - en/**
       - stays/**
       - stays.css

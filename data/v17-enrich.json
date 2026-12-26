@@ -1,0 +1,609 @@
+{
+ "meta": {
+  "updated": "2026-12-26",
+  "note": "V17 样板地点编辑资料。仅收录有公开资料可对照的内容；不确定处写明待核实。动态信息（票价、时间、房型、预约）以官方为准。"
+ },
+ "status": {
+  "open": {
+   "zh": "正常开放",
+   "en": "Open to visitors",
+   "noteZh": "目前正常对公众开放，按场所开放时间前往即可。",
+   "noteEn": "Currently open to the public during regular visiting hours."
+  },
+  "reservation": {
+   "zh": "需要预约",
+   "en": "Advance booking required",
+   "noteZh": "需要提前预约或预订，按预约场次前往。",
+   "noteEn": "Visitors must book ahead; entry or stays are arranged by reservation."
+  },
+  "specific-days": {
+   "zh": "特定日期开放",
+   "en": "Open on selected days",
+   "noteZh": "只在特定日期、时段或季节开放，出发前核对当季安排。",
+   "noteEn": "Open only on specific days, times or seasons — check the current schedule before travelling."
+  },
+  "exterior-only": {
+   "zh": "仅可参观外部",
+   "en": "Exterior viewing only",
+   "noteZh": "内部不开放，只能从外部观看建筑或遗迹。",
+   "noteEn": "The interior is closed; the building or remains can only be seen from outside."
+  },
+  "closed": {
+   "zh": "暂时关闭",
+   "en": "Temporarily closed",
+   "noteZh": "目前关闭、施工或暂停接待，重新开放时间待核实。",
+   "noteEn": "Closed, under works or not receiving visitors at present; reopening date to be confirmed."
+  },
+  "demolished": {
+   "zh": "已拆除 · 遗迹或纪念标志尚存",
+   "en": "Demolished — traces or memorial remain",
+   "noteZh": "原建筑已拆除，现场仅存部分遗迹、构件或纪念标志。",
+   "noteEn": "The prison building has been demolished; only fragments, traces or a memorial remain on site."
+  },
+  "unverified": {
+   "zh": "现状待核实",
+   "en": "Current status to be confirmed",
+   "noteZh": "目录资料尚未独立复核，是否开放、如何参观需出行前确认。",
+   "noteEn": "This record has not been independently rechecked; confirm whether and how it can be visited before travelling."
+  }
+ },
+ "places": {
+  "233": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.easternstate.org/",
+   "sourceLabel": {
+    "zh": "东州监狱官网",
+    "en": "Eastern State Penitentiary official site"
+   },
+   "see": {
+    "zh": [
+     "沿 Cellblock 1–15 的放射状走廊走进单人牢房：拱形天花、天窗与厚重的囚室门保留了 19 世纪的原貌。",
+     "Al Capone 住过的牢房按 1929 年前后的样子布置；“Prisons Today”展览讨论美国大规模监禁的现状。",
+     "春秋两季常设艺术装置，万圣节期间有夜场“Terror Behind the Walls”，日期与场次以官网为准。"
+    ],
+    "en": [
+     "Walk the radial corridors of Cellblocks 1–15 into individual cells: vaulted ceilings, skylights and heavy cell doors survive from the 19th century.",
+     "Al Capone’s cell is displayed as it was around 1929, while the “Prisons Today” exhibit examines mass incarceration in the United States.",
+     "Site-specific art installations run in spring and autumn, and the Halloween-season “Terror Behind the Walls” night event is ticketed separately — check dates on the official site."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1829 年启用，由建筑师 John Haviland 设计。中央瞭望厅向四周放射的布局，加上“单独监禁、静默反省”的宾夕法尼亚体系，让它成为现代监狱建筑的样板，影响了世界各地。",
+     "1913 年结束严格单独监禁，之后改为普通监区；1971 年关闭，1994 年作为博物馆向公众开放。"
+    ],
+    "en": [
+     "Opened in 1829 to a design by John Haviland. Its radial plan — a central hub watching over wings of single cells — and the “Pennsylvania system” of separate confinement made it a model for prison architecture worldwide.",
+     "Strict solitary confinement ended in 1913 and the prison later operated as a conventional institution. It closed in 1971 and reopened as a museum in 1994."
+    ]
+   },
+   "transport": {
+    "zh": "位于费城 Fairmount 区 2027 Fairmount Avenue。可乘地铁 Broad Street Line 至 Fairmount 站后向西步行约 10 分钟，或乘 43/48 路公交；具体线路以 SEPTA 与地图导航为准。",
+    "en": "2027 Fairmount Avenue in Philadelphia’s Fairmount neighbourhood. Take the Broad Street Line to Fairmount station and walk west about 10 minutes, or bus routes 43/48; check SEPTA and a map for current routes."
+   },
+   "booking": {
+    "zh": "官网提供在线购票与当日开放安排；旺季与夜场活动建议提前购票，票价与场次以官网为准。",
+    "en": "Tickets and daily hours are posted on the official site; book ahead for peak dates and evening events. Prices and times follow the official site."
+   },
+   "essays": [
+    "american-prison-architecture"
+   ]
+  },
+  "4": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "",
+   "sourceLabel": {
+    "zh": "",
+    "en": ""
+   },
+   "see": {
+    "zh": [
+     "原监狱建筑群保存完整：牢房、暗牢、检身室、刑讯室、医务室与绞刑场都能沿参观路线步行看到。",
+     "旧址内设史料陈列，介绍俄日殖民时期的监狱制度与被关押者；另有原监狱工场等附属建筑。"
+    ],
+    "en": [
+     "The prison complex survives largely intact: cells, dark punishment cells, search rooms, interrogation rooms, infirmary and execution ground can all be walked on the visitor route.",
+     "Exhibits inside document the prison system under Russian and Japanese colonial rule and the people held here; workshops and service buildings also remain."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1902 年沙俄在旅顺始建监狱，1907 年日本扩建为“旅顺刑务所”，关押中国、朝鲜、俄罗斯等地的抗日志士与普通囚犯。",
+     "1945 年后旧址由苏军接管，后辟为陈列馆；1988 年列为全国重点文物保护单位，是研究近代东北殖民监狱的重要实物。"
+    ],
+    "en": [
+     "Russia began the prison at Lüshun in 1902; from 1907 Japan expanded it as the Lüshun Penitentiary, holding Chinese, Korean and Russian resisters alongside ordinary prisoners.",
+     "After 1945 the site passed to Soviet control and was later opened as a museum. It is listed as a Major Historical and Cultural Site Protected at the National Level (1988) and is a key physical record of colonial prisons in northeast China."
+    ]
+   },
+   "transport": {
+    "zh": "位于大连市旅顺口区向阳街 139 号。从大连市区可乘旅顺方向公交或自驾前往旅顺老城区，馆前道路较窄；具体线路以地图导航为准。",
+    "en": "139 Xiangyang Street, Lüshunkou District, Dalian. Buses towards Lüshun or a car from central Dalian reach the old town; streets near the museum are narrow. Check a map for current routes."
+   },
+   "booking": {
+    "zh": "免费开放；开放时间、闭馆日与团体预约方式以馆方最新公告为准。",
+    "en": "Free admission. Opening hours, closing days and group bookings follow the museum’s current notices."
+   }
+  },
+  "263": {
+   "status": "specific-days",
+   "checked": "2026-12-23",
+   "source": "https://parquecultural.cl/",
+   "sourceLabel": {
+    "zh": "公园官网节目与开放时间",
+    "en": "Park programme & hours"
+   },
+   "see": {
+    "zh": [
+     "原监狱的岗楼（torreón）与院落仍在，院内改作展览厅、剧场、排练房与工作坊。",
+     "常设与巡回当代艺术展、音乐会、舞蹈和戏剧演出不断；部分活动免费，部分需购票。",
+     "公园位于山丘上，从平台可以俯瞰瓦尔帕莱索港与城市，本身也是市民的公共空间。"
+    ],
+    "en": [
+     "The old prison watchtower (torreón) and yards remain, now housing exhibition rooms, a theatre, rehearsal rooms and workshops.",
+     "Contemporary art shows, concerts, dance and theatre run year-round; some events are free and others ticketed.",
+     "The park sits on a hill above the port, with views over Valparaíso — it also works as an ordinary public space for the city."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1807–1810 年西班牙殖民政府在此建火药库；1840 年代改为瓦尔帕莱索公共监狱，是智利国家历史纪念建筑。",
+     "1973–1990 年皮诺切特军政府时期关押政治犯，是智利人权迫害的见证地。",
+     "2000 年代启动改造，2012 年以文化公园重新开放；2019 年被定为“国家记忆遗址”。"
+    ],
+    "en": [
+     "A Spanish colonial powder magazine stood here from 1807–1810; from the 1840s the site became Valparaíso’s public prison and is a listed national monument.",
+     "Under Pinochet’s dictatorship (1973–1990) it held political prisoners and is a witness site of state violence.",
+     "Redevelopment began in the 2000s and the cultural park opened in 2012; in 2019 it was designated a National Site of Memory."
+    ]
+   },
+   "transport": {
+    "zh": "位于瓦尔帕莱索 Cerro Cárcel，入口在 Calle Cumming 590 / Calle Cárcel 471。从市中心可乘缆车或出租车上山，步行需爬坡；具体以地图为准。",
+    "en": "On Cerro Cárcel, Valparaíso, with entrances at Calle Cumming 590 and Calle Cárcel 471. Take the lift or a taxi up from the centre; walking involves steep climbs. Check a map for the best route."
+   },
+   "booking": {
+    "zh": "公园免费进入，周二至周日 10:00–20:00（官网资料）；展厅开放时间与演出安排另见官网，部分演出需购票或预约。",
+    "en": "General park entry is free, Tuesday to Sunday 10:00–20:00 (official site); gallery hours and performance schedule differ, and some events need tickets or reservations."
+   },
+   "essays": [
+    "chile-memory-museum"
+   ]
+  },
+  "45": {
+   "status": "unverified",
+   "checked": "2026-12-26",
+   "source": "",
+   "sourceLabel": {
+    "zh": "",
+    "en": ""
+   },
+   "see": {
+    "zh": [
+     "由清迈女子惩教所培训项目提供的泰式按摩与足底按摩（以长期公开资料为准）。",
+     "门店位于清迈古城东北角，附近是护城河与塔佩门一带；项目时长与价格以现场为准。"
+    ],
+    "en": [
+     "Thai and foot massages given as part of a training programme linked to Chiang Mai Women’s Correctional Institution, as long reported.",
+     "The shop sits at the north-east corner of the old city near the moat and Tha Phae Gate; session lengths and prices are set on site."
+    ]
+   },
+   "history": {
+    "zh": [
+     "2008 年在王室“激励计划”支持下启动，作为女性在押人员的职业技能培训项目，并获得泰国公共卫生部认证。",
+     "项目长期受到旅行者关注；近年是否更名、搬迁或调整，公开资料尚不明确。"
+    ],
+    "en": [
+     "Launched in 2008 with royal patronage as a vocational training scheme for women in custody, and certified by Thailand’s Ministry of Public Health.",
+     "It has long drawn visitors, but recent renames, moves or changes to the programme are not clear from public sources."
+    ]
+   },
+   "transport": {
+    "zh": "地址：100 Rachawithi Road, Si Phum, Mueang Chiang Mai；在清迈古城东北角，从塔佩门步行约 15 分钟或乘双条车前往。",
+    "en": "100 Rachawithi Road, Si Phum, Mueang Chiang Mai — at the old city’s north-east corner, about 15 minutes on foot from Tha Phae Gate or a short songthaew ride."
+   },
+   "booking": {
+    "zh": "早期资料显示不接受预约、需现场排队；目前是否仍照常营业、是否改为预约制，出行前请先核实。",
+    "en": "Earlier sources say walk-in only, with a queue. Whether the programme still runs and whether booking is now required should be confirmed before you go."
+   },
+   "essays": [
+    "southeast-asia-prison-trip"
+   ]
+  },
+  "253": {
+   "status": "specific-days",
+   "checked": "2026-12-26",
+   "source": "https://www.angolarodeo.com/",
+   "sourceLabel": {
+    "zh": "Angola Rodeo 官方票务页",
+    "en": "Angola Rodeo official site"
+   },
+   "see": {
+    "zh": [
+     "比赛日可进入安哥拉监狱内的竞技场，观看囚犯骑野马、骑蛮牛、战车赛等节目。",
+     "场外设有囚犯手工艺品与绘画作品的售卖和拍卖区域，是活动的重要部分。",
+     "入场需按官方规定安检，随身物品有限制，以票务页面说明为准。"
+    ],
+    "en": [
+     "On event days visitors enter the rodeo arena inside Angola prison for bronc riding, bull riding and chariot races.",
+     "An outside area sells and auctions inmate crafts and artwork — a major part of the event.",
+     "Security rules and restrictions on bags follow the official ticket page."
+    ]
+   },
+   "history": {
+    "zh": [
+     "安哥拉监狱（路易斯安那州立监狱）位于密西西比河畔的旧种植园，是美国规模最大的最高戒备监狱之一。",
+     "监狱牛仔竞技创办于 1965 年，是少数对公众开放的在押监狱活动；收入用于囚犯福利、教育等项目（以官方说明为准）。"
+    ],
+    "en": [
+     "Angola — the Louisiana State Penitentiary — occupies a former plantation beside the Mississippi and is one of the largest maximum-security prisons in the United States.",
+     "The rodeo began in 1965 and is one of very few prison events open to the public; proceeds support inmate welfare and education programmes, according to the operator."
+    ]
+   },
+   "transport": {
+    "zh": "位于路易斯安那州安哥拉（Angola, LA），需自驾前往，从巴吞鲁日约 1 小时车程；具体路线以官方票务页与导航为准。",
+    "en": "Angola, Louisiana — reached by car, roughly an hour from Baton Rouge. Follow the official ticket page and a map for the route."
+   },
+   "booking": {
+    "zh": "每人 20 美元，通过电话或官网购票，无退换（原资料）；场次、日期与票务规则以官网公布为准。",
+    "en": "USD 20 per person, sold by phone or the official site, non-refundable (earlier record). Dates and ticketing rules follow the official site."
+   },
+   "essays": [
+    "angola-prison-rodeo"
+   ]
+  },
+  "219": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.libertyhotel.com/",
+   "sourceLabel": {
+    "zh": "自由酒店官网",
+    "en": "The Liberty Hotel official site"
+   },
+   "see": {
+    "zh": [
+     "原监狱的中央圆形大厅（现已是大堂）、花岗岩外墙与瞭望塔都保留下来，走廊里仍能看到原牢房铁栅与拱窗。",
+     "餐厅与酒吧以铁栅装饰，对非住客开放；部分客房由原牢房改造。"
+    ],
+    "en": [
+     "The jail’s great central rotunda (now the lobby), granite façade and watchtower survive, and cell bars and arched windows remain visible along the corridors.",
+     "The restaurant and bar use the old bars as decor and serve non-guests; some guest rooms occupy former cells."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1851 年查尔斯街监狱启用，由建筑师 Gridley J. F. Bryant 设计，以花岗岩十字形平面著称。",
+     "1990 年监狱关闭，2007 年改建为自由酒店；民权活动家马尔科姆·X 于 1946 年曾被关押于此。"
+    ],
+    "en": [
+     "Charles Street Jail opened in 1851 to a design by Gridley J. F. Bryant, notable for its granite cross-shaped plan.",
+     "It closed in 1990 and reopened as The Liberty Hotel in 2007. Civil-rights leader Malcolm X was held here in 1946."
+    ]
+   },
+   "transport": {
+    "zh": "215 Charles Street, Boston；紧邻地铁红线 Charles/MGH 站，出站即到。",
+    "en": "215 Charles Street, Boston, next door to the Red Line’s Charles/MGH station."
+   },
+   "booking": {
+    "zh": "可在酒店官网预订客房；历史导览与参观安排以酒店前台为准，非住客可使用餐厅与酒吧。",
+    "en": "Book rooms on the hotel’s official site; tours of the historic spaces depend on the front desk. Non-guests can use the restaurant and bar."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "客房位于原监狱建筑内，部分房间由原牢房改造，保留了拱窗与铁栏；具体房型与是否原牢房以官网预订页为准。",
+     "en": "Rooms occupy the former jail building, some converted from original cells with arched windows and bars; check each room type on the booking page."
+    },
+    "preserved": {
+     "zh": "中央圆形大厅、瞭望塔、花岗岩外墙，以及部分牢房墙与铁栅。",
+     "en": "The central rotunda, watchtower and granite façade, plus sections of cell walls and bars."
+    },
+    "nonGuest": {
+     "zh": "餐厅与酒吧对非住客开放；历史导览是否对非住客开放，请向酒店确认。",
+     "en": "The restaurant and bar are open to non-guests; ask the hotel whether historic tours are open to non-guests."
+    },
+    "bookingUrl": "https://www.libertyhotel.com/",
+    "bookingLabel": {
+     "zh": "自由酒店官网预订",
+     "en": "Book on the Liberty Hotel site"
+    }
+   },
+   "essays": [
+    "american-prison-architecture"
+   ]
+  },
+  "173": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.malmaison.com/",
+   "sourceLabel": {
+    "zh": "Malmaison 官网",
+    "en": "Malmaison official site"
+   },
+   "see": {
+    "zh": [
+     "酒店位于牛津城堡 A 翼，部分客房由原牢房改造，保留牢房门、铁栅窗与石墙；另有非牢房房型。",
+     "酒店设餐厅与酒吧。",
+     "旁边的牛津城堡与监狱（Oxford Castle & Prison）可另行购票参观，包括地下室原始牢房与城堡土丘。"
+    ],
+    "en": [
+     "The hotel occupies the A Wing of Oxford Castle: some rooms are converted prison cells retaining cell doors, barred windows and stone walls, alongside non-cell rooms.",
+     "The hotel has a restaurant and bar.",
+     "Next door, Oxford Castle & Prison is a separately ticketed attraction covering the original basement cells and castle mound."
+    ]
+   },
+   "history": {
+    "zh": [
+     "牛津城堡始建于 1071 年；1785 年起城堡的一部分改作郡监狱（Oxford Prison），并陆续扩建。",
+     "1996 年监狱关闭；2006 年 Malmaison Oxford 酒店在 A 翼开业，城堡其余部分作为景点与商业空间开放。"
+    ],
+    "en": [
+     "Oxford Castle was founded in 1071; from 1785 part of it was used as the county prison and later extended.",
+     "The prison closed in 1996. Malmaison Oxford opened in the A Wing in 2006, while the rest of the castle became a visitor attraction and commercial quarter."
+    ]
+   },
+   "transport": {
+    "zh": "44–46 Oxford Castle, Oxford；从牛津火车站步行约 10 分钟，从市中心步行约 5 分钟。",
+    "en": "44–46 Oxford Castle, Oxford — about 10 minutes on foot from the railway station and 5 from the city centre."
+   },
+   "booking": {
+    "zh": "通过酒店官网预订；原牢房房型数量有限，预订时请在房型说明中确认，房价以官网为准。",
+    "en": "Book through the official site; original-cell rooms are limited, so check the room description when booking. Rates follow the official site."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "A 翼客房由原牢房改造（保留牢门与铁窗），另有非牢房房型；具体房型以官网为准。",
+     "en": "A Wing rooms are converted cells retaining cell doors and barred windows; non-cell rooms are also available. See the official site for room types."
+    },
+    "preserved": {
+     "zh": "原牢房门、铁栅窗、19 世纪监狱石墙与城堡遗构。",
+     "en": "Original cell doors, barred windows, 19th-century prison stonework and castle fabric."
+    },
+    "nonGuest": {
+     "zh": "酒店餐厅与酒吧对非住客开放；牛津城堡与监狱由景点方独立售票（成人导览约 £16.20 起，以官网为准）。",
+     "en": "The restaurant and bar welcome non-guests; Oxford Castle & Prison sells its own tickets (guided tours from about £16.20 adult — check the official site)."
+    },
+    "bookingUrl": "https://www.malmaison.com/",
+    "bookingLabel": {
+     "zh": "Malmaison 官网",
+     "en": "Malmaison official site"
+    }
+   },
+   "essays": []
+  },
+  "273": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.yha.com.au/",
+   "sourceLabel": {
+    "zh": "YHA Australia",
+    "en": "YHA Australia"
+   },
+   "see": {
+    "zh": [
+     "旅舍位于弗里曼特尔监狱旧女子监区，提供真实牢房改造的多人间与客房，保留牢房墙体与门洞。",
+     "有公共厨房、休息区与洗衣设施；步行可到弗里曼特尔监狱博物馆参加日间导览与周三、五晚的火把导览（另购票）。"
+    ],
+    "en": [
+     "The hostel occupies the former women’s wing of Fremantle Prison, with dorms and rooms converted from real cells that keep the original walls and door openings.",
+     "There is a shared kitchen, lounge and laundry; the Fremantle Prison museum, daytime tours and Wednesday/Friday torchlight tours (separately ticketed) are a short walk away."
+    ]
+   },
+   "history": {
+    "zh": [
+     "弗里曼特尔监狱 1850 年启用，由流放犯参与建造，曾是西澳大利亚最大的监狱，1991 年关闭。",
+     "旧女子监区后来改作青年旅舍，由 YHA 运营，与监狱博物馆同属旧监狱建筑群。"
+    ],
+    "en": [
+     "Fremantle Prison opened in 1850, built with convict labour, and was Western Australia’s largest prison until it closed in 1991.",
+     "The former women’s wing later became a YHA hostel, part of the same prison complex as the museum."
+    ]
+   },
+   "transport": {
+    "zh": "1 The Terrace, Fremantle；从珀斯乘火车 Fremantle Line 至 Fremantle 站，步行约 10–15 分钟。",
+    "en": "1 The Terrace, Fremantle — take the Fremantle Line from Perth and walk 10–15 minutes from Fremantle station."
+   },
+   "booking": {
+    "zh": "通过 YHA 官网或前台预订；牢房房型有限，价格以官网为准。",
+    "en": "Book via the YHA site or at reception; cell rooms are limited. Rates follow the YHA site."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "真实牢房改造的多人间／宿舍与少量独立客房；具体房型与可订日期以 YHA 页面为准。",
+     "en": "Dorms and a few private rooms converted from real cells; see the YHA page for current room types and availability."
+    },
+    "preserved": {
+     "zh": "旧女子监区牢房墙体、门洞与走廊格局。",
+     "en": "Cell walls, door openings and the corridor plan of the old women’s wing."
+    },
+    "nonGuest": {
+     "zh": "非住客可参观弗里曼特尔监狱（成人 AUD 25 起）并参加火把导览（AUD 30，周三、五晚，以官网为准）。",
+     "en": "Non-guests can visit Fremantle Prison (adult AUD 25) and join torchlight tours (AUD 30, Wednesday and Friday evenings — check the prison site)."
+    },
+    "bookingUrl": "https://www.yha.com.au/",
+    "bookingLabel": {
+     "zh": "YHA Australia 官网",
+     "en": "YHA Australia site"
+    }
+   },
+   "essays": []
+  },
+  "118": {
+   "status": "reservation",
+   "checked": "2026-12-26",
+   "source": "https://karosta.lv/",
+   "sourceLabel": {
+    "zh": "Karosta Prison 官网",
+    "en": "Karosta Prison official site"
+   },
+   "see": {
+    "zh": [
+     "牢房式住宿：简朴的牢房与集体房间，部分体验项目要求穿囚服、接受“警卫”训话并吃牢饭（Behind Bars）。",
+     "另有 Extreme Night 等强度更高的夜间体验项目，内容与时长以官网安排为准。"
+    ],
+    "en": [
+     "Cell-style accommodation in plain rooms, with staged experiences such as “Behind Bars”, where guests wear prison clothes, are briefed by “guards” and eat prison food.",
+     "More intense overnight options such as “Extreme Night” run subject to the operator’s schedule."
+    ]
+   },
+   "history": {
+    "zh": [
+     "卡罗斯塔海军监狱建于 1890–1900 年代，位于沙俄海军基地卡罗斯塔，曾关押水兵与后来各时期的囚犯。",
+     "1997 年监狱关闭，此后逐步向游客开放，以监狱主题住宿与体验项目闻名。"
+    ],
+    "en": [
+     "Karosta Naval Prison was built in the 1890s–1900s at the Russian naval base of Karosta and held sailors and, in later periods, other prisoners.",
+     "It closed in 1997 and later opened to visitors, becoming known for prison-themed stays and experiences."
+    ]
+   },
+   "transport": {
+    "zh": "Invalīdu iela 4, Liepāja（利耶帕亚北部卡罗斯塔区）；从市中心乘公交或出租车前往，具体以地图为准。",
+    "en": "Invalīdu iela 4, Liepāja, in the Karosta district north of the centre; take a bus or taxi from town and check a map."
+   },
+   "booking": {
+    "zh": "需提前预约，住宿与体验项目按时段和人数安排，价格与条件以官网为准。",
+    "en": "Advance booking is required; stays and experiences run by time slot and group size. Prices and conditions follow the official site."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "牢房式房间与集体住宿，设施简朴；具体房型与卫浴条件以官网为准。",
+     "en": "Cell-style rooms and shared accommodation with basic facilities; see the official site for room types and bathroom arrangements."
+    },
+    "preserved": {
+     "zh": "原海军监狱的监区走廊、牢房门与铁栏。",
+     "en": "Cellblock corridors, cell doors and bars of the former naval prison."
+    },
+    "nonGuest": {
+     "zh": "参观与体验项目需预约并随导览进行。",
+     "en": "Visits and experiences must be booked and take place with a guide."
+    },
+    "bookingUrl": "https://karosta.lv/",
+    "bookingLabel": {
+     "zh": "Karosta Prison 官网",
+     "en": "Karosta Prison official site"
+    }
+   },
+   "essays": []
+  },
+  "55": {
+   "status": "demolished",
+   "checked": "2026-12-23",
+   "source": "https://mitsui-shopping-park.com.my/lalaportbbcc/",
+   "sourceLabel": {
+    "zh": "LaLaport BBCC 商场目录",
+    "en": "LaLaport BBCC mall directory"
+   },
+   "see": {
+    "zh": [
+     "保留的 1895 年监狱大门与一小段旧墙，大门围合成小院（Gate Plaza），内有 CHEF KECIK 面包坊。",
+     "原址其余部分为 LaLaport BBCC 商场；商场内关于旧址的介绍标识以现场为准。"
+    ],
+    "en": [
+     "The surviving 1895 prison gate and a short stretch of wall frame a small courtyard (Gate Plaza) occupied by CHEF KECIK bakery.",
+     "The rest of the site is the LaLaport BBCC mall; any on-site heritage signage depends on the mall."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1895 年由英殖民政府启用，是吉隆坡历史最久的监狱之一，1996 年关闭。",
+     "监狱外墙曾有 270 公尺长的壁画，由三名囚犯在 1983 年完成，一度号称世界最长。",
+     "2009–2012 年拆除，仅保留大门等残迹；原址兴建 LaLaport 商场。"
+    ],
+    "en": [
+     "Opened by the British colonial administration in 1895, it was one of Kuala Lumpur’s oldest prisons and closed in 1996.",
+     "Its outer wall carried a 270-metre mural painted by three inmates in 1983 and once billed as the world’s longest.",
+     "It was demolished between 2009 and 2012, keeping only the gate and fragments; LaLaport mall rose on the site."
+    ]
+   },
+   "transport": {
+    "zh": "LaLaport Bukit Bintang City Centre, 2 Jalan Hang Tuah, Kuala Lumpur；近 MRT Merdeka 站与单轨 Hang Tuah 站，步行可达（以现场指引为准）。",
+    "en": "LaLaport Bukit Bintang City Centre, 2 Jalan Hang Tuah, Kuala Lumpur — within walking distance of MRT Merdeka and the Hang Tuah monorail station; follow on-site signs."
+   },
+   "booking": {
+    "zh": "公共区域与大门无需预约；CHEF KECIK 的营业时间以商场目录与店家公告为准。",
+    "en": "The gate and public plaza need no booking; check the mall directory for CHEF KECIK’s current hours."
+   },
+   "essays": [
+    "pudu-prison-mural"
+   ]
+  },
+  "178": {
+   "status": "demolished",
+   "checked": "2026-12-26",
+   "source": "https://www.tate.org.uk/visit/tate-britain",
+   "sourceLabel": {
+    "zh": "泰特英国美术馆参观信息",
+    "en": "Tate Britain visitor information"
+   },
+   "see": {
+    "zh": [
+     "原址没有可辨认的监狱建筑：今天是泰特英国美术馆（Tate Britain）与米尔班克街区。",
+     "泰特英国美术馆免费开放常设展（特展另行售票）；馆内是否陈列与米尔班克监狱相关的展项，请向馆方确认。"
+    ],
+    "en": [
+     "No identifiable prison building survives: the site is now Tate Britain and the surrounding Millbank streets.",
+     "Tate Britain’s permanent collection is free (special exhibitions are ticketed); ask the gallery whether any Millbank Prison material is on display."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1816 年启用的米尔班克国家感化院是英国第一座国家级感化院，六角形围墙内以同心环排列牢房，实践单独监禁与劳动改造。",
+     "1890 年关闭，1892 年起拆除；原址随后建起米尔班克住宅区与泰特英国美术馆（1897 年开馆）。"
+    ],
+    "en": [
+     "Millbank National Penitentiary opened in 1816 as Britain’s first national penitentiary: concentric rings of cells inside a hexagonal wall, built around solitary confinement and hard labour.",
+     "It closed in 1890 and was demolished from 1892; the Millbank Estate housing and Tate Britain (opened 1897) followed on the site."
+    ]
+   },
+   "transport": {
+    "zh": "位于伦敦威斯敏斯特区 Millbank；可乘地铁至 Pimlico 或 Vauxhall 站后步行约 10 分钟，或乘沿 Millbank 行驶的公交。",
+    "en": "Millbank, Westminster. Pimlico or Vauxhall stations are about 10 minutes’ walk away, or take a bus along Millbank."
+   },
+   "booking": {
+    "zh": "无监狱遗址可预约；泰特英国美术馆免费入场，特展与活动以官网为准。",
+    "en": "There is no prison site to book. Tate Britain is free to enter; special exhibitions and events follow its official site."
+   },
+   "essays": [
+    "millbank-penitentiary"
+   ]
+  },
+  "25": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.capic.or.jp/",
+   "sourceLabel": {
+    "zh": "CAPIC 官网",
+    "en": "CAPIC official site"
+   },
+   "see": {
+    "zh": [
+     "店内陈列约 1000 个品类的监狱劳动产品：木工家具与小物、缝纫布艺、日用杂货、食品等。",
+     "商品来自日本各地刑务所的作业工场，价格平实；部分商品随季节与库存变化。"
+    ],
+    "en": [
+     "Roughly a thousand lines of prison-made goods are on display: woodwork and small furniture, sewn textiles, household items and food.",
+     "Products come from prison workshops across Japan and are modestly priced; some vary by season and stock."
+    ]
+   },
+   "history": {
+    "zh": [
+     "CAPIC 是日本公益财团法人矫正协会下设的刑务作业协力事业部，负责销售全国刑务所服刑人员制作的产品。",
+     "销售所得用于支持服刑人员的作业训练与回归社会（以机构说明为准）。"
+    ],
+    "en": [
+     "CAPIC is the prison-industry division of Japan’s Correctional Association, selling goods made by people in prisons nationwide.",
+     "Proceeds support vocational training and resettlement work, according to the organisation."
+    ]
+   },
+   "transport": {
+    "zh": "東京都中野区新井 3-37-2；近西武新宿线新井药师前站，具体步行路线以地图为准。",
+    "en": "3-37-2 Arai, Nakano-ku, Tokyo, near Araiyakushi-mae station on the Seibu Shinjuku Line; check a map for the walk."
+   },
+   "booking": {
+    "zh": "无需预约，直接到店；营业时间为周二至周六 9:30–17:00（原资料），节假日以店内公告为准。",
+    "en": "No booking needed — walk in. Listed hours are Tuesday to Saturday 09:30–17:00; check notices for holidays."
+   },
+   "essays": []
+  }
+ }
+}

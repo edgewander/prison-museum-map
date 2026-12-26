@@ -23,6 +23,10 @@ from place_registry import (  # noqa: E402
     GUIDE_TITLES, GUIDE_ORDER, REGION_ORDER, TYPE_GUIDES,
     build_registry, city_hubs, country_groups, country_hubs,
 )
+from v17_place import (  # noqa: E402
+    depth_blocks, essay_links, experience_links, links_block, rec_for,
+    same_type_block, shared_sections, stay_block, visit_block, visit_info,
+)
 
 THE_COUNTRIES = {'United States', 'United Kingdom', 'Netherlands', 'Philippines'}
 REGION_ZH = {'Europe': '欧洲', 'North America': '北美', 'East Asia': '东亚', 'Southeast Asia': '东南亚',
@@ -277,24 +281,17 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
         about = []
         if rest:
             about.append(rest)
-        tips = []
-        if e['ticket_zh']:
-            tips.append(f"门票：{e['ticket_zh']}。")
-        if e['hours_zh']:
-            tips.append(f"开放时间：{e['hours_zh']}。")
-        if tips:
-            about.append('参观信息：' + ''.join(tips) + '具体安排以现场及官方最新公告为准。')
         if not desc:
             about.append('原始目录对这里的记载较简略，开放与参观安排尚未独立核对；把这里列入行程前，请先向当地或官方渠道确认。')
         about_h = '参观提示' if not desc else '关于这处地点'
         facts_h = '实用信息'
+        rec = rec_for(e['id'])
         rows = [('类型', e['type_zh']), ('国家/地区', f"{e['country_zh']} · {e['region_zh']}")]
-        if e['address_zh']:
-            rows.append(('地址', e['address_zh']))
-        if e['ticket_zh']:
-            rows.append(('门票', e['ticket_zh']))
-        if e['hours_zh']:
-            rows.append(('开放时间', e['hours_zh']))
+        rows.append(('地址', e['address_zh'] or '待核实'))
+        rows.append(('交通', ((rec.get('transport') or {}).get('zh')) or '待核实'))
+        rows.append(('开放时间', e['hours_zh'] or '待核实'))
+        rows.append(('门票', e['ticket_zh'] or '待核实'))
+        rows.append(('预约与参观方式', ((rec.get('booking') or {}).get('zh')) or '待核实'))
         if e['lat'] is not None and e['lng'] is not None:
             rows.append(('坐标', f"{e['lat']:.4f}, {e['lng']:.4f}"))
         crumb_tail = [('地点目录', dir_url)]
@@ -308,16 +305,19 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
         about = []
         if rest:
             about.append(rest)
-        if travel:
-            t = travel if re.search(r'[.!?]$', travel) else travel.rstrip('.') + '.'
-            about.append(f'Visiting: {t}')
-        if e['address_en']:
-            about.append(f"Address: {e['address_en'].rstrip('.')}.")
-        about_h = 'Visiting notes'
+        if not about:
+            about.append('Practical arrangements can change; confirm current visiting details with the site or official source before travelling.')
+        about_h = 'About this place'
         facts_h = 'Visitor facts'
+        rec = rec_for(e['id'])
         rows = [('Type', e['type_en']), ('Country', f"{e['country_en']} · {e['region_en']}")]
-        if e['address_en']:
-            rows.append(('Address', e['address_en']))
+        city = city_by_id.get(e['id'])
+        if city:
+            rows.append(('City', city['name']))
+        rows.append(('Address', e['address_en'] or 'To be confirmed'))
+        rows.append(('Getting there', ((rec.get('transport') or {}).get('en')) or 'To be confirmed'))
+        rows.append(('Tickets & visiting', travel or 'To be confirmed'))
+        rows.append(('Booking', ((rec.get('booking') or {}).get('en')) or 'To be confirmed'))
         if e['lat'] is not None and e['lng'] is not None:
             rows.append(('Coordinates', f"{e['lat']:.4f}, {e['lng']:.4f}"))
         crumb_tail = [('All places', dir_url)]
@@ -393,6 +393,15 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
         chips_h = 'Plan your visit'
     chips_html = ''.join(chips)
 
+    visit_html = visit_block(visit_info(e['id'], e['status'], e), lang)
+    depth_html = depth_blocks(e['id'], lang)
+    stay_html = stay_block(e['id'], lang, e['website']) if rec.get('stay') else ''
+    exp_html = links_block('相关体验' if is_zh else 'Related experiences',
+                           experience_links(e, lang, shared_sections(e['id'])), 'place-experiences')
+    essay_items = essay_links(e['id'], lang)
+    essay_html = (links_block('关联原创文章' if is_zh else 'Related stories', essay_items, 'place-essays')
+                  if essay_items else '')
+    same_html = same_type_block(e, entries, lang, 6)
     graph = schema_graph(e, lang, manifest, hub_slugs)
     graph_json = json.dumps(graph, ensure_ascii=False, indent=1)
     html_lang = 'zh-CN' if is_zh else 'en'
@@ -443,10 +452,13 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
 <nav class="place-crumbs" aria-label="{"面包屑" if is_zh else "Breadcrumb"}">{' / '.join(crumbs_html)}</nav>
 <p class="stay-eyebrow">{esc(eyebrow)}</p>
 <h1>{esc(name)}</h1>
-<p class="stay-meta">{meta_line}<span class="stay-badge" data-status="{e['status']}">{badge}</span></p>
+<p class="stay-meta">{meta_line}</p>
 {photo_html}
 <p class="stay-lead">{esc(lead)}</p>
 {alt_html}
+{visit_html}
+{depth_html}
+{stay_html}
 <div class="stay-columns">
 <section class="stay-about">
 <h2>{about_h}</h2>
@@ -459,10 +471,13 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
 <p class="stay-links">{links_html}</p>
 </aside>
 </div>
+{exp_html}
+{essay_html}
 <nav class="place-related stay-related" aria-label="{esc(rel_h)}">
 <h2>{esc(rel_h)}</h2>
 <ul>{rel_items}</ul>
 </nav>
+{same_html}
 <nav class="place-guides" aria-label="{chips_h}">
 <h2>{chips_h}</h2>
 <ul class="chip-row">{chips_html}</ul>
