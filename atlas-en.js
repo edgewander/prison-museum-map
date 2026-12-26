@@ -576,12 +576,6 @@ window.ATLAS_EN = Object.freeze({
     "desc": "Established in 1946 as a labour camp and later used for political prisoners, the surviving compound is now a museum of political repression.",
     "travel": "Adults RUB 500; May–Oct Tue–Sun 10:00–17:00, Nov–Apr Wed–Sun 10:00–16:00"
   },
-  "95": {
-    "name": "Gulag History Museum",
-    "location": "9 Samotechny Lane, building 1, Moscow",
-    "desc": "Founded in 2001 by historian and former prisoner Anton Antonov-Ovseyenko. The museum interprets mass repression and forced labour; the main museum's reopening should be confirmed before travel.",
-    "travel": "The main museum was closed during the author’s visit, but the adjacent Memory Garden was accessible, with plants transplanted from Gulag regions and a guard tower. Confirm current access before travelling."
-  },
   "96": {
     "name": "Solovetsky Monastery and Gulag Memorial Sites",
     "location": "Solovetsky Islands, White Sea",

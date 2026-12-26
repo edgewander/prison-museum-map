@@ -42,7 +42,7 @@
     search.placeholder='Search names, countries or regions';
     search.setAttribute('aria-label','Search places');
     const note=document.createElement('p');
-    note.textContent='295 places · English summaries and visitor notes.';
+    note.textContent='294 places · English summaries and visitor notes.';
     note.style.cssText='font-size:11px;color:#adb5bd;margin:6px 0';
     search.after(note);
     const originalFilter=getFilteredMuseums;
@@ -71,7 +71,7 @@
     open:[27,57,176,177,263,264,286,287,293],
     guided:[28,166,274],
     exterior:[41,55],
-    partial:[95],
+    partial:[],
     closed:[62,268],
     construction:[174,295],
     lost:[178]
@@ -96,7 +96,6 @@
   const localNotes = {
     41:['作者实访：仅公共外墙；不进入现役监狱。','Author visit: public murals only; no prison admission.'],
     62:['作者2026年8月未获准入内；最新状态待确认。','Author denied entry in August 2026; reconfirm current status.'],
-    95:['作者实访时主馆关闭，旁边记忆花园可进入；不代表今天开放。','Main museum closed at the author’s visit; adjacent garden accessible then. Reconfirm before travel.'],
     174:['住宿专题资料：2026-12-23，翻修，计划2027年重开；须向经营方确认。','Accommodation guide, 2026-12-23: renovation, planned 2027 reopening; confirm with operator.'],
     178:['历史位置仍予保留，并非现存监狱建筑。','Historic location retained in the atlas; prison building no longer survives.'],
     268:['原目录记录因结构及地震风险评估关闭，重开日期待确认。','Catalogue records closure for structural and earthquake-risk assessment; reopening unconfirmed.'],

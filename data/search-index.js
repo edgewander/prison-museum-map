@@ -8,13 +8,13 @@ window.PRISON_SEARCH = {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 295
+   "count": 294
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 165
+   "count": 164
   },
   {
    "id": "heritage",
@@ -1455,21 +1455,6 @@ window.PRISON_SEARCH = {
    "regionEn": "Europe",
    "location": "Kuchino, Perm Krai",
    "address": "俄罗斯彼尔姆边疆区丘索沃伊区库奇诺村社会文化中心附近",
-   "purpose": [
-    "museum"
-   ],
-   "status": "unconfirmed"
-  },
-  {
-   "id": 95,
-   "name": "莫斯科古拉格历史博物馆",
-   "en": "Gulag History Museum",
-   "country": "俄罗斯",
-   "countryEn": "Russia",
-   "region": "欧洲",
-   "regionEn": "Europe",
-   "location": "9 Samotechny Lane, building 1, Moscow",
-   "address": "1-y Samotechny Pereulok, 9,bldg. 1",
    "purpose": [
     "museum"
    ],

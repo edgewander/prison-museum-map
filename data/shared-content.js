@@ -108,11 +108,6 @@ window.PRISON_SHARED = {
     "museums"
    ]
   },
-  "95": {
-   "sections": [
-    "museums"
-   ]
-  },
   "24": {
    "sections": [
     "museums"
@@ -408,18 +403,6 @@ window.PRISON_SHARED = {
       "href": "atlas.html?museum=233"
      }
     ]
-   },
-   {
-    "placeId": 95,
-    "place": "俄罗斯 · 莫斯科",
-    "title": "古拉格历史博物馆",
-    "text": "记录古拉格劳改营体系与记忆；到访时主馆关闭、记忆花园开放，出发前请核实最新状态。",
-    "links": [
-     {
-      "mapId": 95,
-      "href": "atlas.html?museum=95"
-     }
-    ]
    }
   ]
  },
@@ -678,13 +661,6 @@ window.PRISON_SHARED = {
     "name": "十字监狱（Kresty）",
     "country": "俄罗斯",
     "hint": "圣彼得堡「十字」监狱"
-   },
-   {
-    "placeId": 95,
-    "image": "莫斯科古拉格博物馆.jpg",
-    "name": "莫斯科古拉格历史博物馆",
-    "country": "俄罗斯",
-    "hint": "古拉格历史与记忆花园"
    },
    {
     "placeId": 119,
@@ -1081,9 +1057,6 @@ window.PRISON_SHARED = {
    "prison-museum"
   ],
   "75": [
-   "prison-museum"
-  ],
-  "95": [
    "prison-museum"
   ],
   "119": [

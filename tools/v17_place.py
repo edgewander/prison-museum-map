@@ -185,7 +185,7 @@ def experience_links(entry, lang, shared_sections, extra=()):
                         '/stays.html' if is_zh else '/en/stays.html'))
         out.append(('在首页看精选体验' if is_zh else 'Ways to play on the homepage',
                     '/#discover' if is_zh else '/en/#discover'))
-        out.append(('全部 295 处地点目录' if is_zh else 'All 295 places',
+        out.append(('全部 294 处地点目录' if is_zh else 'All 294 places',
                     '/places.html' if is_zh else '/en/places.html'))
     seen, uniq = set(), []
     for label, href in out:
