@@ -94,7 +94,6 @@ window.PLACE_PAGES = {
 "92": "/places/kolyma-gulag-heritage-sites.html",
 "93": "/places/magadan-regional-museum-of-local-lore.html",
 "94": "/places/perm-36-memorial-museum.html",
-"95": "/places/gulag-history-museum.html",
 "96": "/places/solovetsky-monastery-and-gulag-memorial-sites.html",
 "97": "/places/veliko-tarnovo-prison-museum.html",
 "98": "/places/goli-otok.html",
@@ -1044,14 +1043,6 @@ window.PLACE_INFO = {
 "94": {
 "zh": "彼尔姆-36 监狱博物馆",
 "en": "Perm-36 Memorial Museum",
-"country_zh": "俄罗斯",
-"country_en": "Russia",
-"type_zh": "监狱博物馆",
-"type_en": "Prison museum"
-},
-"95": {
-"zh": "莫斯科古拉格历史博物馆",
-"en": "Gulag History Museum",
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",

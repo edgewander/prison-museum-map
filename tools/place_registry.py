@@ -175,7 +175,7 @@ def image_filename(url):
 
 
 def build_registry(data):
-    """Return (entries, by_id) covering all 295 catalogue entries."""
+    """Return (entries, by_id) covering all 294 catalogue entries."""
     museums = data['museums']
     atlas_en = data['en']
     used = set(STAY_SLUGS.values())

@@ -164,7 +164,7 @@ with sync_playwright() as pw:
             assert page.locator('a[href*="panel=history"][href*="article="]').count() == 0, 'essays must use standalone URLs'
             assert page.locator('a[href*="panel=travel"][href*="article="]').count() == 0, 'essays must use standalone URLs'
 
-            # Homepage search: destination query + purpose filter over the 295-place atlas index.
+            # Homepage search: destination query + purpose filter over the 294-place atlas index.
             assert page.locator('.home-search #home-search-input').count() == 1
             chip_ids = page.locator('.home-search .purpose-chip').evaluate_all('(els)=>els.map(e=>e.dataset.purpose)')
             assert chip_ids == PURPOSES, (page_name, chip_ids)
