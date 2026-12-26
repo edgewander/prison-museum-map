@@ -152,7 +152,9 @@ with sync_playwright() as pw:
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
             assert page.locator('#eat a[href="essays/prison-pruno.html"], #eat a[href="/essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
-            assert page.locator('#routes .route-notes .brief').count() == 5
+            assert page.locator('#routes .route-notes .brief').count() == 6
+            expected_route = '/routes/australia-15-days/' if spec['lang'] == 'zh-CN' else '/en/routes/australia-15-days/'
+            assert page.locator('#routes .route-notes .brief').first.locator('a').get_attribute('href') == expected_route
             for route_slug in ('russia-dark-tour', 'southeast-asia-prison-trip'):
                 assert page.locator(f'#routes a[href="essays/{route_slug}.html"], #routes a[href="/essays/{route_slug}.html"]').count() >= 1, route_slug
             for section, slugs in ESSAY_LINKS.items():
@@ -316,7 +318,7 @@ with sync_playwright() as pw:
                     assert title in route_note_text, ('route card missing', title)
                 for a in page.locator('#routes .route-notes .brief .card-meta a').all():
                     assert a.inner_text().strip() == '全文 ↗', ('route card link label', a.inner_text())
-                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 5
+                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 6
                 assert page.locator('#routes a[href*="prison-art.cn"]').count() == 0, 'outbound original-article links should be removed'
                 route_more = page.locator('#routes .route-notes .more-line').inner_text()
                 for title in ('作为旅游主题的监狱', '监狱旅游开发初探', '监狱游记：喻井'):
@@ -333,7 +335,7 @@ with sync_playwright() as pw:
                 assert 'Follow literature, art and personal histories' not in main_text
                 assert page.locator('#routes .route-notes h3').inner_text().strip() == 'Recommended routes'
                 assert page.locator('#routes .route-notes .more-line b').inner_text().strip() == 'More travel notes'
-                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 5
+                assert page.locator('#routes .route-notes .brief .card-meta a').count() == 6
                 assert page.locator('#routes .route-notes .brief .card-meta a').first.inner_text().strip() == 'Full text ↗'
                 assert page.locator('a[href="/stays.html"]').count() == 0, 'Chinese stays guide should not appear on the English page'
             assert page.locator('.gallery-label').count() == 0

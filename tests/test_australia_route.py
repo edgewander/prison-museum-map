@@ -1,0 +1,40 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import threading
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from functools import partial
+from urllib.parse import urlparse
+from html.parser import HTMLParser
+import re
+root=Path(__file__).resolve().parent.parent
+server=ThreadingHTTPServer(('127.0.0.1',8765),partial(SimpleHTTPRequestHandler,directory=str(root)))
+threading.Thread(target=server.serve_forever,daemon=True).start()
+Path('screenshots').mkdir(exist_ok=True)
+with sync_playwright() as pw:
+ b=pw.chromium.launch(args=['--no-sandbox'])
+ for en in (False,True):
+  path=('/en' if en else '')+'/routes/australia-15-days/'
+  for width in (320,390,768,1440):
+   p=b.new_page(viewport={'width':width,'height':900})
+   errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+   p.route('**/*',lambda route:route.continue_() if route.request.url.startswith('http://127.0.0.1:8765') else route.abort())
+   p.goto('http://127.0.0.1:8765'+path)
+   p.locator('figure img').evaluate_all("(imgs)=>imgs.forEach(i=>i.loading='eager')")
+   p.wait_for_function("Array.from(document.images).every(i=>i.complete && i.naturalWidth>0)")
+   assert p.locator('article.city-section').count()==6
+   assert p.locator('section.day').count()==15
+   assert p.evaluate('document.documentElement.scrollWidth <= innerWidth'),(path,width,p.evaluate('document.documentElement.scrollWidth'))
+   p.locator('summary').click();assert p.locator('details').get_attribute('open') is not None
+   p.locator('summary').click();assert not errors,errors
+   if width in (390,1440):p.screenshot(path=f'screenshots/australia-{"en" if en else "zh"}-{width}.png',full_page=True)
+   p.locator('header a[hreflang]').click();assert '/en/' in p.url if not en else '/en/' not in p.url
+   print(path,width,'PASS')
+   p.close()
+ for en in (False,True):
+  p=b.new_page(viewport={'width':390,'height':900})
+  p.goto('http://127.0.0.1:8765'+('/en' if en else '')+'/routes.html')
+  p.locator('#australia-15').get_by_role('link').first.click()
+  assert 'australia-15-days' in p.url
+  print('route listing',en,'PASS')
+ b.close()
+server.shutdown()

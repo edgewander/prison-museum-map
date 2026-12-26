@@ -29,6 +29,7 @@ BASE_PAIRS = [
     ('/stays.html', '/en/stays.html'),
     ('/stories.html', '/en/stories.html'),
     ('/routes.html', '/en/routes.html'),
+    ('/routes/australia-15-days/', '/en/routes/australia-15-days/'),
     ('/places.html', '/en/places.html'),
     ('/vanished.html', '/en/vanished.html'),
 ]
