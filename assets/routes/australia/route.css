@@ -50,3 +50,7 @@
 .au-route a:focus-visible,.au-route summary:focus-visible{outline:2px solid #527b46;outline-offset:3px}
 @media(max-width:700px){.au-route .header-inner nav{flex-wrap:wrap;gap:8px}.au-route .article-top{padding:24px 0 16px}.au-route .route-stats{gap:10px 16px}.au-route .route-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.au-route .city-section{grid-template-columns:1fr;gap:16px;padding:26px 0;scroll-margin-top:130px}.au-route .city-heading{grid-column:auto}.au-route .city-section>.route-photo img{max-height:380px;object-fit:contain;background:#e5e6db}.au-route .alternatives{grid-template-columns:1fr}.au-route .intro-copy,.au-route .planning,.au-route .closing{margin:34px auto}.au-route .route-main{padding-bottom:32px}}
 @media(max-width:370px){.au-route .route-steps{grid-template-columns:1fr}.au-route .route-stats strong{font-size:1.2rem}}
+/* Route navigation must wrap independently of the global single-line nav. */
+.au-route .route-steps,.au-route .route-steps a{white-space:normal;min-width:0;overflow-wrap:anywhere}
+.au-route .route-main,.au-route .route-overview,.au-route .route-stats,.au-route .day-list,.au-route .city-section>*{min-width:0}
+@media(max-width:700px){.au-route .header-inner{grid-template-columns:minmax(0,1fr);}.au-route .brand{min-width:0;white-space:normal}.au-route .brand strong,.au-route .brand small{overflow-wrap:anywhere}.au-route .header-inner nav{grid-column:1;white-space:normal;min-width:0}.au-route .route-steps a{padding:12px}}
