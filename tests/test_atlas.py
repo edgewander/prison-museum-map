@@ -277,7 +277,7 @@ with sync_playwright() as pw:
   if width in [1440,390]: page.screenshot(path=str(out/f'en-home-{width}.png'),full_page=True)
   page.locator('a[href="/en/routes.html#malaysia"]').first.click()
   page.wait_for_url('**/en/routes.html#malaysia')
-  page.wait_for_function("document.querySelectorAll('.itinerary').length===9", timeout=15000)
+  page.wait_for_function("document.querySelectorAll('.itinerary').length===10", timeout=15000)
   assert page.locator('.itinerary').count()==10
   assert page.locator('.visit-facts a[href^="https://"]').count()==14
   assert '¥3,500' in page.locator('#japan').inner_text()
