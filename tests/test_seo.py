@@ -170,11 +170,16 @@ for f in ROOT.glob('*.html'):
 for sub in ('en', 'essays', 'places', 'stays', 'en/places', 'en/stays', 'en/guides', 'en/countries', 'en/cities'):
     for f in (ROOT / sub).glob('*.html'):
         expected.add(f.relative_to(ROOT).as_posix())
+for sub in ('routes', 'en/routes'):
+    for f in (ROOT / sub).glob('*/index.html'):
+        expected.add(f.relative_to(ROOT).as_posix())
 def rel_to_url(rel):
     if rel == 'index.html':
         return SITE + '/'
     if rel == 'en/index.html':
         return SITE + '/en/'
+    if rel.endswith('/index.html'):
+        return SITE + '/' + rel[:-len('index.html')]
     return SITE + '/' + rel
 
 
@@ -183,7 +188,7 @@ assert set(entries) == expected_urls, ('sitemap mismatch', sorted(set(entries) -
 n_pairs = sum(1 for v in entries.values() if any(h == 'zh-CN' for h, _ in v) and any(h == 'en' for h, _ in v))
 n_zh_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['zh-CN', 'x-default'])
 n_en_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['en', 'x-default'])
-assert (n_pairs, n_zh_only, n_en_only) == (604, 44, 38), (n_pairs, n_zh_only, n_en_only)
+assert (n_pairs, n_zh_only, n_en_only) == (608, 44, 38), (n_pairs, n_zh_only, n_en_only)
 for stub in STUB_FILES:
     assert SITE + '/' + stub not in entries, stub
 assert not any('?' in u or '#' in u for u in entries), 'sitemap must contain clean canonical URLs only'
