@@ -27,6 +27,7 @@ LASTMOD = datetime.date.today().isoformat()
 BASE_PAIRS = [
     ('/', '/en/'),
     ('/atlas.html', '/en/atlas.html'),
+    ('/architecture.html', '/en/architecture.html'),
     ('/stays.html', '/en/stays.html'),
     ('/stories.html', '/en/stories.html'),
     ('/routes.html', '/en/routes.html'),
@@ -118,4 +119,3 @@ def build():
 
 if __name__ == '__main__':
     build()
-

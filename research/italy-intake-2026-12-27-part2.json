@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "皮亚诺萨岛阿格里帕监狱",
+      "en": "Pianosa Agrippa Prison",
+      "address": "Pianosa, Tuscany, Italy",
+      "desc": "1858年起为农业监禁地，2024年开放部分原高度戒备监区。",
+      "descEn": "Agricultural penal colony from 1858; guided visits to part of the former maximum-security wing began in 2024.",
+      "source": "https://www.parcoarcipelago.info/isola-di-pianosa/",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "status": "reservation",
+      "pending": [
+        "2027 schedule",
+        "coordinates",
+        "image licence"
+      ]
+    },
+    {
+      "zh": "戈尔戈纳监狱岛",
+      "en": "Gorgona Penal Island",
+      "address": "Gorgona, Livorno, Italy",
+      "desc": "现役农业监狱，受管控的生态旅游须提前提交身份信息。",
+      "descEn": "Active agricultural prison island; controlled ecotourism requires advance identity checks.",
+      "source": "https://www.giustizia.it/giustizia/page/it/dettaglio_scheda_istituto_penitenziario?s=MII177498",
+      "visitSource": "https://piao.dfp.gov.it/data/documents/140340/piao_pnat_2025_2027_finale_1_.pdf",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "reservation",
+      "pending": [
+        "public tour schedule",
+        "public visitor pin",
+        "image licence"
+      ]
+    },
+    {
+      "zh": "圣吉米尼亚诺旧监狱",
+      "en": "Former San Domenico Prison",
+      "address": "Via di Santo Stefano, San Gimignano, Italy",
+      "desc": "15世纪修道院，1815年改为女子监狱，1849年改为男子监狱。",
+      "descEn": "Former fifteenth-century Dominican convent, converted to a women's prison in 1815 and men's prison in 1849.",
+      "source": "https://beniabbandonati.cultura.gov.it/beni/area-di-pertinenza-del-carcere-di-s-gimignano-gia-convento-di-s-domenico/",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "access",
+        "coordinates",
+        "image licence"
+      ]
+    },
+    {
+      "zh": "罗马犯罪学博物馆",
+      "en": "Museo Criminologico di Roma",
+      "address": "Via del Gonfalone, Rome, Italy",
+      "desc": "1975年迁入1827年建造的少年感化机构。",
+      "descEn": "Moved in 1975 to a former juvenile correctional institution built in 1827.",
+      "source": "https://cultura.gov.it/luogo/museo-criminologico-di-roma",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current closure or reopening; ministry page last updated 2020",
+        "coordinates",
+        "image licence"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "en": "Santo Stefano Island Bourbon Prison",
+      "source": "https://www.invitalia.it/news-media/news/ex-carcere-di-santo-stefano-consegnato-al-comune-il-panopticon-restaurato",
+      "note": "22 July 2026 restored panopticon temporarily transferred to municipality; further works pending, public opening not established."
+    }
+  ],
+  "remaining": [
+    "Saluzzo",
+    "InGalera",
+    "Rio Tera",
+    "Flurin",
+    "Volterra theatre",
+    "San Michele",
+    "Asinara",
+    "Avellino",
+    "Fenestrelle",
+    "Ventotene exile sites"
+  ]
+}

@@ -188,7 +188,7 @@ assert set(entries) == expected_urls, ('sitemap mismatch', sorted(set(entries) -
 n_pairs = sum(1 for v in entries.values() if any(h == 'zh-CN' for h, _ in v) and any(h == 'en' for h, _ in v))
 n_zh_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['zh-CN', 'x-default'])
 n_en_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['en', 'x-default'])
-assert (n_pairs, n_zh_only, n_en_only) == (640, 44, 38), (n_pairs, n_zh_only, n_en_only)
+assert (n_pairs, n_zh_only, n_en_only) == (642, 44, 38), (n_pairs, n_zh_only, n_en_only)
 for stub in STUB_FILES:
     assert SITE + '/' + stub not in entries, stub
 assert not any('?' in u or '#' in u for u in entries), 'sitemap must contain clean canonical URLs only'
@@ -581,4 +581,3 @@ for rel in ('index.html', 'en/index.html'):
             assert PLACE_INFO[pid]['country_en'] in text and PLACE_INFO[pid]['type_en'] in text, (rel, 'en card metadata', pid)
 print('PASS homepages: shared cards and galleries are pre-rendered in static HTML with real links, names, alt text')
 print('SEO ALL PASSED')
-

@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "卡德克昌废弃矿业城镇",
+      "en": "Kadykchan former mining settlement",
+      "address": "Magadan Oblast, Russia",
+      "desc": "起源与古拉格囚犯煤矿劳动有关，后发展为矿业城镇，苏联解体后逐渐废弃。现存城镇建筑不能全部认定为劳改营遗迹。",
+      "descEn": "A mining settlement with origins in Gulag forced labour, later developed into a mining town and gradually abandoned after the Soviet collapse. Surviving town buildings are not necessarily camp remains.",
+      "source": "https://www.atlasobscura.com/places/kadyckchan",
+      "additionalSources": [
+        "https://www.new-east-archive.org/features/show/9628/road-of-bones-far-east-russia-gulag-travel-photography",
+        "https://koryogroup.com/travel-guide/kadykchan-abandoned-city-russia-travel-guide"
+      ],
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "precise public viewpoint coordinates",
+        "current road and lawful access",
+        "individual photo licence",
+        "archival verification of camp-specific remains"
+      ],
+      "warning": "Remote abandoned settlement; no entry into unstable buildings or mines."
+    },
+    {
+      "zh": "纳瓦尔尼墓地",
+      "en": "Alexei Navalny grave, Borisovskoye Cemetery",
+      "address": "4 Borisovskie Prudy, Moscow, Russia",
+      "desc": "2024年3月1日安葬于此，2026年2月仍有公众悼念活动。",
+      "descEn": "Buried here on March 1, 2024; public commemorations were documented in February 2026.",
+      "source": "https://www.osw.waw.pl/en/publikacje/analyses/2024-03-04/navalnys-funeral-largest-wartime-political-demonstration?page=1",
+      "additionalSources": [
+        "https://www.lemonde.fr/en/international/article/2026/02/17/at-navalny-s-grave-two-years-after-his-death-in-a-russian-prison-we-are-not-alone_6750570_4.html",
+        "https://www.rferl.org/a/russia-navalny-funeral-arrests-name-extremist-symbol/32845000.html"
+      ],
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "exact grave coordinates, not cemetery centroid",
+        "official access conditions",
+        "individual photo licence"
+      ],
+      "warning": "Political sensitivity, documented police presence and arrests at commemorations; not a routine tourist recommendation."
+    }
+  ],
+  "deferred": [
+    {
+      "en": "Jewish Museum and Tolerance Center",
+      "source": "https://museumstudiesabroad.org/jewish-museum-tolerance-center/",
+      "reason": "Broad history and persecution focus; specific prison-related exhibition not established."
+    }
+  ],
+  "remaining": [],
+  "note": "Initial candidate review complete, not publication ready."
+}

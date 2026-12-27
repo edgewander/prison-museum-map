@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "圣米凯莱感化院",
+      "en": "Carlo Fontana House of Correction, San Michele",
+      "address": "Via di San Michele 25, Rome, Italy",
+      "desc": "1701年奉教皇克莱孟十一世之命兴建，卡洛·丰塔纳设计，早期少年感化监狱，1972年停止原用途。",
+      "descEn": "Commissioned by Clement XI in 1701 and designed by Carlo Fontana, an early juvenile correctional institution that retained its function until 1972.",
+      "source": "https://cultura.gov.it/luogo/antica-casa-di-correzione-di-carlo-fontana",
+      "additionalSource": "https://biblioarti.cultura.gov.it/242-2/",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "note": "Ministry listing updated 2020 shows closed every day; current access not established.",
+      "pending": [
+        "coordinates",
+        "current access",
+        "photo licence"
+      ]
+    },
+    {
+      "zh": "费内斯特雷莱要塞",
+      "en": "Forte di Fenestrelle",
+      "address": "Via del Forte 1, Fenestrelle, Italy",
+      "desc": "1728年起建设的大型山地军事要塞，兼有监禁历史，具体监禁史待补充史料。",
+      "descEn": "Mountain fortress begun in 1728, also associated with imprisonment; specific detention history requires further sourcing.",
+      "source": "https://www.fortedifenestrelle.it/le-visite/",
+      "additionalSource": "https://turismotorino.org/en/visit/things-to-do-and-things-to-see/museums-and-heritage/forte-di-fenestrelle",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "reservation",
+      "ticket": "EUR 10/15/20 for 1/3/7-hour tours; telephone booking, minimum 10 participants",
+      "pending": [
+        "visitor entrance coordinates",
+        "detention history source",
+        "photo licence"
+      ]
+    },
+    {
+      "zh": "文托泰内政治流放遗迹",
+      "en": "Ventotene Political Exile Heritage",
+      "address": "Ventotene, Italy",
+      "desc": "法西斯时期政治流放地，原流放者聚居建筑群1980年拆除，现有历史街道标识及专题导览。",
+      "descEn": "Fascist-era political exile colony; its principal confinement complex was demolished in 1980. Street markers and themed guided walks interpret its history.",
+      "source": "https://www.ventotenetour.com/tours.html",
+      "additionalSource": "https://www.memoriedipaese.it/ventotene/",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "specific public memorial or tour meeting point coordinates",
+        "current tour operation",
+        "photo licence"
+      ],
+      "note": "Separate from Santo Stefano prison island."
+    }
+  ],
+  "remaining": []
+}

@@ -1,0 +1,1831 @@
+{
+  "publish": false,
+  "source": "research/six-country-intake-consolidated-2026-12-27.json",
+  "stats": {
+    "total": 90,
+    "baseline": 307,
+    "exactMatches": [
+      [
+        "JailHouse Inn",
+        [
+          {
+            "id": 226,
+            "name": "新港监狱酒店（Jailhouse Inn）",
+            "en": "Jailhouse Inn"
+          }
+        ]
+      ]
+    ],
+    "missing": {
+      "verified image licence": 90,
+      "independent current access verification": 90,
+      "coordinates": 78,
+      "status": 5
+    }
+  },
+  "rows": [
+    {
+      "researchId": "INTAKE-001",
+      "country": "australia",
+      "zh": "达灵顿囚犯缓刑站",
+      "en": "Darlington Probation Station",
+      "address": "Maria Island, Tasmania",
+      "sourceFile": "research/australia-intake-2026-12-27-part3.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-002",
+      "country": "australia",
+      "zh": "大北路囚犯道路遗址",
+      "en": "Old Great North Road",
+      "address": "Dharug National Park, NSW",
+      "sourceFile": "research/australia-intake-2026-12-27-part3.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-003",
+      "country": "australia",
+      "zh": "旧总督府及领地",
+      "en": "Old Government House and Domain",
+      "address": "Parramatta, NSW",
+      "sourceFile": "research/australia-intake-2026-12-27-part3.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-004",
+      "country": "australia",
+      "zh": "布里肯登与伍尔默斯庄园",
+      "en": "Brickendon and Woolmers Estates",
+      "address": "Longford, Tasmania",
+      "sourceFile": "research/australia-intake-2026-12-27-part3.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-005",
+      "country": "uk",
+      "zh": "雷丁监狱",
+      "en": "Reading Gaol",
+      "address": "Forbury Road, Reading, Berkshire",
+      "sourceFile": "research/uk-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "status",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "current access",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-006",
+      "country": "uk",
+      "zh": "卡农门托尔布斯旧监狱酒馆",
+      "en": "Canongate Tolbooth / Tolbooth Tavern",
+      "address": "167 Canongate, Edinburgh EH8 8BN",
+      "sourceFile": "research/uk-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "status",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo licence",
+        "museum separate access"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-007",
+      "country": "uk",
+      "zh": "爱丁堡老托尔布斯监狱旧址",
+      "en": "Old Tolbooth site",
+      "address": "High Street beside St Giles, Edinburgh",
+      "sourceFile": "research/uk-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "marker location",
+        "coordinates",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-008",
+      "country": "uk",
+      "zh": "什鲁斯伯里监狱",
+      "en": "Shrewsbury Prison",
+      "address": "The Dana, Shrewsbury SY1 2HP",
+      "sourceFile": "research/uk-intake-2026-12-27-part2.json",
+      "missing": [
+        "status",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "confirm individual photo licence",
+        "final duplicate check before publishing"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-009",
+      "country": "uk",
+      "zh": "利物浦布赖德韦尔酒馆",
+      "en": "The Bridewell Pub",
+      "address": "1 Campbell Square, Liverpool L1 5FB",
+      "sourceFile": "research/uk-intake-2026-12-27-part2.json",
+      "missing": [
+        "status",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "confirm individual photo licence",
+        "final duplicate check before publishing"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-010",
+      "country": "uk",
+      "zh": "约翰·霍华德雕像",
+      "en": "Statue of John Howard",
+      "address": "St Paul's Square, Bedford MK40 1AN",
+      "sourceFile": "research/uk-intake-2026-12-27-part2.json",
+      "missing": [
+        "status",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "confirm individual photo licence",
+        "final duplicate check before publishing"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-011",
+      "country": "uk",
+      "zh": "克鲁姆林路旧法院",
+      "en": "Crumlin Road Courthouse",
+      "address": "Crumlin Road, Belfast",
+      "sourceFile": "research/uk-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence",
+        "verify safe public exterior viewpoint"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-012",
+      "country": "uk",
+      "zh": "约翰·班扬博物馆",
+      "en": "John Bunyan Museum & Library",
+      "address": "Bedford, England",
+      "sourceFile": "research/uk-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-013",
+      "country": "france",
+      "zh": "巴士底狱旧址",
+      "en": "Site of the Bastille",
+      "address": "Place de la Bastille, Paris",
+      "sourceFile": "research/france-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-014",
+      "country": "france",
+      "zh": "巴士底狱自由塔遗迹",
+      "en": "Bastille Liberty Tower remains – Square Henri-Galli",
+      "address": "9 boulevard Henri IV, Paris",
+      "sourceFile": "research/france-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "photo licence",
+        "park hours"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-015",
+      "country": "france",
+      "zh": "圣拉扎尔监狱遗址",
+      "en": "Former Saint-Lazare Prison – Médiathèque Françoise Sagan",
+      "address": "8 rue Léon-Schwartzenberg, Paris 10e",
+      "sourceFile": "research/france-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "library hours",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-016",
+      "country": "france",
+      "zh": "甘冈旧监狱摄影艺术中心",
+      "en": "GwinZegal Art Centre – Former Guingamp Prison",
+      "address": "4 rue Auguste Pavie, 22200 Guingamp",
+      "sourceFile": "research/france-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-017",
+      "country": "france",
+      "zh": "吕内尔监狱博物馆",
+      "en": "Musée de la Tour des Prisons",
+      "address": "16 cours Gabriel Péri, Lunel",
+      "sourceFile": "research/france-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-018",
+      "country": "france",
+      "zh": "戛纳皇家堡垒铁面人博物馆",
+      "en": "Musée du Masque de fer et du Fort Royal",
+      "address": "Île Sainte-Marguerite, Cannes",
+      "sourceFile": "research/france-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-019",
+      "country": "france",
+      "zh": "卡迪亚克公爵城堡",
+      "en": "Château ducal de Cadillac",
+      "address": "Cadillac, Gironde",
+      "sourceFile": "research/france-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-020",
+      "country": "france",
+      "zh": "安纳西岛宫",
+      "en": "Palais de l’Isle",
+      "address": "3 passage de l’Isle, Annecy",
+      "sourceFile": "research/france-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence",
+        "official municipal source"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-021",
+      "country": "france",
+      "zh": "吕内尔路易·费亚德艺术空间",
+      "en": "Espace Louis Feuillade",
+      "address": "Lunel",
+      "sourceFile": "research/france-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-022",
+      "country": "france",
+      "zh": "圣米歇尔山修道院",
+      "en": "Abbey of Mont-Saint-Michel",
+      "address": "Le Mont-Saint-Michel, Manche, France",
+      "sourceFile": "research/france-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "current admission hours and fees"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-023",
+      "country": "france",
+      "zh": "丰特夫罗皇家修道院",
+      "en": "Royal Abbey of Fontevraud",
+      "address": "Fontevraud-l’Abbaye, Maine-et-Loire, France",
+      "sourceFile": "research/france-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "verify prison-era features accessible on regular tour"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-024",
+      "country": "usa",
+      "zh": "伯灵顿县监狱博物馆",
+      "en": "Burlington County Prison Museum",
+      "address": "128 High Street, Mount Holly, NJ",
+      "sourceFile": "research/usa-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-025",
+      "country": "usa",
+      "zh": "内华达州立监狱",
+      "en": "Nevada State Prison",
+      "address": "3301 Warm Springs Ct, Carson City, NV",
+      "sourceFile": "research/usa-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-026",
+      "country": "usa",
+      "zh": "福尔瑟姆监狱博物馆",
+      "en": "Folsom Prison Museum",
+      "address": "312 3rd Street, Represa, CA",
+      "sourceFile": "research/usa-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-027",
+      "country": "usa",
+      "zh": "老蒙大拿监狱博物馆",
+      "en": "Old Montana Prison Complex",
+      "address": "1106 Main St, Deer Lodge, MT",
+      "sourceFile": "research/usa-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-028",
+      "country": "usa",
+      "zh": "特拉基旧监狱博物馆",
+      "en": "Old Truckee Jail Museum",
+      "address": "10142 Jibboom Street, Truckee, CA",
+      "sourceFile": "research/usa-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-029",
+      "country": "usa",
+      "zh": "戴维斯县旋转监狱",
+      "en": "Daviess County Squirrel Cage Jail",
+      "address": "310 W Jackson St, Gallatin, MO 64640, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-030",
+      "country": "usa",
+      "zh": "布拉希山州立监狱",
+      "en": "Historic Brushy Mountain State Penitentiary",
+      "address": "9182 Hwy 116, Petros, TN 37845, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-031",
+      "country": "usa",
+      "zh": "新墨西哥州旧主监狱",
+      "en": "Old Main, Penitentiary of New Mexico",
+      "address": "Santa Fe, NM, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-032",
+      "country": "usa",
+      "zh": "俄勒冈电影博物馆",
+      "en": "Oregon Film Museum",
+      "address": "732 Duane Street, Astoria, OR, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-033",
+      "country": "usa",
+      "zh": "胡桃街监狱旧址",
+      "en": "Walnut Street Prison Historical Marker",
+      "address": "South 6th Street just south of Walnut Street, Philadelphia, PA, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part3.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-034",
+      "country": "usa",
+      "zh": "怀俄明领地监狱",
+      "en": "Wyoming Territorial Prison State Historic Site",
+      "address": "975 Snowy Range Rd, Laramie, WY, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo licence",
+        "state park operator confirmation"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-035",
+      "country": "usa",
+      "zh": "史密斯堡国家历史遗址",
+      "en": "Fort Smith National Historic Site",
+      "address": "301 Parker Ave, Fort Smith, AR, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "individual NPS photo credit and rights"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-036",
+      "country": "usa",
+      "zh": "堪萨斯州立监狱旧址",
+      "en": "Historic Kansas State Penitentiary – Behind the Walls Tour",
+      "address": "Lansing, Kansas, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "exact tour meeting address",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-037",
+      "country": "usa",
+      "zh": "格利森监狱",
+      "en": "Gleeson Jail",
+      "address": "11250 N High Lonesome Rd, Elfrida, AZ, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part4.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "individual photo licence",
+        "final duplicate and access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-038",
+      "country": "usa",
+      "zh": "自由监狱原址复原馆",
+      "en": "Liberty Jail Visitors’ Center",
+      "address": "216 North Main, Liberty, MO, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part4.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "individual photo licence",
+        "final duplicate and access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-039",
+      "country": "usa",
+      "zh": "查尔斯顿旧城市监狱",
+      "en": "Old City Jail, Charleston",
+      "address": "21 Magazine Street, Charleston, SC, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-040",
+      "country": "usa",
+      "zh": "沃拉沃拉堡博物馆监狱展",
+      "en": "Fort Walla Walla Museum – Prison Exhibits",
+      "address": "755 NE Myra Road, Walla Walla, WA, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-041",
+      "country": "usa",
+      "zh": "遗产博物馆",
+      "en": "The Legacy Museum",
+      "address": "400 N Court Street, Montgomery, AL, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-042",
+      "country": "usa",
+      "zh": "马里科帕县司法博物馆",
+      "en": "Maricopa County Justice Museum and Learning Center",
+      "address": "125 W Washington St, Phoenix, AZ, USA",
+      "sourceFile": "research/usa-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-043",
+      "country": "usa",
+      "zh": "曼扎纳尔日裔拘禁营遗址",
+      "en": "Manzanar incarceration site",
+      "address": "Independence, California",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-044",
+      "country": "usa",
+      "zh": "图勒湖日裔拘禁营遗址",
+      "en": "Tule Lake incarceration site",
+      "address": "Newell, California",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-045",
+      "country": "usa",
+      "zh": "心山日裔拘禁营遗址",
+      "en": "Heart Mountain incarceration site",
+      "address": "Park County, Wyoming",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-046",
+      "country": "usa",
+      "zh": "米尼多卡日裔拘禁营遗址",
+      "en": "Minidoka incarceration site",
+      "address": "Jerome County, Idaho",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-047",
+      "country": "usa",
+      "zh": "托帕兹日裔拘禁营遗址",
+      "en": "Topaz incarceration site",
+      "address": "11000 W 4500 N, Delta, Utah",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-048",
+      "country": "usa",
+      "zh": "阿马奇日裔拘禁营遗址",
+      "en": "Amache (Granada) incarceration site",
+      "address": "Granada, Colorado",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-049",
+      "country": "usa",
+      "zh": "波斯顿日裔拘禁营遗址",
+      "en": "Poston incarceration site",
+      "address": "Parker, Arizona",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-050",
+      "country": "usa",
+      "zh": "希拉河日裔拘禁营遗址",
+      "en": "Gila River incarceration site",
+      "address": "Southern Arizona",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-051",
+      "country": "usa",
+      "zh": "罗韦尔日裔拘禁营遗址",
+      "en": "Rohwer incarceration site",
+      "address": "McGehee area, Arkansas",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-052",
+      "country": "usa",
+      "zh": "杰罗姆日裔拘禁营遗址",
+      "en": "Jerome incarceration site",
+      "address": "Chicot and Drew Counties, Arkansas",
+      "sourceFile": "research/usa-intake-2026-12-27-part5.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-053",
+      "country": "usa",
+      "zh": "普雷斯顿监狱旅馆",
+      "en": "JailHouse Inn",
+      "address": "Preston, Minnesota",
+      "sourceFile": "research/usa-intake-2026-12-27-part6.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [
+        {
+          "id": 226,
+          "name": "新港监狱酒店（Jailhouse Inn）",
+          "en": "Jailhouse Inn"
+        }
+      ],
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-054",
+      "country": "usa",
+      "zh": "罗克维尔旧监狱旅馆",
+      "en": "Old Jail Inn",
+      "address": "127 S Jefferson St, Rockville, Indiana",
+      "sourceFile": "research/usa-intake-2026-12-27-part6.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-055",
+      "country": "usa",
+      "zh": "克利夫顿牢房旅宿",
+      "en": "The Cell Block",
+      "address": "120 Clifton Art Alley, Clifton, Texas",
+      "sourceFile": "research/usa-intake-2026-12-27-part6.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-056",
+      "country": "usa",
+      "zh": "怀科夫监狱旅馆",
+      "en": "Wykoff Jail Haus",
+      "address": "Wykoff, Minnesota",
+      "sourceFile": "research/usa-intake-2026-12-27-part6.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-057",
+      "country": "usa",
+      "zh": "泰勒斯福尔斯旧监狱民宿",
+      "en": "Old Jail Bed & Breakfast",
+      "address": "349 Government Rd, Taylors Falls, Minnesota",
+      "sourceFile": "research/usa-intake-2026-12-27-part6.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-058",
+      "country": "usa",
+      "zh": "黄泉镇监狱套房",
+      "en": "Jailhouse Suites",
+      "address": "Yellow Springs, Ohio",
+      "sourceFile": "research/usa-intake-2026-12-27-part6.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address",
+        "verify historical jail building"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-059",
+      "country": "usa",
+      "zh": "埃尔卡德监狱旅馆",
+      "en": "Elkader Jail House Inn",
+      "address": "601 E Bridge St, Elkader, Iowa",
+      "sourceFile": "research/usa-intake-2026-12-27-part6.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-060",
+      "country": "russia",
+      "zh": "托博尔斯克监狱城堡",
+      "en": "Tobolsk Prison Castle",
+      "address": "Red Square 5, Tobolsk",
+      "sourceFile": "research/russia-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-061",
+      "country": "russia",
+      "zh": "托博尔斯克囚徒旅舍",
+      "en": "Uznik Hostel",
+      "address": "Tobolsk Prison Castle, Tobolsk",
+      "sourceFile": "research/russia-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-062",
+      "country": "russia",
+      "zh": "托木斯克内务人民委员部监狱博物馆",
+      "en": "NKVD Investigation Prison – Centre for Historical Memory",
+      "address": "44 Lenin Avenue, Tomsk",
+      "sourceFile": "research/russia-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-063",
+      "country": "russia",
+      "zh": "什利谢利堡要塞",
+      "en": "Oreshek Fortress – Old and New Prisons",
+      "address": "Orekhovy Island, Shlisselburg",
+      "sourceFile": "research/russia-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-064",
+      "country": "russia",
+      "zh": "圣彼得堡索洛韦茨基石",
+      "en": "Solovetsky Stone, Saint Petersburg",
+      "address": "Troitskaya Square, Saint Petersburg",
+      "sourceFile": "research/russia-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-065",
+      "country": "russia",
+      "zh": "政治迫害受害者斯芬克斯纪念碑",
+      "en": "Sphinx Memorial to Victims of Political Repression",
+      "address": "Neva embankment opposite Kresty, Saint Petersburg",
+      "sourceFile": "research/russia-intake-2026-12-27-part1.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-066",
+      "country": "russia",
+      "zh": "莫斯科索洛韦茨基石",
+      "en": "Solovetsky Stone",
+      "address": "Lubyanka Square, Moscow, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part2.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "coordinate cross-check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-067",
+      "country": "russia",
+      "zh": "哀恸之墙",
+      "en": "Wall of Grief",
+      "address": "Academician Sakharov Avenue and Garden Ring, Moscow, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-068",
+      "country": "russia",
+      "zh": "顿斯科耶墓地",
+      "en": "Donskoye Cemetery memorials",
+      "address": "Moscow, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-069",
+      "country": "russia",
+      "zh": "赤塔十二月党人博物馆",
+      "en": "Decembrists Museum, Chita",
+      "address": "3B Dekabristov Street, Chita, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-070",
+      "country": "russia",
+      "zh": "沃尔孔斯基家族故居",
+      "en": "Volkonsky House Museum",
+      "address": "10 Volkonskogo Lane, Irkutsk, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-071",
+      "country": "russia",
+      "zh": "特鲁别茨科伊家族故居博物馆",
+      "en": "Trubetskoy House Museum",
+      "address": "64 Dzerzhinsky Street, Irkutsk, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-072",
+      "country": "russia",
+      "zh": "契诃夫《萨哈林岛》文学艺术博物馆",
+      "en": "Chekhov Sakhalin Island Book Museum",
+      "address": "104 Mira Avenue, Yuzhno-Sakhalinsk, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-073",
+      "country": "russia",
+      "zh": "阿赫玛托娃纪念雕像",
+      "en": "Anna Akhmatova Monument",
+      "address": "Voskresenskaya Embankment 12–14, Saint Petersburg, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part3.json",
+      "missing": [
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current physical condition",
+        "individual image licence and sculpture rights"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-074",
+      "country": "russia",
+      "zh": "科雷马记忆博物馆",
+      "en": "Kolyma Memory Museum",
+      "address": "60th USSR Anniversary Block, 1, apt. 40, Yagodnoye, Magadan Oblast, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current operation and appointment arrangements",
+        "coordinates",
+        "image licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-075",
+      "country": "russia",
+      "zh": "卡德克昌废弃矿业城镇",
+      "en": "Kadykchan former mining settlement",
+      "address": "Magadan Oblast, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "precise public viewpoint coordinates",
+        "current road and lawful access",
+        "individual photo licence",
+        "archival verification of camp-specific remains"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-076",
+      "country": "russia",
+      "zh": "纳瓦尔尼墓地",
+      "en": "Alexei Navalny grave, Borisovskoye Cemetery",
+      "address": "4 Borisovskie Prudy, Moscow, Russia",
+      "sourceFile": "research/russia-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact grave coordinates, not cemetery centroid",
+        "official access conditions",
+        "individual photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-077",
+      "country": "italy",
+      "zh": "皮亚诺萨岛阿格里帕监狱",
+      "en": "Pianosa Agrippa Prison",
+      "address": "Pianosa, Tuscany, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "2027 schedule",
+        "coordinates",
+        "image licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-078",
+      "country": "italy",
+      "zh": "戈尔戈纳监狱岛",
+      "en": "Gorgona Penal Island",
+      "address": "Gorgona, Livorno, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "public tour schedule",
+        "public visitor pin",
+        "image licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-079",
+      "country": "italy",
+      "zh": "圣吉米尼亚诺旧监狱",
+      "en": "Former San Domenico Prison",
+      "address": "Via di Santo Stefano, San Gimignano, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "access",
+        "coordinates",
+        "image licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-080",
+      "country": "italy",
+      "zh": "罗马犯罪学博物馆",
+      "en": "Museo Criminologico di Roma",
+      "address": "Via del Gonfalone, Rome, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part2.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "current closure or reopening; ministry page last updated 2020",
+        "coordinates",
+        "image licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-081",
+      "country": "italy",
+      "zh": "InGalera监狱餐厅",
+      "en": "InGalera",
+      "address": "Via Cristina Belgioioso 120, Milano, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-082",
+      "country": "italy",
+      "zh": "阿韦利诺波旁监狱",
+      "en": "Carcere Borbonico di Avellino",
+      "address": "Piazza Alfredo de Marsico, Avellino, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-083",
+      "country": "italy",
+      "zh": "福尔内利旧监狱",
+      "en": "Former Fornelli Prison",
+      "address": "Fornelli, Asinara, Porto Torres, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-084",
+      "country": "italy",
+      "zh": "萨卢佐卡斯蒂利亚监狱记忆博物馆",
+      "en": "La Castiglia – Museo della Memoria Carceraria",
+      "address": "Piazza Castello, Saluzzo, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-085",
+      "country": "italy",
+      "zh": "威尼斯囚产商店",
+      "en": "Store Malefatte e Meraviglie di Rio Terà",
+      "address": "Salizada San Pantalon 29, Santa Croce, Venezia, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-086",
+      "country": "italy",
+      "zh": "弗卢林塔楼旅宿",
+      "en": "Flurin",
+      "address": "Glorenza, South Tyrol, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-087",
+      "country": "italy",
+      "zh": "沃尔泰拉狱中剧场",
+      "en": "Compagnia della Fortezza",
+      "address": "Rampa di Castello 4, Volterra, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part3.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-088",
+      "country": "italy",
+      "zh": "圣米凯莱感化院",
+      "en": "Carlo Fontana House of Correction, San Michele",
+      "address": "Via di San Michele 25, Rome, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "coordinates",
+        "current access",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-089",
+      "country": "italy",
+      "zh": "费内斯特雷莱要塞",
+      "en": "Forte di Fenestrelle",
+      "address": "Via del Forte 1, Fenestrelle, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "visitor entrance coordinates",
+        "detention history source",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    },
+    {
+      "researchId": "INTAKE-090",
+      "country": "italy",
+      "zh": "文托泰内政治流放遗迹",
+      "en": "Ventotene Political Exile Heritage",
+      "address": "Ventotene, Italy",
+      "sourceFile": "research/italy-intake-2026-12-27-part4.json",
+      "missing": [
+        "coordinates",
+        "verified image licence",
+        "independent current access verification"
+      ],
+      "existingNameMatches": [],
+      "pending": [
+        "specific public memorial or tour meeting point coordinates",
+        "current tour operation",
+        "photo licence"
+      ],
+      "decision": "review-before-publish"
+    }
+  ],
+  "additionalInputs": [
+    "research/route-database-intake-2026-12-27.md",
+    "research/australia-database-gap-check-2026-12-27.md",
+    "cms/inbox/route-database-australia-20261227-01.json",
+    "cms/inbox/route-database-australia-20261227-02.json"
+  ],
+  "requirements": [
+    "Read current main and compare all candidates by entity, address, aliases and coordinates; do not merge on name alone.",
+    "Verify source links and factual claims independently; distinguish historic use from present visitor access.",
+    "Verify each photo licence and attribution before localization; no invented images or coordinates.",
+    "Check Australian CMS queues before creating operations; do not duplicate already published Italian entries.",
+    "Preserve existing IDs and concurrent edits; test bilingual map, categories, search, details, sitemap and backup compatibility before deployment.",
+    "Report actual added, updated, existing, deferred and deployed counts with IDs and reasons."
+  ]
+}

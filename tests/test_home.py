@@ -18,7 +18,7 @@ EDITIONS = {
     'index.html': {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
-        'labels': ['监狱可以这么玩', '博物馆与文化空间', '住在监狱',
+        'labels': ['监狱可以这么玩', '世界监狱建筑演变史', '博物馆与文化空间', '住在监狱',
                    '吃在监狱', '跟着监狱去旅行', '消失的监狱', '高墙内外的故事',
                    '世界监狱博物馆地图', '监狱文创&纪念品'],
         'switch': '/en/',
@@ -27,7 +27,7 @@ EDITIONS = {
     'en/index.html': {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
-        'labels': ['Ways to play', 'Museums & cultural spaces', 'Staying in prison',
+        'labels': ['Ways to play', 'The Evolution of Prison Architecture', 'Museums & cultural spaces', 'Staying in prison',
                    'Eating in prison', 'Journeys', 'Vanished prisons',
                    'Stories behind the walls', 'World prison museums map',
                    'Prison creative goods & souvenirs'],
@@ -35,7 +35,7 @@ EDITIONS = {
         'tag': 'en',
     },
 }
-SECTION_IDS = ['discover', 'museums', 'stay', 'eat', 'routes', 'heritage',
+SECTION_IDS = ['discover', 'architecture', 'museums', 'stay', 'eat', 'routes', 'heritage',
                'stories', 'map', 'merch']
 # All 17 archived PRISON ART essays now live at standalone /essays/<slug>.html pages.
 ESSAY_LINKS = {
@@ -139,13 +139,15 @@ with sync_playwright() as pw:
             assert headings == spec['labels'], (page_name, headings)
             section_ids = page.locator('main section[id]').evaluate_all('(els)=>els.map(e=>e.id)')
             assert section_ids == SECTION_IDS, (page_name, section_ids)
-            assert section_ids.index('museums') == 1, 'museums & cultural spaces must be the second section'
-            assert section_ids.index('stay') == 2 and section_ids.index('eat') == 3, 'stays and food must follow museums'
-            assert section_ids.index('routes') == 4, 'journeys must be the fifth section'
-            assert section_ids.index('heritage') == 5, 'vanished prisons must be the sixth section'
-            assert section_ids.index('stories') == 6, 'stories must be the seventh section'
-            assert section_ids.index('map') == 7, 'map must be the eighth section'
-            assert section_ids.index('merch') == 8, 'creative goods must be the final section'
+            assert section_ids.index('architecture') == 1, 'architecture must be the second section'
+            assert page.locator('#architecture .architecture-cta').get_attribute('href') == ('/en/architecture.html' if spec['lang']=='en' else '/architecture.html')
+            assert section_ids.index('museums') == 2
+            assert section_ids.index('stay') == 3 and section_ids.index('eat') == 4, 'stays and food must follow museums'
+            assert section_ids.index('routes') == 5, 'journeys must be the sixth section'
+            assert section_ids.index('heritage') == 6, 'vanished prisons must be the seventh section'
+            assert section_ids.index('stories') == 7, 'stories must be the eighth section'
+            assert section_ids.index('map') == 8, 'map must be the ninth section'
+            assert section_ids.index('merch') == 9, 'creative goods must be the final section'
             assert 'reimagined' not in section_ids and page.locator('#reimagined').count() == 0
             expected_map = '世界监狱博物馆地图' if spec['lang'] == 'zh-CN' else 'World prison museums map'
             assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
@@ -453,4 +455,3 @@ with sync_playwright() as pw:
             print(f'PASS {page_name} {width}x{height}: logo, sections, slideshow, images, map, language switch', flush=True)
     br.close()
 print('V2 HOME ALL PASSED', flush=True)
-
