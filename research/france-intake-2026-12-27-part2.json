@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "吕内尔监狱博物馆",
+      "en": "Musée de la Tour des Prisons",
+      "address": "16 cours Gabriel Péri, Lunel",
+      "desc": "中世纪防御塔，16世纪改为监狱，使用至1917年，保存约300处刻痕。",
+      "descEn": "Medieval defensive tower converted into a prison in the sixteenth century, used until 1917, with around 300 inscriptions.",
+      "hours": "免费自助参观，付费导览需预约。",
+      "travel": "Free self-guided visits; paid guided tours by appointment.",
+      "source": "https://www.ot-paysdelunel.fr/12071-la-tour-des-prisons.htm",
+      "status": "open",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "戛纳皇家堡垒铁面人博物馆",
+      "en": "Musée du Masque de fer et du Fort Royal",
+      "address": "Île Sainte-Marguerite, Cannes",
+      "desc": "17世纪国家监狱，铁面人1687至1698年囚禁于此，保存牢房及胡格诺派纪念展。",
+      "descEn": "Former state prison retaining the cell of the Man in the Iron Mask, held here from 1687 to 1698, and a Huguenot memorial.",
+      "hours": "乘船登岛；10月至3月周二至周日10:30–13:15、14:15–16:45；4–5月下午延至17:45；6–9月每日10–17:45，节假日例外。",
+      "travel": "Reach by ferry; seasonal opening hours and holiday exceptions apply; check official site.",
+      "source": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-du-masque-de-fer-et-du-fort-royal.html",
+      "status": "open",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "卡迪亚克公爵城堡",
+      "en": "Château ducal de Cadillac",
+      "address": "Cadillac, Gironde",
+      "desc": "19世纪改为女子监狱，1891年转为少女教养机构，1952年结束该用途。",
+      "descEn": "Converted into a women's prison in the nineteenth century, then a girls' correctional institution from 1891 until 1952.",
+      "hours": "城堡开放；监狱专题导览按活动日期预约，2027年场次待核。",
+      "travel": "Castle visits; prison-themed tours require booking on announced dates. 2027 dates unconfirmed.",
+      "source": "https://www.chateau-cadillac.fr/agenda/p-comme-prison",
+      "status": "open",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "安纳西岛宫",
+      "en": "Palais de l’Isle",
+      "address": "3 passage de l’Isle, Annecy",
+      "desc": "12世纪岛屿建筑，曾作法院、监狱等，现为历史展览场所。",
+      "descEn": "Twelfth-century island building formerly used as a courthouse and prison, now a history exhibition venue.",
+      "hours": "6–9月每日10:30–18:00；其余季节通常周二关闭，节假日例外；以市立博物馆公告为准。",
+      "travel": "June–September daily 10:30am–6pm; other seasons generally closed Tuesdays; holiday exceptions apply.",
+      "source": "https://www.annecy-ville.fr/palais-isle-annecy/",
+      "status": "open",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence",
+        "official municipal source"
+      ]
+    },
+    {
+      "zh": "吕内尔路易·费亚德艺术空间",
+      "en": "Espace Louis Feuillade",
+      "address": "Lunel",
+      "desc": "旧礼拜堂后曾作司法机构、警察局及监狱，现为艺术展览空间。",
+      "descEn": "Former chapel later used for judicial and police functions and imprisonment, now an exhibition venue.",
+      "hours": "展期及开放时间待核。",
+      "travel": "Exhibition dates and hours to be confirmed.",
+      "source": "https://www.ot-paysdelunel.fr/12244-l-espace-louis-feuillade.htm",
+      "status": "unverified",
+      "purpose": [
+        "heritage",
+        "other"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    }
+  ],
+  "remaining": [
+    "Mont-Saint-Michel",
+    "Fontevraud"
+  ],
+  "innovationSource": "https://www.cannes.com/fr/index/actualites/annee-2026/juillet/le-fort-royal-se-visite-aussi-en-realite-augmentee.html"
+}
