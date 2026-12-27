@@ -18,8 +18,8 @@ EDITIONS = {
     'index.html': {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
-        'labels': ['监狱的另一面', '世界监狱建筑演变史', '博物馆与文化空间', '住在监狱',
-                   '吃在监狱', '跟着监狱去旅行', '消失的监狱', '高墙内外的故事',
+        'labels': ['监狱的另一面', '世界监狱建筑演变史', '透过监狱看世界', '博物馆与文化空间', '住在监狱',
+                   '吃在监狱', '消失的监狱', '高墙内外的故事',
                    '世界监狱博物馆地图', '监狱文创&纪念品'],
         'switch': '/en/',
         'tag': 'zh',
@@ -27,15 +27,15 @@ EDITIONS = {
     'en/index.html': {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
-        'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Museums & cultural spaces', 'Staying in prison',
-                   'Eating in prison', 'Journeys', 'Vanished prisons',
+        'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Through Prisons, Discover the World',
+                   'Museums & cultural spaces', 'Staying in prison', 'Eating in prison', 'Vanished prisons',
                    'Stories behind the walls', 'World prison museums map',
                    'Prison creative goods & souvenirs'],
         'switch': '/',
         'tag': 'en',
     },
 }
-SECTION_IDS = ['discover', 'architecture', 'museums', 'stay', 'eat', 'routes', 'heritage',
+SECTION_IDS = ['discover', 'architecture', 'routes', 'museums', 'stay', 'eat', 'heritage',
                'stories', 'map', 'merch']
 # All 17 archived PRISON ART essays now live at standalone /essays/<slug>.html pages.
 ESSAY_LINKS = {
@@ -141,9 +141,9 @@ with sync_playwright() as pw:
             assert section_ids == SECTION_IDS, (page_name, section_ids)
             assert section_ids.index('architecture') == 1, 'architecture must be the second section'
             assert page.locator('#architecture .architecture-cta').get_attribute('href') == ('/en/architecture.html' if spec['lang']=='en' else '/architecture.html')
-            assert section_ids.index('museums') == 2
-            assert section_ids.index('stay') == 3 and section_ids.index('eat') == 4, 'stays and food must follow museums'
-            assert section_ids.index('routes') == 5, 'journeys must be the sixth section'
+            assert section_ids.index('routes') == 2, 'journeys must follow architecture'
+            assert section_ids.index('museums') == 3
+            assert section_ids.index('stay') == 4 and section_ids.index('eat') == 5, 'stays and food must follow museums'
             assert section_ids.index('heritage') == 6, 'vanished prisons must be the seventh section'
             assert section_ids.index('stories') == 7, 'stories must be the eighth section'
             assert section_ids.index('map') == 8, 'map must be the ninth section'
@@ -155,6 +155,16 @@ with sync_playwright() as pw:
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
             assert page.locator('#eat a[href="essays/prison-pruno.html"], #eat a[href="/essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
             assert page.locator('#routes .route-notes .brief').count() == 11
+            # Renamed section and removal of the superseded UK auto-generated route card.
+            expected_route_title = '透过监狱看世界' if spec['lang'] == 'zh-CN' else 'Through Prisons, Discover the World'
+            assert page.locator('#routes-title').inner_text() == expected_route_title
+            assert page.locator('.theme-index a[href="#routes"]').inner_text().startswith(expected_route_title)
+            assert page.locator('#routes .route-card').count() == (2 if spec['lang'] == 'zh-CN' else 6)
+            assert '沿泰晤士河读司法史' not in page.locator('#routes').inner_text()
+            assert page.locator('#routes a[href="/en/routes.html#london"]').count() == 0
+            assert 'Royal power and the city jail' not in page.locator('#routes').inner_text()
+            uk_new = '/routes/uk-15-days/' if spec['lang'] == 'zh-CN' else '/en/routes/uk-15-days/'
+            assert page.locator(f'#routes .brief a[href="{uk_new}"]').count() == 1
             for route_slug in ('russia-dark-tour', 'southeast-asia-prison-trip'):
                 assert page.locator(f'#routes a[href="essays/{route_slug}.html"], #routes a[href="/essays/{route_slug}.html"]').count() >= 1, route_slug
             for section, slugs in ESSAY_LINKS.items():
