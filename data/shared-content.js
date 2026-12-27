@@ -1288,6 +1288,9 @@ window.PRISON_SHARED = {
   ],
   "25": [
    "inmate-made"
+  ],
+  "292": [
+   "castle"
   ]
  },
  "featured": [
