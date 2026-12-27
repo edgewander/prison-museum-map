@@ -130,7 +130,7 @@ with sync_playwright() as pw:
   assert page.locator('#museums .filter-chip').count()==6
   assert page.locator('.hero-slider img').count()==3
   assert page.locator('#merch .merch-cat-card').count()==3
-  assert page.locator('.route-card').count()==2
+  assert page.locator('.route-card').count()==6
   for img in page.locator('main img').all():
    if not img.is_visible():
     continue
