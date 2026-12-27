@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "baseline": {
+    "count": 15,
+    "ids": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      96
+    ]
+  },
+  "candidates": [
+    {
+      "zh": "托博尔斯克监狱城堡",
+      "en": "Tobolsk Prison Castle",
+      "address": "Red Square 5, Tobolsk",
+      "desc": "1855年建成，1989年关闭，现为西伯利亚苦役与流放博物馆。",
+      "descEn": "Built in 1855, closed in 1989, now a museum of Siberian penal servitude and exile.",
+      "source": "https://tobolsk-city.ru/about_tobolsk/area/285/2896/",
+      "purpose": [
+        "museum"
+      ],
+      "status": "specific-days",
+      "hours": "市政府列10–18点，周一闭馆；门牌分栋及最新时间待核。",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ]
+    },
+    {
+      "zh": "托博尔斯克囚徒旅舍",
+      "en": "Uznik Hostel",
+      "address": "Tobolsk Prison Castle, Tobolsk",
+      "desc": "官方资料介绍旧监狱内的旅舍，16个床位。",
+      "descEn": "Official descriptions identify a 16-bed hostel inside the former prison complex.",
+      "source": "https://www.culture.ru/institutes/21347/tyuremnyi-zamok",
+      "purpose": [
+        "stay"
+      ],
+      "status": "unverified",
+      "hours": "实际运营及预订渠道待确认。",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ]
+    },
+    {
+      "zh": "托木斯克内务人民委员部监狱博物馆",
+      "en": "NKVD Investigation Prison – Centre for Historical Memory",
+      "address": "44 Lenin Avenue, Tomsk",
+      "desc": "1923–1944年用作OGPU–NKVD内部监狱，1989年建立博物馆，2025年更名。",
+      "descEn": "Former OGPU–NKVD internal prison (1923–1944); museum established in 1989 and renamed in 2025.",
+      "source": "https://tomskmuseum.ru/nkvd/about_nkvd/",
+      "purpose": [
+        "museum"
+      ],
+      "status": "specific-days",
+      "hours": "周二至周日10–18点，17:30停止售票。",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ]
+    },
+    {
+      "zh": "什利谢利堡要塞",
+      "en": "Oreshek Fortress – Old and New Prisons",
+      "address": "Orekhovy Island, Shlisselburg",
+      "desc": "政治监狱历史约200年，旧监狱有10间单独牢房，新监狱1884年建造，保存40间单独牢房。",
+      "descEn": "Political prison for about two centuries; ten solitary cells in the Old Prison and forty memorial cells in the New Prison built in 1884.",
+      "source": "https://spbmuseum.ru/exhibits_and_exhibitions/permanent_displays/1243/?lang_ui=en",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unverified",
+      "hours": "岛上交通及季节开放待核。",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ]
+    },
+    {
+      "zh": "圣彼得堡索洛韦茨基石",
+      "en": "Solovetsky Stone, Saint Petersburg",
+      "address": "Troitskaya Square, Saint Petersburg",
+      "desc": "2002年设立，石材来自索洛韦茨基群岛，纪念政治迫害受害者。",
+      "descEn": "Memorial installed in 2002 using a boulder from the Solovetsky Islands, commemorating victims of political repression.",
+      "source": "https://encspb.ru/object/2804022240?dv=1000000000&lc=en",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "hours": "室外纪念地，现状待核。",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ]
+    },
+    {
+      "zh": "政治迫害受害者斯芬克斯纪念碑",
+      "en": "Sphinx Memorial to Victims of Political Repression",
+      "address": "Neva embankment opposite Kresty, Saint Petersburg",
+      "desc": "与十字监狱隔河相望的政治迫害纪念雕塑群。",
+      "descEn": "Memorial sculptures commemorating victims of political repression across the Neva from Kresty prison.",
+      "source": "https://petersburg.pages.wm.edu/2010/10/03/kresty-prison-a-forgotten-site-of-memory/",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "hours": "确切地址及现状待核。",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "final visitor verification"
+      ]
+    }
+  ],
+  "additionalSources": [
+    "https://hist-memory.ru/",
+    "https://spbmuseum.ru/exhibits_and_exhibitions/permanent_displays/1244/?lang_ui=en"
+  ],
+  "remaining": [
+    "Moscow Solovetsky Stone",
+    "Wall of Grief",
+    "Donskoye cemetery",
+    "Navalny grave",
+    "Jewish Museum exhibition relevance",
+    "Akhmatova monument",
+    "Irkutsk and Chita Decembrist museums",
+    "Sakhalin Chekhov museum",
+    "Kadykchan",
+    "Yagodnoye"
+  ]
+}
