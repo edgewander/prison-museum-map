@@ -9,6 +9,14 @@
   const BRANCH = 'main';
   const WORKFLOW = 'cms-apply.yml';
   const RAW = 'https://raw.githubusercontent.com/' + REPO + '/' + BRANCH + '/';
+  const MAX_UPLOAD_BYTES = 1.5 * 1024 * 1024;
+  const API_TIMEOUT = 45000;
+  const UPLOAD_TIMEOUT = 120000;
+  const DATE_FIELDS = {
+    'zh.verifiedAt': '条目核验日期',
+    'en.visitChecked': 'Visit checked (EN)',
+    'enrich.checked': '核对日期'
+  };
 
   // Local read-only preview (?preview=1 on localhost): lets the UI be reviewed without a token.
   const PREVIEW = new URLSearchParams(location.search).has('preview') && /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -25,6 +33,7 @@
   let isNew = false;
   let draft = null;
   let pendingUpload = null;
+  let previewUrl = '';
   let gSection = '';
   let gOrder = [];
   let busy = false;
@@ -57,46 +66,133 @@
     if (!s) return '';
     return String(s).replace('T', ' ').slice(0, 16);
   }
-
-  async function gh(method, path, body) {
-    const res = await fetch('https://api.github.com/repos/' + REPO + path, {
-      method,
-      headers: {
-        Authorization: 'Bearer ' + TOKEN,
-        Accept: 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28',
-        'Content-Type': 'application/json'
-      },
-      body: body === undefined ? undefined : JSON.stringify(body)
-    });
-    const text = await res.text();
-    let data = null;
-    try { data = text ? JSON.parse(text) : null; } catch (e) { data = { message: text }; }
-    if (!res.ok) {
-      const err = new Error((data && data.message) || ('GitHub API ' + res.status));
-      err.status = res.status;
-      throw err;
+  // Accept loose YYYY-M-D as well as canonical YYYY-MM-DD, but always store canonical form.
+  function normalizeDate(value) {
+    const s = String(value == null ? '' : value).trim();
+    if (!s) return { ok: true, value: '' };
+    const m = /^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})$/.exec(s);
+    if (!m) return { ok: false, error: '需要 YYYY-MM-DD 格式，例如 2026-09-29' };
+    const y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
+    const dt = new Date(Date.UTC(y, mo - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() + 1 !== mo || dt.getUTCDate() !== d) {
+      return { ok: false, error: '日期不存在，请检查年月日' };
     }
-    return data;
+    return { ok: true, value: m[1] + '-' + String(mo).padStart(2, '0') + '-' + String(d).padStart(2, '0') };
+  }
+  function getBound(path) {
+    const parts = path.split('.');
+    let obj = draft;
+    for (let i = 0; i < parts.length - 1; i++) obj = obj[parts[i]];
+    return obj[parts[parts.length - 1]];
+  }
+  function setBound(path, value) {
+    const parts = path.split('.');
+    let obj = draft;
+    for (let i = 0; i < parts.length - 1; i++) obj = obj[parts[i]];
+    obj[parts[parts.length - 1]] = value;
+  }
+  function validateDates() {
+    const errors = [];
+    Object.keys(DATE_FIELDS).forEach(path => {
+      const r = normalizeDate(getBound(path));
+      if (!r.ok) errors.push({ path, label: DATE_FIELDS[path], error: r.error });
+      else setBound(path, r.value);
+    });
+    return errors;
+  }
+  function syncDateInputs() {
+    const body = $('ed-body');
+    if (!body) return;
+    body.querySelectorAll('[data-bind]').forEach(el => {
+      if (DATE_FIELDS[el.dataset.bind]) el.value = getBound(el.dataset.bind);
+    });
+  }
+
+  function ghError(status, data) {
+    const msg = (data && data.message) || '';
+    if (status === 401) return 'Token 无效或已过期，请重新登录';
+    if (status === 403) return '没有写入权限或触发 GitHub 速率限制：' + (msg || 'HTTP 403');
+    if (status === 404) return '文件不存在或 Token 无权访问：' + (msg || 'HTTP 404');
+    if (status === 422) return msg || 'GitHub 拒绝了这个请求（HTTP 422），请检查内容或文件大小';
+    return msg || ('GitHub API ' + status);
+  }
+  async function gh(method, path, body, opts) {
+    const o = opts || {};
+    const timeout = o.timeout || API_TIMEOUT;
+    const retries = o.retries == null ? (method === 'GET' ? 2 : 0) : o.retries;
+    let lastErr;
+    for (let attempt = 0; attempt <= retries; attempt++) {
+      const ac = new AbortController();
+      const timer = setTimeout(() => ac.abort(), timeout);
+      try {
+        const res = await fetch('https://api.github.com/repos/' + REPO + path, {
+          method,
+          headers: {
+            Authorization: 'Bearer ' + TOKEN,
+            Accept: 'application/vnd.github+json',
+            'X-GitHub-Api-Version': '2022-11-28',
+            'Content-Type': 'application/json'
+          },
+          body: body === undefined ? undefined : JSON.stringify(body),
+          signal: ac.signal
+        });
+        const text = await res.text();
+        let data = null;
+        try { data = text ? JSON.parse(text) : null; } catch (e) { data = { message: text }; }
+        if (!res.ok) {
+          const err = new Error(ghError(res.status, data));
+          err.status = res.status;
+          if (attempt < retries && (res.status === 429 || res.status >= 500)) { lastErr = err; continue; }
+          throw err;
+        }
+        return data;
+      } catch (e) {
+        if (e.name === 'AbortError') lastErr = new Error('GitHub API 请求超时（' + Math.round(timeout / 1000) + ' 秒），请检查网络后重试');
+        else if (e instanceof TypeError) lastErr = new Error('无法连接 GitHub API，请检查网络后重试');
+        else lastErr = e;
+        if (attempt < retries && (e.name === 'AbortError' || e instanceof TypeError)) continue;
+        throw lastErr;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    throw lastErr;
   }
   async function ghUser() {
-    const res = await fetch('https://api.github.com/user', {
-      headers: { Authorization: 'Bearer ' + TOKEN, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }
-    });
-    if (!res.ok) throw new Error(res.status === 401 ? 'Token 无效或已过期' : 'GitHub API ' + res.status);
-    return res.json();
+    const ac = new AbortController();
+    const timer = setTimeout(() => ac.abort(), API_TIMEOUT);
+    try {
+      const res = await fetch('https://api.github.com/user', {
+        headers: { Authorization: 'Bearer ' + TOKEN, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+        signal: ac.signal
+      });
+      if (!res.ok) {
+        const d = await res.json().catch(() => null);
+        throw new Error(ghError(res.status, d));
+      }
+      return await res.json();
+    } catch (e) {
+      if (e.name === 'AbortError') throw new Error('验证 Token 超时，请检查网络后重试');
+      if (e instanceof TypeError) throw new Error('无法连接 GitHub，请检查网络后重试');
+      throw e;
+    } finally {
+      clearTimeout(timer);
+    }
   }
 
   function banner(kind, html) {
     const b = $('banner');
-    if (!kind) { b.hidden = true; b.innerHTML = ''; return; }
-    b.hidden = false;
-    b.className = 'banner ' + kind;
-    b.innerHTML = html;
+    if (!kind) { b.hidden = true; b.innerHTML = ''; }
+    else { b.hidden = false; b.className = 'banner ' + kind; b.innerHTML = html; }
+    const s = $('ed-status');
+    if (s) {
+      if (kind && $('editor').hidden === false) { s.hidden = false; s.className = 'ed-status ' + kind; s.innerHTML = html; }
+      else { s.hidden = true; s.innerHTML = ''; }
+    }
   }
   function hasUnsaved() {
     if (!editing || !draft) return false;
-    return JSON.stringify(buildOps()) !== '[]';
+    return busy || JSON.stringify(buildOps()) !== '[]';
   }
 
   /* ------------------------------------------------------------ auth */
@@ -307,9 +403,14 @@
     document.body.style.overflow = 'hidden';
   }
   function closeEditor(force) {
-    if (!force && hasUnsaved() && !confirm('有未保存的修改，确定关闭？')) return;
+    if (!force && hasUnsaved() && !confirm(busy
+      ? '保存仍在进行中，确定关闭吗？未完成的修改可能会丢失。'
+      : '有未保存的修改，确定关闭？')) return;
+    if (previewUrl) { URL.revokeObjectURL(previewUrl); previewUrl = ''; }
     $('editor').hidden = true;
     editing = null; draft = null; pendingUpload = null;
+    const s = $('ed-status');
+    if (s) { s.hidden = true; s.innerHTML = ''; }
     document.body.style.overflow = '';
   }
   $('ed-close').addEventListener('click', () => closeEditor(false));
@@ -412,13 +513,16 @@
 
     $('ed-body').querySelectorAll('[data-bind]').forEach(el => {
       el.addEventListener('input', () => {
-        const path = el.dataset.bind.split('.');
-        let obj = draft;
-        for (let i = 0; i < path.length - 1; i++) obj = obj[path[i]];
-        let v = el.value;
-        if (path[1] === 'lat' || path[1] === 'lng') v = v === '' ? '' : v;
-        obj[path[path.length - 1]] = v;
+        setBound(el.dataset.bind, el.value);
         updateDirty();
+      });
+      if (DATE_FIELDS[el.dataset.bind]) el.addEventListener('blur', () => {
+        const r = normalizeDate(el.value);
+        if (r.ok) {
+          el.value = r.value;
+          setBound(el.dataset.bind, r.value);
+          updateDirty();
+        }
       });
     });
     $('ed-body').querySelectorAll('input[data-group]').forEach(el => {
@@ -497,6 +601,18 @@
 
   $('ed-save').addEventListener('click', async () => {
     if (busy) return;
+    // Normalise and validate before uploading any photo or committing a request, so a typo
+    // like 2026-9-29 never wastes an upload or triggers a 2–4 minute rejected workflow run.
+    const dateErrors = validateDates();
+    syncDateInputs();
+    if (dateErrors.length) {
+      const first = dateErrors[0];
+      banner('err', '保存前请修正：' + esc(first.label + ' ' + first.error));
+      const el = $('ed-body').querySelector('[data-bind="' + first.path + '"]');
+      if (el) el.focus();
+      updateDirty();
+      return;
+    }
     const ops = buildOps();
     if (!ops.length) { closeEditor(true); return; }
     if (isNew) {
@@ -507,40 +623,53 @@
       if (!o.zh.lat && o.zh.lat !== 0 || !o.zh.lng && o.zh.lng !== 0) missing.push('经纬度');
       if (!o.en.name) missing.push('英文名称'); if (!o.en.location) missing.push('英文地址');
       if (!o.en.desc) missing.push('英文简介'); if (!o.en.travel) missing.push('英文参观信息');
-      if (missing.length) { alert('新增条目还需要：' + missing.join('、')); return; }
+      if (missing.length) { banner('err', '新增条目还需要：' + esc(missing.join('、'))); return; }
     }
+    $('ed-save').disabled = true;
+    $('ed-close').disabled = true;
+    $('ed-save').textContent = '保存中…';
     let uploaded = null;
     let uploadedBlob = null;
     try {
       if (pendingUpload) {
-        $('ed-save').disabled = true;
         uploadedBlob = pendingUpload;
         const prevImage = draft.zh.image || '';
-        const up = await uploadPending();
+        banner('busy', '正在上传图片（' + Math.round(uploadedBlob.blob.size / 1024) + ' KB）…');
+        const up = await uploadPending().catch(e => { e.stage = 'upload'; throw e; });
         uploaded = { name: up.name, sha: up.sha, prevImage };
         draft.zh.image = up.url;
         if (isNew) ops[0].zh.image = up.url; else ops[0].zh = Object.assign({}, ops[0].zh, { image: up.url });
         pendingUpload = null;
+        renderEditor();
       }
       const summary = isNew ? '新增条目 #' + '「' + draft.zh.name + '」' : '编辑 #' + editing.id + ' ' + (editing.zh.name === draft.zh.name ? editing.zh.name : editing.zh.name + ' → ' + draft.zh.name);
       await submitRequest({ v: 1, summary, ops }, summary);
       closeEditor(true);
     } catch (err) {
-      // If the request itself could not be committed, remove the freshly uploaded photo so
-      // a failed save leaves no orphan file (the request never referenced it on GitHub).
-      if (uploaded && err.stage === 'commit') {
-        try {
-          await gh('DELETE', '/contents/' + encodeURIComponent(uploaded.name), {
-            message: '[cms-upload] remove unused upload', sha: uploaded.sha, branch: BRANCH
-          });
-        } catch (e) { /* worker prunes unreferenced cms-*.jpg on the next pass */ }
-        draft.zh.image = uploaded.prevImage;
-        pendingUpload = uploadedBlob;
+      // Failed upload / commit / rejected request: remove the orphan photo and restore the
+      // user's local selection so a fix + retry is self-contained. For a timeout or build
+      // failure after the request was committed, keep the uploaded photo referenced by draft.
+      if (uploaded) {
+        if (err.stage === 'upload' || err.stage === 'commit' || err.stage === 'rejected') {
+          try {
+            await gh('DELETE', '/contents/' + encodeURIComponent(uploaded.name), {
+              message: '[cms-upload] remove unused upload', sha: uploaded.sha, branch: BRANCH
+            }, { timeout: 20000 });
+          } catch (e) { /* worker prunes unreferenced cms-*.jpg on the next pass */ }
+          draft.zh.image = uploaded.prevImage;
+          pendingUpload = uploadedBlob;
+        } else {
+          pendingUpload = null;
+        }
         renderEditor();
       }
-      banner('err', '保存失败：' + esc(err.message || String(err)));
+      banner('err', '保存失败：' + esc(err.message || String(err)) +
+        (err.logUrl ? ' · <a href="' + esc(err.logUrl) + '" target="_blank" rel="noopener">查看日志 ↗</a>' : ''));
     } finally {
       $('ed-save').disabled = false;
+      $('ed-close').disabled = false;
+      $('ed-save').textContent = '保存';
+      updateDirty();
     }
   });
 
@@ -565,10 +694,13 @@
     try {
       $('ed-upload-state').textContent = '压缩中…';
       const blob = await resizeImage(file, 1600);
-      pendingUpload = { name: 'cms-' + (editing ? editing.id : 'new') + '-' + Date.now() + '.jpg', blob };
-      draft.zh.image = URL.createObjectURL(blob);
+      const name = 'cms-' + (editing ? editing.id : 'new') + '-' + Date.now() + '.jpg';
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
+      previewUrl = URL.createObjectURL(blob);
+      pendingUpload = { name, blob };
+      draft.zh.image = previewUrl;
       renderEditor();
-      $('ed-upload-state').textContent = '待上传：' + pendingUpload.name + '（' + Math.round(blob.size / 1024) + ' KB，保存时上传）';
+      $('ed-upload-state').textContent = '待上传：' + name + '（' + Math.round(blob.size / 1024) + ' KB，保存时上传）';
       updateDirty();
     } catch (err) {
       alert('处理图片失败：' + (err.message || err));
@@ -579,21 +711,36 @@
     return new Promise((resolve, reject) => {
       const img = new Image();
       const url = URL.createObjectURL(file);
+      const cleanup = () => URL.revokeObjectURL(url);
       img.onload = () => {
         try {
-          const scale = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
-          const w = Math.max(1, Math.round(img.naturalWidth * scale));
-          const h = Math.max(1, Math.round(img.naturalHeight * scale));
-          const cv = document.createElement('canvas');
-          cv.width = w; cv.height = h;
-          const ctx = cv.getContext('2d');
-          ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h);
-          ctx.drawImage(img, 0, 0, w, h);
-          URL.revokeObjectURL(url);
-          cv.toBlob(b => b ? resolve(b) : reject(new Error('浏览器无法导出图片')), 'image/jpeg', 0.86);
-        } catch (e) { reject(e); }
+          // Large phone photos can be 8–15 MB; step down dimensions and quality until the
+          // upload stays comfortably small and fast on mobile networks.
+          const steps = [
+            { max: max, q: 0.86 }, { max: 1400, q: 0.82 }, { max: 1200, q: 0.78 },
+            { max: 1000, q: 0.72 }, { max: 900, q: 0.65 }
+          ];
+          const attempt = i => {
+            if (i >= steps.length) { cleanup(); return reject(new Error('图片过大，无法压缩到 1.5 MB 以内，请换一张照片')); }
+            const st = steps[i];
+            const scale = Math.min(1, st.max / Math.max(img.naturalWidth, img.naturalHeight));
+            const w = Math.max(1, Math.round(img.naturalWidth * scale));
+            const h = Math.max(1, Math.round(img.naturalHeight * scale));
+            const cv = document.createElement('canvas');
+            cv.width = w; cv.height = h;
+            const ctx = cv.getContext('2d');
+            ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h);
+            ctx.drawImage(img, 0, 0, w, h);
+            cv.toBlob(b => {
+              if (!b) { cleanup(); return reject(new Error('浏览器无法导出图片')); }
+              if (b.size <= MAX_UPLOAD_BYTES || i === steps.length - 1) { cleanup(); resolve(b); }
+              else attempt(i + 1);
+            }, 'image/jpeg', st.q);
+          };
+          attempt(0);
+        } catch (e) { cleanup(); reject(e); }
       };
-      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('无法读取该图片')); };
+      img.onerror = () => { cleanup(); reject(new Error('无法读取该图片，请换一张 JPG/PNG 照片')); };
       img.src = url;
     });
   }
@@ -603,7 +750,7 @@
     const res = await gh('PUT', '/contents/' + encodeURIComponent(name), {
       message: '[cms-upload] photo for ' + (editing ? '#' + editing.id : 'new entry'),
       content, branch: BRANCH
-    });
+    }, { timeout: UPLOAD_TIMEOUT });
     return { url: RAW + encodeURIComponent(name), name, sha: res.content && res.content.sha };
   }
 
@@ -734,7 +881,7 @@
         message: '[cms] ' + summary,
         content: b64utf8(JSON.stringify(payload)),
         branch: BRANCH
-      });
+      }, { timeout: 60000 });
     } catch (err) {
       busy = false;
       err.stage = 'commit'; // the inbox request never reached GitHub; nothing to wait for
@@ -746,14 +893,21 @@
       const result = await waitForBuild(sha, prevGen, id);
       if (result.result === 'ok') {
         banner('ok', '已更新上线：' + esc(summary) + ' · <a href="https://github.com/' + REPO + '/commit/' + sha + '" target="_blank" rel="noopener">查看提交</a>');
-      } else if (result.result === 'rejected') {
-        banner('err', '保存未生效：' + esc(result.detail || '请求未通过自动校验') +
-          ' · <a href="https://github.com/' + REPO + '/blob/' + BRANCH + '/cms/failed/' + encodeURIComponent(id) + '.json.error.txt" target="_blank" rel="noopener">查看失败日志</a>（网站数据未改变，可修正后重存）');
-      } else if (result.result === 'failed') {
-        banner('err', '自动构建失败，请查看 <a href="https://github.com/' + REPO + '/actions/workflows/' + WORKFLOW + '" target="_blank" rel="noopener">Actions 日志</a>（数据未变，可修正后重存，或回退该提交）。');
-      } else {
-        banner('busy', '已提交（' + sha.slice(0, 7) + '），但未检测到构建完成；请稍后刷新或查看 <a href="https://github.com/' + REPO + '/actions/workflows/' + WORKFLOW + '" target="_blank" rel="noopener">Actions</a>。');
+        return;
       }
+      const err = new Error();
+      err.stage = result.result;
+      if (result.result === 'rejected') {
+        err.message = '保存未生效：' + (result.detail || '请求未通过自动校验') + '（网站数据未改变，请修正后重试）';
+        err.logUrl = 'https://github.com/' + REPO + '/blob/' + BRANCH + '/cms/failed/' + encodeURIComponent(id) + '.json.error.txt';
+      } else if (result.result === 'failed') {
+        err.message = '自动构建失败（数据未变，可修正后重存，或回退该提交）';
+        err.logUrl = 'https://github.com/' + REPO + '/actions/workflows/' + WORKFLOW;
+      } else {
+        err.message = '等待自动构建超时（约 6 分钟），请查看 Actions 确认结果；如未生效可重试保存';
+        err.logUrl = 'https://github.com/' + REPO + '/actions/workflows/' + WORKFLOW;
+      }
+      throw err;
     } finally {
       busy = false;
     }
@@ -789,7 +943,7 @@
   async function waitForBuild(sha, prevGen, reqId) {
     // 1) follow the workflow run for this commit (needs optional Actions read)
     let run = null;
-    for (let i = 0; i < 25 && !run; i++) {
+    for (let i = 0; i < 12 && !run; i++) {
       await sleep(4000);
       try {
         const runs = await gh('GET', '/actions/workflows/' + WORKFLOW + '/runs?branch=' + BRANCH + '&per_page=15');
@@ -800,13 +954,13 @@
       }
     }
     if (run) {
-      for (let i = 0; i < 80 && run.status !== 'completed'; i++) {
+      for (let i = 0; i < 24 && run.status !== 'completed'; i++) {
         await sleep(5000);
         try { run = await gh('GET', '/actions/runs/' + run.id); } catch (e) { run = null; break; }
       }
     }
     // 2) poll this request's own fate, then wait for the regenerated catalogue (Pages deploy).
-    for (let k = 0; k < 45; k++) {
+    for (let k = 0; k < 90; k++) {
       await sleep(4000);
       const outcome = await requestOutcome(reqId);
       if (outcome.state === 'rejected') return { result: 'rejected', detail: outcome.detail };

@@ -32,6 +32,7 @@ on:
       - atlas-ui.css
       - atlas-ui.js
       - atlas-world.js
+      - admin/**
       - tools/**
       - tests/**
       - .github/workflows/atlas-ci.yml
@@ -47,7 +48,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install playwright
+      - run: pip install playwright pillow
       - run: python -m playwright install --with-deps chromium
       - name: Fetch pinned Leaflet assets for deterministic browser tests
         run: |
@@ -59,6 +60,7 @@ jobs:
       - run: python tests/test_italy_route.py
       - run: python tests/test_route_layout.py
       - run: python tests/test_cms.py
+      - run: python tests/test_admin_ui.py
       - run: python tests/test_seo.py
       - run: python tests/test_pages.py
       - run: python tests/test_atlas.py

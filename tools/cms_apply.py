@@ -29,7 +29,8 @@ ZH_FIELDS = ('name', 'region', 'country', 'lat', 'lng', 'address', 'ticket', 'ho
              'verifiedAt', 'category', 'image', 'imageCredit', 'imageCreditEn', 'imageCreditUrl', 'sources')
 EN_FIELDS = ('name', 'location', 'desc', 'travel', 'visitChecked', 'visitSource', 'visitSourceLabel')
 ENRICH_FIELDS = ('status', 'checked', 'source', 'sourceLabel')
-DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+DATE_RE = re.compile(r'^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})$')
+DATE_LABELS = {'verifiedAt': '条目核验日期（verifiedAt）', 'visitChecked': 'Visit checked (EN)', 'checked': '核对日期（checked）'}
 SHA_RE = re.compile(r'^[0-9a-f]{7,40}$')
 # Photos uploaded by the admin UI are stored in the repository root under this name pattern.
 CMS_UPLOAD_RE = re.compile(r'^cms-(?:\d+|new)-\d+\.jpg$')
@@ -61,9 +62,18 @@ def today():
 
 def _date(value, field):
     value = '' if value is None else str(value).strip()
-    if value and not DATE_RE.match(value):
-        raise CmsError(f'{field} 需要 YYYY-MM-DD 格式，收到 {value!r}')
-    return value
+    if not value:
+        return ''
+    m = DATE_RE.match(value)
+    label = DATE_LABELS.get(field, field)
+    if not m:
+        raise CmsError(f'{label} 需要 YYYY-MM-DD 格式，收到 {value!r}')
+    year, month, day = (int(g) for g in m.groups())
+    try:
+        canonical = datetime.date(year, month, day).isoformat()
+    except ValueError:
+        raise CmsError(f'{label} 日期不存在，收到 {value!r}')
+    return canonical
 
 
 def _number(value, field, lo, hi):
@@ -120,7 +130,7 @@ def _clean_zh(patch, root, is_news=False):
             if value and S.is_repo_image(value):
                 fname = S.image_filename(value)
                 if not (root / fname).exists():
-                    raise CmsError(f'图片文件尚未上传：{fname}')
+                    raise CmsError(f'图片文件尚未上传或已被清理：{fname}，请重新选择图片后再保存')
             out[key] = value
         elif key == 'sources':
             out[key] = _sources(value)
