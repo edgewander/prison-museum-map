@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "克鲁姆林路旧法院",
+      "en": "Crumlin Road Courthouse",
+      "address": "Crumlin Road, Belfast",
+      "desc": "查尔斯·兰尼恩设计，1850年启用，1998年关闭，与对面监狱通过地下通道连接。2026年提出新的改造方案，尚非开放景点。",
+      "descEn": "Designed by Charles Lanyon, opened in 1850 and closed in 1998. Linked to the opposite gaol by an underground passage. New redevelopment proposals emerged in 2026; the courthouse is not confirmed open.",
+      "status": "exterior-only",
+      "purpose": [
+        "heritage"
+      ],
+      "sources": [
+        "https://rsua.org.uk/new-owner-brings-hope-for-crumlin-road-courthouse/",
+        "https://uk.irishnews.com/news/northern-ireland/first-look-at-plan-to-transform-crumlin-road-courthouse-into-neurodiversity-campus-XJUWICWBBRGYBPCW6ZSEU7QF4E/",
+        "https://mapcarta.com/W398481179"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence",
+        "verify safe public exterior viewpoint"
+      ]
+    },
+    {
+      "zh": "约翰·班扬博物馆",
+      "en": "John Bunyan Museum & Library",
+      "address": "Bedford, England",
+      "desc": "纪念《天路历程》作者约翰·班扬，展示其宗教信仰、监禁经历和文学创作。并非原监狱。",
+      "descEn": "Museum dedicated to the author of The Pilgrim’s Progress, exploring his faith, imprisonment and literary work. Not a former prison.",
+      "hours": "2027年1月9日起仅周六；2月16日至11月27日周二至周六11–16点，15:30停止入场。",
+      "travel": "From 9 January 2027 Saturdays only; 16 February–27 November Tuesday–Saturday 11am–4pm, last entry 3:30pm.",
+      "status": "specific-days",
+      "purpose": [
+        "museum"
+      ],
+      "source": "https://www.bunyanmeeting.co.uk/museum",
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    }
+  ]
+}
