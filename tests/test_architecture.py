@@ -57,10 +57,10 @@ try:
                 assert not frame.locator('#cards').is_visible()
                 assert not frame.locator('header').is_visible()
                 frame.locator('#directYear').fill('1881')
-                frame.locator('#directYear').dispatch_event('change')
+                frame.locator('#directYear').press('Tab')
                 assert frame.locator('#yearDisplay').inner_text() == '1881 — 1890'
                 frame.locator('.maplabel').first.click()
-                assert frame.locator('#floatingDetail').is_visible()
+                frame.locator('#floatingDetail').wait_for(state='visible',timeout=5000)
                 frame.locator('#closeDetail').click()
                 # Resizing the child after a period change must not clip the timeline or legend.
                 page.wait_for_function("""()=>{const f=document.querySelector('#architecture-map');const m=f.contentDocument.querySelector('main');return Math.abs(f.clientHeight-Math.ceil(m.getBoundingClientRect().height))<=2}""")
