@@ -152,8 +152,8 @@
 
  <section class="section shell architecture-feature" id="architecture" aria-labelledby="architecture-title">
   <div class="section-head"><div><p class="eyebrow">02 / Prison architecture</p><h2 id="architecture-title">世界监狱建筑演变史</h2></div><div><p>从古堡、要塞到放射状监区和现代组团。沿着时间轴，看看不同时代的监狱如何被设计。</p></div></div>
-  <div class="architecture-preview"><figure><a href="/architecture.html" aria-label="伦敦塔 · 城堡"><img src="/assets/architecture/tower.png" alt="据1726年测绘的19世纪初出版图" loading="lazy" decoding="async"></a><figcaption><strong>伦敦塔 · 城堡</strong><small><a href="https://commons.wikimedia.org/wiki/File:Tower_based_on_Lempiere_(1726).jpg">Clement Lempriere (survey); Wikimedia Commons</a> · 公共领域</small></figcaption></figure><figure><a href="/architecture.html" aria-label="东州监狱 · 放射状"><img src="/assets/architecture/eastern.jpg" alt="1836年平面图，2019年功能分色标注" loading="lazy" decoding="async"></a><figcaption><strong>东州监狱 · 放射状</strong><small><a href="https://commons.wikimedia.org/wiki/File:Eastern_State_Penitentiary_Annotated_Floor_Plan.jpg">John Haviland; Demetz &amp; Blouet; annotated by Myles Zhang</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure><figure><a href="/architecture.html" aria-label="斯托斯特罗姆监狱 · 现代组团"><img src="/assets/architecture/storstrom.jpg" alt="2018年外部远景（非总平面）" loading="lazy" decoding="async"></a><figcaption><strong>斯托斯特罗姆监狱 · 现代组团</strong><small><a href="https://commons.wikimedia.org/wiki/File:Storstrøms_Fængsel_02.jpg">Toxophilus</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure></div>
-  <div class="architecture-action"><a class="architecture-cta" href="/architecture.html">探索互动地图与时间轴 →</a><span>1000 — 2027</span></div>
+  <iframe id="architecture-map" class="architecture-map" src="/architecture.html?embed=1" title="世界监狱建筑演变史互动地图" loading="lazy"></iframe>
+  <div class="architecture-action"><a class="architecture-cta" href="/architecture.html">查看完整建筑档案 →</a><span>1000 — 2027</span></div>
  </section>
 <section class="section shell" id="museums" aria-labelledby="museums-title">
   <div class="section-head"><div><p class="eyebrow">03 / Museums &amp; cultural spaces</p><h2 id="museums-title">博物馆与文化空间</h2></div></div>
@@ -346,5 +346,6 @@
 <script src="home-sections.js" defer></script>
 <script src="home-search.js" defer></script>
 <script src="home.js" defer></script>
-<script>(()=>{const link=document.querySelector('header a[hreflang="en"]');if(!link)return;const sync=()=>{const id=location.hash.slice(1);link.href='/en/'+(id&&document.getElementById(id)?location.hash:'');};window.addEventListener('hashchange',sync);sync();})();</script></body>
+<script>(()=>{const link=document.querySelector('header a[hreflang="en"]');if(!link)return;const sync=()=>{const id=location.hash.slice(1);link.href='/en/'+(id&&document.getElementById(id)?location.hash:'');};window.addEventListener('hashchange',sync);sync();})();</script><script src="/assets/architecture/home-embed.js" defer></script>
+</body>
 </html>
