@@ -4,6 +4,58 @@ const embedded=document.documentElement.classList.contains('architecture-embed')
 const $=id=>document.getElementById(id), E=(tag,txt,cls)=>{let e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e}, S=(tag,attrs={})=>{let e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(let [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e};
 let en=document.documentElement.lang==='en', selected=null, form=new Set, idea=new Set, mode='decade', year=1900, archive=false, filtered=[], scale=1,center=[0,5], running=null, drag=null,fresh=new Set,shown=48,detailOpen=false,lastLabel=null;
 let geo={w:900,h:440,f:1,ox:0,oy:0};
+let fsActive=false,rotateDismissed=false,rotateHint=null;
+const fsRoot=$('fsRoot'),fsBtn=$('fullscreen');
+function fsLabel(){
+ fsBtn.textContent=fsActive?L('退出全屏','Exit fullscreen'):L('全屏','Fullscreen');
+ fsBtn.setAttribute('aria-pressed',fsActive?'true':'false');
+ fsBtn.setAttribute('aria-label',fsActive?L('退出全屏','Exit fullscreen'):L('全屏显示地图','Fullscreen map'));
+ fsBtn.title=fsBtn.textContent;
+}
+function fsHint(){
+ if(!rotateHint){
+  rotateHint=E('div',undefined,'rotate-hint');rotateHint.id='rotateHint';
+  rotateHint.append(E('span',undefined,'rotate-icon'),E('span',undefined,'rotate-msg'));
+  let close=E('button',undefined,'rotate-close');close.onclick=()=>{rotateDismissed=true;rotateHint.hidden=true};
+  rotateHint.append(close);fsRoot.append(rotateHint);
+ }
+ rotateHint.querySelector('.rotate-msg').textContent=L('横屏观看效果更佳 · 请旋转手机','Rotate your phone to landscape');
+ rotateHint.querySelector('.rotate-close').textContent='×';
+ rotateHint.querySelector('.rotate-close').setAttribute('aria-label',L('关闭提示','Dismiss hint'));
+ rotateHint.hidden=!fsActive||rotateDismissed||!matchMedia('(orientation: portrait)').matches||!(innerWidth<=720||matchMedia('(pointer: coarse)').matches);
+}
+function fsPost(active){if(embedded&&window.parent!==window)window.parent.postMessage({type:'prison-architecture-fullscreen',active},location.origin)}
+function fsRedraw(){requestAnimationFrame(()=>{updateMap();fsHint();if(embedded&&!fsActive)reportHeight(true)})}
+function lockLandscape(){try{let o=screen.orientation;if(o&&typeof o.lock==='function')Promise.resolve(o.lock('landscape')).catch(()=>{})}catch(_){}}
+function unlockOrientation(){try{let o=screen.orientation;if(o&&typeof o.unlock==='function')o.unlock()}catch(_){}}
+function setFs(active){
+ fsActive=active;
+ document.documentElement.classList.toggle('architecture-fullscreen',active);
+ fsLabel();fsHint();fsPost(active);
+ if(active)lockLandscape();else unlockOrientation();
+ fsRedraw();
+}
+function enterFs(){
+ if(fsActive)return;
+ setFs(true);
+ let req=fsRoot.requestFullscreen||fsRoot.webkitRequestFullscreen;
+ if(req){try{let p=req.call(fsRoot);if(p&&p.catch)p.catch(()=>{})}catch(_){}}
+ lockLandscape();
+}
+function exitFs(){
+ if(!fsActive)return;
+ let ex=document.exitFullscreen||document.webkitExitFullscreen;
+ if(document.fullscreenElement||document.webkitFullscreenElement){try{let p=ex.call(document);if(p&&p.catch)p.catch(()=>{})}catch(_){}}
+ setFs(false);
+}
+fsBtn.onclick=()=>fsActive?exitFs():enterFs();
+function onFullscreenChange(){let isFull=!!(document.fullscreenElement||document.webkitFullscreenElement);if(isFull!==fsActive)setFs(isFull);else fsRedraw()}
+document.addEventListener('fullscreenchange',onFullscreenChange);
+document.addEventListener('webkitfullscreenchange',onFullscreenChange);
+window.addEventListener('orientationchange',()=>setTimeout(fsRedraw,180));
+window.addEventListener('resize',fsRedraw);
+if(window.visualViewport)window.visualViewport.addEventListener('resize',fsRedraw);
+let portraitQuery=matchMedia('(orientation: portrait)');if(portraitQuery.addEventListener)portraitQuery.addEventListener('change',fsHint);
 let L=(zh,enText)=>en?enText:zh, name=d=>en?d.en:d.zh, place=d=>en?d.cityen:d.city, typeLabel=t=>T[t][en?1:0],
  stateLabel=s=>({heritage:L('历史建筑／旧址','Heritage / former site'),lost:L('已消失','Demolished'),concept:L('未建成方案','Unbuilt concept'),active:L('现役案例','Operational example'),historic:L('历史监区','Historic cell block')})[s],
  mediaLabel=m=>({plan:L('历史图纸','Historic drawing'),photo:L('真实摄影','Photograph'),engraving:L('历史版画','Historic engraving')})[m.type];
@@ -42,6 +94,7 @@ function textUI(){
  $('advancedLabel').textContent=L('资料筛选与搜索','Source filters and search');$('tagNote').textContent=L('建筑形态与监视／惩教理念分开；同组多选取并集，两组交叉取交集。','Forms and penal principles are separate; OR within a group, AND between groups.');$('verifiedLabel').textContent=L('仅有外部依据','External sources only');$('imagesLabel').textContent=L('仅有真实影像','With licensed images');$('search').placeholder=L('搜索监狱、国家或 ID','Search prisons, countries or ID');
  $('mapTitle').textContent=archive?L('年代待考档案','Undated archive'):L('当期建筑分布','Buildings of this period');$('world').textContent=L('全球','World');$('timeLabel').textContent=L('当前建筑年代','Current period');$('decadeMode').textContent=L('十年','Decade');$('yearMode').textContent=L('单年','Year');$('decadeMode').setAttribute('aria-pressed',mode==='decade'&&!archive);$('yearMode').setAttribute('aria-pressed',mode==='year'&&!archive);$('directLabel').textContent=L('年份','Year');$('toLabel').textContent=L('拖动时间轴','Drag the timeline');$('dateNote').textContent=L('十年按 1—0 划分（如 1881—1890），仅显示所选时期的案例。年份为始建、建成、启用、设计或改造等档案锚点，不代表存续时间；播放跳过无案例的时段。','Decades run from years ending in 1 through 0 (e.g. 1881–1890). Only cases anchored in the selected period appear. Dates refer to construction, opening, design or adaptation, not survival. Playback skips empty periods.');
  $('detailTitle').textContent=L('建筑档案','Building record');$('closeDetail').setAttribute('aria-label',L('关闭档案','Close record'));$('galleryTitle').textContent=archive?L('尚无可靠建筑年代','Dates not established'):L('当期建筑档案','Buildings of this period');$('archiveToggle').textContent=archive?L('返回年代地图','Return to timeline'):L('查看年代待考档案','Undated archive');$('archiveToggle').setAttribute('aria-pressed',archive);$('sortLabel').textContent=L('排序','Order');$('sort').options[0].text=L('年代升序','Oldest first');$('sort').options[1].text=L('年代降序','Newest first');$('reset').textContent=L('重置','Reset');$('play').textContent=running?L('暂停','Pause'):L('播放演变','Play evolution');$('footer').textContent=L('狱望 · 建筑演变档案。现有图鉴导入项为研究线索，尚非独立核查的建筑史结论。真实图纸与影像逐项注明来源和权利；建筑形制符号仅作分类指示，不是具体建筑的平面图。','PRISON ART · Architectural archive. Imported atlas records are research leads, not independently verified architectural findings. Image rights and sources are credited. Type symbols are generic, not measured building plans.');
+ fsLabel();fsHint();
  let p=$('mapNote');p.replaceChildren();let legend=E('div',undefined,'legendline');let a=E('span',undefined,'legend-symbol');a.append(formIcon('radial'),E('span',L('形制符号 · 非实测平面图','Type symbol · not a measured plan')));let b=E('span',undefined,'legend-symbol');b.append(formIcon('unknown'),E('span',L('形制待考','Form not established')));let c=E('span',L('金色光环＝当期新出现 · 虚线＝城市／区域级位置','Gold halo = newly displayed · dashed = approximate location'));legend.append(a,b,c);p.append(legend,E('div',L('底图 Natural Earth；现有图鉴坐标及年代仍需逐点核实。部分标签使用真实图纸或建筑影像；原图与版权在档案中查看。','Base map: Natural Earth. Atlas dates and coordinates need individual verification. Some labels use real plans or photographs; original images and rights are in the records.'),'tiny'));
 }
 function chips(){for(let [group,id,label,sel] of [['form','formFilters',L('建筑形态','Architectural form'),form],['idea','ideaFilters',L('制度与理念','Penal principles'),idea]]){let p=$(id);p.replaceChildren(E('span',label,'filterlabel'));for(let [k,v] of Object.entries(T).filter(([k,v])=>v[3]===group)){let b=E('button',undefined,'chip'+(sel.has(k)?' on':''));b.setAttribute('aria-pressed',sel.has(k));b.dataset.type=k;let dot=E('i',undefined,'dot');dot.style.background=v[2];b.append(dot,E('span',typeLabel(k)));b.onclick=()=>{stop();sel.has(k)?sel.delete(k):sel.add(k);scale=1;center=[0,5];shown=48;hideDetail();render(true)};p.append(b)}}}
@@ -55,7 +108,7 @@ function updateMap(){
  if(mobile){let topN=Math.ceil(records.length/2),topRows=Math.ceil(topN/2),botRows=Math.ceil((records.length-topN)/2),rowH=Math.max(47,...records.map(r=>r.h))+7;let cap=records.length?8:0;let topH=topRows*rowH+cap,botH=botRows*rowH+cap;h=Math.max(270,topH+440*f+botH+16);oy=topH+(h-topH-botH-440*f)/2;stage.style.height=h+'px';geo={w,h,f,ox,oy};for(let r of records)r.a=screen(...r.d.coords);let visible=records.filter(r=>r.a[0]>=0&&r.a[0]<=w&&r.a[1]>=oy&&r.a[1]<=oy+440*f);for(let r of records.filter(r=>!visible.includes(r)))r.b.remove();records=visible;
  let sorted=[...records].sort((a,b)=>a.a[1]-b.a[1]);let upper=sorted.slice(0,Math.ceil(sorted.length/2)),lower=sorted.slice(Math.ceil(sorted.length/2));let assign=(list,top)=>{list.sort((a,b)=>a.a[0]-b.a[0]);let rows=Math.ceil(list.length/2);for(let i=0;i<list.length;i++){let r=list[i],col=Math.floor(i/rows),row=i%rows;r.x=col===0?8:w-lw-8;r.y=top?Math.max(4,oy-(rows-row)*rowH):oy+440*f+8+row*rowH}};assign(upper,true);assign(lower,false);
  }else{
- f=Math.min(w/900,(h-12)/350);ox=(w-900*f)/2;oy=(h-440*f)/2;geo={w,h,f,ox,oy};for(let r of records)r.a=screen(...r.d.coords);let visible=records.filter(r=>r.a[0]>=4&&r.a[0]<=w-4&&r.a[1]>=4&&r.a[1]<=h-4);for(let r of records.filter(r=>!visible.includes(r)))r.b.remove();records=visible;let used=[];
+ f=fsActive?Math.min(w/900,(h-12)/440):Math.min(w/900,(h-12)/350);ox=(w-900*f)/2;oy=(h-440*f)/2;geo={w,h,f,ox,oy};for(let r of records)r.a=screen(...r.d.coords);let visible=records.filter(r=>r.a[0]>=4&&r.a[0]<=w-4&&r.a[1]>=4&&r.a[1]<=h-4);for(let r of records.filter(r=>!visible.includes(r)))r.b.remove();records=visible;let used=[];
  // Prioritise crowded locations and then test hundreds of candidate label positions.
  records.sort((a,b)=>records.filter(r=>Math.hypot(r.a[0]-b.a[0],r.a[1]-b.a[1])<120).length-records.filter(r=>Math.hypot(r.a[0]-a.a[0],r.a[1]-a.a[1])<120).length);
  for(let r of records){let [ax,ay]=r.a;let candidates=[];let push=(x,y)=>{x=Math.max(5,Math.min(w-r.w-5,x));y=Math.max(5,Math.min(h-r.h-5,y));let v={x,y,w:r.w,h:r.h};if(used.some(u=>overlaps(u,v,6)))return;let px=Math.max(x,Math.min(ax,x+r.w)),py=Math.max(y,Math.min(ay,y+r.h));let score=Math.hypot(ax-px,ay-py)+Math.hypot(ax-x-r.w/2,ay-y-r.h/2)*.14;for(let other of records){if(other===r)continue;let [xx,yy]=other.a;if(xx>x-5&&xx<x+r.w+5&&yy>y-5&&yy<y+r.h+5)score+=210}if(ax>x&&ax<x+r.w&&ay>y&&ay<y+r.h)score+=300;candidates.push({...v,score})};
@@ -97,9 +150,9 @@ for(let id of ['verified','imagesOnly','search'])$(id).oninput=()=>{stop();shown
 $('archiveToggle').onclick=()=>{stop();archive=!archive;scale=1;center=[0,5];shown=48;hideDetail();render(true);if(!archive)$('stage').scrollIntoView({block:'center',behavior:'smooth'})};
 $('reset').onclick=()=>{stop();mode='decade';year=1900;archive=false;form.clear();idea.clear();for(let id of ['verified','imagesOnly'])$(id).checked=false;$('search').value='';shown=48;scale=1;center=[0,5];hideDetail();selected=null;render(true)};
 $('play').onclick=()=>{if(running){stop();render();return}let list=yearsWithCases();if(!list.length)return;if(archive||year>=list.at(-1))setYear(list[0]);running=setInterval(()=>{if(!movePeriod(1)){stop();render()}},2100);render()};
-$('plus').onclick=()=>{scale=Math.min(10,scale*1.6);updateMap()};$('minus').onclick=()=>{scale=Math.max(1,scale/1.6);if(scale===1)center=[0,5];updateMap()};$('world').onclick=()=>{scale=1;center=[0,5];updateMap()};$('closeDialog').onclick=()=>$('viewdialog').close();$('closeDetail').onclick=()=>hideDetail(true);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&detailOpen&&!$('viewdialog').open)hideDetail(true)});
+$('plus').onclick=()=>{scale=Math.min(10,scale*1.6);updateMap()};$('minus').onclick=()=>{scale=Math.max(1,scale/1.6);if(scale===1)center=[0,5];updateMap()};$('world').onclick=()=>{scale=1;center=[0,5];updateMap()};$('closeDialog').onclick=()=>$('viewdialog').close();$('closeDetail').onclick=()=>hideDetail(true);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&fsActive&&!document.fullscreenElement&&!document.webkitFullscreenElement){exitFs();return}if(e.key==='Escape'&&detailOpen&&!$('viewdialog').open)hideDetail(true)});
 let map=$('map');map.addEventListener('pointerdown',e=>{hideDetail();if(scale===1)return;map.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,...center]});map.addEventListener('pointermove',e=>{if(!drag)return;center=[Math.max(-180,Math.min(180,drag[2]-(e.clientX-drag[0])/(geo.f*2.4*scale))),Math.max(-85,Math.min(85,drag[3]+(e.clientY-drag[1])/(geo.f*2.4*scale)))];updateMap()});map.addEventListener('pointerup',()=>drag=null);map.addEventListener('pointercancel',()=>drag=null);map.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();scale=Math.max(1,Math.min(10,scale*(e.deltaY<0?1.18:.85)));if(scale===1)center=[0,5];updateMap()},{passive:false});
-let lastWidth=0;new ResizeObserver(()=>{let w=$('stage').clientWidth;if(w!==lastWidth){lastWidth=w;updateMap()}}).observe($('stage'));render(true);
+let lastWidth=0,lastHeight=0;new ResizeObserver(()=>{let w=$('stage').clientWidth,h=$('stage').clientHeight;if(w!==lastWidth||h!==lastHeight){lastWidth=w;lastHeight=h;updateMap()}}).observe($('stage'));render(true);
 
 
 if(embedded){
@@ -108,7 +161,7 @@ if(embedded){
   cancelAnimationFrame(raf);
   raf=requestAnimationFrame(()=>{
    const h=Math.ceil(document.querySelector('main').getBoundingClientRect().height);
-   if(h>0&&(force||h!==lastHeight)){lastHeight=h;window.parent.postMessage({type:'prison-architecture-height',height:h},location.origin)}
+   if(h>0&&(force||h!==lastHeight)){lastHeight=h;if(!fsActive)window.parent.postMessage({type:'prison-architecture-height',height:h},location.origin)}
   });
  }
  new ResizeObserver(()=>reportHeight()).observe(document.querySelector('main'));

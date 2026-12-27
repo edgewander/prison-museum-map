@@ -18,7 +18,7 @@ EDITIONS = {
     'index.html': {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
-        'labels': ['监狱可以这么玩', '世界监狱建筑演变史', '博物馆与文化空间', '住在监狱',
+        'labels': ['监狱的另一面', '世界监狱建筑演变史', '博物馆与文化空间', '住在监狱',
                    '吃在监狱', '跟着监狱去旅行', '消失的监狱', '高墙内外的故事',
                    '世界监狱博物馆地图', '监狱文创&纪念品'],
         'switch': '/en/',
@@ -27,7 +27,7 @@ EDITIONS = {
     'en/index.html': {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
-        'labels': ['Ways to play', 'The Evolution of Prison Architecture', 'Museums & cultural spaces', 'Staying in prison',
+        'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Museums & cultural spaces', 'Staying in prison',
                    'Eating in prison', 'Journeys', 'Vanished prisons',
                    'Stories behind the walls', 'World prison museums map',
                    'Prison creative goods & souvenirs'],
