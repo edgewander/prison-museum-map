@@ -274,8 +274,8 @@ with sync_playwright() as pw:
             page.evaluate('window.scrollTo(0, 0)')
             page.wait_for_timeout(120)
             assert page.locator('.anchor-bar').get_attribute('class').find('show') < 0, 'anchor bar should start hidden'
-            page.evaluate('window.scrollTo(0, 1400)')
-            page.wait_for_timeout(120)
+            page.evaluate('window.scrollTo(0, document.querySelector("#catalog-band").getBoundingClientRect().bottom + window.scrollY + 200)')
+            page.wait_for_timeout(150)
             assert page.locator('.anchor-bar.show').count() == 1, 'anchor bar should appear after the directory band'
             assert page.evaluate('parseInt(getComputedStyle(document.querySelector(".anchor-bar")).top) === document.querySelector(".site-header").offsetHeight')
             page.evaluate('window.scrollTo(0, 0)')
