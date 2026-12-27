@@ -212,6 +212,11 @@ window.PRISON_SHARED = {
    "sections": [
     "museums"
    ]
+  },
+  "306": {
+   "sections": [
+    "museums"
+   ]
   }
  },
  "articles": {
@@ -1363,6 +1368,9 @@ window.PRISON_SHARED = {
   ],
   "305": [
    "art-space"
+  ],
+  "306": [
+   "prison-museum"
   ]
  },
  "featured": [

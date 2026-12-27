@@ -13,9 +13,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://map.prison-art.cn'
 
 EN_TITLE = 'World Prison Museums | Atlas'
-EN_DESCRIPTION = ('An interactive atlas of 304 prison museums, former prisons, cultural spaces '
+EN_DESCRIPTION = ('An interactive atlas of 305 prison museums, former prisons, cultural spaces '
                   'and stays around the world, with region, purpose and editorial verification filters.')
-EN_OG_TITLE = 'World Prison Museums｜304 museums, sites and stays'
+EN_OG_TITLE = 'World Prison Museums｜305 museums, sites and stays'
 EN_IMAGE_ALT = 'Kresty Prison in St Petersburg, brick cell blocks'
 
 

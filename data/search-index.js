@@ -8,19 +8,19 @@ window.PRISON_SEARCH = {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 304
+   "count": 305
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 173
+   "count": 174
   },
   {
    "id": "heritage",
    "zh": "遗址",
    "en": "Sites",
-   "count": 99
+   "count": 100
   },
   {
    "id": "merch",
@@ -4619,6 +4619,22 @@ window.PRISON_SEARCH = {
    "address": "佛罗伦萨，Via del Proconsolo 4",
    "purpose": [
     "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 306,
+   "name": "卡斯凯兹女子工场",
+   "en": "Cascades Female Factory",
+   "country": "澳大利亚",
+   "countryEn": "Australia",
+   "region": "大洋洲",
+   "regionEn": "Oceania",
+   "location": "Degraves Street, South Hobart, Tasmania",
+   "address": "塔斯马尼亚州南霍巴特，Degraves Street",
+   "purpose": [
+    "museum",
+    "heritage"
    ],
    "status": "verified"
   }

@@ -815,6 +815,15 @@
     "zh": "罗马官方旅游网站",
     "en": "Rome official tourism"
    }
+  },
+  "306": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://femalefactory.org.au/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
   }
  }
 }

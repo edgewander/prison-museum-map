@@ -303,7 +303,8 @@ window.PLACE_PAGES = {
 "302": "/places/cesare-lombroso-museum-of-criminal-anthropology.html",
 "303": "/places/palazzo-davalos-procida-former-prison.html",
 "304": "/places/palazzo-chiaramonte-steri-inquisition-prison.html",
-"305": "/places/bargello-national-museum-former-prison.html"
+"305": "/places/bargello-national-museum-former-prison.html",
+"306": "/places/cascades-female-factory.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -2737,5 +2738,13 @@ window.PLACE_INFO = {
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
 "type_en": "Prison museum"
+},
+"306": {
+"zh": "卡斯凯兹女子工场",
+"en": "Cascades Female Factory",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
 }
 };
