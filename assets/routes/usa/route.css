@@ -1,0 +1,33 @@
+/* US national guide: full-width map and balanced reading columns. Scoped to this page. */
+.usa-route .route-main{max-width:1280px}
+.usa-route .city-section{display:block;min-width:0}
+.usa-route .city-heading{margin-bottom:20px}
+.usa-route .city-heading p:last-child{color:#596651;margin:10px 0}
+.usa-route .itinerary-map{margin:18px 0 25px}
+.usa-route .itinerary-map-grid{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
+.usa-route .itinerary-map img{max-height:510px;object-fit:contain}
+.usa-route .map-key{grid-template-columns:repeat(2,minmax(0,1fr))}
+.usa-route .day-list{column-count:2;column-gap:44px;column-rule:1px solid var(--route-line);min-width:0}
+.usa-route .day-list .day{break-inside:auto;margin:0 0 18px;padding:0 0 14px}
+.usa-route .day h3{break-after:avoid}
+.usa-route .day p{orphans:3;widows:3}
+.usa-route .route-photo{break-inside:avoid;margin:14px 0}
+.usa-route .route-photo img{max-height:360px;object-fit:contain;background:#e5e6db}
+.usa-route .us-schedule{margin:26px 0 0}
+.usa-route .us-table{width:100%;margin:12px 0 22px}
+.usa-route table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:.94rem}
+.usa-route th,.usa-route td{text-align:left;overflow-wrap:anywhere;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--route-line)}
+.usa-route th{background:#e8e9df}
+.usa-route .us-schedule th:first-child{width:25%}
+.usa-route .us-subnav{display:flex;flex-wrap:wrap;gap:8px 14px;margin:18px 0;white-space:normal}
+.usa-route .us-subnav a{border:1px solid var(--route-line);padding:8px 12px;border-radius:4px;text-decoration:none}
+.usa-route .us-special{padding:36px 0;border-top:1px solid var(--route-line);scroll-margin-top:100px}
+.usa-route .us-cards,.usa-route .us-experiences{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 26px;margin:20px 0}
+.usa-route .us-cards>section,.usa-route .us-experiences>section{min-width:0;padding:16px;border:1px solid var(--route-line);border-radius:4px;background:#eeeee3}
+.usa-route .us-cards p,.usa-route .us-experiences p{margin:8px 0}
+.usa-route .us-experiences h3{font-size:1.04rem}
+.usa-route .booking a{overflow-wrap:anywhere}
+.usa-route .article-top h1{max-width:none}
+@media(min-width:1024px){.usa-route .route-main{max-width:1280px}.usa-route .day-list{column-count:2}.usa-route .city-section{display:block}.usa-route .intro-copy{max-width:1120px}}
+@media(max-width:900px){.usa-route .day-list{column-count:1;column-rule:0}.usa-route .itinerary-map-grid{grid-template-columns:1fr}.usa-route .us-cards,.usa-route .us-experiences{grid-template-columns:1fr}.usa-route .map-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.usa-route .map-key{grid-template-columns:1fr}.usa-route th,.usa-route td{padding:8px 5px;font-size:.84rem}}
