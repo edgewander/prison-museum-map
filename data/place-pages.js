@@ -304,7 +304,9 @@ window.PLACE_PAGES = {
 "303": "/places/palazzo-davalos-procida-former-prison.html",
 "304": "/places/palazzo-chiaramonte-steri-inquisition-prison.html",
 "305": "/places/bargello-national-museum-former-prison.html",
-"306": "/places/cascades-female-factory.html"
+"306": "/places/cascades-female-factory.html",
+"307": "/places/adelaide-gaol.html",
+"308": "/places/coal-mines-historic-site.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -2742,6 +2744,22 @@ window.PLACE_INFO = {
 "306": {
 "zh": "卡斯凯兹女子工场",
 "en": "Cascades Female Factory",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"307": {
+"zh": "阿德莱德监狱",
+"en": "Adelaide Gaol",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"308": {
+"zh": "塔斯马尼亚煤矿惩罚遗址",
+"en": "Coal Mines Historic Site",
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",

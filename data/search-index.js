@@ -8,19 +8,19 @@ window.PRISON_SEARCH = {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 305
+   "count": 307
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 174
+   "count": 175
   },
   {
    "id": "heritage",
    "zh": "遗址",
    "en": "Sites",
-   "count": 100
+   "count": 102
   },
   {
    "id": "merch",
@@ -4634,6 +4634,37 @@ window.PRISON_SEARCH = {
    "address": "塔斯马尼亚州南霍巴特，Degraves Street",
    "purpose": [
     "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 307,
+   "name": "阿德莱德监狱",
+   "en": "Adelaide Gaol",
+   "country": "澳大利亚",
+   "countryEn": "Australia",
+   "region": "大洋洲",
+   "regionEn": "Oceania",
+   "location": "18 Gaol Road, Adelaide, South Australia",
+   "address": "18 Gaol Road, Adelaide, South Australia",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 308,
+   "name": "塔斯马尼亚煤矿惩罚遗址",
+   "en": "Coal Mines Historic Site",
+   "country": "澳大利亚",
+   "countryEn": "Australia",
+   "region": "大洋洲",
+   "regionEn": "Oceania",
+   "location": "Coal Mine Road, Saltwater River, Tasmania",
+   "address": "Coal Mine Road, Saltwater River, Tasmania",
+   "purpose": [
     "heritage"
    ],
    "status": "verified"

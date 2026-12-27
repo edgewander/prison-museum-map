@@ -824,6 +824,24 @@
     "zh": "官方参观资料",
     "en": "Official visitor information"
    }
+  },
+  "307": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.adelaidegaol.sa.gov.au/visiting-the-gaol/visitor-information",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "308": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://parks.tas.gov.au/things-to-do/60-great-short-walks/coal-mines-historic-site",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
   }
  }
 }
