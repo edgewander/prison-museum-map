@@ -306,7 +306,64 @@ window.PLACE_PAGES = {
 "305": "/places/bargello-national-museum-former-prison.html",
 "306": "/places/cascades-female-factory.html",
 "307": "/places/adelaide-gaol.html",
-"308": "/places/coal-mines-historic-site.html"
+"308": "/places/coal-mines-historic-site.html",
+"309": "/places/reading-gaol.html",
+"310": "/places/canongate-tolbooth-tolbooth-tavern.html",
+"311": "/places/old-tolbooth-site-edinburgh.html",
+"312": "/places/shrewsbury-prison.html",
+"313": "/places/the-bridewell-pub.html",
+"314": "/places/statue-of-john-howard-bedford.html",
+"315": "/places/crumlin-road-courthouse.html",
+"316": "/places/john-bunyan-museum-library.html",
+"317": "/places/site-of-the-bastille.html",
+"318": "/places/bastille-liberty-tower-remains-square-henri-galli.html",
+"319": "/places/former-saint-lazare-prison-mediatheque-francoise-sagan.html",
+"320": "/places/gwinzegal-art-centre-former-guingamp-prison.html",
+"321": "/places/musee-de-la-tour-des-prisons-lunel.html",
+"322": "/places/musee-du-masque-de-fer-et-du-fort-royal.html",
+"323": "/places/chateau-ducal-de-cadillac.html",
+"324": "/places/palais-de-l-isle-annecy.html",
+"325": "/places/abbey-of-mont-saint-michel.html",
+"326": "/places/royal-abbey-of-fontevraud.html",
+"327": "/places/pianosa-agrippa-prison.html",
+"328": "/places/gorgona-penal-island.html",
+"329": "/places/la-castiglia-museo-della-memoria-carceraria.html",
+"330": "/places/carcere-borbonico-di-avellino.html",
+"331": "/places/store-malefatte-e-meraviglie-di-rio-tera.html",
+"332": "/places/forte-di-fenestrelle.html",
+"333": "/places/museo-criminologico-di-roma.html",
+"334": "/places/ingalera.html",
+"335": "/places/burlington-county-prison-museum.html",
+"336": "/places/nevada-state-prison.html",
+"337": "/places/folsom-prison-museum.html",
+"338": "/places/old-montana-prison-complex.html",
+"339": "/places/historic-brushy-mountain-state-penitentiary.html",
+"340": "/places/oregon-film-museum.html",
+"341": "/places/walnut-street-prison-historical-marker.html",
+"342": "/places/wyoming-territorial-prison-state-historic-site.html",
+"343": "/places/fort-smith-national-historic-site.html",
+"344": "/places/liberty-jail-visitors-center.html",
+"345": "/places/old-city-jail-charleston.html",
+"346": "/places/fort-walla-walla-museum-prison-exhibits.html",
+"347": "/places/the-legacy-museum.html",
+"348": "/places/daviess-county-squirrel-cage-jail.html",
+"349": "/places/old-main-penitentiary-of-new-mexico.html",
+"350": "/places/gleeson-jail.html",
+"351": "/places/manzanar-national-historic-site.html",
+"352": "/places/tule-lake-national-monument.html",
+"353": "/places/heart-mountain-relocation-center.html",
+"354": "/places/minidoka-national-historic-site.html",
+"355": "/places/topaz-war-relocation-center.html",
+"356": "/places/amache-national-historic-site.html",
+"357": "/places/poston-war-relocation-center.html",
+"358": "/places/gila-river-war-relocation-center.html",
+"359": "/places/rohwer-war-relocation-center.html",
+"360": "/places/jerome-war-relocation-center.html",
+"361": "/places/tobolsk-prison-castle.html",
+"362": "/places/nkvd-investigation-prison-centre-for-historical-memory.html",
+"363": "/places/oreshek-fortress-old-and-new-prisons.html",
+"364": "/places/solovetsky-stone-moscow.html",
+"365": "/places/anna-akhmatova-monument.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -2762,6 +2819,462 @@ window.PLACE_INFO = {
 "en": "Coal Mines Historic Site",
 "country_zh": "澳大利亚",
 "country_en": "Australia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"309": {
+"zh": "雷丁监狱",
+"en": "Reading Gaol",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"310": {
+"zh": "卡农门托尔布斯旧监狱酒馆",
+"en": "Canongate Tolbooth / Tolbooth Tavern",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"311": {
+"zh": "爱丁堡老托尔布斯监狱旧址",
+"en": "Old Tolbooth site, Edinburgh",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"312": {
+"zh": "什鲁斯伯里监狱",
+"en": "Shrewsbury Prison",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"313": {
+"zh": "利物浦布赖德韦尔酒馆",
+"en": "The Bridewell Pub",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"314": {
+"zh": "贝德福德约翰·霍华德雕像",
+"en": "Statue of John Howard, Bedford",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"315": {
+"zh": "克鲁姆林路旧法院",
+"en": "Crumlin Road Courthouse",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"316": {
+"zh": "约翰·班扬博物馆",
+"en": "John Bunyan Museum & Library",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"317": {
+"zh": "巴士底狱旧址",
+"en": "Site of the Bastille",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"318": {
+"zh": "巴士底狱自由塔遗迹（亨利-加利广场）",
+"en": "Bastille Liberty Tower remains - Square Henri-Galli",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"319": {
+"zh": "圣拉扎尔监狱旧址（弗朗索瓦丝·萨冈媒体图书馆）",
+"en": "Former Saint-Lazare Prison - Mediatheque Francoise Sagan",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"320": {
+"zh": "甘冈旧监狱摄影艺术中心（GwinZegal）",
+"en": "GwinZegal Art Centre - Former Guingamp Prison",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"321": {
+"zh": "吕内尔监狱塔博物馆",
+"en": "Musee de la Tour des Prisons, Lunel",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"322": {
+"zh": "戛纳皇家堡垒铁面人博物馆",
+"en": "Musee du Masque de fer et du Fort Royal",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"323": {
+"zh": "卡迪亚克公爵城堡",
+"en": "Chateau ducal de Cadillac",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"324": {
+"zh": "安纳西岛宫",
+"en": "Palais de l'Isle, Annecy",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"325": {
+"zh": "圣米歇尔山修道院",
+"en": "Abbey of Mont-Saint-Michel",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"326": {
+"zh": "丰特夫罗皇家修道院",
+"en": "Royal Abbey of Fontevraud",
+"country_zh": "法国",
+"country_en": "France",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"327": {
+"zh": "皮亚诺萨岛阿格里帕监狱",
+"en": "Pianosa Agrippa Prison",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"328": {
+"zh": "戈尔戈纳监狱岛",
+"en": "Gorgona Penal Island",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"329": {
+"zh": "萨卢佐卡斯蒂利亚监狱记忆博物馆",
+"en": "La Castiglia - Museo della Memoria Carceraria",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"330": {
+"zh": "阿韦利诺波旁监狱",
+"en": "Carcere Borbonico di Avellino",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"331": {
+"zh": "威尼斯囚产商店（Store Malefatte e Meraviglie di Rio Terà）",
+"en": "Store Malefatte e Meraviglie di Rio Tera",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"332": {
+"zh": "费内斯特雷莱要塞",
+"en": "Forte di Fenestrelle",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"333": {
+"zh": "罗马犯罪学博物馆",
+"en": "Museo Criminologico di Roma",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"334": {
+"zh": "InGalera监狱餐厅",
+"en": "InGalera",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"335": {
+"zh": "伯灵顿县监狱博物馆",
+"en": "Burlington County Prison Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"336": {
+"zh": "内华达州立监狱",
+"en": "Nevada State Prison",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"337": {
+"zh": "福尔瑟姆监狱博物馆",
+"en": "Folsom Prison Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"338": {
+"zh": "老蒙大拿监狱博物馆",
+"en": "Old Montana Prison Complex",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"339": {
+"zh": "布拉希山州立监狱历史遗址",
+"en": "Historic Brushy Mountain State Penitentiary",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"340": {
+"zh": "俄勒冈电影博物馆",
+"en": "Oregon Film Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"341": {
+"zh": "胡桃街监狱旧址纪念牌",
+"en": "Walnut Street Prison Historical Marker",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"342": {
+"zh": "怀俄明领地监狱州立历史遗址",
+"en": "Wyoming Territorial Prison State Historic Site",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"343": {
+"zh": "史密斯堡国家历史遗址",
+"en": "Fort Smith National Historic Site",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"344": {
+"zh": "自由监狱原址复原馆",
+"en": "Liberty Jail Visitors' Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"345": {
+"zh": "查尔斯顿旧城市监狱",
+"en": "Old City Jail, Charleston",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"346": {
+"zh": "沃拉沃拉堡博物馆监狱展",
+"en": "Fort Walla Walla Museum - Prison Exhibits",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"347": {
+"zh": "遗产博物馆（蒙哥马利）",
+"en": "The Legacy Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"348": {
+"zh": "戴维斯县旋转监狱",
+"en": "Daviess County Squirrel Cage Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"349": {
+"zh": "新墨西哥州旧主监狱",
+"en": "Old Main, Penitentiary of New Mexico",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"350": {
+"zh": "格利森监狱",
+"en": "Gleeson Jail",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"351": {
+"zh": "曼扎纳尔日裔拘禁营遗址",
+"en": "Manzanar National Historic Site",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"352": {
+"zh": "图勒湖日裔拘禁营遗址",
+"en": "Tule Lake National Monument",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"353": {
+"zh": "心山日裔拘禁营遗址",
+"en": "Heart Mountain Relocation Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"354": {
+"zh": "米尼多卡日裔拘禁营遗址",
+"en": "Minidoka National Historic Site",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"355": {
+"zh": "托帕兹日裔拘禁营遗址",
+"en": "Topaz War Relocation Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"356": {
+"zh": "阿马奇（格拉纳达）日裔拘禁营遗址",
+"en": "Amache National Historic Site",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"357": {
+"zh": "波斯顿日裔拘禁营遗址",
+"en": "Poston War Relocation Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"358": {
+"zh": "希拉河日裔拘禁营遗址",
+"en": "Gila River War Relocation Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"359": {
+"zh": "罗韦尔日裔拘禁营遗址",
+"en": "Rohwer War Relocation Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"360": {
+"zh": "杰罗姆日裔拘禁营遗址",
+"en": "Jerome War Relocation Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"361": {
+"zh": "托博尔斯克监狱城堡",
+"en": "Tobolsk Prison Castle",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"362": {
+"zh": "托木斯克内务人民委员部监狱博物馆",
+"en": "NKVD Investigation Prison - Centre for Historical Memory",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"363": {
+"zh": "什利谢利堡要塞（旧监狱与新监狱）",
+"en": "Oreshek Fortress - Old and New Prisons",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"364": {
+"zh": "莫斯科索洛韦茨基石",
+"en": "Solovetsky Stone, Moscow",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"365": {
+"zh": "阿赫玛托娃纪念雕像",
+"en": "Anna Akhmatova Monument",
+"country_zh": "俄罗斯",
+"country_en": "Russia",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site"
 }

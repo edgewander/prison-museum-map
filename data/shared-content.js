@@ -227,6 +227,252 @@ window.PRISON_SHARED = {
    "sections": [
     "museums"
    ]
+  },
+  "310": {
+   "sections": [
+    "eat"
+   ]
+  },
+  "312": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "313": {
+   "sections": [
+    "eat"
+   ]
+  },
+  "316": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "320": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "321": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "322": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "323": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "324": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "325": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "326": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "327": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "328": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "329": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "330": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "331": {
+   "sections": [
+    "merch"
+   ]
+  },
+  "332": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "333": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "334": {
+   "sections": [
+    "eat"
+   ]
+  },
+  "335": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "336": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "337": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "338": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "339": {
+   "sections": [
+    "museums",
+    "eat"
+   ]
+  },
+  "340": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "342": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "343": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "344": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "345": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "346": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "347": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "348": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "349": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "350": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "351": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "352": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "353": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "354": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "355": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "356": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "357": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "358": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "359": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "360": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "361": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "362": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "363": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "364": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "365": {
+   "sections": [
+    "museums"
+   ]
   }
  },
  "articles": {
@@ -1387,6 +1633,156 @@ window.PRISON_SHARED = {
   ],
   "308": [
    "prison-museum"
+  ],
+  "310": [
+   "heritage-eatery"
+  ],
+  "312": [
+   "prison-museum"
+  ],
+  "313": [
+   "heritage-eatery"
+  ],
+  "316": [
+   "cultural-space"
+  ],
+  "320": [
+   "art-space"
+  ],
+  "321": [
+   "prison-museum"
+  ],
+  "322": [
+   "prison-museum",
+   "castle"
+  ],
+  "323": [
+   "castle"
+  ],
+  "324": [
+   "prison-museum"
+  ],
+  "325": [
+   "prison-museum"
+  ],
+  "326": [
+   "prison-museum"
+  ],
+  "327": [
+   "prison-museum"
+  ],
+  "328": [
+   "prison-museum"
+  ],
+  "329": [
+   "prison-museum",
+   "castle"
+  ],
+  "330": [
+   "prison-museum"
+  ],
+  "331": [
+   "inmate-made"
+  ],
+  "332": [
+   "castle"
+  ],
+  "333": [
+   "prison-museum"
+  ],
+  "334": [
+   "prison-restaurant"
+  ],
+  "335": [
+   "prison-museum"
+  ],
+  "336": [
+   "prison-museum"
+  ],
+  "337": [
+   "prison-museum"
+  ],
+  "338": [
+   "prison-museum"
+  ],
+  "339": [
+   "prison-museum",
+   "prison-restaurant"
+  ],
+  "340": [
+   "prison-museum"
+  ],
+  "342": [
+   "prison-museum"
+  ],
+  "343": [
+   "prison-museum"
+  ],
+  "344": [
+   "prison-museum"
+  ],
+  "345": [
+   "prison-museum"
+  ],
+  "346": [
+   "prison-museum"
+  ],
+  "347": [
+   "cultural-space"
+  ],
+  "348": [
+   "prison-museum"
+  ],
+  "349": [
+   "prison-museum"
+  ],
+  "350": [
+   "prison-museum"
+  ],
+  "351": [
+   "memorial"
+  ],
+  "352": [
+   "memorial"
+  ],
+  "353": [
+   "memorial"
+  ],
+  "354": [
+   "memorial"
+  ],
+  "355": [
+   "memorial"
+  ],
+  "356": [
+   "memorial"
+  ],
+  "357": [
+   "memorial"
+  ],
+  "358": [
+   "memorial"
+  ],
+  "359": [
+   "memorial"
+  ],
+  "360": [
+   "memorial"
+  ],
+  "361": [
+   "prison-museum"
+  ],
+  "362": [
+   "prison-museum"
+  ],
+  "363": [
+   "prison-museum"
+  ],
+  "364": [
+   "memorial"
+  ],
+  "365": [
+   "memorial"
   ]
  },
  "featured": [

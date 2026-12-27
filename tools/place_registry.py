@@ -253,8 +253,8 @@ def build_registry(data):
             'en_path': en_path,
             'zh_url': SITE + zh_path,
             'en_url': SITE + en_path,
-            'share_zh': f'assets/share/place-{mid}.jpg',
-            'share_en': f'assets/share/place-{mid}-en.jpg',
+            'share_zh': f'assets/share/place-{mid}.jpg' if (m.get('image') or '').strip() else 'assets/share/places.jpg',
+            'share_en': f'assets/share/place-{mid}-en.jpg' if (m.get('image') or '').strip() else 'assets/share/places-en.jpg',
         })
     return entries, {e['id']: e for e in entries}
 
