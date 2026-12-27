@@ -330,6 +330,9 @@ with sync_playwright() as pw:
                            'PRISON ART essays', 'Original Chinese ↗', 'Read the essay', 'Read the full', 'All first-hand', 'All stays'):
                 assert banned not in main_text, (page_name, 'low-end label still present', banned)
             # Explanatory one-liners under section titles are removed site-wide (editorial sections).
+            assert page.locator('#routes .route-card p').count() == 0, (page_name, 'route card description should be removed')
+            assert page.locator('#routes .side-list small').count() == 0, (page_name, 'side-list description should be removed')
+            assert page.locator('#heritage .gone-copy > p:not(.eyebrow):not(.gone-credit):not(.gone-hint)').count() == 0, (page_name, 'Pudu explanatory paragraph should be removed')
             for sec in ('discover', 'museums', 'stay', 'eat', 'routes', 'heritage', 'stories'):
                 assert page.locator(f'#{sec} .section-head > p').count() == 0, (page_name, sec, 'explanatory standfirst still present')
             if spec['lang'] == 'zh-CN':
