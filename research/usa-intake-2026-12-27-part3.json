@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "胡桃街监狱旧址",
+      "en": "Walnut Street Prison Historical Marker",
+      "lat": 39.9475,
+      "lng": -75.150833,
+      "address": "South 6th Street just south of Walnut Street, Philadelphia, PA, USA",
+      "desc": "美国早期监狱改革的重要场所，原建筑已拆除，2008年设立历史纪念牌。",
+      "descEn": "An important site of early American prison reform; the building was demolished and a historical marker erected in 2008.",
+      "status": "demolished",
+      "source": "https://www.hmdb.org/m.asp?m=30718",
+      "historySource": "https://ushistory.org/philadelphia-pillar/birch/plates/plate24",
+      "coordinateNote": "Marker coordinates converted from published degrees and decimal minutes; not building centroid.",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "photo licence"
+      ]
+    },
+    {
+      "zh": "怀俄明领地监狱",
+      "en": "Wyoming Territorial Prison State Historic Site",
+      "address": "975 Snowy Range Rd, Laramie, WY, USA",
+      "desc": "1872年建造，先后作为联邦及州监狱，1901年结束监狱用途，1991年向公众开放。采用奥本制度。",
+      "descEn": "Built in 1872, served as a federal and then state prison until 1901, opened to visitors in 1991. Used the Auburn system.",
+      "hours": "5月至9月每日9–16点；冬季周四至周六10–15点，具体日期以官方为准。",
+      "travel": "May–September daily 9am–4pm; winter Thursday–Saturday 10am–3pm; confirm dates.",
+      "status": "specific-days",
+      "source": "https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/264/",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "photo licence",
+        "state park operator confirmation"
+      ]
+    },
+    {
+      "zh": "史密斯堡国家历史遗址",
+      "en": "Fort Smith National Historic Site",
+      "address": "301 Parker Ave, Fort Smith, AR, USA",
+      "desc": "1872年旧兵营改为法院及监狱，1888年增建新监狱，使用至1917年。现游客中心展示两代监狱及司法历史。",
+      "descEn": "Former barracks converted into a courthouse and jail in 1872; a second jail opened in 1888 and served until 1917. Both are interpreted in the visitor center.",
+      "hours": "2026年11月14日至2027年3月31日周二至周六9–17点；节假日例外。免费。",
+      "travel": "Winter schedule November 14, 2026–March 31, 2027: Tuesday–Saturday 9am–5pm; holiday exceptions. Free admission.",
+      "status": "specific-days",
+      "source": "https://www.nps.gov/fosm/planyourvisit/basicinfo.htm",
+      "historySource": "https://www.nps.gov/places/000/1st-and-2nd-jail.htm",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual NPS photo credit and rights"
+      ],
+      "note": "Use NPS fee-free policy over conflicting municipal listing. Group both jails under one site."
+    },
+    {
+      "zh": "堪萨斯州立监狱旧址",
+      "en": "Historic Kansas State Penitentiary – Behind the Walls Tour",
+      "address": "Lansing, Kansas, USA",
+      "desc": "旧监狱内部导览，包括牢房建筑及约翰尼·卡什演出历史。",
+      "descEn": "Guided tours of the historic penitentiary, including cellhouses and the history of Johnny Cash's performance.",
+      "hours": "周五至周日9点、12点、15点；30美元；建议预约；12岁以下不得参加。",
+      "travel": "Friday–Sunday at 9am, noon and 3pm; $30; advance booking recommended; minimum age 12.",
+      "source": "https://lansingkansashistory.com/ksp-tours/",
+      "status": "reservation",
+      "purpose": [
+        "heritage",
+        "museum"
+      ],
+      "pending": [
+        "coordinates",
+        "exact tour meeting address",
+        "photo licence"
+      ]
+    }
+  ],
+  "remaining": [
+    "Gleeson Jail",
+    "Fort Walla Walla",
+    "Liberty Jail",
+    "Old Charleston Jail",
+    "Legacy Museum",
+    "Japanese American incarceration sites",
+    "prison accommodation",
+    "prison art exhibitions"
+  ]
+}
