@@ -2,12 +2,13 @@ from pathlib import Path
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
 from functools import partial
 from playwright.sync_api import sync_playwright
+import os
 import threading
 root=Path(__file__).resolve().parents[1];server=ThreadingHTTPServer(('127.0.0.1',8769),partial(SimpleHTTPRequestHandler,directory=str(root)));threading.Thread(target=server.serve_forever,daemon=True).start()
 base='http://127.0.0.1:8769'
 with sync_playwright() as pw:
  (root/'screenshots').mkdir(exist_ok=True)
- b=pw.chromium.launch(args=['--no-sandbox'])
+ b=pw.chromium.launch(args=['--no-sandbox'], **({'executable_path':os.environ['CHROMIUM_PATH']} if 'CHROMIUM_PATH' in os.environ else {}))
  for en in ('','/en'):
   for w in (320,390,768,1024,1440,1920):
    p=b.new_page(viewport={'width':w,'height':900});errors=[];p.on('pageerror',lambda e: errors.append(str(e)))

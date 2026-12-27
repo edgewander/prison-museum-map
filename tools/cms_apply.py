@@ -26,7 +26,7 @@ import cms_store as S  # noqa: E402
 PURPOSE_IDS = ['museum', 'heritage', 'merch', 'stay', 'eat', 'other']
 VENUE_STATUS = {'open', 'reservation', 'specific-days', 'exterior-only', 'unverified', 'closed', 'demolished'}
 ZH_FIELDS = ('name', 'region', 'country', 'lat', 'lng', 'address', 'ticket', 'hours', 'desc', 'website',
-             'verifiedAt', 'category', 'image', 'imageCredit', 'imageCreditEn', 'imageCreditUrl')
+             'verifiedAt', 'category', 'image', 'imageCredit', 'imageCreditEn', 'imageCreditUrl', 'sources')
 EN_FIELDS = ('name', 'location', 'desc', 'travel', 'visitChecked', 'visitSource', 'visitSourceLabel')
 ENRICH_FIELDS = ('status', 'checked', 'source', 'sourceLabel')
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')

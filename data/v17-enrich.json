@@ -720,10 +720,10 @@
   "298": {
    "status": "reservation",
    "checked": "2026-12-27",
-   "source": "https://cissantostefano.governo.it/it/comunicazione-e-partenariati/visite-allex-carcere-di-santo-stefanoventotene/",
+   "source": "https://www.invitalia.it/news-media/news/ex-carcere-di-santo-stefano-consegnato-al-comune-il-panopticon-restaurato",
    "sourceLabel": {
-    "zh": "官方参观资料",
-    "en": "Official visitor information"
+    "zh": "Invitalia：圣斯特凡诺监狱移交",
+    "en": "Invitalia news release"
    }
   },
   "299": {
@@ -841,6 +841,537 @@
    "sourceLabel": {
     "zh": "官方参观资料",
     "en": "Official visitor information"
+   }
+  },
+  "151": {
+   "status": "closed",
+   "checked": "2026-12-27",
+   "source": "https://sites.aberdeencity.gov.uk/AAGM/plan-your-visit/tolbooth-museum",
+   "sourceLabel": {
+    "zh": "阿伯丁市议会",
+    "en": "Aberdeen City Council"
+   }
+  },
+  "167": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://crumlinroadgaol.com/",
+   "sourceLabel": {
+    "zh": "监狱博物馆官网",
+    "en": "Crumlin Road Gaol official site"
+   }
+  },
+  "309": {
+   "status": "closed",
+   "checked": "2026-12-27",
+   "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321948",
+   "sourceLabel": {
+    "zh": "英格兰历史遗产名录",
+    "en": "Historic England listing"
+   }
+  },
+  "310": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.tolboothtavern.co.uk/about-tolbooth-tavern",
+   "sourceLabel": {
+    "zh": "酒馆官网",
+    "en": "Tolbooth Tavern official site"
+   }
+  },
+  "311": {
+   "status": "demolished",
+   "checked": "2026-12-27",
+   "source": "https://oldedinburghclub.org.uk/who-was-jailed-in-the-old-tolbooth/",
+   "sourceLabel": {
+    "zh": "Old Edinburgh Club 历史资料",
+    "en": "Old Edinburgh Club"
+   }
+  },
+  "312": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.shrewsburyprison.com/",
+   "sourceLabel": {
+    "zh": "监狱官网",
+    "en": "Shrewsbury Prison official site"
+   }
+  },
+  "313": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://thebridewellpub.co.uk/",
+   "sourceLabel": {
+    "zh": "酒馆官网",
+    "en": "The Bridewell Pub official site"
+   }
+  },
+  "314": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321437",
+   "sourceLabel": {
+    "zh": "英格兰历史遗产名录",
+    "en": "Historic England listing"
+   }
+  },
+  "315": {
+   "status": "exterior-only",
+   "checked": "2026-12-27",
+   "source": "https://www.communities-ni.gov.uk/",
+   "sourceLabel": {
+    "zh": "北爱尔兰社区部",
+    "en": "NI Department for Communities"
+   }
+  },
+  "316": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.bunyanmeeting.co.uk/museum",
+   "sourceLabel": {
+    "zh": "Bunyan Meeting 博物馆页",
+    "en": "Bunyan Meeting museum page"
+   }
+  },
+  "317": {
+   "status": "demolished",
+   "checked": "2026-12-27",
+   "source": "https://www.ratp.fr/decouvrir/patrimoine/histoire-station-bastille",
+   "sourceLabel": {
+    "zh": "RATP 遗产资料",
+    "en": "RATP heritage page"
+   }
+  },
+  "318": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.paris.fr/lieux/square-henri-galli-34",
+   "sourceLabel": {
+    "zh": "巴黎市政府",
+    "en": "City of Paris"
+   }
+  },
+  "319": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://parcoursrevolution.paris.fr/fr/points-interet/119-une-prison-sous-la-revolution",
+   "sourceLabel": {
+    "zh": "巴黎大革命步道",
+    "en": "Paris revolutionary heritage trail"
+   }
+  },
+  "320": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://gwinzegal.com/infos-pratiques",
+   "sourceLabel": {
+    "zh": "GwinZegal 官网",
+    "en": "GwinZegal official site"
+   }
+  },
+  "321": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.ot-paysdelunel.fr/12071-la-tour-des-prisons.htm",
+   "sourceLabel": {
+    "zh": "吕内尔旅游局",
+    "en": "Lunel tourist office"
+   }
+  },
+  "322": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-du-masque-de-fer-et-du-fort-royal.html",
+   "sourceLabel": {
+    "zh": "戛纳市政府",
+    "en": "City of Cannes"
+   }
+  },
+  "323": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.chateau-cadillac.fr/agenda/p-comme-prison",
+   "sourceLabel": {
+    "zh": "城堡官网",
+    "en": "Chateau de Cadillac official site"
+   }
+  },
+  "324": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.annecy-ville.fr/palais-isle-annecy/",
+   "sourceLabel": {
+    "zh": "安纳西市政府",
+    "en": "City of Annecy"
+   }
+  },
+  "325": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.abbaye-mont-saint-michel.fr/en/discover/history-of-the-monument",
+   "sourceLabel": {
+    "zh": "修道院官网",
+    "en": "Abbey official site"
+   }
+  },
+  "326": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.fontevraud.fr/prison-de-fontevraud-quand-la-vie-monastique-devient-carcerale/",
+   "sourceLabel": {
+    "zh": "修道院官网",
+    "en": "Abbaye de Fontevraud official site"
+   }
+  },
+  "327": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.parcoarcipelago.info/isola-di-pianosa/",
+   "sourceLabel": {
+    "zh": "国家公园官网",
+    "en": "Tuscan Archipelago National Park"
+   }
+  },
+  "328": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.giustizia.it/giustizia/page/it/dettaglio_scheda_istituto_penitenziario?s=MII177498",
+   "sourceLabel": {
+    "zh": "意大利司法部",
+    "en": "Italian Ministry of Justice"
+   }
+  },
+  "329": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://comune.saluzzo.cn.it/vivere-il-comune/luoghi/la-castiglia/",
+   "sourceLabel": {
+    "zh": "萨卢佐市政府",
+    "en": "Comune di Saluzzo"
+   }
+  },
+  "330": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://sistemairpinia.provincia.avellino.it/en/places/carcere-borbonico-di-avellino",
+   "sourceLabel": {
+    "zh": "阿韦利诺省文化系统",
+    "en": "Province of Avellino cultural system"
+   }
+  },
+  "331": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.rioteradeipensieri.org/attivita/store-malefatte-e-meraviglie-di-rio-tera/",
+   "sourceLabel": {
+    "zh": "合作社官网",
+    "en": "Rio Tera dei Pensieri"
+   }
+  },
+  "332": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.fortedifenestrelle.it/le-visite/",
+   "sourceLabel": {
+    "zh": "要塞官网",
+    "en": "Forte di Fenestrelle official site"
+   }
+  },
+  "333": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://cultura.gov.it/luogo/museo-criminologico-di-roma",
+   "sourceLabel": {
+    "zh": "意大利文化部",
+    "en": "Italian Ministry of Culture"
+   }
+  },
+  "334": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.ingalera.it/",
+   "sourceLabel": {
+    "zh": "餐厅官网",
+    "en": "InGalera official site"
+   }
+  },
+  "335": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.burlingtoncountynj.gov/956/Prison-Museum",
+   "sourceLabel": {
+    "zh": "伯灵顿县政府",
+    "en": "Burlington County"
+   }
+  },
+  "336": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://nevadastateprison.org/pages/visit",
+   "sourceLabel": {
+    "zh": "监狱官网",
+    "en": "Nevada State Prison visitor page"
+   }
+  },
+  "337": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.fspmuseum.org/public/",
+   "sourceLabel": {
+    "zh": "博物馆官网",
+    "en": "Folsom Prison Museum official site"
+   }
+  },
+  "338": {
+   "status": "closed",
+   "checked": "2026-12-27",
+   "source": "https://www.pcmaf.org/plan-your-visit",
+   "sourceLabel": {
+    "zh": "博物馆基金会",
+    "en": "Powell County Museum Foundation"
+   }
+  },
+  "339": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://tourbrushy.com/visit-brushy/tours",
+   "sourceLabel": {
+    "zh": "景区官网",
+    "en": "Brushy Mountain visitor site"
+   }
+  },
+  "340": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://astoriamuseums.org/explore/oregon-film-museum/",
+   "sourceLabel": {
+    "zh": "Astoria Museums",
+    "en": "Astoria Museums"
+   }
+  },
+  "341": {
+   "status": "demolished",
+   "checked": "2026-12-27",
+   "source": "https://www.hmdb.org/m.asp?m=30718",
+   "sourceLabel": {
+    "zh": "历史纪念牌数据库",
+    "en": "Historical Marker Database"
+   }
+  },
+  "342": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/264/",
+   "sourceLabel": {
+    "zh": "Visit Laramie",
+    "en": "Visit Laramie"
+   }
+  },
+  "343": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/fosm/planyourvisit/basicinfo.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "344": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.churchofjesuschrist.org/learn/locations/liberty-jail?lang=eng",
+   "sourceLabel": {
+    "zh": "场馆官方页面",
+    "en": "Liberty Jail official page"
+   }
+  },
+  "345": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.bulldogtours.com/tours/charleston-haunted-jail-tour/3",
+   "sourceLabel": {
+    "zh": "导览运营方",
+    "en": "Bulldog Tours"
+   }
+  },
+  "346": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.fwwm.org/exhibit-index/penitentiary-5wh76",
+   "sourceLabel": {
+    "zh": "博物馆官网",
+    "en": "Fort Walla Walla Museum"
+   }
+  },
+  "347": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://legacysites.eji.org/visit/",
+   "sourceLabel": {
+    "zh": "Legacy Sites",
+    "en": "Legacy Sites"
+   }
+  },
+  "348": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://rotaryjail.com/",
+   "sourceLabel": {
+    "zh": "监狱官网",
+    "en": "Rotary Jail official site"
+   }
+  },
+  "349": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.cd.nm.gov/divisions/corrections-industries/old-main/old-main-filming-tours/",
+   "sourceLabel": {
+    "zh": "新墨西哥州惩教部",
+    "en": "New Mexico Corrections Department"
+   }
+  },
+  "350": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://gleesonarizona.com/WalkingTour.pdf",
+   "sourceLabel": {
+    "zh": "Gleeson 步行导览资料",
+    "en": "Gleeson walking tour PDF"
+   }
+  },
+  "351": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/manz/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "352": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/tule/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "353": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.heartmountain.org/",
+   "sourceLabel": {
+    "zh": "Heart Mountain 基金会",
+    "en": "Heart Mountain Foundation"
+   }
+  },
+  "354": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/miin/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "355": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/places/central-utah-relocation-center-site.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "356": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/amch/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "357": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "358": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "359": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "360": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "361": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://tobolsk-city.ru/about_tobolsk/area/285/2896/",
+   "sourceLabel": {
+    "zh": "托博尔斯克市政府",
+    "en": "Tobolsk city administration"
+   }
+  },
+  "362": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://tomskmuseum.ru/nkvd/about_nkvd/",
+   "sourceLabel": {
+    "zh": "托木斯克博物馆官网",
+    "en": "Tomsk Museum official site"
+   }
+  },
+  "363": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://spbmuseum.ru/exhibits_and_exhibitions/permanent_displays/1243/?lang_ui=en",
+   "sourceLabel": {
+    "zh": "圣彼得堡历史博物馆",
+    "en": "State Museum of the History of St Petersburg"
+   }
+  },
+  "364": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://en.wikipedia.org/wiki/Solovetsky_Stone",
+   "sourceLabel": {
+    "zh": "Wikipedia",
+    "en": "Wikipedia"
+   }
+  },
+  "365": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://petersburg24.ru/eng/place/pamyatnik-anne-ahmatovoj-naprotiv-tyurmy-kresty",
+   "sourceLabel": {
+    "zh": "Petersburg24",
+    "en": "Petersburg24"
    }
   }
  }
