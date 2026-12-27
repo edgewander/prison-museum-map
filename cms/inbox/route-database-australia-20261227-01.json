@@ -1,0 +1,53 @@
+{
+  "summary": "澳大利亚线路缺项：卡斯凯兹女子工场",
+  "ops": [
+    {
+      "op": "create",
+      "zh": {
+        "name": "卡斯凯兹女子工场",
+        "region": "大洋洲",
+        "country": "澳大利亚",
+        "lat": -42.8938,
+        "lng": 147.2993,
+        "address": "塔斯马尼亚州南霍巴特，Degraves Street",
+        "desc": "1828至1856年间用于关押和管理女性流放犯的惩罚与劳动场所，现存院墙及遗址，是澳大利亚囚犯遗址世界遗产的组成部分。",
+        "hours": "遗址对公众开放，具体开放时间及导览安排以官网为准。",
+        "ticket": "以官网为准",
+        "website": "https://femalefactory.org.au/",
+        "verifiedAt": "2026-12-27",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cascades_Female_Factory.jpg",
+        "imageCredit": "Barrylb · CC0 1.0 · Wikimedia Commons",
+        "imageCreditEn": "Barrylb · CC0 1.0 · Wikimedia Commons",
+        "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cascades_Female_Factory.jpg"
+      },
+      "en": {
+        "name": "Cascades Female Factory",
+        "location": "Degraves Street, South Hobart, Tasmania",
+        "desc": "A former penal workhouse for transported women, operating as a female factory from 1828 to 1856. Its surviving yards and walls form part of the Australian Convict Sites World Heritage property.",
+        "travel": "Public heritage site; check the official website for opening hours, tours and admission.",
+        "visitChecked": "2026-12-27",
+        "visitSource": "https://femalefactory.org.au/",
+        "visitSourceLabel": "Official visitor information"
+      },
+      "enrich": {
+        "status": "open",
+        "checked": "2026-12-27",
+        "source": "https://femalefactory.org.au/",
+        "sourceLabel": {
+          "zh": "官方参观资料",
+          "en": "Official visitor information"
+        }
+      },
+      "purposes": [
+        "museum",
+        "heritage"
+      ],
+      "sections": [
+        "museums"
+      ],
+      "tags": [
+        "prison-museum"
+      ]
+    }
+  ]
+}
