@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "戴维斯县旋转监狱",
+      "en": "Daviess County Squirrel Cage Jail",
+      "address": "310 W Jackson St, Gallatin, MO 64640, USA",
+      "desc": "1889年建成，采用旋转式牢房，1964年拆除原旋转装置，1975年关闭。",
+      "descEn": "Completed in 1889 with rotary cells; the original rotary mechanism was dismantled in 1964 and the jail closed in 1975.",
+      "hours": "至少提前一天预约，免费，接受捐赠。",
+      "travel": "Book at least one day ahead; free, donations accepted.",
+      "source": "https://rotaryjail.com/",
+      "historySource": "https://daviesscountyhistoricalsociety.com/2022/04/19/spend-some-time-in-the-1889-squirrel-cage-jail/",
+      "status": "reservation",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "布拉希山州立监狱",
+      "en": "Historic Brushy Mountain State Penitentiary",
+      "address": "9182 Hwy 116, Petros, TN 37845, USA",
+      "desc": "旧监狱综合旅游空间，提供监狱历史视听导览、餐厅、露营及活动。",
+      "descEn": "Former penitentiary adapted for audiovisual historical tours, dining, camping and events.",
+      "hours": "12月至3月常规参观关闭，部分夜间活动仍可预约；成人常规票31美元另加税。2027年具体开放日待确认。",
+      "travel": "Regular tours closed December–March; some night experiences remain bookable. Adult regular tour $31 plus tax. Confirm 2027 dates.",
+      "source": "https://tourbrushy.com/visit-brushy/tours",
+      "status": "specific-days",
+      "purpose": [
+        "museum",
+        "heritage",
+        "eat",
+        "other"
+      ],
+      "note": "Camping and cabins offered; do not describe as sleeping in cells.",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "新墨西哥州旧主监狱",
+      "en": "Old Main, Penitentiary of New Mexico",
+      "address": "Santa Fe, NM, USA",
+      "desc": "1956年启用，1980年发生严重监狱暴动，1998年关闭，现供预约参观及影视拍摄。",
+      "descEn": "Opened in 1956, site of a major prison riot in 1980, closed in 1998 and now used for booked tours and filming.",
+      "hours": "私人团体最多25人，学校或大型团体最多50人，须事先提交表格；一般最低16岁。",
+      "travel": "Private groups up to 25, large or school groups up to 50; advance paperwork required, normally minimum age 16.",
+      "source": "https://www.cd.nm.gov/divisions/corrections-industries/old-main/old-main-filming-tours/",
+      "historySource": "https://www.cd.nm.gov/divisions/corrections-industries/old-main/",
+      "status": "reservation",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "俄勒冈电影博物馆",
+      "en": "Oregon Film Museum",
+      "address": "732 Duane Street, Astoria, OR, USA",
+      "desc": "原克拉特索普县监狱1914至1976年使用，2010年改为电影博物馆，游客可体验短片拍摄。",
+      "descEn": "Former Clatsop County Jail, operational 1914–1976, reopened in 2010 as a film museum with hands-on filmmaking experiences.",
+      "hours": "10月至4月每日10–16点，5月至9月每日10–17点；成人6美元。",
+      "travel": "Daily 10am–4pm October–April, 10am–5pm May–September; adults $6.",
+      "source": "https://astoriamuseums.org/explore/oregon-film-museum/",
+      "status": "open",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "exact coordinates",
+        "individual photo licence"
+      ]
+    }
+  ],
+  "remaining": [
+    "Wyoming Territorial Prison",
+    "Walnut Street Jail site",
+    "Gleeson Jail",
+    "Fort Smith",
+    "Fort Walla Walla",
+    "Liberty Jail",
+    "Lansing",
+    "Old Charleston Jail",
+    "Legacy Museum",
+    "Japanese American incarceration sites",
+    "prison accommodation",
+    "prison art exhibitions"
+  ]
+}
