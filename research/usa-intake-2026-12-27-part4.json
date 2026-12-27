@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "格利森监狱",
+      "en": "Gleeson Jail",
+      "lat": 31.732217,
+      "lng": -109.829449,
+      "address": "11250 N High Lonesome Rd, Elfrida, AZ, USA",
+      "desc": "1910年建成的混凝土监狱，2008年开始修复，现展示矿业小镇历史。",
+      "descEn": "Concrete jail built in 1910, restored beginning in 2008, now interpreting local mining-town history.",
+      "source": "https://gleesonarizona.com/WalkingTour.pdf",
+      "visitSource": "https://www.explorecochise.com/events/gleeson-jail/",
+      "coordinateSource": "https://www.atlasobscura.com/places/gleeson-jail",
+      "status": "unverified",
+      "hours": "旧公告称每月首个周六开放，但当前安排未确认。",
+      "travel": "Older notices list the first Saturday of each month; confirm before travel.",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "individual photo licence",
+        "final duplicate and access check"
+      ]
+    },
+    {
+      "zh": "自由监狱原址复原馆",
+      "en": "Liberty Jail Visitors’ Center",
+      "lat": 39.248523,
+      "lng": -94.420753,
+      "address": "216 North Main, Liberty, MO, USA",
+      "desc": "约瑟夫·史密斯1838至1839年被囚禁于此。原建筑已不存，1963年开放的游客中心内有等比例复原监狱。",
+      "descEn": "Joseph Smith was imprisoned here in 1838–39. The original jail no longer exists; the visitor center opened in 1963 contains a full-scale reconstruction.",
+      "source": "https://www.churchofjesuschrist.org/learn/locations/liberty-jail?lang=eng",
+      "coordinateSource": "https://en.wikipedia.org/wiki/Liberty_Jail",
+      "status": "open",
+      "hours": "查官网当周开放时间及节假日安排。",
+      "travel": "Check official weekly hours and holiday closures.",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "individual photo licence",
+        "final duplicate and access check"
+      ]
+    },
+    {
+      "zh": "查尔斯顿旧城市监狱",
+      "en": "Old City Jail, Charleston",
+      "address": "21 Magazine Street, Charleston, SC, USA",
+      "desc": "1802至1939年使用的监狱，现提供首层夜间故事导览，传说不应作为史实。",
+      "descEn": "Jail operated from 1802 to 1939; evening storytelling tours visit the ground floor. Folklore should be distinguished from documented history.",
+      "source": "https://www.bulldogtours.com/tours/charleston-haunted-jail-tour/3",
+      "status": "reservation",
+      "hours": "夜间45分钟，成人39美元起，建议提前预约，最低10岁。",
+      "travel": "45-minute evening tour, adults from $39; advance booking recommended, minimum age 10.",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ]
+    },
+    {
+      "zh": "沃拉沃拉堡博物馆监狱展",
+      "en": "Fort Walla Walla Museum – Prison Exhibits",
+      "address": "755 NE Myra Road, Walla Walla, WA, USA",
+      "desc": "展示华盛顿州立监狱原有的两间牢房及囚犯手工艺，另有1903年Prescott小监狱。并非现役监狱本身。",
+      "descEn": "Displays two original Washington State Penitentiary cells and prisoner crafts, plus the 1903 Prescott Jail in its pioneer village. Not the active penitentiary itself.",
+      "source": "https://www.fwwm.org/exhibit-index/penitentiary-5wh76",
+      "additionalSource": "https://www.fwwm.org/exhibit-index/pioneer-village-lj23h",
+      "status": "open",
+      "hours": "具体开放时间查运营方。",
+      "travel": "Confirm current museum hours.",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ]
+    },
+    {
+      "zh": "遗产博物馆",
+      "en": "The Legacy Museum",
+      "address": "400 N Court Street, Montgomery, AL, USA",
+      "desc": "以奴隶制、种族压迫及大规模监禁历史为主题的展览馆，不是旧监狱。",
+      "descEn": "Museum interpreting slavery, racial oppression and mass incarceration; not a former prison.",
+      "source": "https://legacysites.eji.org/visit/",
+      "status": "specific-days",
+      "hours": "周三至周一9–17点，2027年3月14日至11月7日延至18点；四馆联票5美元，博物馆分时入场。",
+      "travel": "Wednesday–Monday 9am–5pm, extended to 6pm March 14–November 7, 2027; $5 combined ticket with timed museum entry.",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ]
+    },
+    {
+      "zh": "马里科帕县司法博物馆",
+      "en": "Maricopa County Justice Museum and Learning Center",
+      "address": "125 W Washington St, Phoenix, AZ, USA",
+      "desc": "展示20世纪监狱生活及原有囚犯艺术作品。",
+      "descEn": "Interprets twentieth-century jail life and displays preserved prisoner artwork.",
+      "source": "https://justicemuseum.org/",
+      "status": "unverified",
+      "hours": "参观范围及时间待确认。",
+      "travel": "Confirm visitor access and hours.",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "individual photo licence",
+        "coordinates",
+        "final duplicate and access check"
+      ]
+    }
+  ],
+  "remaining": [
+    "Japanese American incarceration sites",
+    "prison accommodation",
+    "prison art exhibitions"
+  ]
+}
