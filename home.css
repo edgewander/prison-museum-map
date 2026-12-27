@@ -654,7 +654,8 @@ body{background:var(--v4-paper)}
 .planet-v2 .stay-eat-wrap .section-head h2{font-size:21px}
 .planet-v2 .stay-eat-wrap .section-head .eyebrow{font-size:10px}
 .planet-v2 .stay-eat-wrap .section-head .more-link{font-size:13px}
-.planet-v2 .stay-eat-wrap .filter-bar,.planet-v2 .stay-eat-wrap .gallery-expand,#stay .shared-gallery-wrap{display:none}
+.planet-v2 .stay-eat-wrap .filter-bar,.planet-v2 .stay-eat-wrap .gallery-expand,html[lang="zh-CN"] #stay .shared-gallery-wrap{display:none}
+html[lang="en"] #stay .shared-gallery-wrap{display:block}
 .planet-v2 .stay-eat-wrap .brief-grid,.planet-v2 .stay-eat-wrap .photo-grid{display:flex;flex-direction:column;gap:10px}
 .planet-v2 .stay-eat-wrap .brief,.planet-v2 .stay-eat-wrap .photo-card{display:flex;align-items:center;gap:12px;padding:7px;border:1px solid transparent;border-radius:10px;background:transparent}
 .planet-v2 .stay-eat-wrap .brief:hover,.planet-v2 .stay-eat-wrap .photo-card:hover{background:var(--v4-paper);border-color:var(--v4-line)}
