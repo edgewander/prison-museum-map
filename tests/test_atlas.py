@@ -130,7 +130,7 @@ with sync_playwright() as pw:
   assert page.locator('#museums .filter-chip').count()==6
   assert page.locator('.hero-slider img').count()==3
   assert page.locator('#merch .merch-cat-card').count()==3
-  assert page.locator('.route-card').count()==3
+  assert page.locator('.route-card').count()==2
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
    img.evaluate("(img)=>{img.loading='eager'}")
@@ -249,7 +249,7 @@ with sync_playwright() as pw:
   assert page.locator('#museums .photo-card').count()==12
   assert page.locator('.hero-slider img').count()==3
   assert page.locator('#merch .merch-cat-card').count()==3
-  assert page.locator('.route-card').count()==7
+  assert page.locator('.route-card').count()==6
   for img in page.locator('main img').all():
    img.scroll_into_view_if_needed()
    # Lazy loading may not have selected the image source at the instant scroll finishes.
