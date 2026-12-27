@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "theme": "Japanese American wartime incarceration",
+  "historySources": [
+    "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+    "https://www.nps.gov/museum/exhibits/manz/Map_of_Camps.pdf",
+    "https://www.nps.gov/places/tule-lake.htm"
+  ],
+  "candidates": [
+    {
+      "zh": "曼扎纳尔日裔拘禁营遗址",
+      "en": "Manzanar incarceration site",
+      "address": "Independence, California",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "https://www.nps.gov/manz/",
+      "hours": "国家历史遗址；具体开放安排待核",
+      "travel": "National historic site; confirm current visitor access.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "图勒湖日裔拘禁营遗址",
+      "en": "Tule Lake incarceration site",
+      "address": "Newell, California",
+      "start": 1942,
+      "end": 1946,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1946年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1946.",
+      "source": "https://www.nps.gov/places/tule-lake.htm",
+      "hours": "夏季游客中心及导览，部分区域禁止进入",
+      "travel": "Summer visitor center and tours; some areas closed to public access.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "心山日裔拘禁营遗址",
+      "en": "Heart Mountain incarceration site",
+      "address": "Park County, Wyoming",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "http://www.heartmountain.org",
+      "hours": "运营方开放安排待核",
+      "travel": "Confirm operator visitor arrangements.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "米尼多卡日裔拘禁营遗址",
+      "en": "Minidoka incarceration site",
+      "address": "Jerome County, Idaho",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "https://www.nps.gov/miin/",
+      "hours": "国家历史遗址；开放安排待核",
+      "travel": "National historic site; confirm visitor arrangements.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "托帕兹日裔拘禁营遗址",
+      "en": "Topaz incarceration site",
+      "address": "11000 W 4500 N, Delta, Utah",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "https://www.nps.gov/places/central-utah-relocation-center-site.htm",
+      "hours": "保留地基、道路、纪念碑；访问条件待核",
+      "travel": "Foundations, roads and monuments survive; confirm access.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "阿马奇日裔拘禁营遗址",
+      "en": "Amache (Granada) incarceration site",
+      "address": "Granada, Colorado",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "https://www.nps.gov/amch/learn/historyculture/index.htm",
+      "hours": "国家历史遗址；开放安排待核",
+      "travel": "National historic site; confirm visitor arrangements.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "波斯顿日裔拘禁营遗址",
+      "en": "Poston incarceration site",
+      "address": "Parker, Arizona",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+      "hours": "原住民土地权限及公开纪念物位置待核，不推荐直接进入",
+      "travel": "Confirm tribal land permissions and public memorial location; do not assume access.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "希拉河日裔拘禁营遗址",
+      "en": "Gila River incarceration site",
+      "address": "Southern Arizona",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+      "hours": "原住民土地权限待核，不推荐直接进入",
+      "travel": "Confirm tribal land permissions; do not assume access.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "罗韦尔日裔拘禁营遗址",
+      "en": "Rohwer incarceration site",
+      "address": "McGehee area, Arkansas",
+      "start": 1942,
+      "end": 1945,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1945年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1945.",
+      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+      "hours": "墓地纪念物及公开访问边界待核",
+      "travel": "Confirm cemetery memorial and public access boundaries.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    },
+    {
+      "zh": "杰罗姆日裔拘禁营遗址",
+      "en": "Jerome incarceration site",
+      "address": "Chicot and Drew Counties, Arkansas",
+      "start": 1942,
+      "end": 1944,
+      "desc": "二战期间美国战时迁移管理局强制拘禁日裔人士的营地，1942—1944年使用。",
+      "descEn": "War Relocation Authority camp for the forced incarceration of people of Japanese ancestry, 1942–1944.",
+      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+      "hours": "私人土地及公开纪念物位置待核",
+      "travel": "Confirm private land boundaries and public marker location.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "exact public visitor coordinates",
+        "current access and landowner permission",
+        "individual photo licence",
+        "final duplicate check"
+      ]
+    }
+  ],
+  "remaining": [
+    "prison accommodation",
+    "prison art exhibitions"
+  ],
+  "note": "Amache closure chronology differs across NPS sources; verify exact dates before publication. No coordinates invented. Not an exhaustive inventory of all wartime detention facilities."
+}
