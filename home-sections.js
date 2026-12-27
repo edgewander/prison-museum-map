@@ -87,7 +87,6 @@
         + photo
         + '<p class="card-place">' + item.place + '</p>'
         + '<h4>' + (detail ? '<a href="' + detail + '">' + item.title + '</a>' : item.title) + '</h4>'
-        + '<p>' + item.text + '</p>'
         + '<div class="card-meta">' + (item.links || []).map(linkHtml).join(' · ') + '</div>'
         + tagHtml(tags, key)
         + '</article>';
@@ -100,15 +99,11 @@
       var info = placeInfo(item.placeId);
       var where = en ? (item.whereEn || (info && info.country_en)) : (item.whereZh || (info && info.country_zh));
       var title = en ? item.en : item.zh;
-      var text = en ? item.textEn : item.textZh;
-      var cta = en ? (item.ctaEn || 'See this place') : (item.ctaZh || '查看这处地点');
       var big = idx < 2 ? ' exp-card-big' : '';
       return '<a class="exp-card' + big + '" href="' + placeHref(item.placeId) + '" data-place-id="' + item.placeId + '" data-shared-id="' + item.placeId + '">'
         + '<span class="exp-media"><img src="' + imgSrc(item.image) + '" alt="' + title + '" loading="lazy" decoding="async"></span>'
         + '<span class="exp-body"><span class="exp-where">' + where + '</span>'
-        + '<strong>' + title + '</strong>'
-        + '<span class="exp-text">' + text + '</span>'
-        + '<span class="exp-cta">' + cta + ' →</span></span></a>';
+        + '<strong>' + title + '</strong></span></a>';
     }).join('');
   }
 
@@ -119,12 +114,10 @@
     var country = info ? (en ? info.country_en : info.country_zh) : item.country;
     var hint = en ? (info ? info.type_en : '') : (item.hint || '');
     var tags = itemTags(item);
-    var hook = en ? item.hookEn : item.hookZh;
     return '<a class="photo-card" href="' + placeHref(pid) + '"'
       + ' data-place-id="' + pid + '" data-shared-id="' + pid + '" data-tags="' + tags.join(' ') + '" data-shared-sections="' + tags.join(',') + '">'
       + '<img src="' + imgSrc(item.image) + '" alt="' + name + '" loading="lazy" decoding="async">'
       + '<strong>' + name + '</strong>'
-      + (hook ? '<em class="card-hook">' + hook + '</em>' : '')
       + '<span>' + country + (hint ? ' · ' + hint : '') + '</span>'
       + tagHtml(tags, key)
       + '</a>';

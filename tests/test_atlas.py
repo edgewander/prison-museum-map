@@ -132,6 +132,8 @@ with sync_playwright() as pw:
   assert page.locator('#merch .merch-cat-card').count()==3
   assert page.locator('.route-card').count()==2
   for img in page.locator('main img').all():
+   if not img.is_visible():
+    continue
    img.scroll_into_view_if_needed()
    img.evaluate("(img)=>{img.loading='eager'}")
    src=img.get_attribute('src')
@@ -170,6 +172,8 @@ with sync_playwright() as pw:
   assert page.locator('#new-destinations a[href^="atlas.html?museum="]').count()==10
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} stories overflow'
   for img in page.locator('main img').all():
+   if not img.is_visible():
+    continue
    img.scroll_into_view_if_needed()
    img.evaluate("(img)=>{img.loading='eager'}")
    src=img.get_attribute('src')
@@ -251,6 +255,8 @@ with sync_playwright() as pw:
   assert page.locator('#merch .merch-cat-card').count()==3
   assert page.locator('.route-card').count()==6
   for img in page.locator('main img').all():
+   if not img.is_visible():
+    continue
    img.scroll_into_view_if_needed()
    # Lazy loading may not have selected the image source at the instant scroll finishes.
    img.evaluate("(img)=>{img.loading='eager'}")
@@ -302,6 +308,8 @@ with sync_playwright() as pw:
   for link in page.locator('.notebook-index a').all():
    assert page.locator(link.get_attribute('href')).count()==1
   for img in page.locator('main img').all():
+   if not img.is_visible():
+    continue
    img.scroll_into_view_if_needed()
    # Lazy loading may not have selected the image source at the instant scroll finishes.
    img.evaluate("(img)=>{img.loading='eager'}")

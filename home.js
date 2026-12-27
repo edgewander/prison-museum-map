@@ -21,33 +21,34 @@ window.addEventListener('pageshow',()=>setMapActive(false));
   if(!box) return;
   var imgs=Array.from(box.querySelectorAll('img'));
   var dots=Array.from(document.querySelectorAll('.slider-dots button'));
-  var place=document.getElementById('slide-place'), note=document.getElementById('slide-note');
+  var place=document.getElementById('slide-place');
   var en=document.documentElement.lang==='en';
   var captions=en?[
-    ['Louisiana, USA | Angola Prison Rodeo','Spring & autumn · Public tickets','/en/places/angola-prison-rodeo.html','See this experience →'],
-    ['Cebu, Philippines | Inmate dance festival','Sinulog season · Access to be confirmed','/essays/cebu-prison-dancing.html','Read the story →'],
-    ['Chiang Mai, Thailand | Women’s prison massage','Daily · Walk-in queue','/en/places/chiang-mai-women-s-correctional-massage-programme.html','See this experience →']
+    ['Louisiana, USA | Angola Prison Rodeo','/en/places/angola-prison-rodeo.html'],
+    ['Cebu, Philippines | Inmate dance festival','/essays/cebu-prison-dancing.html'],
+    ['Chiang Mai, Thailand | Women’s prison massage','/en/places/chiang-mai-women-s-correctional-massage-programme.html']
   ]:[
-    ['美国 · 路易斯安那｜安哥拉监狱牛仔竞技','春秋两季 · 对公众售票','/places/angola-prison-rodeo.html','查看这处体验 →'],
-    ['菲律宾 · 宿务｜囚犯舞蹈节','Sinulog 节期间 · 开放情况需核实','/essays/cebu-prison-dancing.html','读这篇故事 →'],
-    ['泰国 · 清迈｜女子监狱按摩','每日营业 · 现场排队','/places/chiang-mai-women-s-correctional-massage-programme.html','查看这处体验 →']
+    ['美国 · 路易斯安那｜安哥拉监狱牛仔竞技','/places/angola-prison-rodeo.html'],
+    ['菲律宾 · 宿务｜囚犯舞蹈节','/essays/cebu-prison-dancing.html'],
+    ['泰国 · 清迈｜女子监狱按摩','/places/chiang-mai-women-s-correctional-massage-programme.html']
   ];
-  var link=document.getElementById('slide-link');
+  var link=document.getElementById('hero-link');
   var i=0, timer=null;
   function show(n){
     i=(n+imgs.length)%imgs.length;
     imgs.forEach(function(el,k){el.classList.toggle('on',k===i)});
     dots.forEach(function(el,k){el.classList.toggle('on',k===i)});
     if(place) place.textContent=captions[i][0];
-    if(note) note.textContent=captions[i][1];
-    if(link){link.href=captions[i][2];link.textContent=captions[i][3];}
+    if(link){link.href=captions[i][1];link.setAttribute('aria-label',captions[i][0]);}
   }
   function restart(){
     clearInterval(timer);
     if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
       timer=setInterval(function(){show(i+1)},4500);
   }
-  dots.forEach(function(b,k){b.addEventListener('click',function(){show(k);restart()})});
+  var dotsBox=box.querySelector('.slider-dots');
+  if(dotsBox) dotsBox.addEventListener('click',function(e){e.preventDefault();e.stopPropagation()});
+  dots.forEach(function(b,k){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();show(k);restart()})});
   box.addEventListener('mouseenter',function(){clearInterval(timer)});
   box.addEventListener('mouseleave',restart);
   restart();
@@ -118,5 +119,46 @@ window.addEventListener('pageshow',()=>setMapActive(false));
     function sync(){ frame.style.setProperty('--gone', range.value + '%'); }
     range.addEventListener('input', sync);
     sync();
+  });
+})();
+
+/* V4 directory band -> deep-green sticky anchor bar with scrollspy. */
+(function(){
+  var band=document.getElementById('catalog-band'), bar=document.getElementById('anchor-bar');
+  var header=document.querySelector('.site-header');
+  if(!band||!bar||!header) return;
+  var links=[].slice.call(bar.querySelectorAll('a'));
+  var headerH=header.offsetHeight;
+  function sync(){
+    headerH=header.offsetHeight;
+    bar.style.top=headerH+'px';
+    bar.classList.toggle('show',band.getBoundingClientRect().bottom<headerH);
+  }
+  sync();
+  addEventListener('resize',sync);
+  addEventListener('scroll',sync,{passive:true});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting) links.forEach(function(a){
+          a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);
+        });
+      });
+    },{rootMargin:'-15% 0px -75% 0px'});
+    document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)});
+  }
+})();
+
+/* Architecture fullscreen button (native Fullscreen API, iframe keeps its controls). */
+(function(){
+  var btn=document.getElementById('architecture-fs'), frame=document.getElementById('architecture-map');
+  if(!btn||!frame) return;
+  btn.addEventListener('click',function(){
+    if(document.fullscreenElement){document.exitFullscreen();return;}
+    var req=frame.requestFullscreen||frame.webkitRequestFullscreen;
+    if(req) req.call(frame);
+  });
+  document.addEventListener('fullscreenchange',function(){
+    btn.textContent=document.fullscreenElement?'✕ Exit':(document.documentElement.lang==='en'?'⛶ Fullscreen':'⛶ 全屏');
   });
 })();

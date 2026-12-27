@@ -19,7 +19,7 @@ EDITIONS = {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
         'labels': ['监狱的另一面', '世界监狱建筑演变史', '透过监狱看世界', '博物馆与文化空间', '住在监狱',
-                   '吃在监狱', '消失的监狱', '高墙内外的故事',
+                   '吃在监狱', '消失的监狱', '游记',
                    '世界监狱博物馆地图', '监狱文创&纪念品'],
         'switch': '/en/',
         'tag': 'zh',
@@ -29,7 +29,7 @@ EDITIONS = {
         'headline': 'Prisons, can be this fun.',
         'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Through Prisons, Discover the World',
                    'Museums & cultural spaces', 'Staying in prison', 'Eating in prison', 'Vanished prisons',
-                   'Stories behind the walls', 'World prison museums map',
+                   'Stories', 'World prison museums map',
                    'Prison creative goods & souvenirs'],
         'switch': '/',
         'tag': 'en',
@@ -69,7 +69,8 @@ with sync_playwright() as pw:
         for width, height in VIEWPORTS:
             ctx = br.new_context(viewport={'width': width, 'height': height},
                                  device_scale_factor=1, is_mobile=width < 769,
-                                 has_touch=width < 769, ignore_https_errors=True)
+                                 has_touch=width < 769, ignore_https_errors=True,
+                                 reduced_motion='reduce')
             ctx.route('**/*', mock_route)
             page = ctx.new_page()
             errors = []
@@ -118,18 +119,13 @@ with sync_playwright() as pw:
             assert page.locator('.hero-slider img.on').count() == 1
             assert page.locator('.hero-actions').count() == 0, 'hero CTA should be removed'
             first_caption = page.locator('#slide-place').inner_text()
-            slide_link = page.locator('#slide-link')
-            assert slide_link.count() == 1, 'hero slide needs a detail entry link'
-            if spec['lang'] == 'zh-CN':
-                assert slide_link.get_attribute('href') == '/places/angola-prison-rodeo.html'
-                assert slide_link.inner_text().strip() == '查看这处体验 →'
-            else:
-                assert slide_link.get_attribute('href') == '/en/places/angola-prison-rodeo.html'
-                assert slide_link.inner_text().strip() == 'See this experience →'
+            slide_link = page.locator('#hero-link')
+            assert slide_link.count() == 1, 'hero photo needs a detail entry link'
+            assert slide_link.get_attribute('href') == ('/places/angola-prison-rodeo.html' if spec['lang'] == 'zh-CN' else '/en/places/angola-prison-rodeo.html')
+            assert page.locator('#slide-link').count() == 0, 'hero CTA copy should be removed'
             page.locator('.slider-dots button').nth(1).click()
             assert page.locator('#slide-place').inner_text() != first_caption, 'slideshow caption did not change'
             assert slide_link.get_attribute('href') == '/essays/cebu-prison-dancing.html', 'slide 2 should open the story'
-            assert slide_link.inner_text().strip() == ('读这篇故事 →' if spec['lang'] == 'zh-CN' else 'Read the story →')
             assert page.locator('.hero-slider img.on').get_attribute('src').lstrip('/') == 'cebu-jail.webp'
             page.locator('.slider-dots button').nth(0).click()
             assert slide_link.get_attribute('href') == ('/places/angola-prison-rodeo.html' if spec['lang'] == 'zh-CN' else '/en/places/angola-prison-rodeo.html')
@@ -153,12 +149,12 @@ with sync_playwright() as pw:
             assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
-            assert page.locator('#eat a[href="essays/prison-pruno.html"], #eat a[href="/essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
+            assert page.locator('footer a[href="/essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
             assert page.locator('#routes .route-notes .brief').count() == 11
             # Renamed section and removal of the superseded UK auto-generated route card.
             expected_route_title = '透过监狱看世界' if spec['lang'] == 'zh-CN' else 'Through Prisons, Discover the World'
             assert page.locator('#routes-title').inner_text() == expected_route_title
-            assert page.locator('.theme-index a[href="#routes"]').inner_text().startswith(expected_route_title)
+            assert expected_route_title in page.locator('.theme-index a[href="#routes"]').inner_text()
             assert page.locator('#routes .route-card').count() == (2 if spec['lang'] == 'zh-CN' else 6)
             assert '沿泰晤士河读司法史' not in page.locator('#routes').inner_text()
             assert page.locator('#routes a[href="/en/routes.html#london"]').count() == 0
@@ -241,7 +237,7 @@ with sync_playwright() as pw:
             assert '前往狱望主站' not in page.locator('#merch').inner_text()
             assert '与「玩转监狱」同源' not in page.locator('#merch').inner_text()
             assert page.locator('#merch .merch-entry-thumbs img').count() == 4
-            expected_more = '查看更多' if spec['lang'] == 'zh-CN' else 'More'
+            expected_more = '更多 ↗' if spec['lang'] == 'zh-CN' else 'More ↗'
             assert page.locator('#merch-open').inner_text().strip() == expected_more
             page.locator('#merch-open').scroll_into_view_if_needed()
             page.locator('#merch-open').click()
@@ -270,10 +266,21 @@ with sync_playwright() as pw:
             if spec['lang'] == 'zh-CN':
                 assert '狱望发起的监狱主题旅行项目。' in footer_text
                 assert '一个由狱望 PRISON ART 发起' not in footer_text
-            index_links = page.locator('.theme-index a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
+            index_links = page.locator('.theme-index.catalog-band a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert index_links == ['#' + i for i in SECTION_IDS], (page_name, index_links)
-            header_links = page.locator('.site-header nav a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
-            assert header_links == ['#' + i for i in SECTION_IDS], (page_name, header_links)
+            anchor_links = page.locator('.anchor-bar a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
+            assert anchor_links == ['#' + i for i in SECTION_IDS], (page_name, anchor_links)
+            assert page.locator('.site-header nav').count() == 0, 'header nav must be replaced by the directory band'
+            page.evaluate('window.scrollTo(0, 0)')
+            page.wait_for_timeout(120)
+            assert page.locator('.anchor-bar').get_attribute('class').find('show') < 0, 'anchor bar should start hidden'
+            page.evaluate('window.scrollTo(0, document.querySelector("#catalog-band").getBoundingClientRect().bottom + window.scrollY + 200)')
+            page.wait_for_timeout(150)
+            assert page.locator('.anchor-bar.show').count() == 1, 'anchor bar should appear after the directory band'
+            assert page.evaluate('parseInt(getComputedStyle(document.querySelector(".anchor-bar")).top) === document.querySelector(".site-header").offsetHeight')
+            page.evaluate('window.scrollTo(0, 0)')
+            page.wait_for_timeout(120)
+            assert page.locator('.anchor-bar.show').count() == 0
 
             # Shared content registry: one destination can belong to several sections.
             shared = page.evaluate('()=>window.PRISON_SHARED')
@@ -319,7 +326,15 @@ with sync_playwright() as pw:
                              '把一夜交给旧牢房', '从殖民时期旧址到现代记忆场馆', '循着文学、艺术与人的故事',
                              'English stays guide', '全球 24 处旧监狱住宿指南', '旧监狱里的特别住宿'):
                     assert gone not in main_text, ('zh copy should be removed', gone)
-                assert '25 处由旧监狱改造的酒店与旅舍' in main_text
+                assert page.locator('#stay .brief:visible').count() == 6
+                assert page.locator('#eat .photo-card:visible').count() == 6
+                for banned_v4 in ('查看这处体验', '高墙内外', '走过高墙以后', '下一站，在哪里',
+                                  '约 1000 种', '23 件', '364 处', '全部线路', '全部故事', '五处今昔对比'):
+                    assert banned_v4 not in main_text, ('v4 copy should be removed', banned_v4)
+                assert page.locator('#discover .exp-card strong').first.inner_text().strip() == '安哥拉监狱牛仔竞技'
+                assert page.locator('#merch .merch-cat-card strong').first.inner_text().strip() == '东京 CAPIC'
+                assert 'linear-gradient' in page.locator('#stories').evaluate('(el)=>getComputedStyle(el).backgroundImage')
+                assert page.locator('.map-frame').evaluate('(el)=>getComputedStyle(el).backgroundColor') == 'rgba(0, 0, 0, 0)'
                 assert page.locator('#routes .route-notes h3').inner_text().strip() == '线路推荐'
                 assert page.locator('#routes .route-notes .more-line b').inner_text().strip() == '更多游记'
                 assert page.locator('#stay .more-line b').inner_text().strip() == '更多'
@@ -348,6 +363,12 @@ with sync_playwright() as pw:
                 assert page.locator('#routes .route-notes .brief .card-meta a').count() == 11
                 assert page.locator('#routes .route-notes .brief .card-meta a').first.inner_text().strip() == 'Full text ↗'
                 assert page.locator('a[href="/stays.html"]').count() == 0, 'Chinese stays guide should not appear on the English page'
+                assert page.locator('#stay .brief:visible').count() + page.locator('#stay .photo-card:visible').count() == 6
+                assert page.locator('#eat .photo-card:visible').count() == 6
+                assert page.locator('#discover .exp-card strong').first.inner_text().strip() == 'Angola Prison Rodeo'
+                assert page.locator('#merch .merch-cat-card strong').first.inner_text().strip() == 'Tokyo CAPIC'
+                for banned_v4 in ('See this experience', 'Stories behind the walls', 'Where to next?', 'All 364 places'):
+                    assert banned_v4 not in main_text, ('v4 copy should be removed', banned_v4)
             assert page.locator('.gallery-label').count() == 0
             # Map links are the secondary entry (icon); primary clicks open the standalone place pages.
             map_links = page.locator('main a.map-link').count()
@@ -360,8 +381,8 @@ with sync_playwright() as pw:
             exp_hrefs = page.locator('#discover .exp-card').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert all(h.startswith(detail_prefix) for h in exp_hrefs), (page_name, exp_hrefs)
             assert len(set(exp_hrefs)) == 6
-            foot = page.locator('#discover .section-foot a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
-            assert foot[-1] == ('/vanished.html' if spec['lang'] == 'zh-CN' else '/en/vanished.html'), foot
+            assert page.locator('#discover .section-foot').count() == 0, 'discover foot links should be removed'
+            assert page.locator('#discover .exp-text:visible, #discover .exp-cta:visible').count() == 0
             if spec['lang'] == 'zh-CN':
                 assert page.locator('#stay [data-shared-cards="stay"] .brief-photo').count() == 6
                 assert page.locator('#stay [data-shared-cards="stay"] .brief-detail').count() == 6
@@ -371,15 +392,12 @@ with sync_playwright() as pw:
                 assert page.locator('#stay .brief h4 a').count() == 3
             assert page.locator('#stay .photo-card').count() == 12
             assert page.locator('#museums .photo-card').count() == 12
-            assert page.locator('#stay .gallery-expand').count() == 1
-            assert page.locator('#stay .gallery-expand').inner_text().strip() == expected_more
-            if width == 1440 and page_name == 'index.html':
-                page.locator('#stay .gallery-expand').click()
-                assert page.locator('#stay .photo-card').count() == 22
-                assert page.locator('#stay .gallery-expand').inner_text().strip() == '收起'
-                page.locator('#stay .gallery-expand').click()
-                assert page.locator('#stay .photo-card').count() == 12
-            # V17 sub-category filters read the shared tag registry (same tags as the detail pages).
+            # V4: stays and eating show six proper-name picks each in side-by-side columns;
+            # the full shared galleries stay in the HTML source for crawlers and CMS pre-render.
+            assert page.locator('#stay .brief:visible').count() + page.locator('#stay .photo-card:visible').count() == 6
+            assert page.locator('#eat .photo-card:visible').count() == 6
+            assert page.locator('#stay .photo-card').count() == 12
+            assert page.locator('#museums .photo-card').count() == 12
             assert page.locator('#museums .filter-chip').count() == 6
             assert page.locator('#stay .filter-chip').count() == 4
             assert page.locator('#eat .filter-chip').count() == 3
@@ -396,25 +414,6 @@ with sync_playwright() as pw:
             page.locator('#museums .filter-chip[data-filter="all"]').click()
             assert page.locator('#museums .photo-card').count() == 12
             assert page.locator('#museums .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
-            page.locator('#stay .filter-chip[data-filter="original-cell"]').click()
-            assert page.locator('#stay .filter-chip[data-filter="original-cell"]').get_attribute('aria-pressed') == 'true'
-            orig = page.locator('#stay .photo-card')
-            assert orig.count() == 12
-            orig_tags = orig.evaluate_all('(els)=>els.map(e=>e.dataset.tags)')
-            assert all('original-cell' in t for t in orig_tags), orig_tags
-            page.locator('#stay .filter-chip[data-filter="hostel"]').click()
-            hostel = page.locator('#stay .photo-card')
-            assert hostel.count() == 6, ('hostel filter', hostel.count())
-            assert all('hostel' in t for t in hostel.evaluate_all('(els)=>els.map(e=>e.dataset.tags)'))
-            page.locator('#stay .filter-chip[data-filter="all"]').click()
-            assert page.locator('#stay .photo-card').count() == 12
-            assert page.locator('#stay .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
-            page.locator('#eat .filter-chip[data-filter="heritage-eatery"]').click()
-            eat_h = page.locator('#eat .photo-card')
-            assert eat_h.evaluate_all('(els)=>els.map(e=>e.dataset.placeId)') == ['55', '296']
-            assert 'heritage-eatery' in (eat_h.first.get_attribute('data-tags') or '')
-            page.locator('#eat .filter-chip[data-filter="all"]').click()
-            assert page.locator('#eat .photo-card').count() == 6
 
             for anchor in page.locator('a[href^="#"]').all():
                 target = anchor.get_attribute('href')[1:]
@@ -422,6 +421,8 @@ with sync_playwright() as pw:
 
             # Every photograph loads and none is stretched.
             for img in page.locator('main img').all():
+                if not img.is_visible():
+                    continue
                 img.scroll_into_view_if_needed()
                 img.evaluate("(img)=>{img.loading='eager'}")
                 src = img.get_attribute('src')

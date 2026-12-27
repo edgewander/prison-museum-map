@@ -5,13 +5,13 @@
  */
 window.PRISON_SHARED = {
  "sections": {
-  "discover": "监狱可以这么玩",
+  "discover": "监狱的另一面",
   "museums": "博物馆与文化空间",
   "stay": "住在监狱",
   "eat": "吃在监狱",
-  "routes": "跟着监狱去旅行",
+  "routes": "透过监狱看世界",
   "heritage": "消失的监狱",
-  "stories": "高墙内外的故事",
+  "stories": "游记",
   "map": "世界监狱博物馆地图",
   "merch": "监狱文创&纪念品"
  },
@@ -1272,15 +1272,15 @@ window.PRISON_SHARED = {
   ]
  },
  "sectionsEn": {
-  "discover": "Ways to play",
+  "discover": "The Other Side of Prison",
   "museums": "Museums & cultural spaces",
   "stay": "Staying in prison",
   "eat": "Eating in prison",
-  "routes": "Journeys",
+  "routes": "Through Prisons, Discover the World",
   "heritage": "Vanished prisons",
-  "stories": "Stories behind the walls",
+  "stories": "Stories",
   "map": "World prison museums map",
-  "merch": "Creative goods & souvenirs"
+  "merch": "Merch"
  },
  "filters": {
   "museums": [
@@ -1789,8 +1789,8 @@ window.PRISON_SHARED = {
   {
    "placeId": 253,
    "image": "rodeo-hero.webp",
-   "zh": "看一场囚犯骑野马的牛仔竞技",
-   "en": "Watch inmates ride broncs at a prison rodeo",
+   "zh": "安哥拉监狱牛仔竞技",
+   "en": "Angola Prison Rodeo",
    "whereZh": "美国 · 路易斯安那",
    "whereEn": "Louisiana, USA",
    "textZh": "安哥拉监狱每年春秋两季对公众售票的比赛日：囚犯驯野马、骑蛮牛，还有狱中手工艺品拍卖。",
@@ -1801,8 +1801,8 @@ window.PRISON_SHARED = {
   {
    "placeId": 45,
    "image": "泰国女子监狱按摩.jpg",
-   "zh": "让服刑人员给你做一次按摩",
-   "en": "Stop by a massage given by women in training",
+   "zh": "清迈女子监狱按摩中心",
+   "en": "Chiang Mai Women's Correctional Massage Programme",
    "whereZh": "泰国 · 清迈",
    "whereEn": "Chiang Mai, Thailand",
    "textZh": "清迈女子惩教所的职业培训项目，曾长期接受现场排队；近期是否照常营业请先核实。",
@@ -1813,8 +1813,8 @@ window.PRISON_SHARED = {
   {
    "placeId": 273,
    "image": "assets/places/273.webp",
-   "zh": "睡进真正的女子监区牢房",
-   "en": "Sleep in a real women’s cell block",
+   "zh": "弗里曼特尔监狱青年旅舍",
+   "en": "Fremantle Prison YHA",
    "whereZh": "澳大利亚 · 弗里曼特尔",
    "whereEn": "Fremantle, Australia",
    "textZh": "弗里曼特尔监狱旧女子监区改成的青年旅舍，有真实牢房房型；出门就是监狱博物馆和夜间火把导览。",
@@ -1825,8 +1825,8 @@ window.PRISON_SHARED = {
   {
    "placeId": 263,
    "image": "assets/places/263.webp",
-   "zh": "在旧监狱的操场上逛当代艺术展",
-   "en": "See contemporary art in a former prison yard",
+   "zh": "瓦尔帕莱索文化公园",
+   "en": "Valparaíso Cultural Park (Ex Cárcel)",
    "whereZh": "智利 · 瓦尔帕莱索",
    "whereEn": "Valparaíso, Chile",
    "textZh": "1840 年代的公共监狱、独裁时期的政治犯监狱，2012 年改成文化公园：剧场、画廊、排练房，还留着岗楼。",
@@ -1837,8 +1837,8 @@ window.PRISON_SHARED = {
   {
    "placeId": 219,
    "image": "assets/places/219.webp",
-   "zh": "在铁栅环绕的旧监狱大厅里喝一杯",
-   "en": "Have a drink inside the old cell blocks",
+   "zh": "自由酒店（原查尔斯街监狱）",
+   "en": "The Liberty Hotel",
    "whereZh": "美国 · 波士顿",
    "whereEn": "Boston, USA",
    "textZh": "1851 年的查尔斯街监狱 1990 年关闭，如今是自由酒店；中庭、瞭望塔与牢房铁栅都还在，餐厅和酒吧对非住客开放。",
@@ -1849,8 +1849,8 @@ window.PRISON_SHARED = {
   {
    "placeId": 25,
    "image": "assets/places/25.webp",
-   "zh": "把服刑人员做的木工带回家",
-   "en": "Take home woodwork made in Japanese prisons",
+   "zh": "CAPIC 刑务作业制品商店",
+   "en": "CAPIC Prison Products Shop",
    "whereZh": "日本 · 东京中野",
    "whereEn": "Nakano, Tokyo",
    "textZh": "CAPIC 商店卖约 1000 种狱中劳动产品：木工、缝纫、日用与食品，价格平实。",
