@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "InGalera监狱餐厅",
+      "en": "InGalera",
+      "address": "Via Cristina Belgioioso 120, Milano, Italy",
+      "desc": "现役博拉泰监狱内面向公众的餐厅，受雇囚犯接受专业餐饮培训。",
+      "descEn": "Public restaurant inside Bollate prison employing incarcerated workers with professional training.",
+      "source": "https://www.ingalera.it/",
+      "purpose": [
+        "eat"
+      ],
+      "status": "unverified",
+      "additionalSource": "https://www.giustizia.it/giustizia/page/it/dettaglio_scheda_istituto_penitenziario?s=MII172344",
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ]
+    },
+    {
+      "zh": "阿韦利诺波旁监狱",
+      "en": "Carcere Borbonico di Avellino",
+      "address": "Piazza Alfredo de Marsico, Avellino, Italy",
+      "desc": "1827年动工，1987年关闭，五翼放射布局与中央圆形礼拜堂，现为博物馆文化中心。",
+      "descEn": "Construction began in 1827; closed in 1987. Five radial wings and a central circular chapel now form a cultural and museum complex.",
+      "source": "https://sistemairpinia.provincia.avellino.it/en/places/carcere-borbonico-di-avellino",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "status": "specific-days",
+      "additionalSource": "https://cultura.gov.it/luogo/carcere-borbonico?page=1",
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ]
+    },
+    {
+      "zh": "福尔内利旧监狱",
+      "en": "Former Fornelli Prison",
+      "address": "Fornelli, Asinara, Porto Torres, Italy",
+      "desc": "曾为高度戒备监狱，公园明确注明内部暂不可参观。",
+      "descEn": "Former maximum-security prison; park listing explicitly states prison visits are temporarily unavailable.",
+      "source": "https://www.parks.it/parco.nazionale.asinara/cen_dettaglio.php?id=550",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "closed",
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ]
+    },
+    {
+      "zh": "萨卢佐卡斯蒂利亚监狱记忆博物馆",
+      "en": "La Castiglia – Museo della Memoria Carceraria",
+      "address": "Piazza Castello, Saluzzo, Italy",
+      "desc": "1825年开始改造为监狱，1992年关闭，原隔离牢房内设监狱记忆展览。",
+      "descEn": "Conversion to prison began in 1825; closed in 1992. Former solitary cells house a museum of prison memory.",
+      "source": "https://comune.saluzzo.cn.it/vivere-il-comune/luoghi/la-castiglia/",
+      "purpose": [
+        "museum",
+        "heritage",
+        "eat"
+      ],
+      "status": "specific-days",
+      "additionalSource": "https://cultura.gov.it/luogo/la-castiglia-museo-della-civilta-cavalleresca-museo-della-memoria-carceraria-e-la-collezione-permanente-di-arte-contemporanea-delligav",
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ]
+    },
+    {
+      "zh": "威尼斯囚产商店",
+      "en": "Store Malefatte e Meraviglie di Rio Terà",
+      "address": "Salizada San Pantalon 29, Santa Croce, Venezia, Italy",
+      "desc": "2025年6月迁至现址，销售男监回收材料包袋和丝印制品、女监天然化妆品。",
+      "descEn": "Moved here in June 2025; sells recycled-material bags and screen-printed goods from the men's prison and natural cosmetics from the women's prison.",
+      "source": "https://www.rioteradeipensieri.org/attivita/store-malefatte-e-meraviglie-di-rio-tera/",
+      "purpose": [
+        "merch"
+      ],
+      "status": "specific-days",
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ]
+    },
+    {
+      "zh": "弗卢林塔楼旅宿",
+      "en": "Flurin",
+      "address": "Glorenza, South Tyrol, Italy",
+      "desc": "历史法院塔楼曾用作监狱至1931年，现设套房、餐厅及酒吧。",
+      "descEn": "Historic courthouse tower used as a prison until 1931, now suites, restaurant and bar.",
+      "source": "https://www.flurin.it/en/",
+      "purpose": [
+        "stay",
+        "eat",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ]
+    },
+    {
+      "zh": "沃尔泰拉狱中剧场",
+      "en": "Compagnia della Fortezza",
+      "address": "Rampa di Castello 4, Volterra, Italy",
+      "desc": "现役监狱内的剧场活动，2026年夏季演出预约已关闭，2027年安排待公布。",
+      "descEn": "Theatre performances inside an active prison; summer 2026 bookings closed, 2027 programme unconfirmed.",
+      "source": "https://eventi.compagniadellafortezza.org/",
+      "purpose": [
+        "other"
+      ],
+      "status": "reservation",
+      "additionalSource": "https://www.giustizia.it/giustizia/it/dettaglio_scheda.page?s=MII179876",
+      "pending": [
+        "exact public visitor coordinates",
+        "individual image licence",
+        "final access check"
+      ]
+    }
+  ],
+  "remaining": [
+    "San Michele",
+    "Fenestrelle",
+    "Ventotene exile sites"
+  ],
+  "notes": [
+    "Rio Tera official hours Monday 09:30–14:30, Tue–Sat 09:30–19:30, Sunday closed.",
+    "Avellino provincial listing Tue–Sat 09–13 and 16–19; verify holidays.",
+    "Saluzzo seasonal museum hours; ministry lists €8 full ticket; restaurant source https://www.ristorantelacastiglia.it/MuseoMemoriaCarceraria.aspx",
+    "Fornelli closure applies to prison interior, not entire island."
+  ]
+}
