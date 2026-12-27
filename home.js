@@ -46,7 +46,9 @@ window.addEventListener('pageshow',()=>setMapActive(false));
     if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
       timer=setInterval(function(){show(i+1)},4500);
   }
-  dots.forEach(function(b,k){b.addEventListener('click',function(){show(k);restart()})});
+  var dotsBox=box.querySelector('.slider-dots');
+  if(dotsBox) dotsBox.addEventListener('click',function(e){e.preventDefault();e.stopPropagation()});
+  dots.forEach(function(b,k){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();show(k);restart()})});
   box.addEventListener('mouseenter',function(){clearInterval(timer)});
   box.addEventListener('mouseleave',restart);
   restart();

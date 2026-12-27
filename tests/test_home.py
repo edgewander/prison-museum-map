@@ -69,7 +69,8 @@ with sync_playwright() as pw:
         for width, height in VIEWPORTS:
             ctx = br.new_context(viewport={'width': width, 'height': height},
                                  device_scale_factor=1, is_mobile=width < 769,
-                                 has_touch=width < 769, ignore_https_errors=True)
+                                 has_touch=width < 769, ignore_https_errors=True,
+                                 reduced_motion='reduce')
             ctx.route('**/*', mock_route)
             page = ctx.new_page()
             errors = []
@@ -270,6 +271,8 @@ with sync_playwright() as pw:
             anchor_links = page.locator('.anchor-bar a').evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')
             assert anchor_links == ['#' + i for i in SECTION_IDS], (page_name, anchor_links)
             assert page.locator('.site-header nav').count() == 0, 'header nav must be replaced by the directory band'
+            page.evaluate('window.scrollTo(0, 0)')
+            page.wait_for_timeout(120)
             assert page.locator('.anchor-bar').get_attribute('class').find('show') < 0, 'anchor bar should start hidden'
             page.evaluate('window.scrollTo(0, 1400)')
             page.wait_for_timeout(120)
