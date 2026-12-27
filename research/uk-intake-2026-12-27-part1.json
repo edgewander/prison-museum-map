@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "baseline": {
+    "country": "英国",
+    "count": 34,
+    "ids": "150–183"
+  },
+  "candidates": [
+    {
+      "zh": "雷丁监狱",
+      "en": "Reading Gaol",
+      "address": "Forbury Road, Reading, Berkshire",
+      "desc": "1842—1844年建造，采用放射式监区与单独监禁制度。王尔德1895—1897年在此服刑，后写成《雷丁监狱之歌》。",
+      "descEn": "Built in 1842–44 on a radial plan for the separate system. Oscar Wilde was imprisoned here from 1895 to 1897 and later wrote The Ballad of Reading Gaol.",
+      "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321948",
+      "grid": "SU7207273571",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "current access",
+        "photo licence"
+      ]
+    },
+    {
+      "zh": "卡农门托尔布斯旧监狱酒馆",
+      "en": "Canongate Tolbooth / Tolbooth Tavern",
+      "address": "167 Canongate, Edinburgh EH8 8BN",
+      "desc": "1591年建造的市政建筑，曾作法院和监狱，底层1820年改为酒馆。",
+      "descEn": "A civic building dating to 1591, formerly used as a court and prison; its ground floor became a tavern in 1820.",
+      "source": "https://www.tolboothtavern.co.uk/about-tolbooth-tavern",
+      "purpose": [
+        "eat",
+        "heritage"
+      ],
+      "hours": "运营方公布每日11点起营业",
+      "pending": [
+        "coordinates",
+        "photo licence",
+        "museum separate access"
+      ]
+    },
+    {
+      "zh": "爱丁堡老托尔布斯监狱旧址",
+      "en": "Old Tolbooth site",
+      "address": "High Street beside St Giles, Edinburgh",
+      "desc": "1817年拆除的旧监狱，与司各特小说《中洛锡安之心》有关。",
+      "descEn": "Site of the former prison demolished in 1817, associated with Walter Scott's novel The Heart of Midlothian.",
+      "source": "https://oldedinburghclub.org.uk/who-was-jailed-in-the-old-tolbooth/",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "demolished",
+      "pending": [
+        "marker location",
+        "coordinates",
+        "photo licence"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "id": 151,
+      "zh": "阿伯丁托尔布斯博物馆",
+      "en": "The Tolbooth Museum",
+      "lat": 57.148021031699,
+      "lng": -2.0940327644348,
+      "status": "closed",
+      "hours": "维修闭馆，预计2027年春季重新开放，具体日期以官方为准。",
+      "travel": "Closed for maintenance; expected to reopen in spring 2027, subject to confirmation.",
+      "source": "https://sites.aberdeencity.gov.uk/AAGM/plan-your-visit/tolbooth-museum"
+    }
+  ],
+  "remaining": [
+    "Shrewsbury Prison",
+    "Liverpool Bridewell Pub (distinguish ID 160 accommodation)",
+    "Belfast former courthouse",
+    "Bedford John Howard statue",
+    "Bunyan Museum"
+  ]
+}
