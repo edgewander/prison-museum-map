@@ -1,0 +1,27 @@
+.germany-route .de-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin:0 0 24px;align-items:start}
+.germany-route .de-photo-grid.single{max-width:680px}
+.germany-route .de-photo-grid .route-photo{margin:0}
+.germany-route .de-photo-grid img{max-height:430px;object-fit:contain;background:#e5e6db}
+.germany-route .de-day .day p{max-width:930px}
+.germany-route .de-special{margin:42px 0;padding-top:24px;border-top:1px solid var(--route-line);min-width:0}
+.germany-route .de-national{display:block;max-width:650px;margin:auto}
+.germany-route .de-stays{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.germany-route .de-stays article,.germany-route .de-list article{background:#eeeee3;padding:16px;border:1px solid var(--route-line);border-radius:4px;min-width:0}
+.germany-route .de-stays article h3,.germany-route .de-list article h3{margin-top:12px}
+.germany-route .de-stays .route-photo img,.germany-route .de-list .route-photo img{max-height:280px;object-fit:contain;background:#e5e6db}
+.germany-route .de-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px;margin:16px 0 26px}
+.germany-route .de-table{overflow:auto;width:100%}
+.germany-route table{border-collapse:collapse;width:100%;table-layout:fixed;line-height:1.55}
+.germany-route th,.germany-route td{padding:10px 12px;border-bottom:1px solid var(--route-line);text-align:left;overflow-wrap:anywhere;vertical-align:top}
+.germany-route th:first-child{width:37%}
+.germany-route .de-special .planning{margin:12px 0;max-width:100%}
+.germany-route .de-special .planning div{padding:12px 0;border-bottom:1px solid var(--route-line)}
+.germany-route .de-special .planning dt{font-weight:650}.germany-route .de-special .planning dd{margin:3px 0}
+.germany-route .de-special a,.germany-route .de-day p a,.germany-route .de-memorial p a{text-decoration:underline;text-underline-offset:2px;color:#34553c}
+.germany-route .map-key small{white-space:normal}
+@media(max-width:680px){.germany-route .de-photo-grid{grid-template-columns:1fr}.germany-route .de-special{margin:28px 0}.germany-route .de-table td,.germany-route .de-table th{padding:8px;font-size:.89rem}}
+.germany-route .de-map-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;list-style:none;padding:0;margin:12px 0}
+.germany-route .de-map-legend li{display:flex;align-items:center;gap:8px;font-size:.88rem}
+.germany-route .de-map-legend li span{width:12px;height:12px;border-radius:50%;flex:none}
+.germany-route figcaption{display:block;white-space:normal;overflow-wrap:break-word}
+.germany-route figcaption a{display:inline;white-space:normal;overflow-wrap:break-word}
