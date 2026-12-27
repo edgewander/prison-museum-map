@@ -818,3 +818,7 @@ html[lang="en"] #stay .photo-grid .photo-card:nth-child(n+4){display:none}
   .planet-v2 .exp-grid{grid-template-columns:1fr}
   .planet-v2 .exp-card,.planet-v2 .exp-card-big,.planet-v2 .exp-card-big:nth-child(1),.planet-v2 .exp-card-big:nth-child(2){grid-column:span 1}
 }
+
+/* V4.2: stay/eat columns fill the shell; touch drag for before/after comparison. */
+.planet-v2 .stay-eat-wrap>.section.shell{width:100%;max-width:none}
+.planet-v2 .gone-range{touch-action:none;-ms-touch-action:none}
