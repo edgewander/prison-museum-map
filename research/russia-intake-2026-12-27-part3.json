@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "阿赫玛托娃纪念雕像",
+      "en": "Anna Akhmatova Monument",
+      "address": "Voskresenskaya Embankment 12–14, Saint Petersburg, Russia",
+      "lat": 59.94922222222222,
+      "lng": 30.363666666666667,
+      "desc": "2006年设立，面向十字监狱，纪念诗人及其《安魂曲》所书写的监禁与等待经历。",
+      "descEn": "Unveiled in 2006 facing Kresty Prison, commemorating the poet and the experiences of imprisonment and waiting described in Requiem.",
+      "source": "https://petersburg24.ru/eng/place/pamyatnik-anne-ahmatovoj-naprotiv-tyurmy-kresty",
+      "coordinateSource": "https://commons.wikimedia.org/wiki/Category:Monument_to_Anna_Akhmatova_(Saint-Petersburg)",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "current physical condition",
+        "individual image licence and sculpture rights"
+      ]
+    },
+    {
+      "zh": "科雷马记忆博物馆",
+      "en": "Kolyma Memory Museum",
+      "address": "60th USSR Anniversary Block, 1, apt. 40, Yagodnoye, Magadan Oblast, Russia",
+      "desc": "1994年由伊万·帕尼卡罗夫创立，收藏劳改营实物及历史档案。",
+      "descEn": "Founded by Ivan Panikarov in 1994, collecting labour camp artifacts and historical archives.",
+      "source": "https://visitkolyma.ru/sights/muzey-pamyat-kolymy/",
+      "additionalSource": "https://shalamov.ru/museums/",
+      "status": "unverified",
+      "purpose": [
+        "museum"
+      ],
+      "pending": [
+        "current operation and appointment arrangements",
+        "coordinates",
+        "image licence"
+      ]
+    }
+  ],
+  "statusResearch": [
+    {
+      "zh": "莫斯科古拉格历史博物馆",
+      "en": "Museum of the History of the Gulag",
+      "status": "closed",
+      "source": "https://gmig.gulagmemory.org/en/museum/exhibitions/",
+      "note": "Archive explicitly states original museum ceased work November 2024; new Museum of Memory opened in same building in 2026. Do not equate institutions. New exhibition content and watchtower fate unverified."
+    }
+  ],
+  "remaining": [
+    "Navalny grave",
+    "Jewish Museum exhibition relevance",
+    "Kadykchan"
+  ],
+  "note": "Remaining candidates not verified; no publishable records for them yet."
+}
