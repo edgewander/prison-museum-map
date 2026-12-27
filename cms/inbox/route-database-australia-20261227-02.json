@@ -1,0 +1,100 @@
+{
+  "summary": "澳大利亚第二批：阿德莱德监狱及煤矿惩罚遗址",
+  "ops": [
+    {
+      "op": "create",
+      "zh": {
+        "name": "阿德莱德监狱",
+        "region": "大洋洲",
+        "country": "澳大利亚",
+        "lat": -34.9176,
+        "lng": 138.585,
+        "address": "18 Gaol Road, Adelaide, South Australia",
+        "desc": "1841年启用、1988年关闭的南澳大利亚早期监狱，现保留监区与牢房并开展历史展览。",
+        "hours": "每日10:00–16:00，15:00停止入场，圣诞节关闭；施工期间经Bonython Park进入。",
+        "ticket": "成人18.10澳元（以官网为准）",
+        "website": "https://www.adelaidegaol.sa.gov.au/visiting-the-gaol/visitor-information",
+        "verifiedAt": "2026-12-27",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adelaide_gaol_cell_block.jpg",
+        "imageCredit": "Peripitus · CC BY-SA 4.0 · Wikimedia Commons",
+        "imageCreditEn": "Peripitus · CC BY-SA 4.0 · Wikimedia Commons",
+        "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Adelaide_gaol_cell_block.jpg"
+      },
+      "en": {
+        "name": "Adelaide Gaol",
+        "location": "18 Gaol Road, Adelaide, South Australia",
+        "desc": "South Australia's first permanent gaol operated from 1841 to 1988. Its surviving cell blocks now house historical exhibitions.",
+        "travel": "Daily 10am–4pm, last entry 3pm; closed Christmas Day. Access via Bonython Park during hospital construction.",
+        "visitChecked": "2026-12-27",
+        "visitSource": "https://www.adelaidegaol.sa.gov.au/visiting-the-gaol/visitor-information",
+        "visitSourceLabel": "Official visitor information"
+      },
+      "enrich": {
+        "status": "open",
+        "checked": "2026-12-27",
+        "source": "https://www.adelaidegaol.sa.gov.au/visiting-the-gaol/visitor-information",
+        "sourceLabel": {
+          "zh": "官方参观资料",
+          "en": "Official visitor information"
+        }
+      },
+      "purposes": [
+        "museum",
+        "heritage"
+      ],
+      "sections": [
+        "museums"
+      ],
+      "tags": [
+        "prison-museum"
+      ]
+    },
+    {
+      "op": "create",
+      "zh": {
+        "name": "塔斯马尼亚煤矿惩罚遗址",
+        "region": "大洋洲",
+        "country": "澳大利亚",
+        "lat": -42.983611,
+        "lng": 147.716389,
+        "address": "Coal Mine Road, Saltwater River, Tasmania",
+        "desc": "1833—1848年运作的囚犯煤矿惩罚场所，现存建筑遗迹及单独监禁牢房，是澳大利亚囚犯遗址世界遗产的一部分。地图坐标为遗产区域参考点。",
+        "hours": "可自行游览，遵守现场围栏及安全提示。",
+        "ticket": "以管理方公告为准",
+        "website": "https://parks.tas.gov.au/things-to-do/60-great-short-walks/coal-mines-historic-site",
+        "verifiedAt": "2026-12-27",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal_Mines_Historic_Area_1.jpg",
+        "imageCredit": "Peterdownunder · CC BY-SA 3.0 · Wikimedia Commons",
+        "imageCreditEn": "Peterdownunder · CC BY-SA 3.0 · Wikimedia Commons",
+        "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Coal_Mines_Historic_Area_1.jpg"
+      },
+      "en": {
+        "name": "Coal Mines Historic Site",
+        "location": "Coal Mine Road, Saltwater River, Tasmania",
+        "desc": "A penal colliery operating from 1833 to 1848, with surviving ruins and solitary cells. Part of the Australian Convict Sites World Heritage property. Map coordinates identify the heritage area, not the entrance.",
+        "travel": "Self-guided visits; follow official access advice and stay within barriers.",
+        "visitChecked": "2026-12-27",
+        "visitSource": "https://parks.tas.gov.au/things-to-do/60-great-short-walks/coal-mines-historic-site",
+        "visitSourceLabel": "Official visitor information"
+      },
+      "enrich": {
+        "status": "open",
+        "checked": "2026-12-27",
+        "source": "https://parks.tas.gov.au/things-to-do/60-great-short-walks/coal-mines-historic-site",
+        "sourceLabel": {
+          "zh": "官方参观资料",
+          "en": "Official visitor information"
+        }
+      },
+      "purposes": [
+        "heritage"
+      ],
+      "sections": [
+        "museums"
+      ],
+      "tags": [
+        "prison-museum"
+      ]
+    }
+  ]
+}
