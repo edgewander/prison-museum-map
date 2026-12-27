@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>玩转监狱 · 内容管理后台</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<a class="skip" href="#app">跳到内容</a>
+
+<!-- 登录 -->
+<section id="login" class="login" hidden>
+  <form id="login-form" class="login-card">
+    <h1>玩转监狱 · 内容后台</h1>
+    <p class="muted">用仅限本仓库的 GitHub fine-grained token 登录。Token 只保存在这台设备的浏览器里，不会写入网站代码。</p>
+    <label>GitHub Token
+      <input id="login-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required>
+    </label>
+    <label class="check"><input id="login-remember" type="checkbox"> 在这台设备记住登录（公用电脑请勿勾选）</label>
+    <button type="submit" class="btn primary">验证并进入</button>
+    <p id="login-msg" class="msg" role="status"></p>
+    <details class="help">
+      <summary>需要什么权限？</summary>
+      <p>新建 fine-grained personal access token，Repository access 只选 <b>edgewander/prison-museum-map</b>，权限只需 <b>Contents: Read and write</b>（读取 Actions 运行状态需要 <b>Actions: Read-only</b>，可选）。</p>
+    </details>
+  </form>
+</section>
+
+<!-- 主界面 -->
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="brand">玩转监狱 · 后台 <span id="token-who" class="muted small"></span></div>
+    <nav id="tabs" class="tabs" aria-label="功能">
+      <button data-tab="list" class="on">条目</button>
+      <button data-tab="galleries">首页图集顺序</button>
+      <button data-tab="trash">回收站 <span id="trash-count" class="pill">0</span></button>
+      <button data-tab="history">修改记录</button>
+      <button data-tab="help">说明</button>
+    </nav>
+    <div class="top-actions">
+      <button id="btn-new" class="btn primary">＋ 新增条目</button>
+      <button id="btn-logout" class="btn ghost" title="清除本机保存的 Token">退出</button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden role="status"></div>
+
+  <!-- 条目 -->
+  <section id="tab-list" class="tabpane">
+    <div class="stats" id="stats"></div>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="搜索名称 / 英文名 / 国家 / 编号" autocomplete="off">
+      <select id="f-country"></select>
+      <select id="f-purpose"></select>
+      <select id="f-status">
+        <option value="">全部访问状态</option>
+      </select>
+    </div>
+    <p id="list-meta" class="muted small"></p>
+    <div id="list" class="list"></div>
+  </section>
+
+  <!-- 首页图集顺序 -->
+  <section id="tab-galleries" class="tabpane" hidden>
+    <p class="muted">首页「住在监狱 / 博物馆与文化空间 / 吃在监狱」卡片的显示顺序。上移、下移后点保存。</p>
+    <div class="toolbar">
+      <select id="g-section"></select>
+      <button id="g-save" class="btn primary" disabled>保存顺序</button>
+    </div>
+    <ol id="g-list" class="glist"></ol>
+  </section>
+
+  <!-- 回收站 -->
+  <section id="tab-trash" class="tabpane" hidden>
+    <p class="muted">隐藏的条目不在网站上显示，但记录完整保留，可随时恢复；删除的条目移入此处，也可恢复。</p>
+    <div id="trash" class="list"></div>
+  </section>
+
+  <!-- 修改记录 -->
+  <section id="tab-history" class="tabpane" hidden>
+    <p class="muted">数据文件（atlas.html / atlas-en.js / v17-enrich.json / shared-content.js）的最近提交。回退会把这几个文件恢复为该版本内容并自动重新生成页面，请先确认该版本之后没有需要保留的手工修改。</p>
+    <div id="history" class="list"></div>
+  </section>
+
+  <!-- 说明 -->
+  <section id="tab-help" class="tabpane" hidden>
+    <article class="helpdoc">
+      <h2>日常怎么用</h2>
+      <ol>
+        <li><b>改条目</b>：在「条目」里搜索 → 点进去改 → 保存。保存会提交一个变更单，网站自动在 2–4 分钟内更新。</li>
+        <li><b>换图片</b>：在条目里选图片，先在浏览器里压缩再上传；图片下面的「来源 / 版权」会显示在详情页照片下方。</li>
+        <li><b>分类</b>：一个条目可以同时属于多个「用途」（博物馆 / 遗址 / 餐饮 / 住宿 / 文创 / 其他）、多个「首页栏目」和多个「标签」。</li>
+        <li><b>不想展示</b>：用「隐藏」（进回收站，可一键恢复）；确定不要了用「删除」（也进回收站）。</li>
+        <li><b>改错了</b>：到「修改记录」回退到之前的版本，或从回收站恢复被隐藏/删除的条目。</li>
+      </ol>
+      <h2>第一版不包含（需人工处理）</h2>
+      <ul>
+        <li>25 处住宿（/stays/ 页面）的卡片图片、卡片文案与新增/删除——这些写在 stays.html 里；住宿条目的文字字段可以正常编辑。</li>
+        <li>新增条目只能选已有国家；要开新国家，需要先在 tools/build_topics.py 里补该国首页文案。</li>
+        <li>首页「看点 / 精选」卡片与故事文章的文案。</li>
+      </ul>
+      <p><a href="https://github.com/edgewander/prison-museum-map/blob/main/docs/cms.md" target="_blank" rel="noopener">完整中文操作说明（docs/cms.md）↗</a></p>
+      <h2>安全</h2>
+      <p>后台是纯静态页面，所有写入都通过 GitHub API 用你自己的令牌完成；令牌只存在浏览器 localStorage（不勾选“记住”则存 sessionStorage），不会出现在网站源码中，也不会被提交。</p>
+    </article>
+  </section>
+</div>
+
+<!-- 编辑抽屉 -->
+<div id="editor" class="editor" hidden aria-modal="true" role="dialog">
+  <div class="editor-sheet">
+    <header class="editor-head">
+      <div>
+        <h2 id="ed-title">编辑条目</h2>
+        <p id="ed-sub" class="muted small"></p>
+      </div>
+      <div class="editor-head-actions">
+        <button id="ed-save" class="btn primary">保存</button>
+        <button id="ed-close" class="btn ghost">关闭</button>
+      </div>
+    </header>
+    <div id="ed-body" class="editor-body"></div>
+    <footer class="editor-foot">
+      <div id="ed-danger" class="danger-zone"></div>
+      <div id="ed-dirty" class="muted small"></div>
+    </footer>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

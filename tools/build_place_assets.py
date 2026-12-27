@@ -12,6 +12,7 @@ Outputs:
 
 Run from the repository root:  python tools/build_place_assets.py
 """
+import argparse
 import json
 import os
 import subprocess
@@ -79,9 +80,53 @@ def make_webp(entry, src):
         return None
 
 
-def main():
+def refresh_entry(entry, manifest):
+    """(Re)build or remove the webp/share cards for one entry; returns 'ok' | 'missing' | 'cleared'."""
+    mid = str(entry['id'])
+    webp = PLACES_DIR / f'{entry["id"]}.webp'
+    src = download(entry) if entry['image_url'] else None
+    if not src:
+        for p in (webp, SHARE_DIR / f'place-{entry["id"]}.jpg', SHARE_DIR / f'place-{entry["id"]}-en.jpg'):
+            if p.exists():
+                p.unlink()
+        manifest.pop(mid, None)
+        return 'cleared' if not entry['image_url'] else 'missing'
+    dims = make_webp(entry, src)
+    if dims:
+        manifest[mid] = dims
+    if entry['stay']:
+        return 'ok'
+    eyebrow_zh = f'{entry["type_zh"]} · PRISON PLANET'
+    eyebrow_en = {
+        'hotel': 'PRISON HOTEL & STAY · PRISON PLANET',
+        'museum': 'PRISON MUSEUM · PRISON PLANET',
+        'site': 'FORMER PRISON · PRISON PLANET',
+    }[entry['type']]
+    make_card(SHARE_DIR / f'place-{entry["id"]}.jpg', eyebrow_zh, entry['name_zh'],
+              f'{entry["country_zh"]} · {entry["region_zh"]}')
+    make_card(SHARE_DIR / f'place-{entry["id"]}-en.jpg', eyebrow_en, entry['name_en'],
+              f'{entry["country_en"]} · {entry["region_en"]}')
+    return 'ok'
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--ids', default='', help='comma separated ids to refresh incrementally (CMS mode)')
+    args = ap.parse_args(argv)
+    wanted = {int(x) for x in args.ids.split(',') if x.strip()}
     data = read_atlas()
     entries, _ = build_registry(data)
+    if wanted:
+        manifest = json.loads(MANIFEST.read_text(encoding='utf-8')) if MANIFEST.exists() else {}
+        results = {}
+        for entry in entries:
+            if entry['id'] in wanted:
+                results[entry['id']] = refresh_entry(entry, manifest)
+        # Manifest keys are kept in catalogue order for stable diffs.
+        ordered = {str(e['id']): manifest[str(e['id'])] for e in entries if str(e['id']) in manifest}
+        MANIFEST.write_text(json.dumps(ordered, ensure_ascii=False, indent=0), encoding='utf-8')
+        print('incremental assets', results, 'manifest entries', len(ordered))
+        return
     with_image = [e for e in entries if e['image_url']]
     print('entries', len(entries), 'with image', len(with_image))
 

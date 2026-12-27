@@ -3,6 +3,7 @@
 Source of truth is atlas.html (MUSEUMS + ATLAS_EN + local visitor checks).
 Run from the repository root:  python tools/build_search_index.py
 """
+import datetime
 import json
 import re
 from collections import Counter
@@ -66,6 +67,11 @@ STAY_KW = re.compile(r'酒店|旅舍|青旅|旅馆|民宿|公寓|住宿|Hostel|H
 
 def classify(museum, en):
     pid = museum['id']
+    order = [p[0] for p in PURPOSES]
+    # Editorial override written by the CMS: an explicit multi-purpose list wins over the keyword rules.
+    explicit = museum.get('purpose')
+    if isinstance(explicit, list) and explicit:
+        return sorted({p for p in explicit if p in order and p != 'all'}, key=order.index)
     name = museum['name']
     en_name = (en or {}).get('name', '')
     purposes = []
@@ -87,7 +93,6 @@ def classify(museum, en):
         else:
             purposes.append('heritage')
     # Closed sites stay in their thematic purpose; the status carries the access caveat.
-    order = [p[0] for p in PURPOSES]
     return sorted(set(purposes), key=order.index)
 
 
@@ -121,7 +126,7 @@ def main():
         })
     counts = Counter(p for place in places for p in place['purpose'])
     payload = {
-        'generated': '2026-12-27',
+        'generated': datetime.date.today().isoformat(),
         'purposes': [{'id': pid, 'zh': zh, 'en': en, 'count': len(places) if pid == 'all' else counts.get(pid, 0)}
                      for pid, zh, en in PURPOSES],
         'places': places,

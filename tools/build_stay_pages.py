@@ -599,7 +599,10 @@ def main():
             out = base / f'{entry["slug"]}.html'
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(page_html(entry, lang, entries), encoding='utf-8', newline='\n')
-    made = sum(1 for e in entries if share_card(e, ROOT / 'assets' / 'share'))
+    from share_card import keep_existing
+    made = sum(1 for e in entries
+              if not keep_existing(ROOT / 'assets' / 'share' / f'stay-{e["slug"]}.jpg', f'stay:{e["id"]}')
+              and share_card(e, ROOT / 'assets' / 'share'))
     print(f'cards zh={n_zh} en={n_en}; detail pages={len(entries) * 2}; share cards={made}')
 
 

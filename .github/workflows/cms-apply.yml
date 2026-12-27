@@ -1,0 +1,49 @@
+name: CMS apply content changes
+
+# 后台保存时只提交 cms/inbox/<id>.json；本工作流由 tools/cms_worker.py 拉取最新 main、
+# 按顺序处理队列里所有待办变更、逐条提交并推送结果。推送的提交会触发 GitHub Pages 重新部署。
+# 只有以 [cms] 开头的提交会进入本工作流；worker 生成的 [cms-build] 提交不会循环触发。
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cms/inbox/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cms-apply
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: startsWith(github.event.head_commit.message, '[cms]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Require CMS_TOKEN secret
+        env:
+          CMS_TOKEN: ${{ secrets.CMS_TOKEN }}
+        run: |
+          if [ -z "$CMS_TOKEN" ]; then
+            echo "::error::Missing repository secret CMS_TOKEN. Create a fine-grained PAT (Contents: Read and write for this repo) and add it as Actions secret CMS_TOKEN so the bot push also triggers GitHub Pages."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.CMS_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright pillow
+      - run: python -m playwright install --with-deps chromium
+      - name: Configure git bot identity
+        run: |
+          git config user.name "cms-bot"
+          git config user.email "cms-bot@users.noreply.github.com"
+      - name: Drain CMS request queue and rebuild affected pages
+        env:
+          CHROMIUM_PATH: ''
+        run: python tools/cms_worker.py

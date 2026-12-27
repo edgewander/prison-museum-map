@@ -1,3 +1,4 @@
+import os
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 import threading
@@ -11,7 +12,7 @@ server=ThreadingHTTPServer(('127.0.0.1',8767),partial(SimpleHTTPRequestHandler,d
 threading.Thread(target=server.serve_forever,daemon=True).start()
 Path('screenshots').mkdir(exist_ok=True)
 with sync_playwright() as pw:
- b=pw.chromium.launch(args=['--no-sandbox'])
+ b=pw.chromium.launch(args=['--no-sandbox'], **({'executable_path':os.environ['CHROMIUM_PATH']} if 'CHROMIUM_PATH' in os.environ else {}))
  for en in (False,True):
   path=('/en' if en else '')+'/routes/uk-15-days/'
   for width in (320,390,768,1440):
