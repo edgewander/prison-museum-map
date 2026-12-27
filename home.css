@@ -746,3 +746,75 @@ html[lang="en"] #stay .photo-grid .photo-card:nth-child(n+4){display:none}
 .planet-v2 .site-header .brand-word strong{font-size:12px;white-space:nowrap}
 .planet-v2 .site-header .brand-word small{font-size:7px;letter-spacing:.02em}
 }
+
+/* ===== V4.1: non-uniform discover, narrow-strip routes, compact warm-green stories ===== */
+:root{--v41-green:#1f4a33;--v41-green-deep:#143325}
+/* Discover: 7:5 large pair over four narrower cards — no flat 3x2 wall */
+.planet-v2 .exp-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.planet-v2 .exp-card,.planet-v2 .exp-card-big{grid-column:span 3;display:flex;flex-direction:column;background:var(--v4-card);border:1px solid var(--v4-line);border-radius:15px;overflow:hidden;box-shadow:var(--v4-shadow);transition:transform .2s,box-shadow .2s}
+.planet-v2 .exp-card-big:nth-child(1){grid-column:span 7}
+.planet-v2 .exp-card-big:nth-child(2){grid-column:span 5}
+.planet-v2 .exp-card .exp-media{display:block;height:168px;overflow:hidden;background:#e9e2d4}
+.planet-v2 .exp-card-big .exp-media{height:250px}
+.planet-v2 .exp-card .exp-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.planet-v2 .exp-card:hover .exp-media img{transform:scale(1.03)}
+.planet-v2 .exp-card .exp-body{display:flex;flex-direction:column;gap:5px;padding:15px 18px 18px}
+.planet-v2 .exp-card .exp-where{font-size:11.5px;color:var(--v4-rust);font-weight:600}
+.planet-v2 .exp-card .exp-body strong{font:700 16.5px/1.45 var(--serif);color:var(--v4-teal)}
+.planet-v2 .exp-card-big .exp-body strong{font-size:20px}
+.planet-v2 .exp-card .exp-text,.planet-v2 .exp-card .exp-cta{display:none}
+/* Routes: narrow country strips + compact reading list */
+.planet-v2 .routes-layout{display:grid;grid-template-columns:1.7fr 1fr;gap:24px;align-items:start}
+.planet-v2 .routes-layout .route-list{display:flex;flex-direction:column;gap:12px}
+.planet-v2 .routes-layout .route-card{display:grid;grid-template-columns:1fr auto;gap:3px 16px;align-items:center;background:var(--v4-card);border:1px solid var(--v4-line);border-radius:14px;padding:14px 20px;box-shadow:var(--v4-shadow);transition:border-color .2s,transform .2s}
+.planet-v2 .routes-layout .route-card:hover{border-color:var(--v4-teal);transform:translateX(3px)}
+.planet-v2 .routes-layout .route-meta{grid-column:1/-1;font-size:11.5px;color:var(--v4-rust);font-weight:600}
+.planet-v2 .routes-layout .route-card h3{font:700 17px/1.4 var(--serif);color:var(--v4-teal);margin:0}
+.planet-v2 .routes-layout .route-go{font-size:18px;color:var(--v4-gold);line-height:1}
+.planet-v2 .routes-layout .route-card p{display:none}
+.planet-v2 .routes-layout aside{display:flex;flex-direction:column;gap:14px}
+.planet-v2 .routes-layout .side-box{background:var(--v4-card);border:1px solid var(--v4-line);border-radius:14px;padding:16px 20px;box-shadow:var(--v4-shadow)}
+.planet-v2 .routes-layout .side-box h3{font:700 16px var(--serif);color:var(--v4-teal);padding-bottom:10px;border-bottom:1px solid var(--v4-line);margin-bottom:6px}
+.planet-v2 .routes-layout .side-list{list-style:none;margin:0;padding:0}
+.planet-v2 .routes-layout .side-list li{padding:7px 0;border-bottom:1px solid var(--v4-line)}
+.planet-v2 .routes-layout .side-list li:last-child{border-bottom:0}
+.planet-v2 .routes-layout .side-list a{font-size:13.5px;line-height:1.5;color:var(--v4-teal);font-weight:500}
+.planet-v2 .routes-layout .side-list a:hover{color:var(--v4-rust)}
+.planet-v2 .routes-layout .side-list small{display:none}
+/* Stories: narrow, compact, warm dark green (not blue, not a full-width wall) */
+#stories.planet-feature{width:min(1000px,calc(100% - 56px));margin:0 auto;padding:28px 30px;background:linear-gradient(125deg,var(--v41-green),var(--v41-green-deep));color:#f6f1e7;border-radius:20px;box-shadow:0 14px 30px rgba(20,51,37,.18)}
+#stories .stories-band{width:100%}
+#stories .section-head{margin-bottom:20px}
+#stories .section-head h2{color:#f6f1e7}
+#stories .section-head .eyebrow{color:var(--v4-gold-soft)}
+#stories .more-link{color:var(--v4-gold-soft)}
+#stories .planet-feature-grid,#stories .journal,#stories .more-line{display:none}
+#stories .stories-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+#stories .story-card{display:flex;flex-direction:column;background:rgba(255,253,248,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden;color:#f6f1e7}
+#stories .story-card .card-img{height:150px;overflow:hidden;background:rgba(0,0,0,.15)}
+#stories .story-card .card-img img{width:100%;height:100%;object-fit:cover}
+#stories .story-card .card-body{padding:14px 16px 16px}
+#stories .story-card .card-kicker{font-size:11.5px;color:var(--v4-gold-soft);margin:0}
+#stories .story-card h3{font:700 16px/1.45 var(--serif);color:#f6f1e7;margin:5px 0 0}
+#stories .story-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+#stories .story-list a{font-size:13.5px;line-height:1.55;color:#f6f1e7}
+#stories .story-list a:hover{color:var(--v4-gold-soft)}
+@media (max-width:1020px){
+  .planet-v2 .exp-card-big:nth-child(1),.planet-v2 .exp-card-big:nth-child(2){grid-column:span 6}
+  .planet-v2 .exp-card-big .exp-media{height:210px}
+  .planet-v2 .routes-layout{grid-template-columns:1.35fr 1fr}
+  #stories.planet-feature{width:calc(100% - 56px)}
+}
+@media (max-width:680px){
+  .planet-v2 .exp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .planet-v2 .exp-card,.planet-v2 .exp-card-big,.planet-v2 .exp-card-big:nth-child(1),.planet-v2 .exp-card-big:nth-child(2){grid-column:span 1}
+  .planet-v2 .exp-card-big .exp-media{height:170px}
+  .planet-v2 .routes-layout{grid-template-columns:1fr}
+  #stories.planet-feature{width:calc(100% - 36px);padding:22px 20px}
+  #stories .stories-grid{grid-template-columns:1fr;gap:12px}
+  #stories .story-card .card-img{height:150px}
+}
+@media (max-width:360px){
+  .planet-v2 .exp-grid{grid-template-columns:1fr}
+  .planet-v2 .exp-card,.planet-v2 .exp-card-big,.planet-v2 .exp-card-big:nth-child(1),.planet-v2 .exp-card-big:nth-child(2){grid-column:span 1}
+}

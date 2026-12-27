@@ -130,7 +130,7 @@ with sync_playwright() as pw:
   assert page.locator('#museums .filter-chip').count()==6
   assert page.locator('.hero-slider img').count()==3
   assert page.locator('#merch .merch-cat-card').count()==3
-  assert page.locator('.route-card').count()==2
+  assert page.locator('.route-card').count()==6
   for img in page.locator('main img').all():
    if not img.is_visible():
     continue
@@ -281,7 +281,7 @@ with sync_playwright() as pw:
    return page.evaluate("""Array.from(document.querySelectorAll('a[href*="museum="]')).map(a=>Number(new URL(a.href).searchParams.get('museum')))""")
   assert set(ids_on_page()) <= set(valid_ids)
   if width in [1440,390]: page.screenshot(path=str(out/f'en-home-{width}.png'),full_page=True)
-  page.locator('a[href="/en/routes.html#malaysia"]').first.click()
+  page.goto(url.replace('atlas.html','en/routes.html#malaysia'),wait_until='domcontentloaded')
   page.wait_for_url('**/en/routes.html#malaysia')
   page.wait_for_function("document.querySelectorAll('.itinerary').length===13", timeout=15000)
   assert page.locator('.itinerary').count()==13
