@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "普雷斯顿监狱旅馆",
+      "en": "JailHouse Inn",
+      "address": "Preston, Minnesota",
+      "desc": "1869年旧县监狱，1970年停止使用；有保留铁栏的套房。",
+      "descEn": "Former 1869 county jail, used until 1970; suite retains bars.",
+      "source": "https://visitminnesota.net/blog/jailhouse-bed-and-breakfast-mn/",
+      "purpose": [
+        "stay",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ]
+    },
+    {
+      "zh": "罗克维尔旧监狱旅馆",
+      "en": "Old Jail Inn",
+      "address": "127 S Jefferson St, Rockville, Indiana",
+      "desc": "1879–1998年县监狱，保留牢门的客房及套房。",
+      "descEn": "Former county jail (1879–1998), with cell rooms and suites.",
+      "source": "https://www.oldjailinn.com/",
+      "purpose": [
+        "stay",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ]
+    },
+    {
+      "zh": "克利夫顿牢房旅宿",
+      "en": "The Cell Block",
+      "address": "120 Clifton Art Alley, Clifton, Texas",
+      "desc": "旧拘留所改为独立住宿，官网标价225美元另税。",
+      "descEn": "Former lockup converted to private lodging; advertised $225 plus tax.",
+      "source": "https://www.stayatthecellblock.com/stay",
+      "purpose": [
+        "stay",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ]
+    },
+    {
+      "zh": "怀科夫监狱旅馆",
+      "en": "Wykoff Jail Haus",
+      "address": "Wykoff, Minnesota",
+      "desc": "1913年砖砌监狱改为两室套房，保留原铺位。",
+      "descEn": "1913 brick jail converted to a two-room suite retaining original bunks.",
+      "source": "https://visitminnesota.net/blog/jailhouse-bed-and-breakfast-mn/",
+      "purpose": [
+        "stay",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ]
+    },
+    {
+      "zh": "泰勒斯福尔斯旧监狱民宿",
+      "en": "Old Jail Bed & Breakfast",
+      "address": "349 Government Rd, Taylors Falls, Minnesota",
+      "desc": "1884年旧监狱，保留铁门和窗栏。",
+      "descEn": "Former 1884 jail retaining iron door and window bars.",
+      "source": "https://www.exploreminnesota.com/profile/old-jail-bed-breakfast/695",
+      "purpose": [
+        "stay",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ]
+    },
+    {
+      "zh": "黄泉镇监狱套房",
+      "en": "Jailhouse Suites",
+      "address": "Yellow Springs, Ohio",
+      "desc": "仅Tower套房明确位于旧监狱建筑内，其他套房在邻近建筑。",
+      "descEn": "Only Tower suite explicitly located inside the jailhouse; other units are adjacent or nearby.",
+      "source": "https://jailhousesuites.com/",
+      "purpose": [
+        "stay",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address",
+        "verify historical jail building"
+      ]
+    },
+    {
+      "zh": "埃尔卡德监狱旅馆",
+      "en": "Elkader Jail House Inn",
+      "address": "601 E Bridge St, Elkader, Iowa",
+      "desc": "旧县监狱改造为三间套房，原监区成为公共休息室。",
+      "descEn": "Former county jail with three suites and a lounge in the former cellblock.",
+      "source": "https://elkader-iowa.com/business/elkader-jail-house-inn/",
+      "purpose": [
+        "stay",
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "coordinates",
+        "photo permission",
+        "current booking operation",
+        "deduplicate ID 226 by address"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "zh": "密歇根州囚犯艺术年度展",
+      "en": "Annual Exhibition of Artists in Michigan Prisons",
+      "city": "Ann Arbor, Michigan",
+      "organizer": "University of Michigan Prison Creative Arts Project",
+      "source": "https://lsa.umich.edu/pcap/exhibits.html",
+      "recentSource": "https://www.dc.umich.edu/2026/11/24/pcap-art-sale/",
+      "rightsSource": "https://dcc.carceralstateproject.lsa.umich.edu/s/pcapartdatabase/page/home",
+      "note": "31st annual exhibition referenced in November 2026 fundraiser; 2027 dates and venue not confirmed. Artist retains copyright; obtain permission before reproduction. Do not use organizer office as event pin.",
+      "status": "unverified"
+    }
+  ],
+  "remaining": []
+}
