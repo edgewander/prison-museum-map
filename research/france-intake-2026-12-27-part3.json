@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "圣米歇尔山修道院",
+      "en": "Abbey of Mont-Saint-Michel",
+      "address": "Le Mont-Saint-Michel, Manche, France",
+      "desc": "法国革命后于1793至1863年用作监狱，曾关押政治犯布朗基和巴尔贝斯。现为开放的历史古迹。",
+      "descEn": "Used as a prison from 1793 to 1863 after the French Revolution, holding political prisoners including Auguste Blanqui and Armand Barbès. Now a public heritage monument.",
+      "source": "https://www.abbaye-mont-saint-michel.fr/en/discover/history-of-the-monument",
+      "status": "open",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "current admission hours and fees"
+      ],
+      "purpose": [
+        "heritage",
+        "museum"
+      ]
+    },
+    {
+      "zh": "丰特夫罗皇家修道院",
+      "en": "Royal Abbey of Fontevraud",
+      "address": "Fontevraud-l’Abbaye, Maine-et-Loire, France",
+      "desc": "1804年拿破仑决定改建监狱，1814年开始收押，1963年关闭。1975年成为文化交流中心，现有展览及艺术驻留。",
+      "descEn": "Converted into a prison by Napoleon's decision in 1804, receiving prisoners from 1814 until closure in 1963. A cultural centre since 1975, with exhibitions and artist residencies.",
+      "source": "https://www.fontevraud.fr/prison-de-fontevraud-quand-la-vie-monastique-devient-carcerale/",
+      "visitSource": "https://www.fontevraud.fr/informations-pratiques/",
+      "hours": "2027年1月4日至3月31日10:00–18:00，周二关闭；其他日期查官网。",
+      "travel": "4 January–31 March 2027: 10am–6pm, closed Tuesdays; check official calendar for other dates.",
+      "status": "open",
+      "pending": [
+        "exact coordinates",
+        "individual photo licence",
+        "verify prison-era features accessible on regular tour"
+      ],
+      "purpose": [
+        "heritage",
+        "museum"
+      ]
+    }
+  ],
+  "remaining": [],
+  "handoff": "Initial candidate review complete, not publication ready; pending fields must be verified."
+}
