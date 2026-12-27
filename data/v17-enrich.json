@@ -707,6 +707,114 @@
   "295": {
    "status": "exterior-only",
    "checked": "2026-10-10"
+  },
+  "297": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://turismotorino.org/it/visita/cosa-fare-e-vedere/musei-e-cultura/museo-del-carcere-le-nuove",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "298": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://cissantostefano.governo.it/it/comunicazione-e-partenariati/visite-allex-carcere-di-santo-stefanoventotene/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "299": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://meis.museum/en/museum/the-building/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "300": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.comune.trieste.it/it/vivere-il-comune-227106/luoghi-227107/risiera-di-san-sabba-217932",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "301": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.lemurate.it/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "302": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.museolombroso.unito.it/en/museum/intro/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "303": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.visitprocida.com/en/experiences/history/old-prison-guided-tour/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "304": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.musei.unipa.it/en/carceri-dei-penitenziati",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "305": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://bargellomusei.it/en/museum/museo-nazionale-del-bargello/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "113": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://direzionemuseiroma.cultura.gov.it/en/museo-nazionale-di-castel-santangelo/",
+   "sourceLabel": {
+    "zh": "官方博物馆网站",
+    "en": "Official museum website"
+   }
+  },
+  "115": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://palazzoducale.visitmuve.it/en/layout-and-collections/prisons/",
+   "sourceLabel": {
+    "zh": "官方博物馆网站",
+    "en": "Official museum website"
+   }
+  },
+  "116": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.turismoroma.it/en/node/1023",
+   "sourceLabel": {
+    "zh": "罗马官方旅游网站",
+    "en": "Rome official tourism"
+   }
   }
  }
 }

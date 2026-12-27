@@ -294,7 +294,16 @@ window.PLACE_PAGES = {
 "293": "/places/bunkart-2.html",
 "294": "/places/gjirokaster-castle-former-prison-and-arms-museum.html",
 "295": "/places/former-jusovaca-prison.html",
-"296": "/places/prison-park-bogambara-by-laksam-kandy.html"
+"296": "/places/prison-park-bogambara-by-laksam-kandy.html",
+"297": "/places/le-nuove-prison-museum.html",
+"298": "/places/santo-stefano-island-bourbon-prison.html",
+"299": "/places/meis-former-ferrara-prison.html",
+"300": "/places/risiera-di-san-sabba.html",
+"301": "/places/le-murate-former-florence-prison.html",
+"302": "/places/cesare-lombroso-museum-of-criminal-anthropology.html",
+"303": "/places/palazzo-davalos-procida-former-prison.html",
+"304": "/places/palazzo-chiaramonte-steri-inquisition-prison.html",
+"305": "/places/bargello-national-museum-former-prison.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -2656,5 +2665,77 @@ window.PLACE_INFO = {
 "country_en": "Sri Lanka",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site"
+},
+"297": {
+"zh": "都灵老监狱博物馆（Le Nuove）",
+"en": "Le Nuove Prison Museum",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"298": {
+"zh": "圣斯特凡诺岛波旁监狱",
+"en": "Santo Stefano Island Bourbon Prison",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"299": {
+"zh": "费拉拉旧监狱（意大利犹太教与大屠杀国家博物馆）",
+"en": "MEIS – Former Ferrara Prison",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"300": {
+"zh": "的里雅斯特圣萨巴集中营纪念馆",
+"en": "Risiera di San Sabba",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"301": {
+"zh": "佛罗伦萨穆拉特旧监狱文化区",
+"en": "Le Murate – Former Florence Prison",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"302": {
+"zh": "切萨雷·龙勃罗梭犯罪人类学博物馆",
+"en": "Cesare Lombroso Museum of Criminal Anthropology",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"303": {
+"zh": "普罗奇达岛达瓦洛斯宫旧监狱",
+"en": "Palazzo d’Avalos – Procida Former Prison",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"304": {
+"zh": "巴勒莫斯泰里宫宗教裁判所监狱",
+"en": "Palazzo Chiaramonte-Steri – Inquisition Prison",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"305": {
+"zh": "佛罗伦萨巴杰罗国家博物馆（旧监狱）",
+"en": "Bargello National Museum – Former Prison",
+"country_zh": "意大利",
+"country_en": "Italy",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
 }
 };

@@ -8,19 +8,19 @@ window.PRISON_SEARCH = {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 295
+   "count": 304
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 164
+   "count": 173
   },
   {
    "id": "heritage",
    "zh": "遗址",
    "en": "Sites",
-   "count": 93
+   "count": 99
   },
   {
    "id": "merch",
@@ -1774,7 +1774,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "heritage"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 117,
@@ -4478,6 +4478,147 @@ window.PRISON_SEARCH = {
    "address": "Ahalepola Kumarihami Mawatha, Bogambara, Kandy 20000, Sri Lanka",
    "purpose": [
     "eat"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 297,
+   "name": "都灵老监狱博物馆（Le Nuove）",
+   "en": "Le Nuove Prison Museum",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Corso Vittorio Emanuele II 127, Turin",
+   "address": "都灵，Corso Vittorio Emanuele II 127",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 298,
+   "name": "圣斯特凡诺岛波旁监狱",
+   "en": "Santo Stefano Island Bourbon Prison",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Isola di Santo Stefano, Ventotene, Lazio",
+   "address": "拉齐奥大区，圣斯特凡诺岛",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 299,
+   "name": "费拉拉旧监狱（意大利犹太教与大屠杀国家博物馆）",
+   "en": "MEIS – Former Ferrara Prison",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Via Piangipane 81, Ferrara",
+   "address": "费拉拉，Via Piangipane 81",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 300,
+   "name": "的里雅斯特圣萨巴集中营纪念馆",
+   "en": "Risiera di San Sabba",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Via Giovanni Palatucci 5, Trieste",
+   "address": "的里雅斯特，Via Giovanni Palatucci 5",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 301,
+   "name": "佛罗伦萨穆拉特旧监狱文化区",
+   "en": "Le Murate – Former Florence Prison",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Piazza delle Murate, Florence",
+   "address": "佛罗伦萨，Piazza delle Murate",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 302,
+   "name": "切萨雷·龙勃罗梭犯罪人类学博物馆",
+   "en": "Cesare Lombroso Museum of Criminal Anthropology",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Via Pietro Giuria 15, Turin",
+   "address": "都灵，Via Pietro Giuria 15",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 303,
+   "name": "普罗奇达岛达瓦洛斯宫旧监狱",
+   "en": "Palazzo d’Avalos – Procida Former Prison",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Terra Murata, Procida, Campania",
+   "address": "坎帕尼亚大区，普罗奇达岛 Terra Murata",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 304,
+   "name": "巴勒莫斯泰里宫宗教裁判所监狱",
+   "en": "Palazzo Chiaramonte-Steri – Inquisition Prison",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Piazza Marina 61, Palermo",
+   "address": "巴勒莫，Piazza Marina 61",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 305,
+   "name": "佛罗伦萨巴杰罗国家博物馆（旧监狱）",
+   "en": "Bargello National Museum – Former Prison",
+   "country": "意大利",
+   "countryEn": "Italy",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Via del Proconsolo 4, Florence",
+   "address": "佛罗伦萨，Via del Proconsolo 4",
+   "purpose": [
+    "museum"
    ],
    "status": "verified"
   }

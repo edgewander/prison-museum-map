@@ -167,6 +167,51 @@ window.PRISON_SHARED = {
    "sections": [
     "heritage"
    ]
+  },
+  "297": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "298": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "299": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "300": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "301": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "302": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "303": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "304": {
+   "sections": [
+    "museums"
+   ]
+  },
+  "305": {
+   "sections": [
+    "museums"
+   ]
   }
  },
  "articles": {
@@ -1291,6 +1336,33 @@ window.PRISON_SHARED = {
   ],
   "292": [
    "castle"
+  ],
+  "297": [
+   "prison-museum"
+  ],
+  "298": [
+   "prison-museum"
+  ],
+  "299": [
+   "memorial"
+  ],
+  "300": [
+   "memorial"
+  ],
+  "301": [
+   "cultural-space"
+  ],
+  "302": [
+   "cultural-space"
+  ],
+  "303": [
+   "prison-museum"
+  ],
+  "304": [
+   "prison-museum"
+  ],
+  "305": [
+   "art-space"
   ]
  },
  "featured": [
