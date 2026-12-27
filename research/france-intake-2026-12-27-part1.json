@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "baseline": {
+    "country": "法国",
+    "count": 5,
+    "ids": "124–128",
+    "note": "另有海外属地条目，不计法国本土基线"
+  },
+  "candidates": [
+    {
+      "zh": "巴士底狱旧址",
+      "en": "Site of the Bastille",
+      "address": "Place de la Bastille, Paris",
+      "desc": "1789年革命中被攻占的国家监狱，随后拆除。广场地面标记及地铁5号线站内保留遗迹。",
+      "descEn": "Site of the state prison stormed in 1789 and subsequently dismantled. Pavement markings and remains in the Métro line 5 station recall the fortress.",
+      "status": "demolished",
+      "purpose": [
+        "heritage"
+      ],
+      "source": "https://www.ratp.fr/decouvrir/patrimoine/histoire-station-bastille",
+      "related": "Square Henri-Galli",
+      "pending": [
+        "exact coordinates",
+        "photo licence"
+      ]
+    },
+    {
+      "zh": "巴士底狱自由塔遗迹",
+      "en": "Bastille Liberty Tower remains – Square Henri-Galli",
+      "address": "9 boulevard Henri IV, Paris",
+      "desc": "1899年地铁施工发现的自由塔基座，迁移至此重组，并非原址。",
+      "descEn": "Foundations of the Liberty Tower discovered during Métro construction in 1899, relocated and reassembled here, away from their original site.",
+      "status": "open",
+      "purpose": [
+        "heritage"
+      ],
+      "source": "https://www.paris.fr/lieux/square-henri-galli-34",
+      "related": "Site of the Bastille",
+      "pending": [
+        "exact coordinates",
+        "photo licence",
+        "park hours"
+      ]
+    },
+    {
+      "zh": "圣拉扎尔监狱遗址",
+      "en": "Former Saint-Lazare Prison – Médiathèque Françoise Sagan",
+      "address": "8 rue Léon-Schwartzenberg, Paris 10e",
+      "desc": "法国革命时期由宗教机构改为监狱，部分旧建筑保存至今，现为图书馆。",
+      "descEn": "A religious establishment converted into a prison during the French Revolution. Surviving buildings now house a public library.",
+      "status": "unverified",
+      "purpose": [
+        "heritage"
+      ],
+      "source": "https://parcoursrevolution.paris.fr/fr/points-interet/119-une-prison-sous-la-revolution",
+      "pending": [
+        "coordinates",
+        "library hours",
+        "photo licence"
+      ]
+    },
+    {
+      "zh": "甘冈旧监狱摄影艺术中心",
+      "en": "GwinZegal Art Centre – Former Guingamp Prison",
+      "address": "4 rue Auguste Pavie, 22200 Guingamp",
+      "desc": "1948年停止监狱功能，现为摄影艺术中心，举办展览、艺术家驻留及出版活动。",
+      "descEn": "A former prison that ceased operating in 1948, now a photography art centre hosting exhibitions, artist residencies and publishing activities.",
+      "hours": "周三至周日14:00–18:30，公共假日关闭，布展期间可能暂停开放。",
+      "travel": "Wednesday–Sunday 2–6:30pm; closed on public holidays and occasionally during exhibition installation.",
+      "ticket": "免费 / Free",
+      "status": "open",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "suggestedSection": "art spaces (verify existing CMS enum)",
+      "source": "https://gwinzegal.com/infos-pratiques",
+      "historySource": "https://gwinzegal.com/publics-scolaires/les-rencontres",
+      "pending": [
+        "coordinates",
+        "photo licence"
+      ]
+    }
+  ],
+  "remaining": [
+    "Mont-Saint-Michel Abbey (not Toulouse Saint-Michel prison ID 127)",
+    "Fontevraud",
+    "Cadillac",
+    "Lunel",
+    "Cannes Royal Fort",
+    "Palais de l’Île Annecy"
+  ]
+}
