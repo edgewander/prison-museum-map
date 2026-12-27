@@ -35,9 +35,9 @@ try:
                     print(route, en or 'zh', width, 'PASS')
             page = browser.new_page(viewport={'width':390,'height':900})
             page.goto(base+en+'/')
-            assert page.locator('.route-notes .brief .card-meta a').first.get_attribute('href') == en+'/routes/france-15-days/'
+            assert page.locator('.route-notes .brief .card-meta a').nth(1).get_attribute('href') == en+'/routes/france-15-days/'
             page.goto(base+en+'/routes.html')
-            assert page.locator('article.itinerary').first.get_attribute('id') == 'france-15'
+            assert page.locator('article.itinerary').nth(1).get_attribute('id') == 'france-15'
             page.locator('#france-15 h2 a').click()
             assert page.url.endswith('/routes/france-15-days/')
             page.close()
