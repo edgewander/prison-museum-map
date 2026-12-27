@@ -45,6 +45,44 @@
     return path;
   }
 
+  // 首页展示优化：优先复用已有 WebP 缩略图与按展示尺寸生成的优化版。
+  var OPT_MAP = {
+    'rodeo-hero.webp': 'rodeo-hero-opt.webp',
+    'cebu-jail.webp': 'cebu-jail-opt.webp',
+    '泰国女子监狱按摩.jpg': 'chiang-mai-massage-opt.webp',
+    '4. 牛津马尔梅森监狱（Malmaison Oxford）.webp': 'malmaison-oxford-opt.webp',
+    'assets/heritage/pudu-2011.jpg': 'assets/heritage/pudu-2011.webp'
+  };
+  var SMALL_IDS = {25:1,26:1,34:1,55:1,119:1,120:1,173:1,174:1,183:1,226:1,233:1,263:1,296:1};
+  var OPT_DIMS = {
+    'rodeo-hero.webp': [1200,816], 'cebu-jail.webp': [1080,590],
+    '泰国女子监狱按摩.jpg': [600,419],
+    '4. 牛津马尔梅森监狱（Malmaison Oxford）.webp': [1200,812],
+    'assets/heritage/pudu-2011.jpg': [900,600]
+  };
+  var HOME_DIMS = {"4":[650,307],"19":[680,454],"25":[1200,904],"26":[1200,904],"27":[1200,904],"28":[1200,900],"29":[1200,904],"30":[1200,904],"31":[1200,904],"33":[800,534],"34":[1200,904],"35":[1200,904],"36":[1200,904],"37":[588,1000],"38":[1080,813],"39":[1080,813],"41":[1080,813],"45":[600,419],"49":[1080,872],"50":[1080,1250],"54":[700,500],"55":[1200,904],"57":[1080,813],"70":[1200,900],"74":[1200,675],"75":[1200,900],"78":[590,393],"90":[1080,813],"102":[1024,685],"106":[840,629],"112":[480,320],"113":[600,360],"118":[600,450],"119":[1200,801],"120":[1200,800],"121":[900,500],"128":[650,389],"140":[600,450],"143":[960,656],"144":[650,408],"148":[1023,767],"157":[650,206],"160":[550,367],"173":[1200,812],"174":[1200,796],"175":[1200,800],"176":[646,364],"183":[1200,687],"184":[900,500],"185":[380,261],"186":[1000,666],"187":[575,865],"192":[600,340],"194":[260,194],"201":[650,408],"204":[550,413],"207":[1200,900],"210":[1200,882],"219":[480,320],"226":[1200,1200],"233":[958,899],"253":[426,454],"257":[575,345],"263":[1080,810],"267":[1200,562],"273":[790,527],"275":[755,505],"277":[780,522],"280":[1024,683],"282":[900,505],"283":[1200,878],"284":[1200,797],"296":[1200,1200]};
+  function thumbSrc(file, placeId) {
+    if (file) {
+      var key = String(file).replace(/^\/+/, '');
+      if (OPT_MAP[key]) return '/' + OPT_MAP[key];
+    }
+    if (placeId != null) {
+      var id = String(placeId);
+      if (SMALL_IDS[id]) return '/assets/places/' + id + '-sm.webp';
+      return '/assets/places/' + id + '.webp';
+    }
+    return imgSrc(file);
+  }
+  function imgDims(file, placeId) {
+    var dim = null;
+    if (file) {
+      var key = String(file).replace(/^\/+/, '');
+      dim = OPT_DIMS[key] || null;
+    }
+    if (!dim && placeId != null) dim = HOME_DIMS[String(placeId)] || null;
+    return dim ? ' width="' + dim[0] + '" height="' + dim[1] + '"' : '';
+  }
+
   function placeHref(id) {
     var p = (window.PLACE_PAGES || {})[String(id)];
     if (!p) return (en ? '/en/atlas.html?museum=' : '/atlas.html?museum=') + id;
@@ -80,8 +118,8 @@
       var detail = item.placeId != null ? placeHref(item.placeId) : '';
       var photo = item.image
         ? (detail
-          ? '<a class="brief-detail" href="' + detail + '" tabindex="-1" aria-hidden="true"><img class="brief-photo" src="' + imgSrc(item.image) + '" alt="' + item.title + '" loading="lazy" decoding="async"></a>'
-          : '<img class="brief-photo" src="' + imgSrc(item.image) + '" alt="' + item.title + '" loading="lazy" decoding="async">')
+          ? '<a class="brief-detail" href="' + detail + '" tabindex="-1" aria-hidden="true"><img class="brief-photo" src="' + thumbSrc(item.image, item.placeId) + '" alt="' + item.title + '"' + imgDims(item.image, item.placeId) + ' loading="lazy" decoding="async"></a>'
+          : '<img class="brief-photo" src="' + thumbSrc(item.image, item.placeId) + '" alt="' + item.title + '"' + imgDims(item.image, item.placeId) + ' loading="lazy" decoding="async">')
         : '';
       return '<article class="brief" data-shared-id="' + id + '" data-shared-sections="' + tags.join(',') + '">'
         + photo
@@ -101,7 +139,7 @@
       var title = en ? item.en : item.zh;
       var big = idx < 2 ? ' exp-card-big' : '';
       return '<a class="exp-card' + big + '" href="' + placeHref(item.placeId) + '" data-place-id="' + item.placeId + '" data-shared-id="' + item.placeId + '">'
-        + '<span class="exp-media"><img src="' + imgSrc(item.image) + '" alt="' + title + '" loading="lazy" decoding="async"></span>'
+        + '<span class="exp-media"><img src="' + thumbSrc(item.image, item.placeId) + '" alt="' + title + '"' + imgDims(item.image, item.placeId) + ' loading="lazy" decoding="async"></span>'
         + '<span class="exp-body"><span class="exp-where">' + where + '</span>'
         + '<strong>' + title + '</strong></span></a>';
     }).join('');
@@ -116,7 +154,7 @@
     var tags = itemTags(item);
     return '<a class="photo-card" href="' + placeHref(pid) + '"'
       + ' data-place-id="' + pid + '" data-shared-id="' + pid + '" data-tags="' + tags.join(' ') + '" data-shared-sections="' + tags.join(',') + '">'
-      + '<img src="' + imgSrc(item.image) + '" alt="' + name + '" loading="lazy" decoding="async">'
+      + '<img src="' + thumbSrc(item.image, pid) + '" alt="' + name + '"' + imgDims(item.image, pid) + ' loading="lazy" decoding="async">'
       + '<strong>' + name + '</strong>'
       + '<span>' + country + (hint ? ' · ' + hint : '') + '</span>'
       + tagHtml(tags, key)

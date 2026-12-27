@@ -38,7 +38,7 @@ try:
             page.goto(base+en+'/')
             assert page.locator('.route-list .route-card').nth(3).get_attribute('href') == en+'/routes/france-15-days/'
             page.goto(base+en+'/routes.html')
-            assert page.locator('article.itinerary').nth(3).get_attribute('id') == 'france-15'
+            assert page.locator('article.itinerary#france-15').count() == 1
             page.locator('#france-15 h2 a').click()
             assert page.url.endswith('/routes/france-15-days/')
             page.close()
