@@ -388,7 +388,7 @@ places_n = sum(1 for p in zh_paths if p.startswith('/places/'))
 assert (stays_n, places_n) == (25, 339), (stays_n, places_n)
 assert sorted(x.name for x in (ROOT / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
 assert sorted(x.name for x in (ROOT / 'en' / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
-assert len(IMAGES) == 247, len(IMAGES)
+assert len(IMAGES) == 248, len(IMAGES)
 for pid, dims in IMAGES.items():
     f = ROOT / 'assets' / 'places' / f'{pid}.webp'
     data = f.read_bytes()
