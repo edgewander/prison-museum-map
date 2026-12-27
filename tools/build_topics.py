@@ -22,7 +22,7 @@ from build_stay_pages import SITE, load_entries as load_stay_entries  # noqa: E4
 from place_registry import (  # noqa: E402
     GUIDE_ORDER, GUIDE_TITLES, REGION_ORDER, build_registry, city_hubs, country_groups, country_hubs,
 )
-from share_card import make_card  # noqa: E402
+from share_card import keep_existing, make_card  # noqa: E402
 
 TODAY = '2026-12-25'
 SHARE = ROOT / 'assets' / 'share'
@@ -688,7 +688,8 @@ def write_guide(slug, spec, ctx, cards_made):
     out = ROOT / 'en' / 'guides' / f'{slug}.html'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html_out, encoding='utf-8', newline='\n')
-    make_card(SHARE / f'guide-{slug}.jpg', 'PRISON TRAVEL GUIDE · PRISON PLANET', spec['h1'], 'Prison Planet · map.prison-art.cn')
+    if not keep_existing(SHARE / f'guide-{slug}.jpg', f'guide:{slug}'):
+        make_card(SHARE / f'guide-{slug}.jpg', 'PRISON TRAVEL GUIDE · PRISON PLANET', spec['h1'], 'Prison Planet · map.prison-art.cn')
     cards_made.append(slug)
 
 
@@ -736,7 +737,8 @@ def write_guides_index(ctx, cards_made):
     ]
     html_out = page_shell(title, meta, share, body, crumbs, nodes)
     (ROOT / 'en' / 'guides.html').write_text(html_out, encoding='utf-8', newline='\n')
-    make_card(SHARE / 'guides.jpg', 'PRISON TRAVEL GUIDES · PRISON PLANET', 'Prison Travel Guides', 'Hotels · Museums · Architecture · Experiences')
+    if not keep_existing(SHARE / 'guides.jpg'):
+        make_card(SHARE / 'guides.jpg', 'PRISON TRAVEL GUIDES · PRISON PLANET', 'Prison Travel Guides', 'Hotels · Museums · Architecture · Experiences')
     cards_made.append('guides-index')
 
 
@@ -782,7 +784,8 @@ def write_country(group, ctx, cards_made):
     out = ROOT / 'en' / 'countries' / f'{slug}.html'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page_shell(title, meta, share, body, crumbs, nodes), encoding='utf-8', newline='\n')
-    make_card(SHARE / f'country-{slug}.jpg', f'{group["en"].upper()} · PRISON PLANET', copy['h1'], f'{n} places in the atlas')
+    if not keep_existing(SHARE / f'country-{slug}.jpg', f'country:{slug}'):
+        make_card(SHARE / f'country-{slug}.jpg', f'{group["en"].upper()} · PRISON PLANET', copy['h1'], f'{n} places in the atlas')
     cards_made.append(f'country-{slug}')
 
 
@@ -832,7 +835,8 @@ def write_city(city, ctx, cards_made):
     out = ROOT / 'en' / 'cities' / f'{slug}.html'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page_shell(title, meta, share, body, crumbs, nodes), encoding='utf-8', newline='\n')
-    make_card(SHARE / f'city-{slug}.jpg', f'{city["name"].upper()} · PRISON PLANET', h1, f'{n} places in {city["name"]}')
+    if not keep_existing(SHARE / f'city-{slug}.jpg', f'city:{slug}'):
+        make_card(SHARE / f'city-{slug}.jpg', f'{city["name"].upper()} · PRISON PLANET', h1, f'{n} places in {city["name"]}')
     cards_made.append(f'city-{slug}')
 
 

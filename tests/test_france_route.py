@@ -1,4 +1,5 @@
 """Regression for the three bilingual national routes and their geographic maps."""
+import os
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from functools import partial
@@ -10,7 +11,7 @@ threading.Thread(target=server.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{server.server_port}'
 try:
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(args=['--no-sandbox'])
+        browser = pw.chromium.launch(args=['--no-sandbox'], **({'executable_path':os.environ['CHROMIUM_PATH']} if 'CHROMIUM_PATH' in os.environ else {}))
         for en in ('', '/en'):
             for route, count in [('france', 13), ('uk', 10), ('australia', 6)]:
                 for width in (320, 390, 768, 1440):

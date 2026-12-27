@@ -13,6 +13,7 @@ and query-string map URLs are never listed.
 
 Run from the repository root:  python tools/build_sitemap.py
 """
+import datetime
 import sys
 from pathlib import Path
 
@@ -21,7 +22,7 @@ from atlas_runtime import ROOT, read_atlas  # noqa: E402
 from build_stay_pages import SITE  # noqa: E402
 from place_registry import build_registry  # noqa: E402
 
-LASTMOD = '2026-12-27'
+LASTMOD = datetime.date.today().isoformat()
 
 BASE_PAIRS = [
     ('/', '/en/'),
@@ -103,6 +104,7 @@ def build():
 
     robots = ('User-agent: *\n'
               'Allow: /\n'
+              'Disallow: /admin/\n'
               '\n'
               f'Sitemap: {SITE}/sitemap.xml\n')
     (ROOT / 'robots.txt').write_text(robots, encoding='utf-8', newline='\n')

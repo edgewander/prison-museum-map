@@ -13,6 +13,23 @@ SERIF = (r'C:/Windows/Fonts/georgiab.ttf', r'C:/Windows/Fonts/georgia.ttf',
          '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf')
 
 
+def keep_existing(out_path, key=None):
+    """Incremental CMS rebuilds keep committed share cards unless the card's key is forced.
+
+    Share-card text uses platform fonts (Windows vs Linux runners differ), so regenerating
+    an unchanged card would only add binary noise. CMS_SHARE_KEYS lists the keys to redraw.
+    """
+    import os
+    if os.environ.get('CMS_INCREMENTAL') != '1':
+        return False
+    if not Path(out_path).exists():
+        return False
+    if key is None:
+        return True
+    forced = {x.strip() for x in os.environ.get('CMS_SHARE_KEYS', '').split(',') if x.strip()}
+    return str(key) not in forced
+
+
 @lru_cache(maxsize=None)
 def font(candidates, size):
     from PIL import ImageFont

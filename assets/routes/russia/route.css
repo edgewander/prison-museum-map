@@ -12,5 +12,5 @@
 .ru-route .compact-itinerary dl{display:grid;grid-template-columns:minmax(0,5em) minmax(0,1fr);margin:0;gap:12px}
 .ru-route .compact-itinerary dt{font-weight:650;overflow-wrap:anywhere;line-height:1.55}
 .ru-route .compact-itinerary dd{margin:0}
-@media(max-width:700px){.ru-route .city-section,.ru-route .national-map .itinerary-map-grid{grid-template-columns:1fr}.ru-route .regional-map .map-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.ru-route .city-section,.ru-route .national-map .itinerary-map-grid{grid-template-columns:1fr}.ru-route .regional-map .map-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:370px){.ru-route .map-key{grid-template-columns:1fr!important}.ru-route .compact-itinerary{padding:12px}}

@@ -23,6 +23,7 @@ from place_registry import (  # noqa: E402
     GUIDE_TITLES, GUIDE_ORDER, REGION_ORDER, TYPE_GUIDES,
     build_registry, city_hubs, country_groups, country_hubs,
 )
+from build_stay_pages import SLUGS as STAY_SLUGS  # noqa: E402
 from v17_place import (  # noqa: E402
     depth_blocks, essay_links, experience_links, links_block, rec_for,
     same_type_block, shared_sections, stay_block, visit_block, visit_info,
@@ -355,8 +356,18 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
             alt = f"{e['name_zh']}（{e['country_zh']} · {e['type_zh']}）"
         else:
             alt = f"{e['name_en']} — {e['type_en'].lower()} in {e['country_en']}"
+        credit_text = e.get('image_credit_zh' if is_zh else 'image_credit_en') or ''
+        credit_html = ''
+        if credit_text:
+            credit_url = e.get('image_credit_url') or ''
+            label = (f'图片来源：{esc(credit_text)}' if is_zh else f'Photo: {esc(credit_text)}')
+            if credit_url.startswith('http'):
+                label = (f'图片来源：<a href="{esc(credit_url)}" target="_blank" rel="noopener noreferrer">{esc(credit_text)} ↗</a>'
+                         if is_zh else
+                         f'Photo: <a href="{esc(credit_url)}" target="_blank" rel="noopener noreferrer">{esc(credit_text)} ↗</a>')
+            credit_html = f'<figcaption class="photo-credit" style="font-size:12px;color:#6b7a72;margin-top:6px">{label}</figcaption>'
         photo_html = (f'<figure class="stay-photo"><img src="{hero}" alt="{esc(alt)}" width="{w}" height="{h}" '
-                      f'loading="eager" decoding="async" fetchpriority="high"></figure>')
+                      f'loading="eager" decoding="async" fetchpriority="high">{credit_html}</figure>')
 
     # related
     rel_kind, rel = related_entries(e, entries)
@@ -375,7 +386,7 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
     chips = []
     if is_zh:
         chips.append(f'<li><a href="/places.html#country-{e["country_slug"]}">{esc(e["country_zh"])}其他地点</a></li>')
-        chips.append('<li><a href="/places.html">全部 295 处地点</a></li>')
+        chips.append('<li><a href="/places.html">全部地点</a></li>')
         if e['type'] == 'hotel':
             chips.append('<li><a href="/stays.html">住在监狱</a></li>')
         chips.append(f'<li><a href="{e["en_path"]}" hreflang="en" lang="en">English page</a></li>')
@@ -589,7 +600,7 @@ def directory_html(lang, entries, manifest, hub_slugs):
 
     chips = ''
     if is_zh:
-        chips = ('<li><a href="/atlas.html">打开互动地图</a></li><li><a href="/stays.html">住在监狱：25 处住宿</a></li>'
+        chips = (f'<li><a href="/atlas.html">打开互动地图</a></li><li><a href="/stays.html">住在监狱：{len(STAY_SLUGS)} 处住宿</a></li>'
                  '<li><a href="/routes.html">推荐线路</a></li><li><a href="/stories.html">旅途与建筑</a></li>')
         chips_h = '换个方式逛'
     else:
@@ -673,6 +684,15 @@ def main():
             n += 1
     (ROOT / 'places.html').write_text(directory_html('zh', entries, manifest, hub_slugs), encoding='utf-8', newline='\n')
     (ROOT / 'en' / 'places.html').write_text(directory_html('en', entries, manifest, hub_slugs), encoding='utf-8', newline='\n')
+    # Drop pages of entries that were hidden, deleted or merged into a stay (slugs are pinned, so only removals happen).
+    keep_names = {f"{e['slug']}.html" for e in entries if not e['stay']}
+    pruned = 0
+    for base in (ROOT / 'places', ROOT / 'en' / 'places'):
+        if base.is_dir():
+            for p in base.glob('*.html'):
+                if p.name not in keep_names:
+                    p.unlink()
+                    pruned += 1
     # id -> zh path map for the atlas popup
     mapping = {str(e['id']): e['zh_path'] for e in entries}
     info = {str(e['id']): {
@@ -683,7 +703,7 @@ def main():
           'window.PLACE_PAGES = ' + json.dumps(mapping, ensure_ascii=False, indent=0) + ';\n'
           'window.PLACE_INFO = ' + json.dumps(info, ensure_ascii=False, indent=0) + ';\n')
     (ROOT / 'data' / 'place-pages.js').write_text(js, encoding='utf-8', newline='\n')
-    print(f'place pages={n}; directories=2; place map={len(mapping)}; country hubs={len(hub_slugs)}; city hubs={len({c["slug"] for c in city_by_id.values()})}')
+    print(f'place pages={n}; directories=2; place map={len(mapping)}; country hubs={len(hub_slugs)}; city hubs={len({c["slug"] for c in city_by_id.values()})}; pruned={pruned}')
 
 
 if __name__ == '__main__':

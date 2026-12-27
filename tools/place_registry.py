@@ -184,8 +184,13 @@ def build_registry(data):
         mid = m['id']
         en = atlas_en[str(mid)]
         stay_slug = STAY_SLUGS.get(mid)
+        pinned = str(m.get('slug') or '').strip()
         if stay_slug:
             slug = stay_slug
+        elif pinned and pinned not in used:
+            # Slugs are pinned on first edit / creation so an English rename never moves the URL.
+            slug = pinned
+            used.add(slug)
         else:
             base = slugify(en['name']) or f'place-{mid}'
             slug = base
@@ -238,6 +243,9 @@ def build_registry(data):
             'status': status,
             'image_url': (m.get('image') or '').strip(),
             'image_file': image_filename(m.get('image') or ''),
+            'image_credit_zh': str(m.get('imageCredit') or '').strip(),
+            'image_credit_en': str(m.get('imageCreditEn') or '').strip(),
+            'image_credit_url': str(m.get('imageCreditUrl') or '').strip(),
             'visit_checked': (en.get('visitChecked') or '').strip(),
             'visit_source': (en.get('visitSource') or '').strip(),
             'visit_source_label': (en.get('visitSourceLabel') or '').strip(),

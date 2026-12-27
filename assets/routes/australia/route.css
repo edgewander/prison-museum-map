@@ -1,6 +1,27 @@
+/*
+ * Shared template for every prison-themed travel route page.
+ * Load this file first; a route may add a small override sheet (e.g. russia/route.css).
+ *
+ * Markup contract (see docs/routes.md):
+ *   <body class="notebook au-route">            <- au-route switches on the template
+ *   <main class="shell route-main">
+ *     .article-top > h1 + .lead + .route-stats
+ *     figure.hero-photo
+ *     section.intro-copy          (optional details.heritage)
+ *     section.route-overview      (optional figure.itinerary-map + .route-steps)
+ *     article.city-section > .city-heading
+ *                             + (figure.route-photo | aside)   <- optional direct media
+ *                             + .day-list > section.day ...
+ *     section.planning / section.closing
+ *
+ * Layout rules are driven by what each section actually contains, so a route
+ * without a lead photo (photos inside days, like France) or with a map column
+ * (aside, like Russia) still fills the desktop grid without per-route fixes.
+ */
+
 .au-route{--route-ink:#28362c;--route-paper:#f7f5ef;--route-line:#d8d9cd;color:var(--route-ink);background:var(--route-paper)}
-.au-route .route-main{max-width:1080px;padding-bottom:72px}
-.au-route .article-top{padding:42px 0 24px;max-width:950px}
+.au-route .route-main{max-width:1200px;padding-bottom:72px;min-width:0}
+.au-route .article-top{padding:42px 0 24px;max-width:none}
 .au-route .article-top>a{font-size:.86rem;color:#596651}
 .au-route .eyebrow{letter-spacing:.13em;color:#596651;font-size:.78rem;margin:20px 0 10px}
 .au-route h1{font-size:clamp(2rem,4.7vw,3.8rem);letter-spacing:-.035em;line-height:1.16;margin:0 0 18px;font-weight:650;overflow-wrap:anywhere}
@@ -33,12 +54,15 @@
 .au-route .city-heading{grid-column:1/-1}
 .au-route .city-heading .eyebrow{margin-top:0}
 .au-route .city-heading h2{margin-bottom:0}
-.au-route .city-section>.route-photo{align-self:start}
+.au-route .city-section>.route-photo,.au-route .city-section>aside{align-self:start}
+.au-route .city-section>.route-photo img{max-height:560px;object-fit:contain;background:#e5e6db}
 .au-route .day-list{min-width:0}
 .au-route .day{border-bottom:1px solid var(--route-line);padding:0 0 16px;margin-bottom:20px}
 .au-route .day:last-child{border-bottom:0;margin-bottom:0}
 .au-route .day-list>.route-photo{margin:0 0 22px}
 .au-route .day-list>.route-photo img{max-height:360px;object-fit:contain;background:#e5e6db}
+.au-route .day figure.route-photo{margin:16px 0}
+.au-route .day figure.route-photo img{max-height:420px;object-fit:contain;background:#e5e6db}
 .au-route .booking{padding:10px 12px 10px 29px;background:#eeeee3;border-left:3px solid #86977c;font-size:.83rem;margin:12px 0 0;color:#475541}
 .au-route .booking a,.au-route .planning a,.au-route .intro-copy a{color:#34553c;text-decoration:underline;text-underline-offset:3px}
 .au-route .alternatives{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
@@ -48,12 +72,14 @@
 .au-route .planning h3{margin-top:24px}
 .au-route .closing{border-top:1px solid var(--route-line);padding-top:28px}
 .au-route a:focus-visible,.au-route summary:focus-visible{outline:2px solid #527b46;outline-offset:3px}
-@media(max-width:700px){.au-route .header-inner nav{flex-wrap:wrap;gap:8px}.au-route .article-top{padding:24px 0 16px}.au-route .route-stats{gap:10px 16px}.au-route .route-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.au-route .city-section{grid-template-columns:1fr;gap:16px;padding:26px 0;scroll-margin-top:130px}.au-route .city-heading{grid-column:auto}.au-route .city-section>.route-photo img{max-height:380px;object-fit:contain;background:#e5e6db}.au-route .alternatives{grid-template-columns:1fr}.au-route .intro-copy,.au-route .planning,.au-route .closing{margin:34px auto}.au-route .route-main{padding-bottom:32px}}
-@media(max-width:370px){.au-route .route-steps{grid-template-columns:1fr}.au-route .route-stats strong{font-size:1.2rem}}
+
 /* Route navigation must wrap independently of the global single-line nav. */
 .au-route .route-steps,.au-route .route-steps a{white-space:normal;min-width:0;overflow-wrap:anywhere}
 .au-route .route-main,.au-route .route-overview,.au-route .route-stats,.au-route .day-list,.au-route .city-section>*{min-width:0}
-@media(max-width:700px){.au-route .header-inner{grid-template-columns:minmax(0,1fr);}.au-route .brand{min-width:0;white-space:normal}.au-route .brand strong,.au-route .brand small{overflow-wrap:anywhere}.au-route .header-inner nav{grid-column:1;white-space:normal;min-width:0}.au-route .route-steps a{padding:12px}}
+
+/* A city section whose first block after the heading is the day list has no
+   direct media column (photos live inside days). Let the list use the full row. */
+.au-route .city-section>.city-heading+.day-list{grid-column:1/-1}
 
 /* Bilingual geographic itinerary overview; static and accessible without JS. */
 .itinerary-map{margin:1.5rem 0;padding:1rem;background:#f8f6f0;border:1px solid #d5d0c3;border-radius:6px}
@@ -67,3 +93,81 @@
 .map-key small{color:#665b51;white-space:nowrap}
 .itinerary-map figcaption{font-size:.77rem;line-height:1.6;margin-top:.8rem;color:#615b50}
 @media(max-width:680px){.itinerary-map-grid{grid-template-columns:1fr}.map-key{grid-template-columns:repeat(2,minmax(0,1fr))}.itinerary-map{padding:.75rem}.map-key li{font-size:.8rem}}
+
+/* ---------- Tablet: stack city sections before they get cramped ---------- */
+@media(max-width:860px){
+  .au-route .city-section{grid-template-columns:1fr;gap:16px;padding:26px 0;scroll-margin-top:130px}
+  .au-route .city-heading{grid-column:auto}
+  .au-route .city-section>.route-photo img{max-height:380px}
+  .au-route .alternatives{grid-template-columns:1fr}
+  .au-route .intro-copy,.au-route .planning,.au-route .closing{margin:34px auto}
+  .au-route .route-main{padding-bottom:32px}
+  .au-route .route-overview{margin:34px 0}
+}
+
+/* ---------- Phone ---------- */
+@media(max-width:700px){
+  .au-route .header-inner{grid-template-columns:minmax(0,1fr)}
+  .au-route .brand{min-width:0;white-space:normal}
+  .au-route .brand strong,.au-route .brand small{overflow-wrap:anywhere}
+  .au-route .header-inner nav{grid-column:1;white-space:normal;min-width:0;flex-wrap:wrap;gap:8px}
+  .au-route .article-top{padding:24px 0 16px}
+  .au-route .route-stats{gap:10px 16px}
+  .au-route .route-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .au-route .route-steps a{padding:12px}
+  .au-route .city-section>.route-photo img{max-height:380px;object-fit:contain;background:#e5e6db}
+  .au-route .day-list>.route-photo img{max-height:340px}
+  .au-route .route-main{padding-bottom:28px}
+}
+@media(max-width:370px){
+  .au-route .route-steps{grid-template-columns:1fr}
+  .au-route .route-stats strong{font-size:1.2rem}
+}
+
+/* ---------- Desktop: use the full 1200px canvas deliberately ---------- */
+@media(min-width:1024px){
+  /* Header block: let the title breathe across the canvas instead of a 950px strip. */
+  .au-route .article-top{padding:56px 0 30px}
+  .au-route .article-top h1{font-size:clamp(2.6rem,3.6vw,3.5rem);max-width:20ch;line-height:1.14}
+  .au-route .lead{font-size:1.16rem;max-width:68ch}
+  .au-route .route-stats{gap:14px 38px;padding-top:18px;margin-top:28px}
+
+  /* Hero: fill the column edge to edge with a consistent cinematic crop. */
+  .au-route .hero-photo{margin:2px 0 0}
+  .au-route .hero-photo img{width:100%;height:auto;max-height:620px;aspect-ratio:2/1;object-fit:cover;object-position:center;background:#e5e6db;border-radius:5px}
+  .au-route .hero-photo figcaption{margin-top:10px}
+
+  /* Long-form intro: two balanced reading columns (about 30-34 CJK characters each). */
+  .au-route .intro-copy{max-width:1120px;margin:52px auto 0;column-count:2;column-gap:56px}
+  .au-route .intro-copy h2{column-span:all;margin-bottom:22px}
+  .au-route .intro-copy p{break-inside:avoid;margin:0 0 1.05em}
+  .au-route .intro-copy>details{column-span:all;margin-top:10px}
+
+  /* Overview: wider map card and a denser step grid. */
+  .au-route .route-overview{margin:56px 0 52px}
+  .au-route .itinerary-map{padding:20px 22px;margin:0 0 20px}
+  .au-route .itinerary-map-grid{gap:24px}
+  .au-route .route-steps{gap:12px}
+  .au-route .route-steps a{padding:18px 20px}
+
+  /* City sections: media column + reading column, generous rhythm. */
+  .au-route .city-section{grid-template-columns:minmax(0,.94fr) minmax(0,1.36fr);gap:26px 48px;padding:46px 0}
+  .au-route .city-heading{margin-bottom:6px}
+  .au-route .city-heading h2{font-size:clamp(1.7rem,2.4vw,2.2rem)}
+  .au-route .city-section>.route-photo img{width:100%;object-fit:contain;max-height:600px;background:#e5e6db}
+
+  /* Sections without a direct media column: turn the day list into a two-column
+     magazine grid so the row stays full-width and readable. */
+  .au-route .city-section>.city-heading+.day-list{display:block;column-count:2;column-gap:52px}
+  .au-route .city-section>.city-heading+.day-list>.day{break-inside:avoid;margin:0 0 28px;padding:18px 0 0;border-bottom:0;border-top:1px solid var(--route-line)}
+  .au-route .city-section>.city-heading+.day-list>.day:last-child{margin-bottom:0}
+  .au-route .city-section>.city-heading+.day-list>.day>h3{margin-top:0}
+
+  /* Planning: two columns; wide blocks (alternatives cards) span both. */
+  .au-route .planning{max-width:1120px;margin:52px auto 0;column-count:2;column-gap:56px}
+  .au-route .planning>h2{column-span:all;margin-bottom:22px}
+  .au-route .planning>h3:first-of-type{margin-top:0}
+  .au-route .planning>*{break-inside:avoid}
+  .au-route .planning>.alternatives{column-span:all;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .au-route .closing{max-width:1120px;margin:44px auto 0;padding-top:24px}
+}
