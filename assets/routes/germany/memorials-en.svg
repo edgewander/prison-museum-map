@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" role="img" aria-labelledby="title desc">
+<title id="title">Germany · Concentration camp memorials</title>
+<desc id="desc">Sachsenhausen → Ravensbrück → Neuengamme → Bergen-Belsen → Buchenwald → Flossenbürg → Dachau</desc>
+<rect width="640" height="780" fill="#f8f6ef"/>
+<polygon points="486,158 498,201 483,223 503,253 516,298 512,327 533,380 510,389 496,380 482,396 444,412 425,433 386,451 396,476 401,511 428,532 458,568 439,606 420,617 428,672 423,686 406,669 381,666 343,681 296,678 289,700 262,677 246,681 189,656 178,674 133,673 140,613 167,556 90,540 65,518 68,482 58,463 64,406 55,318 87,318 100,286 113,209 103,181 114,163 158,159 168,177 204,136 192,104 189,57 229,68 263,55 264,87 318,107 317,137 371,121 401,98 461,131 486,158" fill="#dae4da" stroke="#90a99a" stroke-width="2"/>
+<polyline points="440,241 435,205 280,185 263,242 334,388 392,496 345,619" fill="none" stroke="#823d2d" stroke-width="3" stroke-dasharray="7 5"/>
+<g font-family="Arial,sans-serif" font-weight="bold" font-size="21" fill="#183c31">
+<g transform="translate(440 241)"><circle r="15" fill="#813d2e" stroke="white" stroke-width="2"/><text y="7" text-anchor="middle" fill="white" font-size="19">1</text><text x="22" y="7" text-anchor="start" stroke="#f8f6ef" stroke-width="4" paint-order="stroke">Sachsenhausen</text></g>
+<g transform="translate(435 205)"><circle r="15" fill="#813d2e" stroke="white" stroke-width="2"/><text y="7" text-anchor="middle" fill="white" font-size="19">2</text><text x="22" y="7" text-anchor="start" stroke="#f8f6ef" stroke-width="4" paint-order="stroke">Ravensbrück</text></g>
+<g transform="translate(280 185)"><circle r="15" fill="#813d2e" stroke="white" stroke-width="2"/><text y="7" text-anchor="middle" fill="white" font-size="19">3</text><text x="-22" y="7" text-anchor="end" stroke="#f8f6ef" stroke-width="4" paint-order="stroke">Neuengamme</text></g>
+<g transform="translate(263 242)"><circle r="15" fill="#813d2e" stroke="white" stroke-width="2"/><text y="7" text-anchor="middle" fill="white" font-size="19">4</text><text x="-22" y="7" text-anchor="end" stroke="#f8f6ef" stroke-width="4" paint-order="stroke">Bergen-Belsen</text></g>
+<g transform="translate(334 388)"><circle r="15" fill="#813d2e" stroke="white" stroke-width="2"/><text y="7" text-anchor="middle" fill="white" font-size="19">5</text><text x="22" y="7" text-anchor="start" stroke="#f8f6ef" stroke-width="4" paint-order="stroke">Buchenwald</text></g>
+<g transform="translate(392 496)"><circle r="15" fill="#813d2e" stroke="white" stroke-width="2"/><text y="7" text-anchor="middle" fill="white" font-size="19">6</text><text x="22" y="7" text-anchor="start" stroke="#f8f6ef" stroke-width="4" paint-order="stroke">Flossenbürg</text></g>
+<g transform="translate(345 619)"><circle r="15" fill="#813d2e" stroke="white" stroke-width="2"/><text y="7" text-anchor="middle" fill="white" font-size="19">7</text><text x="-22" y="7" text-anchor="end" stroke="#f8f6ef" stroke-width="4" paint-order="stroke">Dachau</text></g>
+<text x="35" y="52">N ↑</text></g>
+<g fill="#455e52" font-family="sans-serif" font-size="16"><text x="22" y="731">Suggested order only · Not a transport map</text><text x="22" y="756">Prison Planet · Natural Earth 1:110m</text></g></svg>
