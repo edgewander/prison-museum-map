@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "莫斯科索洛韦茨基石",
+      "en": "Solovetsky Stone",
+      "address": "Lubyanka Square, Moscow, Russia",
+      "desc": "1990年设立，纪念苏联政治迫害受害者。",
+      "descEn": "Installed in 1990 to commemorate victims of Soviet political repression.",
+      "source": "https://en.wikipedia.org/wiki/Solovetsky_Stone",
+      "lat": 55.759111,
+      "lng": 37.627556,
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "coordinate cross-check"
+      ]
+    },
+    {
+      "zh": "哀恸之墙",
+      "en": "Wall of Grief",
+      "address": "Academician Sakharov Avenue and Garden Ring, Moscow, Russia",
+      "desc": "纪念政治迫害受害者的青铜雕塑。",
+      "descEn": "Bronze memorial to victims of political repression.",
+      "source": "https://en.wikipedia.org/wiki/Wall_of_Grief",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ]
+    },
+    {
+      "zh": "顿斯科耶墓地",
+      "en": "Donskoye Cemetery memorials",
+      "address": "Moscow, Russia",
+      "desc": "政治迫害受害者集体墓葬及纪念碑。",
+      "descEn": "Mass graves and memorials to victims of political repression.",
+      "source": "https://donskoje1950-1953.de/en/exhibition/12-research-project-on-the-donskoye-cemetery/",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ]
+    },
+    {
+      "zh": "赤塔十二月党人博物馆",
+      "en": "Decembrists Museum, Chita",
+      "address": "3B Dekabristov Street, Chita, Russia",
+      "desc": "旧木结构教堂内展示十二月党人苦役与流放历史。",
+      "descEn": "Museum in a former wooden church interpreting Decembrist penal servitude and exile.",
+      "source": "https://www.culture.ru/institutes/11723/muzei-dekabristov-g-chity",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ],
+      "hours": "旅游资料列周二至周日10–18点，待馆方确认",
+      "visitSource": "https://discoverrussia.travel/things-to-do/decembrists-museum"
+    },
+    {
+      "zh": "沃尔孔斯基家族故居",
+      "en": "Volkonsky House Museum",
+      "address": "10 Volkonskogo Lane, Irkutsk, Russia",
+      "desc": "十二月党人流放生活纪念馆。",
+      "descEn": "House museum interpreting Decembrist exile.",
+      "source": "https://discoverrussia.travel/things-to-do/irkutsk-regional-decembrists-museum",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ]
+    },
+    {
+      "zh": "特鲁别茨科伊家族故居博物馆",
+      "en": "Trubetskoy House Museum",
+      "address": "64 Dzerzhinsky Street, Irkutsk, Russia",
+      "desc": "十二月党人家族纪念馆，建筑与原居住关系需进一步核实。",
+      "descEn": "Decembrist family museum; verify the building's precise relationship to the original residence.",
+      "source": "https://tmatic.travel/en/view/story/irkutsk-museum-of-decembrists_3nQlBur/en",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ]
+    },
+    {
+      "zh": "契诃夫《萨哈林岛》文学艺术博物馆",
+      "en": "Chekhov Sakhalin Island Book Museum",
+      "address": "104 Mira Avenue, Yuzhno-Sakhalinsk, Russia",
+      "desc": "1995年开放，以契诃夫1890年调查及著作为主题。",
+      "descEn": "Opened in 1995, dedicated to Chekhov's 1890 investigation and book.",
+      "source": "https://www.culture.ru/institutes/20940/literaturno-khudozhestvennyi-muzei-knigi-a-p-chekhova-ostrov-sakhalin",
+      "purpose": [
+        "museum"
+      ],
+      "status": "unverified",
+      "pending": [
+        "current access",
+        "individual photo licence",
+        "exact coordinates"
+      ]
+    }
+  ],
+  "remaining": [
+    "Navalny grave",
+    "Jewish Museum exhibition relevance",
+    "Akhmatova monument",
+    "Kadykchan",
+    "Yagodnoye"
+  ],
+  "note": "Irkutsk museum consists of two physically separate houses; record separately and link. Memorials and literary museums are not former prisons."
+}
