@@ -1,0 +1,30 @@
+
+.italy-route .route-main{max-width:1280px;width:calc(100% - 48px)}
+.italy-route .intro-copy{max-width:1120px}
+.italy-route .article-top h1{max-width:none}
+.italy-route .city-section{display:block;min-width:0}
+.italy-route .city-heading{margin-bottom:20px}
+.italy-route .city-heading p:last-child{color:#596651;margin:10px 0}
+.italy-route .day-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;align-items:start;min-width:0}
+.italy-route .day{min-width:0;margin:0;padding:0 0 18px}
+.italy-route .day:only-child{grid-column:1/-1}
+.italy-route .day:only-child .route-photo{float:left;width:46%;margin:0 24px 12px 0}
+.italy-route .day:only-child:after{content:"";display:block;clear:both}
+.italy-route .day p{line-height:1.75}
+.italy-route .route-photo img{width:100%;max-height:390px;object-fit:contain;background:#e5e6db}
+.italy-route .itinerary-map{margin:18px 0 25px}
+.italy-route .itinerary-map-grid{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.italy-route .itinerary-map img{max-height:650px;object-fit:contain}
+.italy-route .map-key{grid-template-columns:repeat(2,minmax(0,1fr))}
+.italy-route .italy-subnav{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.italy-route .italy-subnav a{border:1px solid var(--route-line);padding:8px 12px;text-decoration:none}
+.italy-route .italy-special{padding:32px 0;border-top:1px solid var(--route-line)}
+.italy-route .experiences{columns:2;column-gap:40px;padding-left:28px;line-height:1.9}
+.italy-route .planning{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.italy-route .planning div{padding:14px;border:1px solid var(--route-line)}
+.italy-route .planning dt{font-weight:bold}.italy-route .planning dd{margin:6px 0 0}
+@media(max-width:900px){.italy-route .route-main{width:calc(100% - 30px)}.italy-route .day-list,.italy-route .itinerary-map-grid,.italy-route .planning{grid-template-columns:1fr}.italy-route .day:only-child .route-photo{float:none;width:100%;margin:12px 0}.italy-route .experiences{columns:1}}
+@media(max-width:390px){.italy-route .map-key{grid-template-columns:1fr}}
+.italy-route .city-section>.city-heading+.day-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-count:auto;column-gap:40px}
+.italy-route .city-section>.city-heading+.day-list>.day{min-width:0;margin:0;padding:16px 0;border-top:0}
+@media(max-width:900px){.italy-route .city-section>.city-heading+.day-list{grid-template-columns:1fr}}

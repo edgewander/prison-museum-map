@@ -30,6 +30,7 @@ BASE_PAIRS = [
     ('/stays.html', '/en/stays.html'),
     ('/stories.html', '/en/stories.html'),
     ('/routes.html', '/en/routes.html'),
+    ('/routes/italy-15-days/', '/en/routes/italy-15-days/'),
     ('/routes/usa-prison-travel/', '/en/routes/usa-prison-travel/'),
     ('/routes/russia-prison-travel/', '/en/routes/russia-prison-travel/'),
     ('/routes/france-15-days/', '/en/routes/france-15-days/'),
@@ -117,3 +118,4 @@ def build():
 
 if __name__ == '__main__':
     build()
+

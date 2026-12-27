@@ -55,6 +55,7 @@ jobs:
           curl -fL --retry 3 https://unpkg.com/leaflet@1.9.4/dist/leaflet.css -o /tmp/map-leaflet.css
       - run: python tests/test_uk_route.py
       - run: python tests/test_australia_route.py
+      - run: python tests/test_italy_route.py
       - run: python tests/test_route_layout.py
       - run: python tests/test_cms.py
       - run: python tests/test_seo.py
@@ -66,3 +67,4 @@ jobs:
         with:
           name: atlas-responsive-screenshots
           path: screenshots/
+
