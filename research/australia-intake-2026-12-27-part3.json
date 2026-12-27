@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "source": "https://whc.unesco.org/en/list/1306/maps/",
+  "candidates": [
+    {
+      "en": "Darlington Probation Station",
+      "zh": "达灵顿囚犯缓刑站",
+      "lat": -42.581667,
+      "lng": 148.07,
+      "address": "Maria Island, Tasmania",
+      "desc": "囚犯缓刑站遗产",
+      "descEn": "Former convict probation station",
+      "coordinateType": "UNESCO property reference, not visitor entrance",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "source": "https://whc.unesco.org/en/list/1306"
+    },
+    {
+      "en": "Old Great North Road",
+      "zh": "大北路囚犯道路遗址",
+      "lat": -33.378333,
+      "lng": 150.994444,
+      "address": "Dharug National Park, NSW",
+      "desc": "1828—1835年囚犯筑路工程遗迹，保留石砌挡墙和排水设施。",
+      "descEn": "Surviving convict-built road works dating from 1828–1835, including retaining walls and drainage.",
+      "coordinateType": "UNESCO property reference, not visitor entrance",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "source": "https://whc.unesco.org/en/list/1306"
+    },
+    {
+      "en": "Old Government House and Domain",
+      "zh": "旧总督府及领地",
+      "lat": -33.809722,
+      "lng": 150.995,
+      "address": "Parramatta, NSW",
+      "desc": "殖民行政与囚犯劳动相关遗产，并非监狱。",
+      "descEn": "Colonial administration and convict labour heritage, not a prison.",
+      "coordinateType": "UNESCO property reference, not visitor entrance",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "source": "https://whc.unesco.org/en/list/1306"
+    },
+    {
+      "en": "Brickendon and Woolmers Estates",
+      "zh": "布里肯登与伍尔默斯庄园",
+      "lat": -41.625,
+      "lng": 147.141667,
+      "address": "Longford, Tasmania",
+      "desc": "两处相邻农庄，自1820年起发展农业，使用政府分配的囚犯劳动力。",
+      "descEn": "Two neighbouring agricultural estates developed from 1820 using assigned convict labour.",
+      "coordinateType": "UNESCO property reference, not visitor entrance",
+      "purpose": [
+        "heritage"
+      ],
+      "status": "unverified",
+      "pending": [
+        "visitor access and entrance",
+        "photo and licence"
+      ],
+      "source": "https://whc.unesco.org/en/list/1306"
+    }
+  ],
+  "pentridge": {
+    "name": "Pentridge former prison precinct",
+    "existingHotelId": 280,
+    "tourStatus": "closed",
+    "tourEnd": "2026-11-29",
+    "source": "https://pentridgeprisontours.com.au/",
+    "precinctSource": "https://pentridgecoburg.com.au/about-pentridge/",
+    "pending": [
+      "precinct coordinates",
+      "photo licence",
+      "public access boundaries"
+    ],
+    "instruction": "Do not advertise former guided tours. Retain hotel separately."
+  },
+  "parramatta": {
+    "status": "unverified",
+    "pending": [
+      "access",
+      "coordinates",
+      "photo"
+    ]
+  }
+}
