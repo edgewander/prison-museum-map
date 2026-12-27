@@ -703,6 +703,10 @@
   },
   "292": {
    "status": "unverified"
+  },
+  "295": {
+   "status": "exterior-only",
+   "checked": "2026-10-10"
   }
  }
 }
