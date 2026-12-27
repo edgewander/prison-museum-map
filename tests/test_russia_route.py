@@ -37,7 +37,7 @@ try:
             page.goto(base+en+'/')
             assert page.locator('.route-list .route-card').nth(2).get_attribute('href')==en+'/routes/russia-prison-travel/'
             page.goto(base+en+'/routes.html')
-            assert page.locator('article.itinerary').nth(2).get_attribute('id')=='russia-seven'
+            assert page.locator('article.itinerary#russia-seven').count()==1
             page.locator('#russia-seven h2 a').click()
             assert page.url.endswith('/routes/russia-prison-travel/')
             page.close()

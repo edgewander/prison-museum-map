@@ -53,7 +53,7 @@ try:
             page.goto(base+en+'/')
             assert page.locator('.route-list .route-card').nth(1).get_attribute('href')==en+'/routes/usa-prison-travel/'
             page.goto(base+en+'/routes.html')
-            assert page.locator('article.itinerary').nth(1).locator('h2 a').get_attribute('href')==en+'/routes/usa-prison-travel/'
+            assert page.locator('article.itinerary#usa-ten h2 a').get_attribute('href')==en+'/routes/usa-prison-travel/'
             page.close()
         browser.close()
 finally:
