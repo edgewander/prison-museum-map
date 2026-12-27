@@ -30,6 +30,20 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/atlas.html"/>
 </url>
 <url>
+<loc>https://map.prison-art.cn/architecture.html</loc>
+<lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/architecture.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/architecture.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/architecture.html"/>
+</url>
+<url>
+<loc>https://map.prison-art.cn/en/architecture.html</loc>
+<lastmod>2026-12-27</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/architecture.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/architecture.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/architecture.html"/>
+</url>
+<url>
 <loc>https://map.prison-art.cn/stays.html</loc>
 <lastmod>2026-12-27</lastmod>
 <xhtml:link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/stays.html"/>
