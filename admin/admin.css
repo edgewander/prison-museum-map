@@ -143,10 +143,18 @@ input:focus, select:focus, textarea:focus, .btn:focus-visible, button:focus-visi
 }
 .editor-head {
   position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; gap: 10px;
-  align-items: flex-start; padding: 12px 16px; background: var(--card); border-bottom: 1px solid var(--line);
+  flex-wrap: wrap; align-items: flex-start; padding: 12px 16px; background: var(--card); border-bottom: 1px solid var(--line);
 }
 .editor-head h2 { margin: 0; font-size: 18px; }
 .editor-head-actions { display: flex; gap: 8px; }
+.ed-status {
+  flex: 1 0 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line);
+  font-size: 13.5px; line-height: 1.45; overflow-wrap: anywhere;
+}
+.ed-status.ok { border-color: var(--ok); color: var(--ok); }
+.ed-status.err { border-color: var(--bad); color: var(--bad); }
+.ed-status.busy { border-color: var(--warn); color: var(--warn); }
+.ed-status a { color: var(--accent); }
 .editor-body { padding: 14px 16px 24px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .editor-foot {
   padding: 10px 16px 16px; border-top: 1px solid var(--line); display: flex; justify-content: space-between;

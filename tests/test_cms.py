@@ -195,6 +195,37 @@ def test_update_validation(tmp):
     print('PASS validation rejects bad coordinates, regions, empty English fields, unknown status/tags, missing uploads')
 
 
+def test_date_normalization_and_upload_ref(tmp):
+    """Regression for Niš Fortress: loose dates like 2026-9-29 must not reject a save."""
+    import cms_apply
+    root, data = fresh(tmp)
+    raw = S.RAW_BASE
+    (root / 'cms-1-999.jpg').write_bytes(b'jpeg')
+    res = run(root, data, [{
+        'op': 'update', 'id': 1,
+        'zh': {'verifiedAt': '2026.9.1', 'image': raw + 'cms-1-999.jpg', 'imageCredit': '作者自摄'},
+        'en': {'visitChecked': '2026/9/5'},
+        'enrich': {'status': 'exterior-only', 'checked': '2026-9-29'},
+    }])
+    assert res['ok']
+    m = read_atlas_json(root)[0]
+    assert m['verifiedAt'] == '2026-09-01' and m['image'] == raw + 'cms-1-999.jpg' and m['imageCredit'] == '作者自摄'
+    assert S.load_atlas_en(root)['1']['visitChecked'] == '2026-09-05'
+    assert S.load_enrich(root)['places']['1']['checked'] == '2026-09-29'
+    cat = json.loads((root / 'data/cms-catalogue.json').read_text(encoding='utf-8'))
+    entry = next(e for e in cat['entries'] if e['id'] == 1)
+    assert entry['zh']['image'] == raw + 'cms-1-999.jpg' and entry['enrich']['checked'] == '2026-09-29'
+    # impossible dates and non-date strings still fail with a clear field label
+    for bad, needle in [('2026-02-30', '核对日期'), ('2026-13-01', '核对日期'), ('2026-9-xx', '核对日期')]:
+        try:
+            run(root, {'museums': read_atlas_json(root), 'en': S.load_atlas_en(root)},
+                [{'op': 'update', 'id': 1, 'enrich': {'checked': bad}}])
+            raise AssertionError('expected CmsError for ' + bad)
+        except cms_apply.CmsError as exc:
+            assert needle in str(exc), (bad, str(exc))
+    print('PASS loose dates canonicalised; invalid dates rejected with clear label; upload ref exported')
+
+
 def test_create_move_and_restore(tmp):
     root, data = fresh(tmp)
     res = run(root, data, [
@@ -355,8 +386,8 @@ def test_worker_orphan_cleanup(tmp):
 def main():
     with tempfile.TemporaryDirectory() as tmp:
         for fn in (test_roundtrip_and_idempotency, test_update_fields_and_categories, test_update_validation,
-                   test_create_move_and_restore, test_stay_guards, test_gallery_reorder_and_counts, test_rollback,
-                   test_upload_pruning, test_worker_orphan_cleanup):
+                   test_date_normalization_and_upload_ref, test_create_move_and_restore, test_stay_guards,
+                   test_gallery_reorder_and_counts, test_rollback, test_upload_pruning, test_worker_orphan_cleanup):
             fn(tmp)
     print('CMS tests: all passed')
 
