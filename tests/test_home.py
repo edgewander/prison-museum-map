@@ -19,8 +19,8 @@ EDITIONS = {
         'lang': 'zh-CN',
         'headline': '监狱，可以这么玩。',
         'labels': ['监狱的另一面', '世界监狱建筑演变史', '透过监狱看世界', '博物馆与文化空间', '住在监狱',
-                   '吃在监狱', '消失的监狱', '游记',
-                   '世界监狱博物馆地图', '监狱文创&纪念品'],
+                   '吃在监狱', '消失的监狱',
+                   '世界监狱博物馆地图', '游记', '监狱文创&纪念品'],
         'switch': '/en/',
         'tag': 'zh',
     },
@@ -29,14 +29,14 @@ EDITIONS = {
         'headline': 'Prisons, can be this fun.',
         'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Through Prisons, Discover the World',
                    'Museums & cultural spaces', 'Staying in prison', 'Eating in prison', 'Vanished prisons',
-                   'Stories', 'World prison museums map',
+                   'World prison museums map', 'Stories',
                    'Prison creative goods & souvenirs'],
         'switch': '/',
         'tag': 'en',
     },
 }
 SECTION_IDS = ['discover', 'architecture', 'routes', 'museums', 'stay', 'eat', 'heritage',
-               'stories', 'map', 'merch']
+               'map', 'stories', 'merch']
 # All 17 archived PRISON ART essays now live at standalone /essays/<slug>.html pages.
 ESSAY_LINKS = {
     'heritage': ['holmesburg-prison', 'pudu-prison-mural', 'yinmatang-prison'],
@@ -141,15 +141,19 @@ with sync_playwright() as pw:
             assert section_ids.index('museums') == 3
             assert section_ids.index('stay') == 4 and section_ids.index('eat') == 5, 'stays and food must follow museums'
             assert section_ids.index('heritage') == 6, 'vanished prisons must be the seventh section'
-            assert section_ids.index('stories') == 7, 'stories must be the eighth section'
-            assert section_ids.index('map') == 8, 'map must be the ninth section'
+            assert section_ids.index('map') == 7, 'map must be above stories'
+            assert section_ids.index('stories') == 8, 'stories must follow the map'
             assert section_ids.index('merch') == 9, 'creative goods must be the final section'
             assert 'reimagined' not in section_ids and page.locator('#reimagined').count() == 0
             expected_map = '世界监狱博物馆地图' if spec['lang'] == 'zh-CN' else 'World prison museums map'
             assert page.locator('#map-title').inner_text() == expected_map, 'map title must name prison museums'
             assert '世界监狱地图' not in page.locator('main').inner_text(), 'short map title still present'
             assert '寻找历史上的监狱' not in page.locator('main').inner_text(), 'old heritage title still present'
-            assert page.locator('footer a[href="/essays/prison-pruno.html"]').count() == 1, 'prison brew essay missing'
+            assert page.locator('footer a[href="/essays/prison-pruno.html"]').count() == 0, 'prison brew essay should be removed from footer'
+            if width == 1440:
+                wrap_w = page.locator('.stay-eat-wrap').evaluate('(el)=>el.getBoundingClientRect().width')
+                col_w = page.locator('#stay').evaluate('(el)=>el.getBoundingClientRect().width')
+                assert col_w >= (wrap_w - 28) / 2 - 2, ('stay/eat column too narrow', wrap_w, col_w)
             assert page.locator('#routes .route-list .route-card').count() == 6
             assert page.locator('#routes .side-box').count() == 2
             assert page.locator('#routes .side-list li').count() == 10
@@ -267,6 +271,9 @@ with sync_playwright() as pw:
             page.keyboard.press('Escape')
             assert page.locator('#merch-panel').is_hidden(), 'merch panel did not close'
             footer_text = page.locator('footer').inner_text()
+            for noise in ('监狱私酿，走一个？', '半山芭旧大门与牛角包', '舌尖上的监狱', '全部地点目录', '狱望 · PRISON ART',
+                          '以上是主题行程建议', 'Prison hooch, anyone?', 'All 364 places', 'Suggested durations are editorial estimates'):
+                assert noise not in footer_text, ('footer noise still present', noise)
             if spec['lang'] == 'zh-CN':
                 assert '狱望发起的监狱主题旅行项目。' in footer_text
                 assert '一个由狱望 PRISON ART 发起' not in footer_text
@@ -306,6 +313,7 @@ with sync_playwright() as pw:
             clip_before = gone.evaluate('(el)=>getComputedStyle(el).getPropertyValue("--gone").trim()')
             assert clip_before == '56%', clip_before
             rng = page.locator('#heritage .gone-range')
+            assert rng.evaluate('(el)=>getComputedStyle(el).touchAction') == 'none', 'touch drag must not scroll the page'
             assert rng.input_value() == '56'
             rng.focus()
             page.keyboard.press('ArrowLeft')
@@ -322,6 +330,9 @@ with sync_playwright() as pw:
                            'PRISON ART essays', 'Original Chinese ↗', 'Read the essay', 'Read the full', 'All first-hand', 'All stays'):
                 assert banned not in main_text, (page_name, 'low-end label still present', banned)
             # Explanatory one-liners under section titles are removed site-wide (editorial sections).
+            assert page.locator('#routes .route-card p').count() == 0, (page_name, 'route card description should be removed')
+            assert page.locator('#routes .side-list small').count() == 0, (page_name, 'side-list description should be removed')
+            assert page.locator('#heritage .gone-copy > p:not(.eyebrow):not(.gone-credit):not(.gone-hint)').count() == 0, (page_name, 'Pudu explanatory paragraph should be removed')
             for sec in ('discover', 'museums', 'stay', 'eat', 'routes', 'heritage', 'stories'):
                 assert page.locator(f'#{sec} .section-head > p').count() == 0, (page_name, sec, 'explanatory standfirst still present')
             if spec['lang'] == 'zh-CN':
