@@ -51,10 +51,11 @@ try:
                 page.close()
             page=browser.new_page(viewport={'width':390,'height':900})
             page.goto(base+en+'/')
-            assert page.locator('.route-notes .brief .card-meta a').first.get_attribute('href')==en+'/routes/usa-prison-travel/'
+            assert page.locator('.route-notes .brief .card-meta a').nth(1).get_attribute('href')==en+'/routes/usa-prison-travel/'
             page.goto(base+en+'/routes.html')
-            assert page.locator('article.itinerary').first.locator('h2 a').get_attribute('href')==en+'/routes/usa-prison-travel/'
+            assert page.locator('article.itinerary').nth(1).locator('h2 a').get_attribute('href')==en+'/routes/usa-prison-travel/'
             page.close()
         browser.close()
 finally:
     server.shutdown()
+
