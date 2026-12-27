@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "candidates": [
+    {
+      "zh": "什鲁斯伯里监狱",
+      "en": "Shrewsbury Prison",
+      "lat": 52.7118,
+      "lng": -2.748,
+      "address": "The Dana, Shrewsbury SY1 2HP",
+      "desc": "1793年启用的监狱，2013年关闭，现为公众参观场所。",
+      "descEn": "A prison established in 1793 and closed in 2013, now a visitor attraction.",
+      "hours": "每日10–17点，12月25及26日关闭",
+      "travel": "Daily 10am–5pm; closed 25–26 December.",
+      "source": "https://www.shrewsburyprison.com/contact/",
+      "photoCandidate": "https://commons.wikimedia.org/wiki/File:Shrewsbury_Prison_main_entrance.jpg",
+      "photoAuthor": "Mark Evison",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "confirm individual photo licence",
+        "final duplicate check before publishing"
+      ]
+    },
+    {
+      "zh": "利物浦布赖德韦尔酒馆",
+      "en": "The Bridewell Pub",
+      "lat": 53.40204,
+      "lng": -2.98472,
+      "address": "1 Campbell Square, Liverpool L1 5FB",
+      "desc": "19世纪40年代警察拘留所改造的酒馆，保留牢门，牢房成为座席。不同于现有住宿条目。",
+      "descEn": "A pub converted from an 1840s police lock-up, retaining cell doors and seating inside former cells.",
+      "hours": "每日12点至午夜，散客先到先得，不供应餐食",
+      "travel": "Daily noon–midnight; walk-in seating only; no food served.",
+      "source": "https://thebridewellpub.co.uk/",
+      "photoCandidate": "https://commons.wikimedia.org/wiki/Category:Bridewell,_Campbell_Square,_Liverpool",
+      "purpose": [
+        "eat",
+        "heritage"
+      ],
+      "pending": [
+        "confirm individual photo licence",
+        "final duplicate check before publishing"
+      ]
+    },
+    {
+      "zh": "约翰·霍华德雕像",
+      "en": "Statue of John Howard",
+      "lat": 52.1355,
+      "lng": -0.4664,
+      "address": "St Paul's Square, Bedford MK40 1AN",
+      "desc": "1894年建立，由Alfred Gilbert设计，纪念监狱改革家约翰·霍华德。一级保护建筑名录收录。",
+      "descEn": "An 1894 statue by Alfred Gilbert commemorating prison reformer John Howard; Grade I listed.",
+      "hours": "公共广场室外纪念物",
+      "travel": "Outdoor monument in a public square.",
+      "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321437",
+      "purpose": [
+        "heritage"
+      ],
+      "pending": [
+        "confirm individual photo licence",
+        "final duplicate check before publishing"
+      ]
+    }
+  ],
+  "remaining": [
+    "Belfast former courthouse",
+    "John Bunyan Museum"
+  ]
+}
