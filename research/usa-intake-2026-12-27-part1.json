@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-27",
+  "publish": false,
+  "baseline": {
+    "count": 49,
+    "ids": "211–259"
+  },
+  "candidates": [
+    {
+      "zh": "伯灵顿县监狱博物馆",
+      "en": "Burlington County Prison Museum",
+      "address": "128 High Street, Mount Holly, NJ",
+      "desc": "1811年建成，Robert Mills设计，使用至1965年。",
+      "descEn": "Designed by Robert Mills, completed in 1811 and used until 1965.",
+      "hours": "周四至周六10–16点，周日12–16点；成人5美元。",
+      "travel": "Thursday–Saturday 10am–4pm, Sunday noon–4pm; adults $5.",
+      "source": "https://www.burlingtoncountynj.gov/956/Prison-Museum",
+      "status": "specific-days",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "内华达州立监狱",
+      "en": "Nevada State Prison",
+      "address": "3301 Warm Springs Ct, Carson City, NV",
+      "desc": "2012年关闭，现有历史导览、博物馆、商店及特色活动。",
+      "descEn": "Closed in 2012; now offers historic tours, museum, shop and special events.",
+      "hours": "通常5–10月周六，90分钟导览，建议提前购票。",
+      "travel": "Generally Saturdays May–October; 90-minute guided tours, advance tickets recommended.",
+      "source": "https://nevadastateprison.org/pages/visit",
+      "status": "specific-days",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "福尔瑟姆监狱博物馆",
+      "en": "Folsom Prison Museum",
+      "address": "312 3rd Street, Represa, CA",
+      "desc": "现役监狱警戒区外的博物馆，2026年7月25日重新开放，展出Johnny Cash纪念物及囚犯手工艺。",
+      "descEn": "Museum outside the secure perimeter of an active prison, reopened July 25, 2026; displays Johnny Cash memorabilia and prisoner-made artifacts.",
+      "hours": "周六日10–16点，2美元，12岁以下免费。旧网站另列周一，采用新官网周末安排。",
+      "travel": "Saturday–Sunday 10am–4pm, $2, under 12 free. Legacy site lists Monday too; use current site schedule.",
+      "source": "https://www.fspmuseum.org/public/",
+      "status": "specific-days",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "老蒙大拿监狱博物馆",
+      "en": "Old Montana Prison Complex",
+      "address": "1106 Main St, Deer Lodge, MT",
+      "desc": "旧监狱博物馆综合体。",
+      "descEn": "Former prison museum complex.",
+      "hours": "冬季关闭，2027年3月12日恢复开放，成人综合票20美元。",
+      "travel": "Winter closure; reopening March 12, 2027; adult combined admission $20.",
+      "source": "https://www.pcmaf.org/plan-your-visit",
+      "status": "closed",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    },
+    {
+      "zh": "特拉基旧监狱博物馆",
+      "en": "Old Truckee Jail Museum",
+      "address": "10142 Jibboom Street, Truckee, CA",
+      "desc": "1875至1964年使用的石砌监狱。",
+      "descEn": "Stone jail used from 1875 to 1964.",
+      "hours": "阵亡将士纪念日至劳动节期间通常周末10–13点，取决于志愿者；私人导览预约。",
+      "travel": "Generally weekends 10am–1pm Memorial Day to Labor Day, subject to volunteer availability; private tours by appointment.",
+      "source": "https://www.truckeehistory.org/old-truckee-jail-museum.html",
+      "status": "specific-days",
+      "purpose": [
+        "museum",
+        "heritage"
+      ],
+      "pending": [
+        "coordinates",
+        "individual photo licence"
+      ]
+    }
+  ],
+  "additionalSources": [
+    "https://www.cdcr.ca.gov/insidecdcr/2026/07/27/history-on-display-folsom-prison-big-house-museum-re-opens/",
+    "https://nevadastateprison.org/pages/day-tours"
+  ],
+  "duplicate": {
+    "id": 223,
+    "en": "Wyoming Frontier Prison",
+    "note": "Distinct from Wyoming Territorial Prison, Laramie"
+  },
+  "remaining": [
+    "Daviess County Rotary Jail",
+    "Brushy Mountain",
+    "Wyoming Territorial Prison",
+    "Walnut Street Jail site",
+    "New Mexico Old Main",
+    "Gleeson Jail",
+    "Fort Smith",
+    "Oregon Film Museum",
+    "Fort Walla Walla",
+    "Liberty Jail",
+    "Lansing",
+    "Old Charleston Jail",
+    "Legacy Museum",
+    "Japanese American incarceration sites",
+    "prison accommodation",
+    "prison art exhibitions"
+  ]
+}
