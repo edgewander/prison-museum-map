@@ -34,6 +34,48 @@ def img_src(file):
     return '/' + '/'.join(urllib.parse.quote(seg, safe='-_.~') for seg in str(file).lstrip('/').split('/'))
 
 
+OPT_MAP = {
+    'rodeo-hero.webp': 'rodeo-hero-opt.webp',
+    'cebu-jail.webp': 'cebu-jail-opt.webp',
+    '泰国女子监狱按摩.jpg': 'chiang-mai-massage-opt.webp',
+    '4. 牛津马尔梅森监狱（Malmaison Oxford）.webp': 'malmaison-oxford-opt.webp',
+    'assets/heritage/pudu-2011.jpg': 'assets/heritage/pudu-2011.webp',
+}
+SMALL_IDS = {25,26,34,55,119,120,173,174,183,226,233,263,296}
+
+
+def thumb_src(file, place_id):
+    if file:
+        key = str(file).lstrip('/')
+        if key in OPT_MAP:
+            return '/' + OPT_MAP[key]
+    if place_id is not None:
+        pid = str(place_id)
+        return '/assets/places/' + pid + ('-sm.webp' if int(pid) in SMALL_IDS else '.webp')
+    return img_src(file)
+
+
+OPT_DIMS = {
+    'rodeo-hero-opt.webp': (1200, 816),
+    'cebu-jail-opt.webp': (1080, 590),
+    'chiang-mai-massage-opt.webp': (600, 419),
+    'malmaison-oxford-opt.webp': (1200, 812),
+    'assets/heritage/pudu-2011.webp': (900, 600),
+}
+PLACE_IMAGES = json.loads((ROOT / 'data' / 'place-images.json').read_text(encoding='utf-8')) \
+    if (ROOT / 'data' / 'place-images.json').exists() else {}
+
+
+def img_dims(file, place_id):
+    if file and str(file).lstrip('/') in OPT_DIMS:
+        w, h = OPT_DIMS[str(file).lstrip('/')]
+    elif place_id is not None and str(place_id) in PLACE_IMAGES:
+        w, h = PLACE_IMAGES[str(place_id)]
+    else:
+        return ''
+    return f' width="{w}" height="{h}"'
+
+
 def localize_href(href, en):
     if not href or re.match(r'^(https?:|mailto:|tel:|#|//)', href):
         return href
@@ -70,7 +112,7 @@ def render_cards(shared, key, en=False, pages=None):
         detail = ('/en' + path if en and path else path) if path else ''
         photo = ''
         if item.get('image'):
-            img = f'<img class="brief-photo" src="{img_src(item["image"])}" alt="{esc(item.get("title"))}" loading="lazy" decoding="async">'
+            img = f'<img class="brief-photo" src="{thumb_src(item["image"], item.get("placeId"))}" alt="{esc(item.get("title"))}"{img_dims(item.get("image"), item.get("placeId"))} loading="lazy" decoding="async">'
             photo = (f'<a class="brief-detail" href="{esc(detail)}" tabindex="-1" aria-hidden="true">{img}</a>'
                      if detail else img)
         title_html = f'<a href="{esc(detail)}">{esc(item.get("title"))}</a>' if detail else esc(item.get("title"))
@@ -107,7 +149,7 @@ def render_gallery(shared, key, limit, exclude, en, pages, info):
         href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
         span = country + (' · ' + hint if hint else '')
         out.append(f'<a class="photo-card" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}" data-tags="{esc(" ".join(tags))}" data-shared-sections="{esc(",".join(tags))}">'
-                   f'<img src="{img_src(item["image"])}" alt="{esc(name)}" loading="lazy" decoding="async">'
+                   f'<img src="{thumb_src(item["image"], item.get("placeId"))}" alt="{esc(name)}"{img_dims(item.get("image"), item.get("placeId"))} loading="lazy" decoding="async">'
                    f'<strong>{esc(name)}</strong><span>{esc(span)}</span></a>')
     return ''.join(out)
 
@@ -123,7 +165,7 @@ def render_featured(shared, en, pages, info):
         href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
         big = ' exp-card-big' if idx < 2 else ''
         out.append(f'<a class="exp-card{big}" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}">'
-                   f'<span class="exp-media"><img src="{img_src(item.get("image"))}" alt="{esc(title)}" loading="lazy" decoding="async"></span>'
+                   f'<span class="exp-media"><img src="{thumb_src(item.get("image"), item.get("placeId"))}" alt="{esc(title)}"{img_dims(item.get("image"), item.get("placeId"))} loading="lazy" decoding="async"></span>'
                    f'<span class="exp-body"><span class="exp-where">{esc(where)}</span>'
                    f'<strong>{esc(title)}</strong></span></a>')
     return ''.join(out)

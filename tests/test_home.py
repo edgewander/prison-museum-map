@@ -117,6 +117,19 @@ with sync_playwright() as pw:
             assert page.locator('.hero-slider img').count() == 3
             assert page.locator('.slider-dots button').count() == 3
             assert page.locator('.hero-slider img.on').count() == 1
+            # Load performance: preloaded high-priority LCP hero, lazy secondary slides,
+            # explicit dimensions on every image, and deferred iframe initialization.
+            assert page.locator('link[rel="preload"][as="image"][fetchpriority="high"]').count() == 1
+            assert 'rodeo-hero-opt.webp' in page.locator('link[rel="preload"][as="image"]').get_attribute('href')
+            assert page.locator('.hero-slider img.on').get_attribute('fetchpriority') == 'high'
+            assert page.locator('.hero-slider img:not(.on)').evaluate_all('(els)=>els.every(e=>e.loading==="lazy")')
+            assert page.locator('main img:not([width]):not([height])').count() == 0
+            for fid in ('architecture-map', 'map-preview'):
+                assert page.locator('#' + fid).get_attribute('data-src'), (fid, 'deferred iframe src missing')
+                assert not page.locator('#' + fid).get_attribute('src'), (fid, 'iframe should not load on initial paint')
+            assert page.locator('main img').evaluate_all(
+                '(els)=>els.every(e=>/\\.webp($|\\?)/i.test(e.getAttribute("src")||""))'), \
+                'homepage thumbnails should all be WebP'
             assert page.locator('.hero-actions').count() == 0, 'hero CTA should be removed'
             first_caption = page.locator('#slide-place').inner_text()
             slide_link = page.locator('#hero-link')
@@ -126,7 +139,7 @@ with sync_playwright() as pw:
             page.locator('.slider-dots button').nth(1).click()
             assert page.locator('#slide-place').inner_text() != first_caption, 'slideshow caption did not change'
             assert slide_link.get_attribute('href') == '/essays/cebu-prison-dancing.html', 'slide 2 should open the story'
-            assert page.locator('.hero-slider img.on').get_attribute('src').lstrip('/') == 'cebu-jail.webp'
+            assert page.locator('.hero-slider img.on').get_attribute('src').lstrip('/') == 'cebu-jail-opt.webp'
             page.locator('.slider-dots button').nth(0).click()
             assert slide_link.get_attribute('href') == ('/places/angola-prison-rodeo.html' if spec['lang'] == 'zh-CN' else '/en/places/angola-prison-rodeo.html')
 

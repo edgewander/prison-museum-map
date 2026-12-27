@@ -45,6 +45,28 @@
     return path;
   }
 
+  // 首页展示优化：优先复用已有 WebP 缩略图与按展示尺寸生成的优化版。
+  var OPT_MAP = {
+    'rodeo-hero.webp': 'rodeo-hero-opt.webp',
+    'cebu-jail.webp': 'cebu-jail-opt.webp',
+    '泰国女子监狱按摩.jpg': 'chiang-mai-massage-opt.webp',
+    '4. 牛津马尔梅森监狱（Malmaison Oxford）.webp': 'malmaison-oxford-opt.webp',
+    'assets/heritage/pudu-2011.jpg': 'assets/heritage/pudu-2011.webp'
+  };
+  var SMALL_IDS = {25:1,26:1,34:1,55:1,119:1,120:1,173:1,174:1,183:1,226:1,233:1,263:1,296:1};
+  function thumbSrc(file, placeId) {
+    if (file) {
+      var key = String(file).replace(/^\/+/, '');
+      if (OPT_MAP[key]) return '/' + OPT_MAP[key];
+    }
+    if (placeId != null) {
+      var id = String(placeId);
+      if (SMALL_IDS[id]) return '/assets/places/' + id + '-sm.webp';
+      return '/assets/places/' + id + '.webp';
+    }
+    return imgSrc(file);
+  }
+
   function placeHref(id) {
     var p = (window.PLACE_PAGES || {})[String(id)];
     if (!p) return (en ? '/en/atlas.html?museum=' : '/atlas.html?museum=') + id;
@@ -80,8 +102,8 @@
       var detail = item.placeId != null ? placeHref(item.placeId) : '';
       var photo = item.image
         ? (detail
-          ? '<a class="brief-detail" href="' + detail + '" tabindex="-1" aria-hidden="true"><img class="brief-photo" src="' + imgSrc(item.image) + '" alt="' + item.title + '" loading="lazy" decoding="async"></a>'
-          : '<img class="brief-photo" src="' + imgSrc(item.image) + '" alt="' + item.title + '" loading="lazy" decoding="async">')
+          ? '<a class="brief-detail" href="' + detail + '" tabindex="-1" aria-hidden="true"><img class="brief-photo" src="' + thumbSrc(item.image, item.placeId) + '" alt="' + item.title + '" loading="lazy" decoding="async"></a>'
+          : '<img class="brief-photo" src="' + thumbSrc(item.image, item.placeId) + '" alt="' + item.title + '" loading="lazy" decoding="async">')
         : '';
       return '<article class="brief" data-shared-id="' + id + '" data-shared-sections="' + tags.join(',') + '">'
         + photo
@@ -101,7 +123,7 @@
       var title = en ? item.en : item.zh;
       var big = idx < 2 ? ' exp-card-big' : '';
       return '<a class="exp-card' + big + '" href="' + placeHref(item.placeId) + '" data-place-id="' + item.placeId + '" data-shared-id="' + item.placeId + '">'
-        + '<span class="exp-media"><img src="' + imgSrc(item.image) + '" alt="' + title + '" loading="lazy" decoding="async"></span>'
+        + '<span class="exp-media"><img src="' + thumbSrc(item.image, item.placeId) + '" alt="' + title + '" loading="lazy" decoding="async"></span>'
         + '<span class="exp-body"><span class="exp-where">' + where + '</span>'
         + '<strong>' + title + '</strong></span></a>';
     }).join('');
@@ -116,7 +138,7 @@
     var tags = itemTags(item);
     return '<a class="photo-card" href="' + placeHref(pid) + '"'
       + ' data-place-id="' + pid + '" data-shared-id="' + pid + '" data-tags="' + tags.join(' ') + '" data-shared-sections="' + tags.join(',') + '">'
-      + '<img src="' + imgSrc(item.image) + '" alt="' + name + '" loading="lazy" decoding="async">'
+      + '<img src="' + thumbSrc(item.image, pid) + '" alt="' + name + '" loading="lazy" decoding="async">'
       + '<strong>' + name + '</strong>'
       + '<span>' + country + (hint ? ' · ' + hint : '') + '</span>'
       + tagHtml(tags, key)

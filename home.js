@@ -34,8 +34,15 @@ window.addEventListener('pageshow',()=>setMapActive(false));
   ];
   var link=document.getElementById('hero-link');
   var i=0, timer=null;
+  function warm(el){
+    if(!el) return;
+    if(el.loading==='lazy') el.loading='eager';
+    if(el.decode) el.decode().catch(function(){});
+  }
   function show(n){
     i=(n+imgs.length)%imgs.length;
+    warm(imgs[i]);
+    warm(imgs[(i+1)%imgs.length]);
     imgs.forEach(function(el,k){el.classList.toggle('on',k===i)});
     dots.forEach(function(el,k){el.classList.toggle('on',k===i)});
     if(place) place.textContent=captions[i][0];
