@@ -42,3 +42,10 @@ main{max-width:1600px;padding:17px 26px 40px}.eyebrow{font-size:10px}h1{font-siz
 #to.decade::-moz-range-track{background:linear-gradient(to right,var(--track) 0%,var(--track) var(--window),var(--accent) var(--window),var(--accent) calc(var(--window) + var(--span)),var(--track) calc(var(--window) + var(--span)),var(--track) 100%)}
 
 header .brand{text-decoration:none}header .brand:hover{text-decoration:underline} header .brand:focus-visible{outline-color:#fffdf6}
+
+/* Homepage mode: the fully interactive map and controls, without duplicate page headings or gallery. */
+html.architecture-embed,html.architecture-embed body{margin:0;overflow:hidden;background:transparent}
+.architecture-embed header,.architecture-embed main>#kicker,.architecture-embed main>#title,.architecture-embed main>#intro,.architecture-embed .galleryhead,.architecture-embed #cards,.architecture-embed #more,.architecture-embed .footer{display:none!important}
+.architecture-embed main{padding:0;max-width:none;width:100%;margin:0}
+.architecture-embed .map-panel{margin-bottom:0}
+.architecture-embed .filters{margin-bottom:8px}
