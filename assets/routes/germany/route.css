@@ -64,3 +64,64 @@
     grid-template-columns:minmax(0,680px);
   }
 }
+
+
+/* Desktop editorial layout: photos on the left, the day's narrative on the right.
+   Collapse to a single column only at tablet/mobile widths. */
+@media(min-width:861px){
+  .germany-route .de-day{
+    grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+    gap:22px 42px;
+  }
+  .germany-route .de-day>.city-heading{
+    grid-column:1/-1;
+  }
+  .germany-route .de-day>.day-list{
+    grid-column:1/-1;
+    display:block;
+    column-count:1;
+    width:100%;
+  }
+  .germany-route .de-day>.day-list>.day{
+    display:grid;
+    grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+    gap:8px 42px;
+    align-items:start;
+    width:100%;
+  }
+  .germany-route .de-day .de-photo-grid{
+    grid-column:1;
+    grid-row:1 / span 30;
+    display:grid;
+    grid-template-columns:1fr;
+    gap:16px;
+    max-width:none;
+    margin:0;
+  }
+  .germany-route .de-day .de-photo-grid.single{
+    max-width:none;
+  }
+  .germany-route .de-day .day>p,
+  .germany-route .de-day .day>ul,
+  .germany-route .de-day .day>ol,
+  .germany-route .de-day .day>a,
+  .germany-route .de-day .day>.booking{
+    grid-column:2;
+    max-width:none;
+    margin-top:0;
+  }
+  .germany-route .de-day .day>p+p{
+    margin-top:0;
+  }
+}
+@media(max-width:860px){
+  .germany-route .de-day>.day-list>.day{
+    display:block;
+  }
+  .germany-route .de-day .de-photo-grid{
+    max-width:none;
+  }
+  .germany-route .de-day .day>p{
+    max-width:none;
+  }
+}
