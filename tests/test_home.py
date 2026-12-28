@@ -256,9 +256,11 @@ with sync_playwright() as pw:
             assert page.locator('#merch-panel').is_hidden(), 'merch panel should start closed'
             assert page.locator('#merch .merch-cat-card').count() == 4, 'four merchandise category cards expected'
             cat_cards = page.locator('#merch a.merch-cat-card')
-            assert cat_cards.count() == 2
-            assert cat_cards.nth(0).get_attribute('href') == ('/en/places/' if spec['lang'] == 'en' else '/places/') + 'capic-prison-products-shop.html'
-            assert cat_cards.nth(1).get_attribute('href') == ('/en/places/' if spec['lang'] == 'en' else '/places/') + 'eastern-state-penitentiary.html'
+            prefix = '/en/' if spec['lang'] == 'en' else '/'
+            assert cat_cards.count() == 3, 'SANTA FU, CAPIC and Eastern State cards expected'
+            assert cat_cards.nth(0).get_attribute('href') == prefix + 'merch/santa-fu/'
+            assert cat_cards.nth(1).get_attribute('href') == prefix + 'places/capic-prison-products-shop.html'
+            assert cat_cards.nth(2).get_attribute('href') == prefix + 'places/eastern-state-penitentiary.html'
             assert page.locator('#merch .merch-cat-card.merch-entry').count() == 1
             assert '前往狱望主站' not in page.locator('#merch').inner_text()
             assert '与「玩转监狱」同源' not in page.locator('#merch').inner_text()
