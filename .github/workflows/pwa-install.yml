@@ -1,0 +1,24 @@
+name: PWA install regression
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'en/index.html'
+      - 'assets/pwa/**'
+      - 'manifest.webmanifest'
+      - 'en/manifest.webmanifest'
+      - 'tests/test_pwa_install.py'
+      - '.github/workflows/pwa-install.yml'
+permissions:
+  contents: read
+jobs:
+  install-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/test_pwa_install.py
