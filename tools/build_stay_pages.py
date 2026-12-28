@@ -53,7 +53,7 @@ SLUGS = {
     28: 'hoshinoya-nara-prison',
 }
 
-CLOSED_IDS = {62, 268, 174, 295, 178}
+CLOSED_IDS = {62, 268, 174, 295, 178, 203, 404, 414}
 
 TRUST = {
     'verified': ('已核', 'Verified'),

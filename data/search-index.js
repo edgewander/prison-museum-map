@@ -2,49 +2,49 @@
  * 字段 purpose 为可多选的访问目的；status 为编辑核验状态（verified / unconfirmed / closed）。
  */
 window.PRISON_SEARCH = {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "purposes": [
   {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 364
+   "count": 418
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 205
+   "count": 250
   },
   {
    "id": "heritage",
    "zh": "遗址",
    "en": "Sites",
-   "count": 152
+   "count": 161
   },
   {
    "id": "merch",
    "zh": "文创",
    "en": "Creative & shops",
-   "count": 4
+   "count": 5
   },
   {
    "id": "stay",
    "zh": "住宿",
    "en": "Stays",
-   "count": 29
+   "count": 34
   },
   {
    "id": "eat",
    "zh": "餐饮",
    "en": "Food",
-   "count": 12
+   "count": 14
   },
   {
    "id": "other",
    "zh": "其他",
    "en": "Other",
-   "count": 7
+   "count": 11
   }
  ],
  "places": [
@@ -1567,33 +1567,33 @@ window.PRISON_SEARCH = {
   },
   {
    "id": 103,
-   "name": "安德烈亚斯街纪念和教育中心",
+   "name": "安德烈亚斯街监狱纪念与教育中心",
    "en": "Andreasstraße Memorial and Educational Centre",
    "country": "德国",
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
    "location": "Andreasstraße 37a, Erfurt",
-   "address": "德国图林根州埃尔福特市市中心安德烈亚斯街37a 号（Andreasstra?e 37a, 99084 Erfurt）",
+   "address": "Andreasstraße 37a, Erfurt",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 104,
-   "name": "霍恩施豪森纪念馆",
+   "name": "柏林霍恩舍恩豪森监狱纪念馆",
    "en": "Berlin-Hohenschönhausen Memorial",
    "country": "德国",
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
-   "location": "Genslerstraße, Berlin",
-   "address": "柏林Kantstra?e 79 号前身：女子监狱及法院",
+   "location": "Genslerstraße 66, Berlin",
+   "address": "Genslerstraße 66, Berlin",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 105,
@@ -1603,28 +1603,29 @@ window.PRISON_SEARCH = {
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
-   "location": "Near Weimar, Thuringia",
-   "address": "德国图林根州魏玛市以北8 公里",
+   "location": "Ettersberg, Weimar",
+   "address": "Ettersberg, Weimar",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 106,
-   "name": "威尔米娜酒店（Wilmina Hotel）",
+   "name": "威尔米娜监狱酒店",
    "en": "Wilmina Hotel",
    "country": "德国",
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
    "location": "Kantstraße 79, Berlin",
-   "address": "柏林Kantstraße 79号",
+   "address": "Kantstraße 79, Berlin",
    "purpose": [
     "stay",
-    "eat"
+    "eat",
+    "other"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 107,
@@ -1635,11 +1636,11 @@ window.PRISON_SEARCH = {
    "region": "欧洲",
    "regionEn": "Europe",
    "location": "Gedächtnisallee 5, Flossenbürg",
-   "address": "巴伐利亚州弗洛森堡镇Ged?chtnisallee 5",
+   "address": "Gedächtnisallee 5, Flossenbürg",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 108,
@@ -1649,12 +1650,12 @@ window.PRISON_SEARCH = {
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
-   "location": "Fürstenberg/Havel, Brandenburg",
-   "address": "勃兰登堡州菲尔斯滕贝格/ 哈弗尔Stra?e der Nationenl",
+   "location": "Straße der Nationen, Fürstenberg/Havel",
+   "address": "Straße der Nationen, Fürstenberg/Havel",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 109,
@@ -1665,56 +1666,56 @@ window.PRISON_SEARCH = {
    "region": "欧洲",
    "regionEn": "Europe",
    "location": "Straße der Nationen 22, Oranienburg",
-   "address": "奥拉尼恩堡市Stra?e derNationen 22",
+   "address": "Straße der Nationen 22, Oranienburg",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 110,
-   "name": "德国·达豪集中营纪念馆",
+   "name": "达豪集中营纪念馆",
    "en": "Dachau Concentration Camp Memorial Site",
    "country": "德国",
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
    "location": "Alte Römerstraße 75, Dachau",
-   "address": "达豪Alte R?merstra?e 75",
+   "address": "Alte Römerstraße 75, Dachau",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 111,
-   "name": "贝尔根- 贝尔森集中营纪念馆",
+   "name": "贝尔根－贝尔森集中营纪念馆",
    "en": "Bergen-Belsen Memorial",
    "country": "德国",
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
    "location": "Anne-Frank-Platz, Bergen",
-   "address": "下萨克森州贝尔根镇Anne-Frank-Platz",
+   "address": "Anne-Frank-Platz, Bergen",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 112,
-   "name": "恶魔岛酒店（Alcatraz Hotel）",
+   "name": "凯撒斯劳滕恶魔岛监狱酒店",
    "en": "Alcatraz Hotel",
    "country": "德国",
    "countryEn": "Germany",
    "region": "欧洲",
    "regionEn": "Europe",
    "location": "Morlauterer Straße 1, Kaiserslautern",
-   "address": "凯撒斯劳滕Morlauterer Str. 1",
+   "address": "Morlauterer Straße 1, Kaiserslautern",
    "purpose": [
     "stay"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 113,
@@ -3057,93 +3058,94 @@ window.PRISON_SEARCH = {
   },
   {
    "id": 202,
-   "name": "多切斯特监狱（Dorchester Jail）民宿",
-   "en": "Dorchester Jail Accommodation",
+   "name": "多切斯特监狱民宿",
+   "en": "Dorchester Jail Bed & Breakfast",
    "country": "加拿大",
    "countryEn": "Canada",
    "region": "北美",
    "regionEn": "North America",
-   "location": "Dorchester",
-   "address": "",
+   "location": "4980 Main Street, Dorchester, New Brunswick",
+   "address": "4980 Main Street, Dorchester, New Brunswick",
    "purpose": [
     "stay"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 203,
-   "name": "皮耶杜库朗监狱",
+   "name": "蒙特利尔爱国者监狱（皮耶杜库朗）",
    "en": "Pied-du-Courant Prison (Prison des Patriotes)",
    "country": "加拿大",
    "countryEn": "Canada",
    "region": "北美",
    "regionEn": "North America",
    "location": "903 Avenue De Lorimier, Montréal",
-   "address": "蒙特利尔市903 Avenue De Lorimier（靠近圣劳伦斯河和雅克- 卡蒂埃大桥）",
+   "address": "903 Avenue De Lorimier, Montréal",
    "purpose": [
+    "museum",
     "heritage"
    ],
-   "status": "unconfirmed"
+   "status": "closed"
   },
   {
    "id": 204,
-   "name": "渥太华监狱酒店（HI Ottawa Jail Hostel）",
-   "en": "Ottawa Jail Hostel",
+   "name": "渥太华监狱青年旅舍（Saintlo）",
+   "en": "Saintlo Ottawa Jail Hostel",
    "country": "加拿大",
    "countryEn": "Canada",
    "region": "北美",
    "regionEn": "North America",
    "location": "75 Nicholas Street, Ottawa",
-   "address": "渥太华市尼古拉斯路75号",
+   "address": "75 Nicholas Street, Ottawa",
    "purpose": [
     "stay"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 205,
-   "name": "加拿大·金斯顿监狱博物馆",
+   "name": "金斯顿监狱",
    "en": "Kingston Penitentiary",
    "country": "加拿大",
    "countryEn": "Canada",
    "region": "北美",
    "regionEn": "North America",
-   "location": "560 King Street West, Kingston, Ontario",
-   "address": "安大略省金斯顿国王街西560 号（560 King Street West,Kingston）",
+   "location": "560 King Street West, Kingston",
+   "address": "560 King Street West, Kingston",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 206,
-   "name": "休伦监狱博物馆",
+   "name": "休伦历史监狱博物馆",
    "en": "Huron Historic Gaol",
    "country": "加拿大",
    "countryEn": "Canada",
    "region": "北美",
    "regionEn": "North America",
-   "location": "181 Victoria Street North, Goderich, Ontario",
-   "address": "多伦多市河谷区 Gerrard 东街550号，1864年启用，1977年关闭，2013 年经过修复转型为Bridgepoint 健康中心的行政楼",
+   "location": "181 Victoria Street North, Goderich",
+   "address": "181 Victoria Street North, Goderich",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 207,
-   "name": "布兰普顿监狱",
+   "name": "布兰普顿皮尔县监狱（PAMA）",
    "en": "Peel Art Gallery, Museum and Archives – Former Brampton Jail",
    "country": "加拿大",
    "countryEn": "Canada",
    "region": "北美",
    "regionEn": "North America",
-   "location": "Wellington and Main Streets, Brampton",
-   "address": "安大略省布兰普顿市Wellington 和Main 街交叉口",
+   "location": "9 Wellington Street East, Brampton",
+   "address": "9 Wellington Street East, Brampton",
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 208,
@@ -5550,6 +5552,826 @@ window.PRISON_SEARCH = {
    "address": "Voskresenskaya Embankment 12-14, Saint Petersburg",
    "purpose": [
     "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 366,
+   "name": "莫阿比特监狱历史公园",
+   "en": "Geschichtspark Zellengefängnis Moabit",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Lehrter Straße, Berlin",
+   "address": "Lehrter Straße, Berlin",
+   "purpose": [
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 367,
+   "name": "THE KNAST 旧女子监狱",
+   "en": "THE KNAST",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Söhtstraße 7, Berlin",
+   "address": "Söhtstraße 7, Berlin",
+   "purpose": [
+    "stay",
+    "eat",
+    "other"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 368,
+   "name": "普勒岑湖监狱纪念馆",
+   "en": "Plötzensee Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Hüttigpfad, Berlin",
+   "address": "Hüttigpfad, Berlin",
+   "purpose": [
+    "museum"
+   ],
+   "status": "unconfirmed"
+  },
+  {
+   "id": 369,
+   "name": "波茨坦林登街监狱纪念馆",
+   "en": "Lindenstraße Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Lindenstraße 54/55, Potsdam",
+   "address": "Lindenstraße 54/55, Potsdam",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 370,
+   "name": "施潘道城堡监狱历史展",
+   "en": "Spandau Citadel – prison history",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Am Juliusturm, Berlin",
+   "address": "Am Juliusturm, Berlin",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 371,
+   "name": "汉堡监狱博物馆与 SANTA FU",
+   "en": "Hamburg Prison Museum and SANTA FU",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Am Glasmoor 99, Norderstedt",
+   "address": "Am Glasmoor 99, Norderstedt",
+   "purpose": [
+    "museum",
+    "merch"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 372,
+   "name": "福尔斯比特尔监狱纪念馆",
+   "en": "Fuhlsbüttel Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Suhrenkamp, Hamburg",
+   "address": "Suhrenkamp, Hamburg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 373,
+   "name": "哈勒红牛监狱纪念馆",
+   "en": "Roter Ochse Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Am Kirchtor, Halle (Saale)",
+   "address": "Am Kirchtor, Halle (Saale)",
+   "purpose": [
+    "museum"
+   ],
+   "status": "unconfirmed"
+  },
+  {
+   "id": 374,
+   "name": "马格德堡莫里茨广场监狱纪念馆",
+   "en": "Moritzplatz Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Moritzplatz, Magdeburg",
+   "address": "Moritzplatz, Magdeburg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "unconfirmed"
+  },
+  {
+   "id": 375,
+   "name": "莱比锡圆角楼博物馆",
+   "en": "Museum in der Runden Ecke",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Dittrichring, Leipzig",
+   "address": "Dittrichring, Leipzig",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 376,
+   "name": "莱比锡东德中央死刑执行场所",
+   "en": "Central execution site of the GDR",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Arndtstraße 48, Leipzig",
+   "address": "Arndtstraße 48, Leipzig",
+   "purpose": [
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 377,
+   "name": "托尔高封闭式少年劳动教养机构纪念馆",
+   "en": "Gedenkstätte Geschlossener Jugendwerkhof Torgau",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Fischerdörfchen, Torgau",
+   "address": "Fischerdörfchen, Torgau",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 378,
+   "name": "托尔高纪念馆（哈滕费尔斯城堡）",
+   "en": "Torgau Memorial, Hartenfels Castle",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Schlossstraße, Torgau",
+   "address": "Schlossstraße, Torgau",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 379,
+   "name": "包岑第二监狱纪念馆",
+   "en": "Bautzen Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Weigangstraße, Bautzen",
+   "address": "Weigangstraße, Bautzen",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 380,
+   "name": "国王石堡垒",
+   "en": "Königstein Fortress",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Festung Königstein, Saxony",
+   "address": "Festung Königstein, Saxony",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 381,
+   "name": "科尔迪茨城堡与青年旅舍",
+   "en": "Colditz Castle and Youth Hostel",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Schlossgasse, Colditz",
+   "address": "Schlossgasse, Colditz",
+   "purpose": [
+    "museum",
+    "stay"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 382,
+   "name": "霍恩埃克女子监狱纪念馆",
+   "en": "Hoheneck Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Stollberg, Saxony",
+   "address": "Stollberg, Saxony",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 383,
+   "name": "纽伦堡中世纪地下监狱",
+   "en": "Mittelalterliche Lochgefängnisse",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Altes Rathaus, Nürnberg",
+   "address": "Altes Rathaus, Nürnberg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 384,
+   "name": "纽伦堡审判纪念馆",
+   "en": "Memorium Nuremberg Trials",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Bärenschanzstraße 72, Nürnberg",
+   "address": "Bärenschanzstraße 72, Nürnberg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 385,
+   "name": "安贝格弗龙费斯特监狱酒店",
+   "en": "Hotel Fronfeste",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Fronfestgasse 8, Amberg",
+   "address": "Fronfestgasse 8, Amberg",
+   "purpose": [
+    "stay"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 386,
+   "name": "路德维希堡刑罚博物馆",
+   "en": "Strafvollzugsmuseum Ludwigsburg",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Schorndorfer Straße, Ludwigsburg",
+   "address": "Schorndorfer Straße, Ludwigsburg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 387,
+   "name": "霍恩阿斯佩格堡垒监狱博物馆",
+   "en": "Hohenasperg – A German Prison",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Hohenasperg, Asperg",
+   "address": "Hohenasperg, Asperg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 388,
+   "name": "奥芬堡自由监狱酒店",
+   "en": "Hotel Liberty Offenburg",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Grabenallee 8, Offenburg",
+   "address": "Grabenallee 8, Offenburg",
+   "purpose": [
+    "stay",
+    "eat"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 389,
+   "name": "海德堡大学学生监狱",
+   "en": "Heidelberg Student Karzer",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Augustinergasse, Heidelberg",
+   "address": "Augustinergasse, Heidelberg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 390,
+   "name": "诺因加默集中营纪念馆",
+   "en": "Neuengamme Concentration Camp Memorial",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Jean-Dolidier-Weg, Hamburg",
+   "address": "Jean-Dolidier-Weg, Hamburg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 391,
+   "name": "科特布斯监狱纪念馆",
+   "en": "Menschenrechtszentrum Cottbus",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Bautzener Straße 140, Cottbus",
+   "address": "Bautzener Straße 140, Cottbus",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 392,
+   "name": "罗斯托克国家安全部监狱纪念馆",
+   "en": "Stasi Detention Memorial Rostock",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Grüner Weg 5, Rostock",
+   "address": "Grüner Weg 5, Rostock",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 393,
+   "name": "巴特弗雷德堡司法博物馆",
+   "en": "Gerichtsmuseum Bad Fredeburg",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Bad Fredeburg, Schmallenberg",
+   "address": "Bad Fredeburg, Schmallenberg",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 394,
+   "name": "柏林莫阿比特旧女子监狱艺术工作室",
+   "en": "Former Moabit Women's Prison Studios",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Lehrter Straße 60/61, Berlin",
+   "address": "Lehrter Straße 60/61, Berlin",
+   "purpose": [
+    "other"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 395,
+   "name": "多伦多唐监狱旧址",
+   "en": "Old Don Jail",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "550 Gerrard Street East, Toronto",
+   "address": "550 Gerrard Street East, Toronto",
+   "purpose": [
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 396,
+   "name": "伍德兰文化中心（莫霍克寄宿学校旧址）",
+   "en": "Woodland Cultural Centre – Mohawk Institute",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "184 Mohawk Street, Brantford",
+   "address": "184 Mohawk Street, Brantford",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 397,
+   "name": "卡沃萨湖博物馆与档案馆（维多利亚县旧监狱）",
+   "en": "Kawartha Lakes Museum and Archives – Victoria County Gaol",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "50 Victoria Avenue North, Lindsay",
+   "address": "50 Victoria Avenue North, Lindsay",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 398,
+   "name": "加拿大监狱博物馆",
+   "en": "Canada's Penitentiary Museum",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "555 King Street West, Kingston",
+   "address": "555 King Street West, Kingston",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 399,
+   "name": "金斯顿女子监狱旧址",
+   "en": "Kingston Prison for Women",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "40 Sir John A. Macdonald Boulevard, Kingston",
+   "address": "40 Sir John A. Macdonald Boulevard, Kingston",
+   "purpose": [
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 400,
+   "name": "亨利堡",
+   "en": "Fort Henry National Historic Site",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Fort Henry Drive, Kingston",
+   "address": "Fort Henry Drive, Kingston",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 401,
+   "name": "洛里尼昂老监狱",
+   "en": "L'Orignal Old Jail",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "1023 Queen Street, L'Orignal",
+   "address": "1023 Queen Street, L'Orignal",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 402,
+   "name": "三河市旧监狱",
+   "en": "Old Prison of Trois-Rivières",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Trois-Rivières, Québec",
+   "address": "Trois-Rivières, Québec",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 403,
+   "name": "莫林中心（魁北克旧监狱）",
+   "en": "Morrin Centre",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "44 Chaussée des Écossais, Québec City",
+   "address": "44 Chaussée des Écossais, Québec City",
+   "purpose": [
+    "museum",
+    "other"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 404,
+   "name": "魁北克国家美术馆旧监狱展馆",
+   "en": "Charles Baillairgé Pavilion, MNBAQ",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Plains of Abraham, Québec City",
+   "address": "Plains of Abraham, Québec City",
+   "purpose": [
+    "museum"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": 405,
+   "name": "夏洛特县旧监狱",
+   "en": "Charlotte County Gaol",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "123 Frederick Street, Saint Andrews",
+   "address": "123 Frederick Street, Saint Andrews",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 406,
+   "name": "金斯县博物馆与旧监狱",
+   "en": "Kings County Museum and Old Gaol",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "27 Centennial Road, Hampton, New Brunswick",
+   "address": "27 Centennial Road, Hampton, New Brunswick",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 407,
+   "name": "哈利法克斯城堡",
+   "en": "Halifax Citadel National Historic Site",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Halifax, Nova Scotia",
+   "address": "Halifax, Nova Scotia",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 408,
+   "name": "阿盖尔法院与监狱博物馆",
+   "en": "Argyle Township Court House and Gaol",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Tusket, Nova Scotia",
+   "address": "Tusket, Nova Scotia",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 409,
+   "name": "温哥华警察博物馆",
+   "en": "Vancouver Police Museum",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "351 Abbott Street, Vancouver, British Columbia",
+   "address": "351 Abbott Street, Vancouver, British Columbia",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 410,
+   "name": "日裔加拿大人拘禁纪念中心",
+   "en": "Nikkei Internment Memorial Centre",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "306 Josephine Street, New Denver",
+   "address": "306 Josephine Street, New Denver",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 411,
+   "name": "班夫一战拘禁历史展",
+   "en": "Cave and Basin – First World War Internment Exhibit",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Banff, Alberta",
+   "address": "Banff, Alberta",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 412,
+   "name": "萨斯喀彻温堡历史文化区",
+   "en": "Fort Heritage Precinct",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Fort Saskatchewan, Alberta",
+   "address": "Fort Saskatchewan, Alberta",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 413,
+   "name": "辛格瓦克寄宿学校纪念中心",
+   "en": "Shingwauk Residential Schools Centre",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Algoma University, Sault Ste. Marie",
+   "address": "Algoma University, Sault Ste. Marie",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 414,
+   "name": "伦诺克斯堡",
+   "en": "Fort Lennox National Historic Site",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Île aux Noix, Québec",
+   "address": "Île aux Noix, Québec",
+   "purpose": [
+    "heritage"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": 415,
+   "name": "艾伯特王子城警察与惩教博物馆",
+   "en": "Rotary Museum of Police and Corrections",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "3700B 2 Avenue West, Prince Albert",
+   "address": "3700B 2 Avenue West, Prince Albert",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 416,
+   "name": "范德胡夫博物馆默里住宅与监狱",
+   "en": "Murray House and Jail, Vanderhoof Museum",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Vanderhoof, British Columbia",
+   "address": "Vanderhoof, British Columbia",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 417,
+   "name": "圣约翰堡北和平博物馆旧警察营房与监狱",
+   "en": "Fort St John North Peace Museum – Police Barracks and Jail",
+   "country": "加拿大",
+   "countryEn": "Canada",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "Fort St. John, British Columbia",
+   "address": "Fort St. John, British Columbia",
+   "purpose": [
+    "museum"
+   ],
+   "status": "unconfirmed"
+  },
+  {
+   "id": 418,
+   "name": "彼得斯哈根旧监狱住宿",
+   "en": "Rast im Knast – Altes Amtsgericht Petershagen",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Mindener Straße 16, Petershagen",
+   "address": "Mindener Straße 16, Petershagen",
+   "purpose": [
+    "heritage",
+    "stay"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 419,
+   "name": "比措政治监禁历史展（Krummes Haus）",
+   "en": "Bützow Political Imprisonment Documentation Centre",
+   "country": "德国",
+   "countryEn": "Germany",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "Schloßplatz 2, Bützow",
+   "address": "Schloßplatz 2, Bützow",
+   "purpose": [
+    "museum"
    ],
    "status": "verified"
   }

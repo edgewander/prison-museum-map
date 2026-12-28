@@ -1373,6 +1373,636 @@
     "zh": "Petersburg24",
     "en": "Petersburg24"
    }
+  },
+  "366": {
+   "status": "open",
+   "source": "https://www.berlin.de/ba-mitte/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "367": {
+   "status": "reservation",
+   "source": "https://theknast.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "104": {
+   "status": "open",
+   "source": "https://www.stiftung-hsh.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "368": {
+   "status": "open",
+   "source": "https://www.gedenkstaette-ploetzensee.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "369": {
+   "status": "open",
+   "source": "https://www.gedenkstaette-lindenstrasse.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "370": {
+   "status": "specific-days",
+   "source": "https://www.zitadelle-berlin.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "371": {
+   "status": "reservation",
+   "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/gefaengnismuseum-hamburg-214928",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "372": {
+   "status": "specific-days",
+   "source": "https://www.kz-gedenkstaette-neuengamme.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "373": {
+   "status": "open",
+   "source": "https://gedenkstaette-roter-ochse.sachsen-anhalt.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "374": {
+   "status": "open",
+   "source": "https://gedenkstaette-moritzplatz.sachsen-anhalt.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "375": {
+   "status": "open",
+   "source": "https://www.runde-ecke-leipzig.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "376": {
+   "status": "specific-days",
+   "source": "https://www.runde-ecke-leipzig.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "377": {
+   "status": "open",
+   "source": "https://www.jugendwerkhof-torgau.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "378": {
+   "status": "open",
+   "source": "https://www.stsg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "379": {
+   "status": "open",
+   "source": "https://www.stsg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "380": {
+   "status": "open",
+   "source": "https://www.festung-koenigstein.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "381": {
+   "status": "reservation",
+   "source": "https://www.schloss-colditz.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "382": {
+   "status": "reservation",
+   "source": "https://www.stollberg-erzgebirge.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "103": {
+   "status": "open",
+   "source": "https://stiftung-ettersberg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "383": {
+   "status": "reservation",
+   "source": "https://museen.nuernberg.de/lochgefaengnisse/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "384": {
+   "status": "open",
+   "source": "https://museums.nuernberg.de/memorium-nuremberg-trials",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "385": {
+   "status": "reservation",
+   "source": "https://hotel-fronfeste.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "386": {
+   "status": "specific-days",
+   "source": "https://www.ludwigsburg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "387": {
+   "status": "specific-days",
+   "source": "https://www.hdgbw.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "388": {
+   "status": "reservation",
+   "source": "https://hotel-liberty.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "389": {
+   "status": "open",
+   "source": "https://www.heicollections.uni-heidelberg.de/en/museums-collections/the-student-karzer",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "109": {
+   "status": "open",
+   "source": "https://www.sachsenhausen-sbg.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "108": {
+   "status": "open",
+   "source": "https://www.ravensbrueck-sbg.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "390": {
+   "status": "open",
+   "source": "https://www.kz-gedenkstaette-neuengamme.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "111": {
+   "status": "open",
+   "source": "https://www.bergen-belsen.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "105": {
+   "status": "open",
+   "source": "https://www.buchenwald.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "107": {
+   "status": "open",
+   "source": "https://www.gedenkstaette-flossenbuerg.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "110": {
+   "status": "open",
+   "source": "https://www.kz-gedenkstaette-dachau.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "391": {
+   "status": "open",
+   "source": "https://www.menschenrechtszentrum-cottbus.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "392": {
+   "status": "specific-days",
+   "source": "https://www.stasi-unterlagen-archiv.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "393": {
+   "status": "specific-days",
+   "source": "https://www.schmallenberger-sauerland.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "394": {
+   "status": "specific-days",
+   "source": "https://www.berlin.de/sen/kultur/infrastruktur/artikel.1496650.php",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "395": {
+   "status": "specific-days",
+   "source": "https://www.sinaihealth.ca/news/doors-open-for-the-historic-don-jail-may-23-24",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "207": {
+   "status": "open",
+   "source": "https://www.pama.peelregion.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "396": {
+   "status": "reservation",
+   "source": "https://woodlandculturalcentre.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "206": {
+   "status": "specific-days",
+   "source": "https://www.huroncountymuseum.ca/huron-historic-gaol/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "397": {
+   "status": "specific-days",
+   "source": "https://www.klmuseumarchives.ca/jail",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "205": {
+   "status": "reservation",
+   "source": "https://www.kingstonpentours.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "398": {
+   "status": "specific-days",
+   "source": "https://www.penitentiarymuseum.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "399": {
+   "status": "exterior-only",
+   "source": "https://www.canada.ca/en/correctional-service/programs/offenders/women/history-womens-corrections.html",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "400": {
+   "status": "specific-days",
+   "source": "https://www.forthenry.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "204": {
+   "status": "reservation",
+   "source": "https://saintlo.ca/en/hostels/ottawa-jail/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "401": {
+   "status": "specific-days",
+   "source": "https://www.lorignalprison.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "203": {
+   "status": "closed",
+   "source": "https://www.mndp.qc.ca/planifiez-votre-visite/heures-douverture/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "402": {
+   "status": "reservation",
+   "source": "https://museepop.ca/en/the-old-prison/guided-visit-in-the-big-house",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "403": {
+   "status": "reservation",
+   "source": "https://www.morrin.org/en/guided-tours/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "404": {
+   "status": "closed",
+   "source": "https://www.mnbaq.org/en/plan-your-visit/practical-information",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "405": {
+   "status": "specific-days",
+   "source": "https://ccarchives.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "406": {
+   "status": "specific-days",
+   "source": "https://sites.google.com/view/kings-county-museum/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "202": {
+   "status": "reservation",
+   "source": "https://dorchesterjail.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "407": {
+   "status": "open",
+   "source": "https://parks.canada.ca/lhn-nhs/ns/halifax/culture/histoire-history/intern",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "408": {
+   "status": "specific-days",
+   "source": "https://argylecourthouse.com/court-house-museum",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "409": {
+   "status": "open",
+   "source": "https://www.vancouverpolicemuseum.ca/plan-your-visit",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "410": {
+   "status": "specific-days",
+   "source": "https://www.nikkeicentre.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "411": {
+   "status": "open",
+   "source": "https://parks.canada.ca/lhn-nhs/ab/caveandbasin/culture/internement-internment",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "412": {
+   "status": "specific-days",
+   "source": "https://fortheritageprecinct.ca/about/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "413": {
+   "status": "reservation",
+   "source": "https://algomau.ca/research/shingwauk-residential-schools-centre/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "414": {
+   "status": "closed",
+   "source": "https://parks.canada.ca/lhn-nhs/qc/lennox/visit.aspx",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "415": {
+   "status": "specific-days",
+   "source": "https://www.citypa.ca/parks-recreation-and-culture/museums/rotary-museum-of-police-and-corrections/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "416": {
+   "status": "specific-days",
+   "source": "https://www.vanderhoofmuseum.ca/murray-house-jail",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "417": {
+   "status": "specific-days",
+   "source": "https://www.fsjmuseum.com/heritage-buildings-outdoor-equipment/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "106": {
+   "status": "reservation",
+   "source": "https://wilmina.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "112": {
+   "status": "reservation",
+   "source": "https://www.alcatraz-hotel.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "418": {
+   "status": "reservation",
+   "source": "https://www.muehlenkreis.de/St%C3%A4dte-Gemeinden/Petershagen/index.php?FID=3147.226.1&ModID=9&NavID=3147.54&object=tx%2C3147.1",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "419": {
+   "status": "specific-days",
+   "checked": "2026-12-28",
+   "source": "https://www.buetzow.de/Kultur-und-Tourismus/Krummes-Haus-/Dokumentationsst%C3%A4tte-zum-politischen-Missbrauch-des-Strafvollzuges/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   }
   }
  }
 }
