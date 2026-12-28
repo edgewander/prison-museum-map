@@ -31,6 +31,7 @@ BASE_PAIRS = [
     ('/stays.html', '/en/stays.html'),
     ('/stories.html', '/en/stories.html'),
     ('/routes.html', '/en/routes.html'),
+    ('/routes/germany-prison-travel/', '/en/routes/germany-prison-travel/'),
     ('/routes/italy-15-days/', '/en/routes/italy-15-days/'),
     ('/routes/usa-prison-travel/', '/en/routes/usa-prison-travel/'),
     ('/routes/russia-prison-travel/', '/en/routes/russia-prison-travel/'),
