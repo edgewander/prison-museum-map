@@ -51,17 +51,23 @@ def fake_prompt(page, outcome='accepted', fails=False):
 try:
     with sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True, executable_path=os.environ.get('CHROMIUM_PATH'), args=['--no-sandbox'])
-        for path, label in [('/', '安装到桌面'), ('/en/', 'Install on your home screen')]:
+        for path, label in [('/', '安装到桌面'), ('/en/', 'Install app')]:
             for width, ua, platform in [(1440, DESKTOP, 'desktop'), (390, ANDROID, 'android'),
                                          (320, IOS, 'ios'), (1440, EDGE, 'edge'), (390, FIREFOX, 'other')]:
                 ctx, page, errors = open_page(browser, path, width, ua)
                 btn = page.locator('#pwa-button')
                 assert btn.is_visible() and btn.inner_text() == label, (path, width)
+                assert page.locator('header .header-tools #pwa-button').count() == 1
+                assert page.locator('.hero #pwa-install').count() == 0
+                bounds = btn.bounding_box()
+                assert bounds['x'] >= width / 2 and bounds['x'] + bounds['width'] <= width, (path, width, bounds)
                 assert btn.bounding_box()['height'] >= 44, (path, width)
                 assert page.locator('#pwa-help').is_hidden()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (path, width, 'overflow')
                 btn.click()
                 assert page.locator('#pwa-help').is_visible()
+                popup = page.locator('#pwa-help').bounding_box()
+                assert popup['x'] >= 0 and popup['x'] + popup['width'] <= width, (path, width, popup)
                 assert btn.get_attribute('aria-expanded') == 'true'
                 assert page.locator('#pwa-help [data-platform]:visible').count() == 1
                 assert page.locator(f'#pwa-help [data-platform="{platform}"]').is_visible(), (path, platform)

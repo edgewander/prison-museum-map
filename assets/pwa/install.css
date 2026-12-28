@@ -1,12 +1,16 @@
-/* User-initiated installation; a compact CTA rather than an intrusive banner. */
-.pwa-install{margin-top:14px;color:#245447;max-width:100%;font-size:13px;line-height:1.55}
+/* Compact user-initiated installation in the top-right utilities, not the hero. */
+.pwa-install{position:relative;flex:none;color:#245447;font-size:13px;line-height:1.55}
 .pwa-install[hidden],.pwa-install [hidden]{display:none!important}
-.pwa-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;max-width:100%;border:1px solid #245447;border-radius:6px;background:#245447;color:#fff;font:inherit;font-weight:700;cursor:pointer;box-sizing:border-box;white-space:normal;text-align:center}
+.pwa-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;max-width:100%;border:1px solid #245447;border-radius:4px;background:#245447;color:#fff;font:inherit;font-weight:650;cursor:pointer;box-sizing:border-box;white-space:nowrap;text-align:center}
 .pwa-button:hover{background:#173e35;border-color:#173e35}
 .pwa-button:focus-visible{outline:2px solid #245447;outline-offset:3px}
 .pwa-button:disabled{opacity:.7;cursor:wait}
-.pwa-caption{display:block;color:#546258;font-size:12px;margin-top:5px}
-.pwa-help{max-width:340px;padding:9px 12px;border:1px solid #d7d9cd;border-radius:6px;background:#fffdf7;margin-top:7px;box-sizing:border-box;font-size:13px;color:#34493f;text-align:left}
+.pwa-help{position:absolute;top:calc(100% + 7px);right:0;z-index:90;width:min(340px,calc(100vw - 34px));padding:10px 12px;border:1px solid #d7d9cd;border-radius:6px;background:#fffdf7;box-shadow:0 6px 20px rgba(27,54,46,.13);box-sizing:border-box;font-size:13px;color:#34493f;text-align:left}
 .pwa-help p{margin:4px 0;overflow-wrap:anywhere;line-height:1.6}
 .pwa-help .pwa-note{font-size:12px;color:#546258;margin-top:8px}
+@media(max-width:700px){
+ .planet-v2 .site-header .header-tools:has(.pwa-install:not([hidden])){display:grid;grid-template-columns:auto auto;justify-items:end;gap:4px 6px}
+ .planet-v2 .site-header .header-tools .pwa-install{grid-column:1/-1;justify-self:end}
+ .pwa-button{font-size:12px;min-height:44px;padding:6px 10px}
+}
 @media(display-mode:standalone){.pwa-install{display:none!important}}
