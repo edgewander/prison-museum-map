@@ -765,22 +765,22 @@ html[lang="en"] #stay .photo-grid .photo-card:nth-child(n+4){display:none}
 .planet-v2 .exp-card .exp-text,.planet-v2 .exp-card .exp-cta{display:none}
 /* Routes: narrow country strips + compact reading list */
 .planet-v2 .routes-layout{display:grid;grid-template-columns:1.7fr 1fr;gap:24px;align-items:start}
-.planet-v2 .routes-layout .route-list{display:flex;flex-direction:column;gap:12px}
-.planet-v2 .routes-layout .route-card{display:grid;grid-template-columns:1fr auto;gap:3px 16px;align-items:center;background:var(--v4-card);border:1px solid var(--v4-line);border-radius:14px;padding:14px 20px;box-shadow:var(--v4-shadow);transition:border-color .2s,transform .2s}
+.planet-v2 .routes-layout .route-list{display:flex;flex-direction:column;gap:18px}
+.planet-v2 .routes-layout .route-card{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:center;background:var(--v4-card);border:1px solid var(--v4-line);border-radius:14px;padding:14px 20px;box-shadow:var(--v4-shadow);transition:border-color .2s,transform .2s}
 .planet-v2 .routes-layout .route-card:hover{border-color:var(--v4-teal);transform:translateX(3px)}
 .planet-v2 .routes-layout .route-meta{grid-column:1/-1;font-size:11.5px;color:var(--v4-rust);font-weight:600}
 .planet-v2 .routes-layout .route-card h3{font:700 17px/1.4 var(--serif);color:var(--v4-teal);margin:0}
 .planet-v2 .routes-layout .route-go{font-size:18px;color:var(--v4-gold);line-height:1}
-.planet-v2 .routes-layout .route-card p{display:none}
+.planet-v2 .routes-layout .route-card p{grid-column:1/-1;font-size:12.5px;line-height:1.5;color:var(--muted);margin:0}
 .planet-v2 .routes-layout aside{display:flex;flex-direction:column;gap:14px}
-.planet-v2 .routes-layout .side-box{background:var(--v4-card);border:1px solid var(--v4-line);border-radius:14px;padding:16px 20px;box-shadow:var(--v4-shadow)}
-.planet-v2 .routes-layout .side-box h3{font:700 16px var(--serif);color:var(--v4-teal);padding-bottom:10px;border-bottom:1px solid var(--v4-line);margin-bottom:6px}
+.planet-v2 .routes-layout .side-box{background:var(--v4-card);border:1px solid var(--v4-line);border-radius:14px;padding:18px 20px;box-shadow:var(--v4-shadow)}
+.planet-v2 .routes-layout .side-box h3{font:700 16px var(--serif);color:var(--v4-teal);padding-bottom:10px;border-bottom:1px solid var(--v4-line);margin-bottom:8px}
 .planet-v2 .routes-layout .side-list{list-style:none;margin:0;padding:0}
-.planet-v2 .routes-layout .side-list li{padding:7px 0;border-bottom:1px solid var(--v4-line)}
+.planet-v2 .routes-layout .side-list li{padding:9px 0;border-bottom:1px solid var(--v4-line)}
 .planet-v2 .routes-layout .side-list li:last-child{border-bottom:0}
-.planet-v2 .routes-layout .side-list a{font-size:13.5px;line-height:1.5;color:var(--v4-teal);font-weight:500}
-.planet-v2 .routes-layout .side-list a:hover{color:var(--v4-rust)}
-.planet-v2 .routes-layout .side-list small{display:none}
+.planet-v2 .routes-layout .side-list a{display:block;font-size:13.5px;line-height:1.5;color:var(--v4-teal);font-weight:500;padding-left:12px;border-left:2px solid var(--v4-gold)}
+.planet-v2 .routes-layout .side-list a:hover{color:var(--v4-rust);border-left-color:var(--v4-rust)}
+.planet-v2 .routes-layout .side-list small{display:block;font-size:11.5px;line-height:1.55;color:var(--muted);font-weight:400;margin-top:2px}
 /* Stories: narrow, compact, warm dark green (not blue, not a full-width wall) */
 #stories.planet-feature{width:min(1000px,calc(100% - 56px));margin:0 auto;padding:28px 30px;background:linear-gradient(125deg,var(--v41-green),var(--v41-green-deep));color:#f6f1e7;border-radius:20px;box-shadow:0 14px 30px rgba(20,51,37,.18)}
 #stories .stories-band{width:100%}
