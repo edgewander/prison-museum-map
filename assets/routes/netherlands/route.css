@@ -1,0 +1,27 @@
+.nl-route .article-top h1{max-width:none;text-wrap:balance}
+.nl-route .duo,.nl-route .points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.nl-route .duo img{aspect-ratio:3/2;object-fit:contain;background:#e6e5dc}
+.nl-route aside figure+figure{margin-top:24px}
+.nl-route aside img,.nl-route .points img{max-height:430px;object-fit:contain;background:#e6e5dc}
+.nl-route .day h3:not(:first-child){margin-top:26px}
+.nl-route .day a,.nl-route .points a,.nl-route .key a,.nl-route td a{text-decoration:underline;text-underline-offset:3px;color:#34553c}
+.nl-route .block{border-top:1px solid var(--route-line);margin:38px auto;padding-top:24px}
+.nl-route h2,.nl-route h3,.nl-route td,.nl-route th{overflow-wrap:anywhere}
+.nl-route .points article{padding:18px;background:#eeeee3;min-width:0}
+.nl-route .points figure{margin-bottom:20px}
+.nl-route .key{list-style:none;padding:0;margin:0}
+.nl-route .key li{margin:0;padding:8px 0;border-bottom:1px solid var(--route-line);line-height:1.55}
+.nl-route .key b{display:inline-block;color:#943f24;margin-right:10px}
+.nl-route .key small{display:block;color:#596651}
+.nl-route .itinerary-map-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.nl-route .itinerary-map{margin:22px 0}
+.nl-route table{width:100%;border-collapse:collapse;table-layout:fixed}
+.nl-route th,.nl-route td{border-bottom:1px solid var(--route-line);padding:12px 8px;line-height:1.65;text-align:left;vertical-align:top}
+.nl-route th:first-child{width:28%}
+.nl-route th:nth-child(2){width:23%}
+.nl-route .reading{max-width:820px}
+.nl-route .reading p{line-height:1.85}
+.nl-route .reading h3{margin-top:26px}
+.nl-route [id]{scroll-margin-top:100px}
+@media(max-width:760px){.nl-route .duo,.nl-route .points,.nl-route .itinerary-map-grid{grid-template-columns:1fr}.nl-route td,.nl-route th{font-size:.88rem;padding:10px 4px}.nl-route .itinerary-map{padding:10px}.nl-route .key li{padding:6px 0}.nl-route .points article{padding:12px}.nl-route .article-top h1{font-size:clamp(1.7rem,7.3vw,2.4rem)}}
+.nl-route h2,.nl-route h3{text-wrap:balance}
