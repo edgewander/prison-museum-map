@@ -115,8 +115,62 @@ def main():
             assert saved==source.replace('<h1>透过监狱看日本</h1>','<h1>新的标题</h1>',1)
             assert page.locator('#article-save').is_disabled()
             context.close()
+            # Home gallery order: three independent sections, repeat moves, save payload,
+            # and failed request preserving the selected order. No real GitHub writes.
+            for width in (1440,390):
+                context=browser.new_context(viewport={'width':width,'height':900})
+                context.add_init_script("sessionStorage.setItem('cms_token','mock-test-only')")
+                cat=json.loads((ROOT/'data/cms-catalogue.json').read_text(encoding='utf-8'))
+                cat['galleries']={k:[{'placeId':i,'name':str(i),'country':'test'} for i in ids]
+                                  for k,ids in {'stay':[11,12,13],'museums':[21,22,23],'eat':[31,32,33]}.items()}
+                requests=[]
+                def gallery_api(route):
+                    req=route.request
+                    status=200
+                    if req.method=='OPTIONS':
+                        route.fulfill(status=204,headers={'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'Authorization,Accept,Content-Type,X-GitHub-Api-Version','Access-Control-Allow-Methods':'GET,PUT,OPTIONS'});return
+                    path=urlparse(req.url).path
+                    if path=='/user': data={'login':'test'}
+                    elif path.endswith('/edgewander/prison-museum-map'):data={'permissions':{'push':True}}
+                    elif '/contents/cms/inbox/' in path and req.method=='PUT':
+                        payload=json.loads(base64.b64decode(req.post_data_json['content']))
+                        requests.append(payload)
+                        if len(requests)==1: status=403;data={'message':'test failed'}
+                        else:
+                            op=payload['ops'][0]; by_id={x['placeId']:x for x in cat['galleries'][op['section']]}
+                            cat['galleries'][op['section']]=[by_id[i] for i in op['order']]
+                            cat['generatedAt']='2026-12-28T23:59:59Z'
+                            data={'commit':{'sha':'1234567890'}}
+                    elif '/actions/' in path:status=403;data={}
+                    else:status=404;data={}
+                    route.fulfill(status=status,content_type='application/json',headers={'Access-Control-Allow-Origin':'*'},body=json.dumps(data))
+                context.route('https://api.github.com/**',gallery_api)
+                context.route('**/data/cms-catalogue.json*',lambda r:r.fulfill(content_type='application/json',body=json.dumps(cat)))
+                page=context.new_page()
+                page.goto(base+'/admin/')
+                page.locator('[data-tab=galleries]').click()
+                def order():
+                    return page.locator('#g-list .gitem').evaluate_all("els=>els.map(e=>Number(e.dataset.id))")
+                for section,ids in [('stay',[11,12,13]),('museums',[21,22,23]),('eat',[31,32,33])]:
+                    page.locator('#g-section').select_option(section)
+                    assert order()==ids
+                    assert page.locator('#g-save').is_disabled()
+                    page.locator('#g-list li').nth(1).locator('[data-g=up]').click()
+                    assert order()==[ids[1],ids[0],ids[2]]
+                    page.locator('#g-list li').nth(1).locator('[data-g=down]').click()
+                    assert order()==[ids[1],ids[2],ids[0]]
+                    assert page.locator('#g-save').is_enabled()
+                page.locator('#g-save').click()
+                expect(page.locator('#banner')).to_contain_text('提交失败')
+                assert order()==[32,33,31] and page.locator('#g-save').is_enabled()
+                page.locator('#g-save').click()
+                expect(page.locator('#banner')).to_contain_text('已更新上线',timeout=20000)
+                assert order()==[32,33,31]
+                assert page.locator('#g-save').is_disabled()
+                assert len(requests)==2 and all(r['ops']==[{'op':'reorder_gallery','section':'eat','order':[32,33,31]}] for r in requests)
+                context.close()
             browser.close()
-        print('Article editor: 24 articles, desktop/mobile, text escape, no-op fidelity, preview, mocked SHA conflict and save PASS')
+        print('Article editor and home gallery: 24 articles, desktop/mobile, text escape, no-op fidelity, preview, mocked SHA conflict and save PASS')
     finally:
         server.shutdown()
 if __name__=='__main__': main()
