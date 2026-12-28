@@ -251,6 +251,8 @@
     }
   });
   $('btn-logout').addEventListener('click', () => {
+    if (articleEditor.working()) return;
+    if (articleEditor.dirty() && !confirm('文章尚未发布，确定退出？')) return;
     localStorage.removeItem('cms_token');
     sessionStorage.removeItem('cms_token');
     location.reload();
@@ -345,7 +347,7 @@
     if (!btn) return;
     currentTab = btn.dataset.tab;
     document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b === btn));
-    ['list', 'galleries', 'trash', 'history', 'help'].forEach(t => { $('tab-' + t).hidden = t !== currentTab; });
+    ['list', 'articles', 'galleries', 'trash', 'history', 'help'].forEach(t => { $('tab-' + t).hidden = t !== currentTab; });
     if (currentTab === 'history') loadHistory();
   });
   $('btn-new').addEventListener('click', () => openEditor(null));
@@ -975,8 +977,9 @@
   }
 
   /* ------------------------------------------------------------ start */
+  const articleEditor = window.ArticleEditor ? window.ArticleEditor.mount({gh, encode:b64utf8, decodeBase64:unb64utf8, preview:PREVIEW, isBusy:()=>busy}) : {dirty:()=>false,working:()=>false};
   window.addEventListener('beforeunload', e => {
-    if (hasUnsaved()) { e.preventDefault(); e.returnValue = ''; }
+    if (hasUnsaved() || articleEditor.dirty() || articleEditor.working()) { e.preventDefault(); e.returnValue = ''; }
   });
   boot();
 })();
