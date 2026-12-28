@@ -1,6 +1,6 @@
 # Four-country route audit, 2026-12-28
 
-Base catalogue 418 records; original IDs retained, 14 new IDs 420–433. Corrected coordinates for Haarlem (189) and Veenhuizen (191). No check-in code changed.
+Base catalogue 418 records; original IDs retained, 23 new IDs 420–442 (441 records total). Corrected coordinates for Haarlem (189) and Veenhuizen (191). No check-in code changed.
 
 ## Added
 - 420 月形樺户博物馆 — https://www.japan47go.travel/en/detail/f82ef64c-3dd7-4fd1-800c-825ea6718d02 | https://www.museums.yamato-kenkou.com/hokkaido/tsukigata-kabato-museum/
@@ -18,9 +18,24 @@ Base catalogue 418 records; original IDs retained, 14 new IDs 420–433. Correct
 - 432 康沃尔历史监狱 — https://www.historicsdgjail.com/intro | https://ghostmap.org/haunted-places/cornwall-jail/
 - 433 彼得伯勒县旧监狱历史公园 — https://www.ptbocounty.ca/recreation-culture-lifestyle/peterborough-county-heritage-jail-park/ | https://www.ontarioplaques.ca/Plaques/Plaque_Peterborough07
 
-## Remaining checks (do not represent as mapped)
-- Japan: former Nakano gate relocated under restoration (https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/kyunakanokeimusyo/seimon_ichiku_shuufuku.html), former Nagasaki gate, Ichiura prisoner cemetery, Ogawa bust; verify precise coordinates/visibility. Active prison events and Hakodate brand: verify public event/shop, don't map ordinary prison entrance as a tourist attraction.
-- Germany: Marburg student jail, Wittlich museum (group tours, Trierer Landstraße 20; https://www.museumsportal-rlp.de/museen/justizvollzugsmuseum-wittlich), Adorf creative space — verify precise coordinates/visitor arrangements. SANTA FU is already present at 371, Fuhlsbüttel memorial at 372, both must retain IDs.
-- Netherlands: Blokhuispoort is already represented by Alibi Hostel ID 184; enrich existing site rather than duplicate. Veenhuizen warders' accommodation and Rode Pannen are related to 191; verify whether distinct visit sites. De Kruisberg / De Kunstcipier pending precise geolocation and access. Oostereiland entered as complex, pinpoint is the cinema in the same complex, not a separate hotel entrance. Arnhem and Breda are exterior/conditional visits.
-- Canada: Montréal Prison-des-Patriotes already 203; current closure confirmed by https://www.mndp.qc.ca/planifiez-votre-visite/heures-douverture/. Saint-Denis Maison Jean-Baptiste-Mâsse is an associated history museum, not a former prison; assess separately. Cornwall coordinates are from a secondary source and need cross-check; Peterborough pin is near the historical plaque.
-- No new third-party pictures added to points; source links and precise visit status preferred to unlicensed photographs. The article's photos are supplied by author; rights not independently confirmed.
+## Second pass: verified and added
+- 434 东京旧中野监狱正门 — https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/kyunakanokeimusyo/seimon_ichiku_shuufuku.html | https://www.city.tokyo-nakano.lg.jp/kusei/danjyo/heiwa/heiwashiseki.html | 施工修复中，禁止进入；开放以区政府公告为准。
+- 435 旧长崎监狱正门 — https://www.nagasakicitylegacy.info/heritage/1450/ | https://urbexology.com/explore/en/isahaya-15.html | 仅作遗址标记；勿进入封闭或私人区域。
+- 436 小河滋次郎博士胸像 — https://www.city.ueda.nagano.jp/uploaded/attachment/69445.pdf#page=89 | https://www.cinema-trip.com/locations/ueda-castle-park/ | 公共公园；遵守现场规定。
+- 437 函馆 MARUGOKU 囚产商品展示销售店 — https://www.e-capic.jp/shop/ | https://www.moj.go.jp/kyousei1/kyousei05_00051.html | 工作日10:00–16:00；周末及节假日休息。
+- 438 马尔堡大学学生监狱 — https://www.uni-marburg.de/de/uniarchiv/karzer | https://mapcarta.com/N11645182409 | 通常不开放；每年9月第二个周日的导览须预约，以大学档案馆公告为准。
+- 439 维特利希监狱博物馆 — https://www.museumsportal-rlp.de/museen/justizvollzugsmuseum-wittlich | https://kulturdb.de/objekt/40867-wittlich-museum-der-justizvollzugsanstalt-wittlich | 团体导览须提前预约；不设常规自由开放时段。
+- 440 阿多夫旧监狱创意文化空间（Fronfeste） — https://gefaengnis.wohnen-adorf.de/ | https://de.wikipedia.org/wiki/Liste_der_Kulturdenkmale_in_Adorf/Vogtl. | 按活动日程开放；出发前核实具体场次。
+- 441 芬赫伊曾红瓦监狱（De Rode Pannen） — https://gevangenismuseum.nl/en/groepen/rondleiding-door-voormalige-strafgevangenis-de-rode-pannen/ | https://mapcarta.com/W967946409 | 约30–45分钟导览，需核实场次及预约。
+- 442 杜廷赫姆克鲁伊斯贝赫旧监狱艺术空间 — https://bezoekdoetinchem.nl/De-Kunstcipier%3A-expo%2C-shop%2C-ateliers-en-workshops-in-de-Kruisberg-gevangenis | https://commons.wikimedia.org/wiki/File:De_Kruisberg_Doetinchem_02.JPG | 按艺术活动公告开放；前往前确认，勿进入非开放区域。
+
+## Final dispositions
+- 30: Ichiura prisoner cemetery is documented on the local tourism route; exact coordinates unavailable, incorporated as related visit only.
+- 184: Blokhuispoort tours incorporated into existing Alibi Hostel entry. No duplicate.
+- 191: warders’ apartments incorporated into the museum entry; separate guided prison De Rode Pannen added as 441.
+- 203: Montréal museum remains closed; Saint-Denis historical museum is related but is not a prison site, so not separately mapped.
+- 426: Oostereiland museum and hotel remain one complex entry.
+- 432: Cornwall coordinates independently cross-checked with Waymarking; retained.
+- 434–436 approximate site/park markers explicitly labelled; 434 restoration closed; 435 access unconfirmed. 437 official CAPIC shop map coordinates, no general active-prison entry.
+- Article uses author-supplied product photographs; no assertion of independently verified licensing. No new point photographs added.
+- Existing IDs and check-in logic preserved.

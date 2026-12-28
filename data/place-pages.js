@@ -431,7 +431,16 @@ window.PLACE_PAGES = {
 "430": "/places/kamp-vught-national-memorial.html",
 "431": "/places/kerkers-stadhuis-groenlo.html",
 "432": "/places/historic-sdg-jail-cornwall.html",
-"433": "/places/peterborough-county-heritage-jail-park.html"
+"433": "/places/peterborough-county-heritage-jail-park.html",
+"434": "/places/former-nakano-prison-gate.html",
+"435": "/places/former-nagasaki-prison-gate.html",
+"436": "/places/ogawa-shigejiro-bust-ueda.html",
+"437": "/places/hakodate-marugoku-capic-shop.html",
+"438": "/places/marburg-university-karzer.html",
+"439": "/places/wittlich-prison-museum.html",
+"440": "/places/adorf-fronfeste-creative-prison.html",
+"441": "/places/rode-pannen-veenhuizen.html",
+"442": "/places/de-kruisberg-art-doetinchem.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -3887,6 +3896,78 @@ window.PLACE_INFO = {
 "en": "Peterborough County Heritage Jail Park",
 "country_zh": "加拿大",
 "country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"434": {
+"zh": "东京旧中野监狱正门",
+"en": "Former Nakano Prison Gate",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"435": {
+"zh": "旧长崎监狱正门",
+"en": "Former Nagasaki Prison Gate",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"436": {
+"zh": "小河滋次郎博士胸像",
+"en": "Shigejiro Ogawa Memorial Bust",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"437": {
+"zh": "函馆 MARUGOKU 囚产商品展示销售店",
+"en": "Hakodate MARUGOKU / CAPIC Shop",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"438": {
+"zh": "马尔堡大学学生监狱",
+"en": "Marburg University Student Jail",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"439": {
+"zh": "维特利希监狱博物馆",
+"en": "Wittlich Prison Museum",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"440": {
+"zh": "阿多夫旧监狱创意文化空间（Fronfeste）",
+"en": "Adorf Fronfeste Creative Space",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"441": {
+"zh": "芬赫伊曾红瓦监狱（De Rode Pannen）",
+"en": "De Rode Pannen Former Prison",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"442": {
+"zh": "杜廷赫姆克鲁伊斯贝赫旧监狱艺术空间",
+"en": "De Kruisberg Former Prison Arts Space",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site"
 }

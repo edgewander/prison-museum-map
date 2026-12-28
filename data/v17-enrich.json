@@ -2241,6 +2241,159 @@
           "The former county jail was selectively demolished and converted to a heritage park, with remnants and interpretation. Pin marks the vicinity of the historical plaque."
         ]
       }
+    },
+    "434": {
+      "status": "closed",
+      "checked": "2026-12-28",
+      "source": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/kyunakanokeimusyo/seimon_ichiku_shuufuku.html",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "旧中野监狱的砖砌正门正在移设及修复，计划于2028财年开放；坐标为依据移设方向估算的位置，不代表入口。"
+        ],
+        "en": [
+          "The former brick prison gate is being relocated and restored; public opening is planned for fiscal 2028. The marker is an approximate relocated site, not an entrance."
+        ]
+      }
+    },
+    "435": {
+      "status": "unverified",
+      "checked": "2026-12-28",
+      "source": "https://www.nagasakicitylegacy.info/heritage/1450/",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "旧长崎监狱的正门遗存，其他主要建筑已不存。地图坐标为遗存近似位置；目前未证实可近距离参观。"
+        ],
+        "en": [
+          "The gate survives from the former Nagasaki Prison. Approximate location of the remains; close-up public access has not been confirmed."
+        ]
+      }
+    },
+    "436": {
+      "status": "open",
+      "checked": "2026-12-28",
+      "source": "https://www.city.ueda.nagano.jp/uploaded/attachment/69445.pdf#page=89",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "日本监狱制度改良研究者小河滋次郎的纪念胸像，位于上田城址公园二之丸。坐标为公园入口附近，具体位置参照公园文物图。"
+        ],
+        "en": [
+          "A bronze memorial to Shigejiro Ogawa, a scholar and prison reformer, in the Ninomaru of Ueda Castle Park. The marker is near the park entrance; consult the municipal site plan."
+        ]
+      }
+    },
+    "437": {
+      "status": "open",
+      "checked": "2026-12-28",
+      "source": "https://www.e-capic.jp/shop/",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "函馆刑务所监狱文创品牌 MARUGOKU（マル獄）及其他囚产商品的公开常设展示销售点，坐标取自CAPIC官方店铺地图。并非监狱参观入口。"
+        ],
+        "en": [
+          "Public showroom and shop for MARUGOKU and other prison-made goods. The marker comes from CAPIC’s official shop map, not a prison tour entrance."
+        ]
+      }
+    },
+    "438": {
+      "status": "specific-days",
+      "checked": "2026-12-28",
+      "source": "https://www.uni-marburg.de/de/uniarchiv/karzer",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "马尔堡旧大学建筑内保留的学生禁闭室，展示昔日大学纪律制度及学生留下的痕迹。坐标为旧大学建筑。"
+        ],
+        "en": [
+          "Historic student detention room in the old university building, associated with university disciplinary practices and student inscriptions."
+        ]
+      }
+    },
+    "439": {
+      "status": "reservation",
+      "checked": "2026-12-28",
+      "source": "https://www.museumsportal-rlp.de/museen/justizvollzugsmuseum-wittlich",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "以维特利希监狱历史及德国刑罚执行制度为主题的博物馆，提供预约团体参观，不是现役监狱自由参观。"
+        ],
+        "en": [
+          "Museum on the history of the Wittlich prison and corrections in Germany. Group museum visits are available by arrangement, not access to the operating prison."
+        ]
+      }
+    },
+    "440": {
+      "status": "specific-days",
+      "checked": "2026-12-28",
+      "source": "https://gefaengnis.wohnen-adorf.de/",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "旧监狱Fronfeste转变为社区文化与创意活动空间，开展展览、手工工作坊等。"
+        ],
+        "en": [
+          "The former jail has been repurposed as a community cultural and creative venue with exhibitions and workshops."
+        ]
+      }
+    },
+    "441": {
+      "status": "reservation",
+      "checked": "2026-12-28",
+      "source": "https://gevangenismuseum.nl/en/groepen/rondleiding-door-voormalige-strafgevangenis-de-rode-pannen/",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "芬赫伊曾国家监狱博物馆附近的旧惩戒监狱，设独立导览，可以了解牢房和监禁制度。与国家监狱博物馆为相邻但独立的参观项目。"
+        ],
+        "en": [
+          "Former punitive prison near the National Prison Museum, with a separate guided visit focused on cells and incarceration."
+        ]
+      }
+    },
+    "442": {
+      "status": "unverified",
+      "checked": "2026-12-28",
+      "source": "https://bezoekdoetinchem.nl/De-Kunstcipier%3A-expo%2C-shop%2C-ateliers-en-workshops-in-de-Kruisberg-gevangenis",
+      "sourceLabel": {
+        "zh": "参观资料",
+        "en": "Visitor information"
+      },
+      "see": {
+        "zh": [
+          "旧监狱De Kruisberg曾引入De Kunstcipier艺术项目，包含展览、艺术家工作室与商店。建筑未来用途可能变动，不保证长期开放。"
+        ],
+        "en": [
+          "The former prison has hosted De Kunstcipier exhibitions, artist studios and a shop. Future use may change, and permanent access is not guaranteed."
+        ]
+      }
     }
   }
 }
