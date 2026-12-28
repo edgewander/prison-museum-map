@@ -35,7 +35,8 @@
   let pendingUpload = null;
   let previewUrl = '';
   let gSection = '';
-  let gOrder = [];
+  let gOrder = null;
+  let gSaving = false;
   let busy = false;
 
   /* ------------------------------------------------------------ utils */
@@ -770,7 +771,7 @@
     if (!gSection) gSection = sel.value;
     sel.value = gSection;
     const items = CAT.galleries[gSection] || [];
-    if (!gOrder.length || gOrder.section !== gSection) {
+    if (!gOrder || gOrder.section !== gSection) {
       gOrder = { section: gSection, ids: items.map(it => it.placeId) };
     }
     const byId = {};
@@ -781,31 +782,38 @@
       return '<li class="gitem" data-id="' + pid + '"><span class="pos">' + (i + 1) + '</span>' +
         (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<img alt="">') +
         '<span><b>' + esc(it.name || '') + '</b><br><span class="muted small">' + esc(it.country || '') + ' · #' + pid + '</span></span>' +
-        '<span class="ops"><button type="button" class="btn small" data-g="up"' + (i === 0 ? ' disabled' : '') + '>↑</button>' +
-        '<button type="button" class="btn small" data-g="down"' + (i === gOrder.ids.length - 1 ? ' disabled' : '') + '>↓</button></span></li>';
+        '<span class="ops"><button type="button" class="btn small" data-g="up"' + (gSaving || i === 0 ? ' disabled' : '') + '>↑</button>' +
+        '<button type="button" class="btn small" data-g="down"' + (gSaving || i === gOrder.ids.length - 1 ? ' disabled' : '') + '>↓</button></span></li>';
     }).join('');
     const orig = items.map(it => it.placeId).join(',');
-    $('g-save').disabled = gOrder.ids.join(',') === orig;
+    sel.disabled = gSaving;
+    $('g-save').disabled = gSaving || gOrder.ids.join(',') === orig;
   }
-  $('g-section').addEventListener('change', () => { gSection = $('g-section').value; gOrder = []; renderGalleriesTab(); });
+  $('g-section').addEventListener('change', () => { gSection = $('g-section').value; gOrder = null; renderGalleriesTab(); });
   $('g-list').addEventListener('click', e => {
     const btn = e.target.closest('button[data-g]');
-    if (!btn) return;
+    if (!btn || gSaving) return;
     const li = btn.closest('.gitem');
     const pid = Number(li.dataset.id);
     const i = gOrder.ids.indexOf(pid);
     const j = btn.dataset.g === 'up' ? i - 1 : i + 1;
-    if (j < 0 || j >= gOrder.ids.length) return;
+    if (i < 0 || j < 0 || j >= gOrder.ids.length) return;
     const tmp = gOrder.ids[i]; gOrder.ids[i] = gOrder.ids[j]; gOrder.ids[j] = tmp;
     renderGalleriesTab();
   });
   $('g-save').addEventListener('click', async () => {
+    if (gSaving || $('g-save').disabled) return;
+    gSaving = true;
+    renderGalleriesTab();
     const meta = CAT.options.gallerySections.find(s => s.id === gSection) || { zh: gSection };
     try {
       await submitRequest({ v: 1, summary: '调整首页图集顺序：' + meta.zh, ops: [{ op: 'reorder_gallery', section: gSection, order: gOrder.ids.slice() }] }, '调整首页图集顺序：' + meta.zh);
-      gOrder = [];
+      gOrder = null;
     } catch (err) {
       banner('err', '提交失败：' + esc(err.message || String(err)));
+    } finally {
+      gSaving = false;
+      renderGalleriesTab();
     }
   });
 
