@@ -25,3 +25,42 @@
 .germany-route .de-map-legend li span{width:12px;height:12px;border-radius:50%;flex:none}
 .germany-route figcaption{display:block;white-space:normal;overflow-wrap:break-word}
 .germany-route figcaption a{display:inline;white-space:normal;overflow-wrap:break-word}
+
+
+/* Germany itinerary: each day is a standalone full-width section.
+   The shared route stylesheet's magazine columns are intended for a long,
+   continuous list of multiple days; applying them to a single-day block leaves
+   an empty second column and makes the text/photo balance look broken. */
+.germany-route .de-day>.day-list{
+  display:block;
+  column-count:1;
+  column-gap:0;
+  width:100%;
+}
+.germany-route .de-day>.day-list>.day{
+  width:100%;
+  max-width:none;
+  break-inside:auto;
+}
+.germany-route .de-day .day p{
+  max-width:900px;
+}
+@media(min-width:1024px){
+  .germany-route .de-day{
+    grid-template-columns:minmax(0,1fr);
+    gap:18px;
+  }
+  .germany-route .de-day>.city-heading{
+    grid-column:1;
+  }
+  .germany-route .de-day>.day-list{
+    grid-column:1;
+  }
+  .germany-route .de-photo-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    max-width:980px;
+  }
+  .germany-route .de-photo-grid.single{
+    grid-template-columns:minmax(0,680px);
+  }
+}
