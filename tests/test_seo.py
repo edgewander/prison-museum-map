@@ -188,7 +188,7 @@ assert set(entries) == expected_urls, ('sitemap mismatch', sorted(set(entries) -
 n_pairs = sum(1 for v in entries.values() if any(h == 'zh-CN' for h, _ in v) and any(h == 'en' for h, _ in v))
 n_zh_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['zh-CN', 'x-default'])
 n_en_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['en', 'x-default'])
-assert (n_pairs, n_zh_only, n_en_only) == (760, 44, 38), (n_pairs, n_zh_only, n_en_only)
+assert (n_pairs, n_zh_only, n_en_only) == (868, 44, 38), (n_pairs, n_zh_only, n_en_only)
 for stub in STUB_FILES:
     assert SITE + '/' + stub not in entries, stub
 assert not any('?' in u or '#' in u for u in entries), 'sitemap must contain clean canonical URLs only'
@@ -380,12 +380,12 @@ def js_object(name):
 PLACE_PAGES = js_object('PLACE_PAGES')
 PLACE_INFO = js_object('PLACE_INFO')
 IMAGES = json.loads(read('data/place-images.json'))
-assert len(PLACE_PAGES) == len(PLACE_INFO) == 364
+assert len(PLACE_PAGES) == len(PLACE_INFO) == 418
 zh_paths = set(PLACE_PAGES.values())
-assert len(zh_paths) == 364
+assert len(zh_paths) == 418
 stays_n = sum(1 for p in zh_paths if p.startswith('/stays/'))
 places_n = sum(1 for p in zh_paths if p.startswith('/places/'))
-assert (stays_n, places_n) == (25, 339), (stays_n, places_n)
+assert (stays_n, places_n) == (25, 393), (stays_n, places_n)
 assert sorted(x.name for x in (ROOT / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
 assert sorted(x.name for x in (ROOT / 'en' / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
 assert len(IMAGES) == 248, len(IMAGES)
@@ -457,17 +457,17 @@ for rel, loc, is_en in (('places.html', SITE + '/places.html', False), ('en/plac
     nodes = json_ld(h)[0]['@graph']
     page_node = next(n for n in nodes if n.get('@type') == 'CollectionPage')
     lst = page_node['mainEntity']
-    assert lst['@type'] == 'ItemList' and lst['numberOfItems'] == 364 and len(lst['itemListElement']) == 364, rel
+    assert lst['@type'] == 'ItemList' and lst['numberOfItems'] == 418 and len(lst['itemListElement']) == 418, rel
     urls = [i['url'] for i in lst['itemListElement']]
     prefix = SITE + ('/en' if is_en else '')
-    assert {u[len(prefix):] for u in urls} == zh_paths, (rel, 'directory ItemList should cover all 364 places')
+    assert {u[len(prefix):] for u in urls} == zh_paths, (rel, 'directory ItemList should cover all 418 places')
     linked = {x[3:] if is_en else x for x in p.hrefs if x.startswith(('/en/places/' if is_en else '/places/')) or x.startswith(('/en/stays/' if is_en else '/stays/'))}
     assert linked == zh_paths, (rel, 'directory links', len(linked))
     country_ids = [i for i in p.ids if i.startswith('country-')]
     assert len(country_ids) >= 60, (rel, 'country anchor ids', len(country_ids))
     assert all(x[1:] in p.ids for x in p.hrefs if x.startswith('#')), (rel, 'in-page anchors')
     assert all(f'id="{cid}"' in h for cid in country_ids), rel
-print('PASS places.html + en/places.html: 364-entry ItemList, links and country anchors')
+print('PASS places.html + en/places.html: 418-entry ItemList, links and country anchors')
 
 # ---------------------------------------------------------------- 6) English topic hubs
 guide_files = sorted(p.stem for p in (ROOT / 'en' / 'guides').glob('*.html'))
@@ -491,7 +491,7 @@ for slug in GUIDE_SLUGS:
     assert len(places) >= (6 if slug == 'prison-tourism-guide' else 10), (rel, 'guide should link to real places', len(places))
     assert any(x.startswith('/en/countries/') or x.startswith('/en/cities/') or x == '/en/places.html' for x in p.hrefs), (rel, 'hub links')
     if slug == 'prison-museums':
-        assert len(places) == 185, (rel, "museum guide lists all museum-type places", len(places))
+        assert len(places) == 211, (rel, "museum guide lists all museum-type places", len(places))
     if slug == 'prison-hotels':
         assert sum(1 for x in places if x.startswith('/en/stays/')) >= 25, rel
 hub_files = set()
@@ -543,7 +543,7 @@ for rel in ['en/places.html', 'en/guides.html', 'en/index.html', 'en/stays.html'
            [f'en/cities/{s}.html' for s in city_files]:
     reach |= {x for x in parse(rel).hrefs if x.startswith(('/en/places/', '/en/stays/'))}
 assert reach == {'/en' + p for p in zh_paths}, ('unreachable en place pages', len(reach))
-print(f'PASS English hubs: {len(GUIDE_SLUGS)} guides, {len(country_files)} country pages, {len(city_files)} city pages; all 364 English place pages linked internally')
+print(f'PASS English hubs: {len(GUIDE_SLUGS)} guides, {len(country_files)} country pages, {len(city_files)} city pages; all 418 English place pages linked internally')
 
 # ---------------------------------------------------------------- 7) pre-rendered home sections
 zh_home, en_home = parse('index.html'), parse('en/index.html')
