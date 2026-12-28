@@ -70,6 +70,8 @@ MAIN_PAGES = {
     'en/stays.html': (SITE + '/en/stays.html', 'en', SITE + '/stays.html', SITE + '/en/stays.html'),
     'stories.html': (SITE + '/stories.html', 'zh', SITE + '/stories.html', SITE + '/en/stories.html'),
     'en/stories.html': (SITE + '/en/stories.html', 'en', SITE + '/stories.html', SITE + '/en/stories.html'),
+    'essays.html': (SITE + '/essays.html', 'zh', SITE + '/essays.html', SITE + '/en/essays.html'),
+    'en/essays.html': (SITE + '/en/essays.html', 'en', SITE + '/essays.html', SITE + '/en/essays.html'),
     'routes.html': (SITE + '/routes.html', 'zh', SITE + '/routes.html', SITE + '/en/routes.html'),
     'en/routes.html': (SITE + '/en/routes.html', 'en', SITE + '/routes.html', SITE + '/en/routes.html'),
 }
