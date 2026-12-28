@@ -237,7 +237,7 @@ print('PASS homepage essay links')
 src = read('data/search-index.js')
 idx = json.loads(src[src.index('{'):src.rindex('};') + 1])
 ids = [p['id'] for p in idx['places']]
-assert len(ids) == 418 and len(set(ids)) == 418
+assert len(ids) == 441 and len(set(ids)) == 441
 assert [p['id'] for p in idx['purposes']] == ['all', 'museum', 'heritage', 'merch', 'stay', 'eat', 'other']
 valid = set(p['id'] for p in idx['purposes'])
 for p in idx['places']:
@@ -245,8 +245,8 @@ for p in idx['places']:
     assert p['status'] in ('verified', 'unconfirmed', 'closed'), p
     assert p['name'] and p['en'] and p['country'] and p['region'], p
 counts = {s: sum(1 for p in idx['places'] if p['status'] == s) for s in ('verified', 'unconfirmed', 'closed')}
-assert counts == {'verified': 158, 'unconfirmed': 252, 'closed': 8}, counts
-print('PASS search index 418 places', counts)
+assert counts == {'verified': 180, 'unconfirmed': 252, 'closed': 9}, counts
+print('PASS search index 441 places', counts)
 
 # 6) Light browser check: essay layout at desktop and narrow widths.
 @contextmanager
