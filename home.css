@@ -635,15 +635,15 @@ body{background:var(--v4-paper)}
 .planet-v2 .photo-card .card-hook{display:none}
 
 /* Architecture: deep teal full-width band with fullscreen button */
-.planet-v2 .architecture-feature{background:linear-gradient(135deg,var(--v4-teal),#163a44);color:#f6f1e7;max-width:none;width:100%;padding:56px max(28px,calc((100vw - 1180px)/2)) 60px}
-.planet-v2 .architecture-feature .section-head h2{color:#f6f1e7}
-.planet-v2 .architecture-feature .more-link{color:var(--v4-gold-soft)}
-.planet-v2 .architecture-wrap{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 40px rgba(0,0,0,.24);background:#122f38}
+.planet-v2 .architecture-feature{background:var(--v4-paper);color:var(--ink);max-width:none;width:100%;padding:56px max(28px,calc((100vw - 1180px)/2)) 60px}
+.planet-v2 .architecture-feature .section-head h2{color:var(--v4-teal)}
+.planet-v2 .architecture-feature .more-link{color:var(--v4-teal)}
+.planet-v2 .architecture-wrap{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--rule);box-shadow:0 8px 24px rgba(0,0,0,.08);background:#f7f5ee}
 .planet-v2 .architecture-fs{position:absolute;right:14px;top:14px;z-index:5;background:rgba(246,241,231,.95);color:#17343c;border:0;border-radius:9px;padding:8px 13px;font-size:12.5px;font-weight:600}
 .planet-v2 .architecture-wrap iframe{display:block;width:100%;height:630px;border:0}
 .planet-v2 .architecture-action{display:flex;justify-content:flex-end;margin-top:12px}
 .planet-v2 .architecture-action span{display:none}
-.planet-v2 .architecture-action .architecture-cta{background:none;color:var(--v4-gold-soft);padding:4px 0;font-size:13px;font-weight:600}
+.planet-v2 .architecture-action .architecture-cta{background:none;color:var(--v4-teal);padding:4px 0;font-size:13px;font-weight:600}
 .planet-v2 .architecture-wrap:fullscreen,.planet-v2 .architecture-wrap:-webkit-full-screen{border-radius:0}
 .planet-v2 .architecture-wrap:fullscreen iframe,.planet-v2 .architecture-wrap:-webkit-full-screen iframe{height:100vh}
 
