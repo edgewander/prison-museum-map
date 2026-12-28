@@ -168,11 +168,11 @@ with sync_playwright() as pw:
                 wrap_w = page.locator('.stay-eat-wrap').evaluate('(el)=>el.getBoundingClientRect().width')
                 col_w = page.locator('#stay').evaluate('(el)=>el.getBoundingClientRect().width')
                 assert col_w >= (wrap_w - 28) / 2 - 2, ('stay/eat column too narrow', wrap_w, col_w)
-            assert page.locator('#routes .route-list .route-card').count() == 7
+            assert page.locator('#routes .route-list .route-card:visible').count() == 7
             if width == 1440:
-                heights = page.locator('#routes .route-card').evaluate_all('(els)=>els.map(e=>e.getBoundingClientRect().height)')
+                heights = page.locator('#routes .route-card:visible').evaluate_all('(els)=>els.map(e=>e.getBoundingClientRect().height)')
                 assert min(heights) >= 90, ('route card too short / one-line layout', heights)
-                assert page.locator('#routes .route-card p').evaluate_all('(els)=>els.every(e=>e.getBoundingClientRect().height>0)'), 'description line not rendered'
+                assert page.locator('#routes .route-card p:visible').evaluate_all('(els)=>els.every(e=>e.getBoundingClientRect().height>0)'), 'description line not rendered'
             assert page.locator('#routes .side-box').count() == 1
             assert page.locator('#routes .side-list li').count() == 8
             # Renamed section and removal of the superseded UK auto-generated route card.
@@ -254,7 +254,7 @@ with sync_playwright() as pw:
             assert page.locator('#merch .merch-shop').count() == 0, 'gallery should not sit inline'
             assert page.locator('#merch .merch-thumb').count() == 0, 'thumbnails should be hidden until opened'
             assert page.locator('#merch-panel').is_hidden(), 'merch panel should start closed'
-            assert page.locator('#merch .merch-cat-card').count() == 3, 'three merchandise category cards expected'
+            assert page.locator('#merch .merch-cat-card').count() == 4, 'four merchandise category cards expected'
             cat_cards = page.locator('#merch a.merch-cat-card')
             assert cat_cards.count() == 2
             assert cat_cards.nth(0).get_attribute('href') == ('/en/places/' if spec['lang'] == 'en' else '/places/') + 'capic-prison-products-shop.html'
@@ -348,7 +348,7 @@ with sync_playwright() as pw:
                            'PRISON ART essays', 'Original Chinese ↗', 'Read the essay', 'Read the full', 'All first-hand', 'All stays'):
                 assert banned not in main_text, (page_name, 'low-end label still present', banned)
             # Section-level standfirsts stay removed; per-article one-liners are required (v4.4).
-            assert page.locator('#routes .route-card p').count() == 7, (page_name, 'route card description missing')
+            assert page.locator('#routes .route-card p:visible').count() == 7, (page_name, 'route card description missing')
             assert page.locator('#routes .side-list small').count() == 8, (page_name, 'side-list description missing')
             assert page.locator('#heritage .gone-copy > p:not(.eyebrow):not(.gone-credit):not(.gone-hint)').count() == 0, (page_name, 'Pudu explanatory paragraph should be removed')
             for sec in ('discover', 'museums', 'stay', 'eat', 'routes', 'heritage'):
@@ -365,7 +365,7 @@ with sync_playwright() as pw:
                                   '约 1000 种', '23 件', '364 处', '全部线路', '全部故事', '五处今昔对比'):
                     assert banned_v4 not in main_text, ('v4 copy should be removed', banned_v4)
                 assert page.locator('#discover .exp-card strong').first.inner_text().strip() == '安哥拉监狱牛仔竞技'
-                assert page.locator('#merch .merch-cat-card strong').first.inner_text().strip() == '东京 CAPIC'
+                assert page.locator('#merch .merch-cat-card strong').first.inner_text().strip() == '德国 · SANTA FU'
                 assert page.locator('.map-frame').evaluate('(el)=>getComputedStyle(el).backgroundColor') == 'rgba(0, 0, 0, 0)'
                 assert page.locator('#routes .side-box h3').all_inner_texts() == ['游记']
                 assert page.locator('#stay .more-line b').inner_text().strip() == '更多'
@@ -387,7 +387,7 @@ with sync_playwright() as pw:
                 assert page.locator('#stay .brief:visible').count() + page.locator('#stay .photo-card:visible').count() == 6
                 assert page.locator('#eat .photo-card:visible').count() == 6
                 assert page.locator('#discover .exp-card strong').first.inner_text().strip() == 'Angola Prison Rodeo'
-                assert page.locator('#merch .merch-cat-card strong').first.inner_text().strip() == 'Tokyo CAPIC'
+                assert page.locator('#merch .merch-cat-card strong').first.inner_text().strip() == 'Germany · SANTA FU'
                 for banned_v4 in ('See this experience', 'Stories behind the walls', 'Where to next?', 'All 364 places'):
                     assert banned_v4 not in main_text, ('v4 copy should be removed', banned_v4)
             assert page.locator('.gallery-label').count() == 0

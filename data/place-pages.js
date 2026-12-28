@@ -417,7 +417,30 @@ window.PLACE_PAGES = {
 "416": "/places/murray-house-and-jail-vanderhoof-museum.html",
 "417": "/places/fort-st-john-north-peace-museum-police-barracks-and-jail.html",
 "418": "/places/rast-im-knast-altes-amtsgericht-petershagen.html",
-"419": "/places/butzow-political-imprisonment-documentation-centre.html"
+"419": "/places/butzow-political-imprisonment-documentation-centre.html",
+"420": "/places/tsukigata-kabato-museum.html",
+"421": "/places/sugamo-prison-site-memorial.html",
+"422": "/places/noyama-iwakura-prison-sites.html",
+"423": "/places/former-kagoshima-prison-gate.html",
+"424": "/places/munchner-platz-dresden-memorial.html",
+"425": "/places/oranjehotel-national-memorial.html",
+"426": "/places/oostereiland-former-prison-hoorn.html",
+"427": "/places/koepelgevangenis-arnhem.html",
+"428": "/places/koepelgevangenis-breda.html",
+"429": "/places/kamp-amersfoort-national-memorial.html",
+"430": "/places/kamp-vught-national-memorial.html",
+"431": "/places/kerkers-stadhuis-groenlo.html",
+"432": "/places/historic-sdg-jail-cornwall.html",
+"433": "/places/peterborough-county-heritage-jail-park.html",
+"434": "/places/former-nakano-prison-gate.html",
+"435": "/places/former-nagasaki-prison-gate.html",
+"436": "/places/ogawa-shigejiro-bust-ueda.html",
+"437": "/places/hakodate-marugoku-capic-shop.html",
+"438": "/places/marburg-university-karzer.html",
+"439": "/places/wittlich-prison-museum.html",
+"440": "/places/adorf-fronfeste-creative-prison.html",
+"441": "/places/rode-pannen-veenhuizen.html",
+"442": "/places/de-kruisberg-art-doetinchem.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -3761,6 +3784,190 @@ window.PLACE_INFO = {
 "en": "Bützow Political Imprisonment Documentation Centre",
 "country_zh": "德国",
 "country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"420": {
+"zh": "月形樺户博物馆",
+"en": "Tsukigata Kabato Museum",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"421": {
+"zh": "巢鸭监狱旧址纪念碑",
+"en": "Sugamo Prison Site Memorial",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"422": {
+"zh": "野山狱与岩仓狱遗址",
+"en": "Noyama and Iwakura Prison Sites",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"423": {
+"zh": "旧鹿儿岛刑务所正门",
+"en": "Former Kagoshima Prison Gate",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"424": {
+"zh": "德累斯顿慕尼黑广场纪念馆",
+"en": "Münchner Platz Dresden Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"425": {
+"zh": "橙色酒店国家纪念馆",
+"en": "Nationaal Monument Oranjehotel",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"426": {
+"zh": "霍恩东岛旧监狱文化空间",
+"en": "Oostereiland Former Prison and Museum",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"427": {
+"zh": "阿纳姆圆顶监狱",
+"en": "Koepelgevangenis Arnhem",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"428": {
+"zh": "布雷达圆顶监狱",
+"en": "Koepelgevangenis Breda",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"429": {
+"zh": "阿默斯福特集中营国家纪念馆",
+"en": "Nationaal Monument Kamp Amersfoort",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"430": {
+"zh": "沃赫特集中营国家纪念馆",
+"en": "Nationaal Monument Kamp Vught",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"431": {
+"zh": "格罗恩洛市政厅地下监狱",
+"en": "Kerkers Stadhuis Groenlo",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"432": {
+"zh": "康沃尔历史监狱",
+"en": "Historic SDG Jail",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"433": {
+"zh": "彼得伯勒县旧监狱历史公园",
+"en": "Peterborough County Heritage Jail Park",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"434": {
+"zh": "东京旧中野监狱正门",
+"en": "Former Nakano Prison Gate",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"435": {
+"zh": "旧长崎监狱正门",
+"en": "Former Nagasaki Prison Gate",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"436": {
+"zh": "小河滋次郎博士胸像",
+"en": "Shigejiro Ogawa Memorial Bust",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"437": {
+"zh": "函馆 MARUGOKU 囚产商品展示销售店",
+"en": "Hakodate MARUGOKU / CAPIC Shop",
+"country_zh": "日本",
+"country_en": "Japan",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"438": {
+"zh": "马尔堡大学学生监狱",
+"en": "Marburg University Student Jail",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"439": {
+"zh": "维特利希监狱博物馆",
+"en": "Wittlich Prison Museum",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"440": {
+"zh": "阿多夫旧监狱创意文化空间（Fronfeste）",
+"en": "Adorf Fronfeste Creative Space",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"441": {
+"zh": "芬赫伊曾红瓦监狱（De Rode Pannen）",
+"en": "De Rode Pannen Former Prison",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"442": {
+"zh": "杜廷赫姆克鲁伊斯贝赫旧监狱艺术空间",
+"en": "De Kruisberg Former Prison Arts Space",
+"country_zh": "荷兰",
+"country_en": "Netherlands",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site"
 }
