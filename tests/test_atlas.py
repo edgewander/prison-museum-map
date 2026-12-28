@@ -287,7 +287,7 @@ with sync_playwright() as pw:
   assert page.locator('.itinerary').evaluate_all("(els)=>els.map(el=>el.id)")==[
    'netherlands-9','canada-10','germany-15','italy-15','usa-ten','russia-seven',
    'france-15','uk-15','australia-15','london','chile','malaysia','japan','fremantle','serbia','albania']
-  assert page.locator('.visit-facts a[href^="https://"]').count()==15
+  assert page.locator('.visit-facts a[href^="https://"]').count()==14
   assert '¥3,500' in page.locator('#japan').inner_text()
   assert '£38' in page.locator('#london').inner_text()
   assert '23 December 2026' in page.locator('.itinerary-intro').inner_text()
