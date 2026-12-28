@@ -4,6 +4,9 @@ on:
     paths:
       - 'index.html'
       - 'en/index.html'
+      - 'routes.html'
+      - 'en/routes.html'
+      - 'tests/test_routes_index.py'
       - 'assets/pwa/**'
       - 'manifest.webmanifest'
       - 'en/manifest.webmanifest'
@@ -22,3 +25,4 @@ jobs:
       - run: pip install playwright
       - run: python -m playwright install --with-deps chromium
       - run: python tests/test_pwa_install.py
+      - run: python tests/test_routes_index.py
