@@ -42,7 +42,7 @@
     search.placeholder='Search names, countries or regions';
     search.setAttribute('aria-label','Search places');
     const note=document.createElement('p');
-    note.textContent='364 places · English summaries and visitor notes.';
+    note.textContent='418 places · English summaries and visitor notes.';
     note.style.cssText='font-size:11px;color:#adb5bd;margin:6px 0';
     search.after(note);
     const originalFilter=getFilteredMuseums;
@@ -68,11 +68,11 @@
     unknown:['参观方式未标注','Visitor arrangements not listed']
   };
   const accessIds = {
-    open:[27,57,176,177,263,264,286,287,293],
-    guided:[28,166,274],
-    exterior:[41,55],
+    open:[27,57,176,177,263,264,286,287,293,366,104,368,369,373,374,375,377,378,379,380,103,384,389,109,108,390,111,105,107,110,391,207,407,409,411],
+    guided:[28,166,274,367,370,371,372,376,381,382,383,385,386,387,388,392,393,394,395,396,206,397,205,398,400,204,401,402,403,405,406,202,408,410,412,413,415,416,417,106,112,418],
+    exterior:[41,55,399],
     partial:[],
-    closed:[62,268],
+    closed:[62,268,203,404,414],
     construction:[174,295],
     lost:[178]
   };

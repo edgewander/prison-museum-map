@@ -363,7 +363,61 @@ window.PLACE_PAGES = {
 "362": "/places/nkvd-investigation-prison-centre-for-historical-memory.html",
 "363": "/places/oreshek-fortress-old-and-new-prisons.html",
 "364": "/places/solovetsky-stone-moscow.html",
-"365": "/places/anna-akhmatova-monument.html"
+"365": "/places/anna-akhmatova-monument.html",
+"366": "/places/geschichtspark-zellengefangnis-moabit.html",
+"367": "/places/the-knast.html",
+"368": "/places/plotzensee-memorial.html",
+"369": "/places/lindenstrae-memorial.html",
+"370": "/places/spandau-citadel-prison-history.html",
+"371": "/places/hamburg-prison-museum-and-santa-fu.html",
+"372": "/places/fuhlsbuttel-memorial.html",
+"373": "/places/roter-ochse-memorial.html",
+"374": "/places/moritzplatz-memorial.html",
+"375": "/places/museum-in-der-runden-ecke.html",
+"376": "/places/central-execution-site-of-the-gdr.html",
+"377": "/places/gedenkstatte-geschlossener-jugendwerkhof-torgau.html",
+"378": "/places/torgau-memorial-hartenfels-castle.html",
+"379": "/places/bautzen-memorial.html",
+"380": "/places/konigstein-fortress.html",
+"381": "/places/colditz-castle-and-youth-hostel.html",
+"382": "/places/hoheneck-memorial.html",
+"383": "/places/mittelalterliche-lochgefangnisse.html",
+"384": "/places/memorium-nuremberg-trials.html",
+"385": "/places/hotel-fronfeste.html",
+"386": "/places/strafvollzugsmuseum-ludwigsburg.html",
+"387": "/places/hohenasperg-a-german-prison.html",
+"388": "/places/hotel-liberty-offenburg.html",
+"389": "/places/heidelberg-student-karzer.html",
+"390": "/places/neuengamme-concentration-camp-memorial.html",
+"391": "/places/menschenrechtszentrum-cottbus.html",
+"392": "/places/stasi-detention-memorial-rostock.html",
+"393": "/places/gerichtsmuseum-bad-fredeburg.html",
+"394": "/places/former-moabit-women-s-prison-studios.html",
+"395": "/places/old-don-jail.html",
+"396": "/places/woodland-cultural-centre-mohawk-institute.html",
+"397": "/places/kawartha-lakes-museum-and-archives-victoria-county-gaol.html",
+"398": "/places/canada-s-penitentiary-museum.html",
+"399": "/places/kingston-prison-for-women.html",
+"400": "/places/fort-henry-national-historic-site.html",
+"401": "/places/l-orignal-old-jail.html",
+"402": "/places/old-prison-of-trois-rivieres.html",
+"403": "/places/morrin-centre.html",
+"404": "/places/charles-baillairge-pavilion-mnbaq.html",
+"405": "/places/charlotte-county-gaol.html",
+"406": "/places/kings-county-museum-and-old-gaol.html",
+"407": "/places/halifax-citadel-national-historic-site.html",
+"408": "/places/argyle-township-court-house-and-gaol.html",
+"409": "/places/vancouver-police-museum.html",
+"410": "/places/nikkei-internment-memorial-centre.html",
+"411": "/places/cave-and-basin-first-world-war-internment-exhibit.html",
+"412": "/places/fort-heritage-precinct.html",
+"413": "/places/shingwauk-residential-schools-centre.html",
+"414": "/places/fort-lennox-national-historic-site.html",
+"415": "/places/rotary-museum-of-police-and-corrections.html",
+"416": "/places/murray-house-and-jail-vanderhoof-museum.html",
+"417": "/places/fort-st-john-north-peace-museum-police-barracks-and-jail.html",
+"418": "/places/rast-im-knast-altes-amtsgericht-petershagen.html",
+"419": "/places/butzow-political-imprisonment-documentation-centre.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -1175,7 +1229,7 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "103": {
-"zh": "安德烈亚斯街纪念和教育中心",
+"zh": "安德烈亚斯街监狱纪念与教育中心",
 "en": "Andreasstraße Memorial and Educational Centre",
 "country_zh": "德国",
 "country_en": "Germany",
@@ -1183,7 +1237,7 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "104": {
-"zh": "霍恩施豪森纪念馆",
+"zh": "柏林霍恩舍恩豪森监狱纪念馆",
 "en": "Berlin-Hohenschönhausen Memorial",
 "country_zh": "德国",
 "country_en": "Germany",
@@ -1199,7 +1253,7 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "106": {
-"zh": "威尔米娜酒店（Wilmina Hotel）",
+"zh": "威尔米娜监狱酒店",
 "en": "Wilmina Hotel",
 "country_zh": "德国",
 "country_en": "Germany",
@@ -1231,7 +1285,7 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "110": {
-"zh": "德国·达豪集中营纪念馆",
+"zh": "达豪集中营纪念馆",
 "en": "Dachau Concentration Camp Memorial Site",
 "country_zh": "德国",
 "country_en": "Germany",
@@ -1239,7 +1293,7 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "111": {
-"zh": "贝尔根- 贝尔森集中营纪念馆",
+"zh": "贝尔根－贝尔森集中营纪念馆",
 "en": "Bergen-Belsen Memorial",
 "country_zh": "德国",
 "country_en": "Germany",
@@ -1247,7 +1301,7 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "112": {
-"zh": "恶魔岛酒店（Alcatraz Hotel）",
+"zh": "凯撒斯劳滕恶魔岛监狱酒店",
 "en": "Alcatraz Hotel",
 "country_zh": "德国",
 "country_en": "Germany",
@@ -1967,15 +2021,15 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "202": {
-"zh": "多切斯特监狱（Dorchester Jail）民宿",
-"en": "Dorchester Jail Accommodation",
+"zh": "多切斯特监狱民宿",
+"en": "Dorchester Jail Bed & Breakfast",
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site"
 },
 "203": {
-"zh": "皮耶杜库朗监狱",
+"zh": "蒙特利尔爱国者监狱（皮耶杜库朗）",
 "en": "Pied-du-Courant Prison (Prison des Patriotes)",
 "country_zh": "加拿大",
 "country_en": "Canada",
@@ -1983,23 +2037,23 @@ window.PLACE_INFO = {
 "type_en": "Former prison site"
 },
 "204": {
-"zh": "渥太华监狱酒店（HI Ottawa Jail Hostel）",
-"en": "Ottawa Jail Hostel",
+"zh": "渥太华监狱青年旅舍（Saintlo）",
+"en": "Saintlo Ottawa Jail Hostel",
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱住宿",
 "type_en": "Prison hotel & stay"
 },
 "205": {
-"zh": "加拿大·金斯顿监狱博物馆",
+"zh": "金斯顿监狱",
 "en": "Kingston Penitentiary",
 "country_zh": "加拿大",
 "country_en": "Canada",
-"type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
 },
 "206": {
-"zh": "休伦监狱博物馆",
+"zh": "休伦历史监狱博物馆",
 "en": "Huron Historic Gaol",
 "country_zh": "加拿大",
 "country_en": "Canada",
@@ -2007,7 +2061,7 @@ window.PLACE_INFO = {
 "type_en": "Prison museum"
 },
 "207": {
-"zh": "布兰普顿监狱",
+"zh": "布兰普顿皮尔县监狱（PAMA）",
 "en": "Peel Art Gallery, Museum and Archives – Former Brampton Jail",
 "country_zh": "加拿大",
 "country_en": "Canada",
@@ -3275,6 +3329,438 @@ window.PLACE_INFO = {
 "en": "Anna Akhmatova Monument",
 "country_zh": "俄罗斯",
 "country_en": "Russia",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"366": {
+"zh": "莫阿比特监狱历史公园",
+"en": "Geschichtspark Zellengefängnis Moabit",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"367": {
+"zh": "THE KNAST 旧女子监狱",
+"en": "THE KNAST",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"368": {
+"zh": "普勒岑湖监狱纪念馆",
+"en": "Plötzensee Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"369": {
+"zh": "波茨坦林登街监狱纪念馆",
+"en": "Lindenstraße Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"370": {
+"zh": "施潘道城堡监狱历史展",
+"en": "Spandau Citadel – prison history",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"371": {
+"zh": "汉堡监狱博物馆与 SANTA FU",
+"en": "Hamburg Prison Museum and SANTA FU",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"372": {
+"zh": "福尔斯比特尔监狱纪念馆",
+"en": "Fuhlsbüttel Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"373": {
+"zh": "哈勒红牛监狱纪念馆",
+"en": "Roter Ochse Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"374": {
+"zh": "马格德堡莫里茨广场监狱纪念馆",
+"en": "Moritzplatz Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"375": {
+"zh": "莱比锡圆角楼博物馆",
+"en": "Museum in der Runden Ecke",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"376": {
+"zh": "莱比锡东德中央死刑执行场所",
+"en": "Central execution site of the GDR",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"377": {
+"zh": "托尔高封闭式少年劳动教养机构纪念馆",
+"en": "Gedenkstätte Geschlossener Jugendwerkhof Torgau",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"378": {
+"zh": "托尔高纪念馆（哈滕费尔斯城堡）",
+"en": "Torgau Memorial, Hartenfels Castle",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"379": {
+"zh": "包岑第二监狱纪念馆",
+"en": "Bautzen Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"380": {
+"zh": "国王石堡垒",
+"en": "Königstein Fortress",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"381": {
+"zh": "科尔迪茨城堡与青年旅舍",
+"en": "Colditz Castle and Youth Hostel",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"382": {
+"zh": "霍恩埃克女子监狱纪念馆",
+"en": "Hoheneck Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"383": {
+"zh": "纽伦堡中世纪地下监狱",
+"en": "Mittelalterliche Lochgefängnisse",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"384": {
+"zh": "纽伦堡审判纪念馆",
+"en": "Memorium Nuremberg Trials",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"385": {
+"zh": "安贝格弗龙费斯特监狱酒店",
+"en": "Hotel Fronfeste",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"386": {
+"zh": "路德维希堡刑罚博物馆",
+"en": "Strafvollzugsmuseum Ludwigsburg",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"387": {
+"zh": "霍恩阿斯佩格堡垒监狱博物馆",
+"en": "Hohenasperg – A German Prison",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"388": {
+"zh": "奥芬堡自由监狱酒店",
+"en": "Hotel Liberty Offenburg",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"389": {
+"zh": "海德堡大学学生监狱",
+"en": "Heidelberg Student Karzer",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"390": {
+"zh": "诺因加默集中营纪念馆",
+"en": "Neuengamme Concentration Camp Memorial",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"391": {
+"zh": "科特布斯监狱纪念馆",
+"en": "Menschenrechtszentrum Cottbus",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"392": {
+"zh": "罗斯托克国家安全部监狱纪念馆",
+"en": "Stasi Detention Memorial Rostock",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"393": {
+"zh": "巴特弗雷德堡司法博物馆",
+"en": "Gerichtsmuseum Bad Fredeburg",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"394": {
+"zh": "柏林莫阿比特旧女子监狱艺术工作室",
+"en": "Former Moabit Women's Prison Studios",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"395": {
+"zh": "多伦多唐监狱旧址",
+"en": "Old Don Jail",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"396": {
+"zh": "伍德兰文化中心（莫霍克寄宿学校旧址）",
+"en": "Woodland Cultural Centre – Mohawk Institute",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"397": {
+"zh": "卡沃萨湖博物馆与档案馆（维多利亚县旧监狱）",
+"en": "Kawartha Lakes Museum and Archives – Victoria County Gaol",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"398": {
+"zh": "加拿大监狱博物馆",
+"en": "Canada's Penitentiary Museum",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"399": {
+"zh": "金斯顿女子监狱旧址",
+"en": "Kingston Prison for Women",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"400": {
+"zh": "亨利堡",
+"en": "Fort Henry National Historic Site",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"401": {
+"zh": "洛里尼昂老监狱",
+"en": "L'Orignal Old Jail",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"402": {
+"zh": "三河市旧监狱",
+"en": "Old Prison of Trois-Rivières",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"403": {
+"zh": "莫林中心（魁北克旧监狱）",
+"en": "Morrin Centre",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"404": {
+"zh": "魁北克国家美术馆旧监狱展馆",
+"en": "Charles Baillairgé Pavilion, MNBAQ",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"405": {
+"zh": "夏洛特县旧监狱",
+"en": "Charlotte County Gaol",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"406": {
+"zh": "金斯县博物馆与旧监狱",
+"en": "Kings County Museum and Old Gaol",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"407": {
+"zh": "哈利法克斯城堡",
+"en": "Halifax Citadel National Historic Site",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"408": {
+"zh": "阿盖尔法院与监狱博物馆",
+"en": "Argyle Township Court House and Gaol",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"409": {
+"zh": "温哥华警察博物馆",
+"en": "Vancouver Police Museum",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"410": {
+"zh": "日裔加拿大人拘禁纪念中心",
+"en": "Nikkei Internment Memorial Centre",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"411": {
+"zh": "班夫一战拘禁历史展",
+"en": "Cave and Basin – First World War Internment Exhibit",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"412": {
+"zh": "萨斯喀彻温堡历史文化区",
+"en": "Fort Heritage Precinct",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"413": {
+"zh": "辛格瓦克寄宿学校纪念中心",
+"en": "Shingwauk Residential Schools Centre",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"414": {
+"zh": "伦诺克斯堡",
+"en": "Fort Lennox National Historic Site",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site"
+},
+"415": {
+"zh": "艾伯特王子城警察与惩教博物馆",
+"en": "Rotary Museum of Police and Corrections",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"416": {
+"zh": "范德胡夫博物馆默里住宅与监狱",
+"en": "Murray House and Jail, Vanderhoof Museum",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"417": {
+"zh": "圣约翰堡北和平博物馆旧警察营房与监狱",
+"en": "Fort St John North Peace Museum – Police Barracks and Jail",
+"country_zh": "加拿大",
+"country_en": "Canada",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum"
+},
+"418": {
+"zh": "彼得斯哈根旧监狱住宿",
+"en": "Rast im Knast – Altes Amtsgericht Petershagen",
+"country_zh": "德国",
+"country_en": "Germany",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay"
+},
+"419": {
+"zh": "比措政治监禁历史展（Krummes Haus）",
+"en": "Bützow Political Imprisonment Documentation Centre",
+"country_zh": "德国",
+"country_en": "Germany",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site"
 }

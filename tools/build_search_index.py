@@ -98,7 +98,7 @@ def classify(museum, en):
 
 def trust_status(museum, en):
     # Mirrors the three-state editorial standard in atlas-ui.js.
-    closed = {62, 268, 174, 295, 178}
+    closed = {62, 268, 174, 295, 178, 203, 404, 414}
     if museum['id'] in closed:
         return 'closed'
     if museum.get('verifiedAt') or (en or {}).get('visitChecked'):
