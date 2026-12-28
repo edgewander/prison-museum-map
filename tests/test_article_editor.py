@@ -7,7 +7,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 from urllib.parse import urlparse
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 class Quiet(SimpleHTTPRequestHandler):
@@ -47,7 +47,7 @@ def main():
                 page.on('dialog',lambda dialog:dialog.accept())
                 page.locator('#article-language').select_option('en')
                 page.locator('#article-load').click()
-                page.wait_for_function("document.getElementById('article-status').textContent.includes('English')")
+                expect(page.locator("#article-status")).to_contain_text("English", timeout=15000)
                 assert page.locator('#article-blocks').inner_text().find('文章标题')>=0
                 assert not errors, errors
                 context.close()
@@ -106,10 +106,10 @@ def main():
             page.locator('#article-search').fill('透过监狱看日本')
             page.locator('#article-blocks .article-edit-block:visible').first.locator('input,textarea').first.fill('新的标题')
             page.locator('#article-save').click()
-            page.wait_for_function("document.getElementById('article-status').textContent.includes('发布未确认')")
+            expect(page.locator("#article-status")).to_contain_text("发布未确认", timeout=15000)
             assert page.locator('#article-save').is_enabled()
             page.locator('#article-save').click()
-            page.wait_for_function("document.getElementById('article-status').textContent.includes('文章已提交')")
+            expect(page.locator("#article-status")).to_contain_text("文章已提交", timeout=15000)
             assert len(writes)==2 and all(w['sha']=='original-blob' and w['branch']=='main' for w in writes)
             saved=base64.b64decode(writes[-1]['content']).decode()
             assert saved==source.replace('<h1>透过监狱看日本</h1>','<h1>新的标题</h1>',1)
