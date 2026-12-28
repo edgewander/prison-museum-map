@@ -27,7 +27,7 @@ with sync_playwright() as pw:
     p.locator('#turin').scroll_into_view_if_needed();p.screenshot(path=f'screenshots/{en.strip("/") or "zh"}-{w}-body.png')
    p.locator('header a[hreflang]').click();assert ('/en/' in p.url)==(not en)
    print(en or 'zh',w,'PASS',g,flush=True);p.close()
-  p=b.new_page();p.goto(base+en+'/');assert p.locator('.route-list .route-card').first.get_attribute('href')==en+'/routes/italy-15-days/'
+  p=b.new_page();p.goto(base+en+'/');assert p.locator('.route-list .route-card').nth(1).get_attribute('href')==en+'/routes/italy-15-days/'
   p.goto(base+en+'/routes.html');assert p.locator('article.itinerary#italy-15 h2 a').get_attribute('href')==en+'/routes/italy-15-days/'
  b.close()
 server.shutdown()

@@ -36,7 +36,7 @@ try:
                     print(route, en or 'zh', width, 'PASS')
             page = browser.new_page(viewport={'width':390,'height':900})
             page.goto(base+en+'/')
-            assert page.locator('.route-list .route-card').nth(3).get_attribute('href') == en+'/routes/france-15-days/'
+            assert page.locator('.route-list .route-card').nth(4).get_attribute('href') == en+'/routes/france-15-days/'
             page.goto(base+en+'/routes.html')
             assert page.locator('article.itinerary#france-15').count() == 1
             page.locator('#france-15 h2 a').click()

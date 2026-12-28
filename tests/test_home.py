@@ -20,7 +20,7 @@ EDITIONS = {
         'headline': '监狱，可以这么玩。',
         'labels': ['监狱的另一面', '世界监狱建筑演变史', '透过监狱看世界', '博物馆与文化空间', '住在监狱',
                    '吃在监狱', '消失的监狱',
-                   '世界监狱博物馆地图', '其他', '监狱文创&纪念品'],
+                   '世界监狱博物馆地图', '监狱文创&纪念品'],
         'switch': '/en/',
         'tag': 'zh',
     },
@@ -29,19 +29,18 @@ EDITIONS = {
         'headline': 'Prisons, can be this fun.',
         'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Through Prisons, Discover the World',
                    'Museums & cultural spaces', 'Staying in prison', 'Eating in prison', 'Vanished prisons',
-                   'World prison museums map', 'Essays',
+                   'World prison museums map',
                    'Prison creative goods & souvenirs'],
         'switch': '/',
         'tag': 'en',
     },
 }
 SECTION_IDS = ['discover', 'architecture', 'routes', 'museums', 'stay', 'eat', 'heritage',
-               'map', 'essays', 'merch']
+               'map', 'merch']
 # All 17 archived PRISON ART essays now live at standalone /essays/<slug>.html pages.
 ESSAY_LINKS = {
     'heritage': ['holmesburg-prison', 'pudu-prison-mural', 'yinmatang-prison'],
     'museums': ['occupation-of-alcatraz'],
-    'essays': ['john-howard-prison-reformer', 'parajanov-prison-art', 'koestler-arts-award'],
     'routes': ['prisons-as-tourism', 'prison-tourism-development', 'qinghai-prison-road-trip',
                'anhui-prison-route', 'leimaping-dabao-field-notes', 'russia-dark-tour',
                'southeast-asia-prison-trip', 'yujing-surface-prison-travel'],
@@ -155,12 +154,8 @@ with sync_playwright() as pw:
             assert section_ids.index('stay') == 4 and section_ids.index('eat') == 5, 'stays and food must follow museums'
             assert section_ids.index('heritage') == 6, 'vanished prisons must be the seventh section'
             assert section_ids.index('map') == 7, 'map must be above stories'
-            assert section_ids.index('essays') == 8, 'essays must follow the map'
-            assert section_ids.index('merch') == 9, 'creative goods must be the final section'
-            assert page.locator('#essays-title').inner_text() == ('其他' if spec['lang'] == 'zh-CN' else 'Essays')
-            assert page.locator('#essays .more-link').get_attribute('href') == ('essays.html' if spec['lang'] == 'zh-CN' else '/en/essays.html')
-            assert page.locator('#essays .stories-grid .story-card').count() == 3
-            assert page.locator('#essays .story-list a').count() == 9
+            assert section_ids.index('merch') == 8, 'creative goods must be the final section'
+            assert page.locator('#essays').count() == 0, 'the Other/Essays band must be gone'
             assert page.locator('#routes .side-more').count() == 1
             assert '游记' not in page.locator('main .section-head h2').all_inner_texts(), 'a second Stories section is back'
             assert 'reimagined' not in section_ids and page.locator('#reimagined').count() == 0
@@ -173,7 +168,7 @@ with sync_playwright() as pw:
                 wrap_w = page.locator('.stay-eat-wrap').evaluate('(el)=>el.getBoundingClientRect().width')
                 col_w = page.locator('#stay').evaluate('(el)=>el.getBoundingClientRect().width')
                 assert col_w >= (wrap_w - 28) / 2 - 2, ('stay/eat column too narrow', wrap_w, col_w)
-            assert page.locator('#routes .route-list .route-card').count() == 6
+            assert page.locator('#routes .route-list .route-card').count() == 7
             if width == 1440:
                 heights = page.locator('#routes .route-card').evaluate_all('(els)=>els.map(e=>e.getBoundingClientRect().height)')
                 assert min(heights) >= 90, ('route card too short / one-line layout', heights)
@@ -190,7 +185,7 @@ with sync_playwright() as pw:
             uk_new = '/routes/uk-15-days/' if spec['lang'] == 'zh-CN' else '/en/routes/uk-15-days/'
             assert page.locator(f'#routes .route-card[href="{uk_new}"]').count() == 1
             # v4.4: every route card and reading-list item has a second line (title + one-line note).
-            assert page.locator('#routes .route-card p:visible').count() == 6, 'each of the 6 route cards needs its one-line description'
+            assert page.locator('#routes .route-card p:visible').count() == 7, 'each of the 7 route cards needs its one-line description'
             assert page.locator('#routes .side-list small:visible').count() == 8, 'each reading-list item needs its one-line note'
             for route_slug in ('russia-dark-tour', 'southeast-asia-prison-trip'):
                 assert page.locator(f'#routes a[href="essays/{route_slug}.html"], #routes a[href="/essays/{route_slug}.html"]').count() >= 1, route_slug
@@ -353,10 +348,10 @@ with sync_playwright() as pw:
                            'PRISON ART essays', 'Original Chinese ↗', 'Read the essay', 'Read the full', 'All first-hand', 'All stays'):
                 assert banned not in main_text, (page_name, 'low-end label still present', banned)
             # Section-level standfirsts stay removed; per-article one-liners are required (v4.4).
-            assert page.locator('#routes .route-card p').count() == 6, (page_name, 'route card description missing')
+            assert page.locator('#routes .route-card p').count() == 7, (page_name, 'route card description missing')
             assert page.locator('#routes .side-list small').count() == 8, (page_name, 'side-list description missing')
             assert page.locator('#heritage .gone-copy > p:not(.eyebrow):not(.gone-credit):not(.gone-hint)').count() == 0, (page_name, 'Pudu explanatory paragraph should be removed')
-            for sec in ('discover', 'museums', 'stay', 'eat', 'routes', 'heritage', 'essays'):
+            for sec in ('discover', 'museums', 'stay', 'eat', 'routes', 'heritage'):
                 assert page.locator(f'#{sec} .section-head > p').count() == 0, (page_name, sec, 'explanatory standfirst still present')
             if spec['lang'] == 'zh-CN':
                 assert '不必把整趟旅行变成监狱打卡' not in main_text
@@ -371,12 +366,6 @@ with sync_playwright() as pw:
                     assert banned_v4 not in main_text, ('v4 copy should be removed', banned_v4)
                 assert page.locator('#discover .exp-card strong').first.inner_text().strip() == '安哥拉监狱牛仔竞技'
                 assert page.locator('#merch .merch-cat-card strong').first.inner_text().strip() == '东京 CAPIC'
-                assert 'linear-gradient' in page.locator('#essays').evaluate('(el)=>getComputedStyle(el).backgroundImage')
-                assert page.locator('#essays').evaluate('(el)=>el.getBoundingClientRect().width <= 1000')
-                assert page.locator('#essays .stories-grid').count() == 1
-                assert page.locator('#essays .story-list a').count() == 9
-                assert page.locator('#essays .planet-feature-grid').count() == 0
-                assert page.locator('#essays .journal').count() == 0
                 assert page.locator('.map-frame').evaluate('(el)=>getComputedStyle(el).backgroundColor') == 'rgba(0, 0, 0, 0)'
                 assert page.locator('#routes .side-box h3').all_inner_texts() == ['游记']
                 assert page.locator('#stay .more-line b').inner_text().strip() == '更多'
