@@ -168,6 +168,10 @@ with sync_playwright() as pw:
                 col_w = page.locator('#stay').evaluate('(el)=>el.getBoundingClientRect().width')
                 assert col_w >= (wrap_w - 28) / 2 - 2, ('stay/eat column too narrow', wrap_w, col_w)
             assert page.locator('#routes .route-list .route-card').count() == 6
+            if width == 1440:
+                heights = page.locator('#routes .route-card').evaluate_all('(els)=>els.map(e=>e.getBoundingClientRect().height)')
+                assert min(heights) >= 90, ('route card too short / one-line layout', heights)
+                assert page.locator('#routes .route-card p').evaluate_all('(els)=>els.every(e=>e.getBoundingClientRect().height>0)'), 'description line not rendered'
             assert page.locator('#routes .side-box').count() == 2
             assert page.locator('#routes .side-list li').count() == 10
             # Renamed section and removal of the superseded UK auto-generated route card.
@@ -179,9 +183,9 @@ with sync_playwright() as pw:
             assert 'Royal power and the city jail' not in page.locator('#routes').inner_text()
             uk_new = '/routes/uk-15-days/' if spec['lang'] == 'zh-CN' else '/en/routes/uk-15-days/'
             assert page.locator(f'#routes .route-card[href="{uk_new}"]').count() == 1
-            # v4.1: no explanatory one-liners on route strips or reading lists.
-            assert page.locator('#routes .route-card p:visible').count() == 0
-            assert page.locator('#routes .side-list small:visible').count() == 0
+            # v4.4: every route card and reading-list item has a second line (title + one-line note).
+            assert page.locator('#routes .route-card p:visible').count() == 6, 'each of the 6 route cards needs its one-line description'
+            assert page.locator('#routes .side-list small:visible').count() == 10, 'each reading-list item needs its one-line note'
             for route_slug in ('russia-dark-tour', 'southeast-asia-prison-trip'):
                 assert page.locator(f'#routes a[href="essays/{route_slug}.html"], #routes a[href="/essays/{route_slug}.html"]').count() >= 1, route_slug
             for section, slugs in ESSAY_LINKS.items():
@@ -342,9 +346,9 @@ with sync_playwright() as pw:
                            '狱望长文', '狱望原文', '读全文', '还有这些', '全部亲历长文', '全部住宿',
                            'PRISON ART essays', 'Original Chinese ↗', 'Read the essay', 'Read the full', 'All first-hand', 'All stays'):
                 assert banned not in main_text, (page_name, 'low-end label still present', banned)
-            # Explanatory one-liners under section titles are removed site-wide (editorial sections).
-            assert page.locator('#routes .route-card p').count() == 0, (page_name, 'route card description should be removed')
-            assert page.locator('#routes .side-list small').count() == 0, (page_name, 'side-list description should be removed')
+            # Section-level standfirsts stay removed; per-article one-liners are required (v4.4).
+            assert page.locator('#routes .route-card p').count() == 6, (page_name, 'route card description missing')
+            assert page.locator('#routes .side-list small').count() == 10, (page_name, 'side-list description missing')
             assert page.locator('#heritage .gone-copy > p:not(.eyebrow):not(.gone-credit):not(.gone-hint)').count() == 0, (page_name, 'Pudu explanatory paragraph should be removed')
             for sec in ('discover', 'museums', 'stay', 'eat', 'routes', 'heritage', 'stories'):
                 assert page.locator(f'#{sec} .section-head > p').count() == 0, (page_name, sec, 'explanatory standfirst still present')
