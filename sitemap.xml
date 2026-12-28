@@ -5799,4 +5799,19 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/routes/germany-prison-travel/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/routes/germany-prison-travel/"/>
 </url>
+
+<url>
+<loc>https://map.prison-art.cn/essays.html</loc>
+<lastmod>2026-12-28</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/essays.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/essays.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/essays.html"/>
+</url>
+<url>
+<loc>https://map.prison-art.cn/en/essays.html</loc>
+<lastmod>2026-12-28</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://map.prison-art.cn/essays.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://map.prison-art.cn/en/essays.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://map.prison-art.cn/essays.html"/>
+</url>
 </urlset>
