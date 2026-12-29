@@ -118,6 +118,7 @@ def parse_cards(path):
         lead = clean(lead_match.group(1)) if lead_match else ''
         img = re.search(r'<img[^>]+src="([^"]+)"', body)
         assert img, (path, mid, 'img')
+        responsive = re.search(r'<img[^>]+srcset="(/assets/responsive/stay-[a-f0-9]+\.webp)"', body)
         hrefs = [html.unescape(h) for h in re.findall(r'href="([^"]+)"', body)]
         source = next((h for h in hrefs if h.startswith('http') and 'creativecommons.org' not in h), '')
         date_match = re.search(r'(?:资料日期|Research date):\s*([0-9-]+)', body)
@@ -132,6 +133,7 @@ def parse_cards(path):
             'card_name': name,
             'lead': lead,
             'img_src': img.group(1),
+            'mobile_image': responsive.group(1) if responsive else '',
             'source': source,
             'date': date,
         })
@@ -229,6 +231,7 @@ def load_entries():
             'lat': m['lat'], 'lng': m['lng'],
             'status': status,
             'img_src': zc['img_src'],
+            'mobile_image': zc['mobile_image'],
             'img_url': SITE + '/' + zc['img_src'].lstrip('/'),
             'share': f'assets/share/stay-{SLUGS[mid]}.jpg',
             'source': zc['source'] or ec['source'],
@@ -436,6 +439,16 @@ def page_html(entry, lang, entries):
     same_html = same_stay_block(entry, entries, lang, 6)
     graph = detail_graph(entry, lang)
     img_alt = f'{name} · {city}'
+    attrs = ''
+    mobile = entry.get('mobile_image')
+    if mobile:
+        from urllib.parse import unquote
+        from PIL import Image
+        with Image.open(ROOT / unquote(entry['img_src'].lstrip('/'))) as original:
+            attrs = f' width="{original.width}" height="{original.height}"'
+    photo = f"""<img src="/{entry['img_src']}"{attrs} alt="{esc(img_alt)}" loading="eager" decoding="async">"""
+    if mobile:
+        photo = f'<picture><source media="(max-width: 700px)" srcset="{mobile}">{photo}</picture>'
     return f'''<!doctype html>
 <html lang="{html_lang}">
 <head>
@@ -478,7 +491,7 @@ def page_html(entry, lang, entries):
 <p class="stay-eyebrow">{esc(eyebrow)}</p>
 <h1>{esc(name)}</h1>
 <p class="stay-meta">{meta}</p>
-<figure class="stay-photo"><img src="/{entry['img_src']}" alt="{esc(img_alt)}" loading="eager" decoding="async"></figure>
+<figure class="stay-photo">{photo}</figure>
 <p class="stay-lead">{esc(lead)}</p>
 {visit_html}
 {depth_html}
