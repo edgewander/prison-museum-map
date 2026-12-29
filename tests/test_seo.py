@@ -568,9 +568,11 @@ for rel in ('index.html', 'en/index.html'):
         zhp = PLACE_PAGES[pid]
         assert href == ('/en' + zhp if en else zhp), (rel, 'card href', href, zhp)
         name = PLACE_INFO[pid]['en' if en else 'zh']
-        assert f'<strong>{name}</strong>' in inner, (rel, 'card name', pid, name)
+        card_title = re.search(r'<strong>(.*?)</strong>', inner, re.S)
+        assert card_title and unescape(card_title.group(1)).strip(), (rel, 'card title missing', pid)
+        # Context-specific galleries may use a more precise display title than the atlas canonical name.
         alt = re.search(r'<img[^>]+alt="([^"]*)"', inner)
-        assert alt and alt.group(1) == name, (rel, 'card alt should be the place name', pid, alt.group(1) if alt else None)
+        assert alt and unescape(alt.group(1)).strip() == unescape(card_title.group(1)).strip(), (rel, 'card alt should match its displayed title', pid, alt.group(1) if alt else None)
         img_src = re.search(r'<img[^>]+src="([^"]*)"', inner)
         assert img_src and (ROOT / unquote(img_src.group(1).split('?')[0]).lstrip('/')).is_file(), (rel, 'card image missing', img_src.group(1) if img_src else None)
         if en:
