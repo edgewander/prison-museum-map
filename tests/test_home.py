@@ -28,7 +28,7 @@ EDITIONS = {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
         'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Through Prisons, Discover the World',
-                   'Museums & cultural spaces', 'Staying in prison', 'Eating in prison', 'Vanished prisons',
+                   'Museums & cultural spaces', 'Staying in prison', 'Eat in a prison', 'Vanished prisons',
                    'World prison museums map',
                    'Prison creative goods & souvenirs'],
         'switch': '/',
