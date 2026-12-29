@@ -15,7 +15,18 @@ window.PRISON_SHARED = {
   "map": "世界监狱博物馆地图",
   "merch": "监狱文创&纪念品"
  },
- "places": {
+"sectionsEn": {
+  "discover": "The Other Side of Prison",
+  "museums": "Museums & cultural spaces",
+  "stay": "Staying in prison",
+  "eat": "Eating in prison",
+  "routes": "Through Prisons, Discover the World",
+  "heritage": "Vanished prisons",
+  "stories": "Stories",
+  "map": "World prison museums map",
+  "merch": "Merch"
+ },
+  "places": {
   "28": {
    "sections": [
     "stay"
