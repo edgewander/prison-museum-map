@@ -257,6 +257,8 @@ place_info = json.loads(place_info_src.rstrip().removesuffix(';'))
 assert set(place_info) == {str(i) for i in ids}
 assert all(place_info[str(p['id'])]['status'] == p['status'] for p in idx['places'])
 assert place_info['253']['status'] == 'verified'
+assert place_info['253']['type_zh'] == '现役监狱公众活动'
+assert 'href="/en/vanished.html" lang="en" hreflang="en">English' in read('vanished.html')
 assert place_info['55']['status'] == 'verified'  # public gate remains visible
 print('PASS search index 441 places', counts)
 

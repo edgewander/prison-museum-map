@@ -131,12 +131,15 @@ TYPE_GUIDES = {
     'hotel': ['prison-hotels', 'former-prisons-reimagined', 'prison-experiences'],
     'museum': ['prison-museums', 'former-prisons-you-can-visit', 'prison-tourism-guide'],
     'site': ['former-prisons-you-can-visit', 'prison-tourism-guide', 'prison-architecture'],
+    'experience': ['prison-experiences', 'prison-tourism-guide'],
+    'pub': ['prison-experiences'],
+    'restaurant': ['prison-experiences'],
 }
 
 TYPE_ZH = {'hotel': '监狱住宿', 'museum': '监狱博物馆', 'site': '监狱旧址',
-           'pub': '旧警察拘留所改造酒馆', 'restaurant': '现役监狱内部餐厅'}
+           'experience': '现役监狱公众活动', 'pub': '旧警察拘留所改造酒馆', 'restaurant': '现役监狱内部餐厅'}
 TYPE_EN = {'hotel': 'Prison hotel & stay', 'museum': 'Prison museum', 'site': 'Former prison site',
-           'pub': 'Pub in a former police lock-up', 'restaurant': 'Restaurant inside an active prison'}
+           'experience': 'Public event at an active prison', 'pub': 'Pub in a former police lock-up', 'restaurant': 'Restaurant inside an active prison'}
 
 MUSEUM_RE = re.compile(
     r'博物馆|纪念馆|陈列馆|展览馆|博物院|纪念园|纪念公园|历史馆|展示馆|陈列室|'
@@ -156,6 +159,8 @@ def slugify(text):
 
 def place_type(museum, en):
     # These are genuine dining venues, not generic former-prison sites.
+    if museum['id'] == 253:
+        return 'experience'
     if museum['id'] == 313:
         return 'pub'
     if museum['id'] == 334:

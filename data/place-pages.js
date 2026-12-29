@@ -2707,8 +2707,8 @@ window.PLACE_INFO = {
 "en": "Angola Prison Rodeo",
 "country_zh": "美国",
 "country_en": "United States",
-"type_zh": "监狱旧址",
-"type_en": "Former prison site",
+"type_zh": "现役监狱公众活动",
+"type_en": "Public event at an active prison",
 "status": "verified"
 },
 "254": {
