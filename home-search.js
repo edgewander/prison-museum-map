@@ -135,10 +135,17 @@
       if (diff) return diff;
       return a.raw.name.localeCompare(b.raw.name, 'zh-Hans-CN');
     });
-    current = found;
+    var routeMatches = q && purpose === 'all' ? (data.routes || []).filter(function(route) {
+      var hay = normalize([route.zh, route.en, route.keywords].join(' '));
+      return q.split(' ').every(function(token) { return hay.indexOf(token) >= 0; });
+    }) : [];
+    current = found.concat(routeMatches);
     statusEl.textContent = found.length ? TEXT.found(found.length, places.length) : TEXT.empty;
     listEl.innerHTML = '';
-    if (!found.length) {
+    if (routeMatches.length) {
+      statusEl.textContent = (found.length ? TEXT.found(found.length, places.length) + ' · ' : '') + (en ? routeMatches.length + ' travel route(s)' : routeMatches.length + ' 条旅行线路');
+    }
+    if (!found.length && !routeMatches.length) {
       openPanel();
       return;
     }
@@ -146,6 +153,20 @@
     if (found.length > LIMIT) {
       listEl.appendChild(el('li', 'search-more-note', TEXT.more(LIMIT, found.length)));
     }
+    routeMatches.forEach(function(route, index) {
+      var li = el('li', 'search-item');
+      var a = el('a', 'search-result');
+      a.href = en ? route.enPath : route.zhPath;
+      a.id = 'search-route-' + index;
+      a.tabIndex = -1;
+      var main = el('span', 'sr-main');
+      main.appendChild(el('strong', '', en ? route.en : route.zh));
+      main.appendChild(el('span', 'sr-where', en ? 'Travel itinerary' : '主题旅行线路'));
+      a.appendChild(main);
+      li.appendChild(a); listEl.appendChild(li);
+      a.addEventListener('mouseenter', function () { setActive(index); });
+      a.addEventListener('focus', function () { setActive(index); });
+    });
     shown.forEach(function (item, index) {
       var p = item.raw;
       var li = el('li', 'search-item');
@@ -170,8 +191,8 @@
       if (p.status === 'closed') tags.appendChild(el('em', 'sr-closed', TEXT.closed));
       a.appendChild(tags);
 
-      a.addEventListener('mouseenter', function () { setActive(index); });
-      a.addEventListener('focus', function () { setActive(index); });
+      a.addEventListener('mouseenter', function () { setActive(index + routeMatches.length); });
+      a.addEventListener('focus', function () { setActive(index + routeMatches.length); });
       li.appendChild(a);
       listEl.appendChild(li);
     });

@@ -129,6 +129,28 @@ try:
                 assert images.evaluate_all("imgs => imgs.every(i => i.currentSrc.includes('/assets/responsive/'))"), (lang, route)
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (lang, route)
                 page.close()
+        # Spain uses six regional maps and a national overview instead of a fixed daily itinerary.
+        for lang in ('', '/en'):
+            for width in WIDTHS:
+                page = browser.new_page(viewport={'width': width, 'height': 900})
+                errors = []
+                page.on('pageerror', lambda e: errors.append(str(e)))
+                page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+                response = page.goto(base + lang + '/routes/spain-prison-travel/')
+                assert response and response.ok
+                page.locator('figure img').evaluate_all("(imgs) => imgs.forEach(i => i.loading = 'eager')")
+                page.wait_for_function('Array.from(document.images).every(i => i.complete && i.naturalWidth > 0)')
+                assert page.locator('.spain-place').count() == 16
+                assert page.locator('.itinerary-map').count() == 7
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (lang, width)
+                assert not errors, errors
+                page.close()
+            page = browser.new_page(viewport={'width': 390, 'height': 844})
+            page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+            page.goto(base + lang + '/?q=' + ('Spain' if lang else '%E8%A5%BF%E7%8F%AD%E7%89%99'))
+            assert page.locator('#home-search-list a[href="' + lang + '/routes/spain-prison-travel/"]').count() == 1
+            page.close()
+            print('Spain route and search', lang or 'zh', 'PASS')
         browser.close()
 finally:
     server.shutdown()

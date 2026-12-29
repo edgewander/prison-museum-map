@@ -6720,5 +6720,14 @@ window.PRISON_SEARCH = {
    ],
    "status": "verified"
   }
- ]
+ ],
+ "routes": [
+ {
+  "zh": "透过监狱看西班牙",
+  "en": "Spain Beyond the Walls",
+  "zhPath": "/routes/spain-prison-travel/",
+  "enPath": "/en/routes/spain-prison-travel/",
+  "keywords": "西班牙 Spain 西班牙监狱 巴塞罗那 Barcelona 赫罗纳 Girona 菲格雷斯 Figueres 达利 Dalí Dali 塞万提斯 Cervantes 塞哥维亚 Segovia 佩德拉萨 Pedraza 塞普尔韦达 Sepúlveda 索尔特 Sort 穆尔西亚 Murcia 莫雷利亚 Morella 拉弗雷斯内达 La Fresneda 塞维利亚 Sevilla Seville 哈罗 Haro 圣西蒙岛 San Simón 加利西亚 Galicia 宗教裁判所 Inquisition"
+ }
+]
 };
