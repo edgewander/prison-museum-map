@@ -178,7 +178,7 @@
     function draw(expanded) {
       var count = expanded ? items.length : shown;
       container.innerHTML = items.slice(0, count).map(function (item) { return galleryCard(item, key); }).join('');
-      if (limit > 0 && active === 'all' && shown < items.length) {
+      if (limit > 0 && shown < items.length) {
         var btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'gallery-expand';
