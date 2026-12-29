@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+<script>(function(){var p=new URLSearchParams(location.search);if(p.get("embed")==="1")document.documentElement.classList.add("atlas-embed");})();</script>
 <script>(function(){var p=new URLSearchParams(location.search);if(p.get("lang")==="en"&&location.pathname.indexOf("/en/")!==0){p.delete("lang");location.replace("/en/atlas.html"+(p.toString()?"?"+p.toString():"")+location.hash);}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -869,6 +870,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="玩转监狱">
 <meta name="theme-color" content="#f8f6ef">
+<link rel="stylesheet" href="/assets/journey/journey.css">
 </head>
 <body>
 
@@ -1420,12 +1422,12 @@ const MUSEUMS = [
 let currentRegion = '全部';
 let currentView = 'all';
 let searchText = '';
-// Historical ID migration is deliberately disabled: old and current IDs overlap,
-// so running the migration on every page load can corrupt existing check-ins.
-// Keep current localStorage data unchanged. Any recovery must be explicit and backed up.
-
-let checkedSet = new Set(JSON.parse(localStorage.getItem('prison_checked') || '[]'));
-let checkedDates = JSON.parse(localStorage.getItem('prison_checked_dates') || '{}');
+// Footprints live in IndexedDB (assets/journey/journey-store.js). The three
+// variables below are read-only mirrors refreshed by journey-ui.js; no page
+// writes to localStorage. Historical auto ID migration stays disabled.
+let checkedSet = new Set();
+let checkedDates = {};
+let wishSet = new Set();
 
 let markers = {};
 let activeMarkerId = null;
@@ -1453,8 +1455,8 @@ function getColor(region) {
 // SAVE
 // ============================================================
 function saveChecked() {
-  localStorage.setItem('prison_checked', JSON.stringify([...checkedSet]));
-  localStorage.setItem('prison_checked_dates', JSON.stringify(checkedDates));
+  // Intentionally empty: IndexedDB is the only valid footprint data source.
+  // journey-ui.js writes through PrisonJourney inside a single transaction.
 }
 
 // ============================================================
@@ -1462,30 +1464,14 @@ function saveChecked() {
 // ============================================================
 function toggleCheck(id, e) {
   if (e) { e.stopPropagation(); }
-  if (checkedSet.has(id)) {
-    checkedSet.delete(id);
-    delete checkedDates[id];
-  } else {
-    checkedSet.add(id);
-    var d = new Date();
-    checkedDates[id] = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-  }
-  saveChecked();
-  updateStats();
-  renderList();
-  updateMarker(id);
-  // update popup buttons if open
-  var btn = document.querySelector('.popup-check-btn');
-  var sbtn = document.querySelector('.popup-share-btn');
-  if (btn && btn.dataset.id == id) {
-    if (checkedSet.has(id)) {
-      btn.textContent = '✅ 已打卡！'; btn.classList.add('checked');
-      if (sbtn) sbtn.style.display = 'block';
-    } else {
-      btn.textContent = '📍 标记为已打卡'; btn.classList.remove('checked');
-      if (sbtn) sbtn.style.display = 'none';
-    }
-  }
+  var J = window.PrisonJourney;
+  if (!J) return;
+  var was = checkedSet.has(Number(id));
+  // The date is left empty on check-in; it is filled in only when the visitor
+  // supplies an actual visit date (never invented).
+  J.setVisited(String(id), !was, '').catch(function (err) {
+    window.alert((document.documentElement.lang === 'en' ? 'Could not save. Please try again.' : '保存失败，请重试。') + (err && err.message ? ' (' + err.message + ')' : ''));
+  });
 }
 
 // ============================================================
@@ -2448,8 +2434,7 @@ function showStats() {
   var total = MUSEUMS.length;
   var checked = MUSEUMS.filter(function(m){ return checkedSet.has(m.id); }).length;
   var checkedIds = Array.from(checkedSet);
-  var wishlist = JSON.parse(localStorage.getItem('prison_wishlist') || '[]');
-  var want = wishlist.length;
+  var want = (typeof wishSet !== 'undefined' ? wishSet.size : 0);
 
   // Countries explored
   var countries = new Set();
@@ -2602,5 +2587,7 @@ window.onload = function() {
 <script src="atlas-en.js"></script>
 <script src="data/place-pages.js"></script>
 <script src="atlas-ui.js"></script>
+<script src="/assets/journey/journey-store.js"></script>
+<script src="/assets/journey/journey-ui.js"></script>
 </body>
 </html>

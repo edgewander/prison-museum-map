@@ -100,7 +100,9 @@ with sync_playwright() as pw:
   assert b['x']>=-1 and b['x']+b['width']<=width+1 and b['y']>=-1 and b['y']+b['height']<=height+1,(width,b)
   if width==390:page.screenshot(path=str(out/'atlas-mobile-detail.png'))
   page.locator('.popup-check-btn').click()
+  page.wait_for_function('document.querySelector("#checked-count").textContent==="1"',timeout=10000)
   assert page.locator('#checked-count').inner_text()=='1'
+  assert page.evaluate('localStorage.getItem("prison_checked")') is None, 'no legacy writes'
   assert page.locator('.popup-share-btn').is_visible()
   if width==390:
    assert page.evaluate('typeof html2canvas')=='undefined'
@@ -109,10 +111,12 @@ with sync_playwright() as pw:
    with page.expect_download(timeout=15000) as event:
     page.locator('.btn-save').first.click()
    assert event.value.path().read_bytes().startswith(bytes([137,80,78,71]))
-  saved=page.evaluate('localStorage.getItem("prison_checked")')
+  saved=page.evaluate('Object.keys(window.PrisonJourney.getState().records).length')
   page.reload(wait_until='domcontentloaded')
   page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===441')
-  assert page.evaluate('localStorage.getItem("prison_checked")')==saved
+  page.wait_for_function('window.PrisonJourney && Object.keys(window.PrisonJourney.getState().records).length>0',timeout=10000)
+  assert page.evaluate('Object.keys(window.PrisonJourney.getState().records).length')==saved
+  assert page.evaluate('localStorage.getItem("prison_checked")') is None
   for key in ['events','routes','history','travel','giscus']:
    page.locator(f'[data-atlas-panel="{key}"]').click()
    assert page.locator('#bottom-panel').evaluate('(el)=>el.classList.contains("atlas-open")')
