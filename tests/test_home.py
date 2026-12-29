@@ -157,6 +157,9 @@ with sync_playwright() as pw:
             assert section_ids.index('merch') == 8, 'creative goods must be the final section'
             assert page.locator('#essays').count() == 0, 'the Other/Essays band must be gone'
             assert page.locator('#routes .side-more').count() == 1
+            routes_more = '更多 ↗' if spec['lang'] == 'zh-CN' else 'More ↗'
+            assert page.locator('#routes .section-head a.more-link').inner_text().strip() == routes_more, 'routes entry must use the concise More label'
+            assert page.locator('#routes .section-head a.more-link').get_attribute('href') == ('/routes.html' if spec['lang'] == 'zh-CN' else '/en/routes.html')
             assert '游记' not in page.locator('main .section-head h2').all_inner_texts(), 'a second Stories section is back'
             assert 'reimagined' not in section_ids and page.locator('#reimagined').count() == 0
             expected_map = '世界监狱博物馆地图' if spec['lang'] == 'zh-CN' else 'World prison museums map'
