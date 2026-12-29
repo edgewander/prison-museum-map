@@ -123,27 +123,28 @@
       var tx = d.transaction(['records', 'unmatched', 'idMap', 'snapshots', 'meta'], 'readwrite');
       var rs = tx.objectStore('records'), us = tx.objectStore('unmatched'),
           ms = tx.objectStore('idMap'), ss = tx.objectStore('snapshots'), mt = tx.objectStore('meta');
-      var done = txPromise(tx);
-      var snap = {
-        ts: now(), day: localDate(), reason: kind,
-        payload: snapshotPayload()
-      };
-      ss.add(snap);
-      mutator(rs, us, ms, mt);
-      var ver = (state.meta.version || 0) + 1;
-      state.meta.version = ver;
-      state.meta.lastModified = snap.ts;
-      state.meta.lastReason = kind;
-      mt.put({ key: 'schema', value: DB_VERSION, version: ver });
-      mt.put({ key: 'lastModified', value: snap.ts, version: ver });
-      // Prune snapshots inside the same transaction.
-      all(ss).then(function (snaps) {
-        var p = pruneSnapshotKeys(snaps);
-        Object.keys(p.bySeq).forEach(function (s) {
-          if (!p.keep[s]) ss.delete(Number(s));
-        });
-      }).catch(function () { /* pruning failure must not abort the write */ });
-      return done.then(function () { notify({ kind: kind, version: ver }); return ver; })
+      return withCurrent(tx, function () {
+        var snap = {
+          ts: now(), day: localDate(), reason: kind,
+          payload: snapshotPayload()
+        };
+        ss.add(snap);
+        mutator(rs, us, ms, mt);
+        var ver = (state.meta.version || 0) + 1;
+        state.meta.version = ver;
+        state.meta.lastModified = snap.ts;
+        state.meta.lastReason = kind;
+        mt.put({ key: 'schema', value: DB_VERSION, version: ver });
+        mt.put({ key: 'lastModified', value: snap.ts, version: ver });
+        // Prune snapshots inside the same transaction.
+        all(ss).then(function (snaps) {
+          var p = pruneSnapshotKeys(snaps);
+          Object.keys(p.bySeq).forEach(function (s) {
+            if (!p.keep[s]) ss.delete(Number(s));
+          });
+        }).catch(function () { /* pruning failure must not abort the write */ });
+        return ver;
+      }).then(function (ver) { notify({ kind: kind, version: ver }); return ver; })
         .catch(function (e) {
           // A failed transaction must never leave in-memory state out of sync.
           return loadState().then(function () { throw e; }, function () { throw e; });
@@ -153,71 +154,93 @@
 
   function loadState() {
     return openDB().then(function (d) {
-      var tx = d.transaction(['records', 'unmatched', 'idMap', 'meta'], 'readonly');
-      return Promise.all([
-        all(tx.objectStore('records')), all(tx.objectStore('unmatched')),
-        all(tx.objectStore('idMap')), all(tx.objectStore('meta'))
-      ]).then(function (r) {
-        state.records = keyValues(r[0]);
-        state.unmatched = keyValues(r[1]);
-        state.idMap = keyValues(r[2]);
-        var meta = {};
-        r[3].forEach(function (m) { meta[m.key] = m.value === undefined ? m : m.value; });
-        meta.version = (r[3].find(function (m) { return m.key === 'schema'; }) || {}).version || 0;
-        state.meta = meta;
-        return clone(state);
-      });
+      return readCurrent(d.transaction(['records', 'unmatched', 'idMap', 'meta'], 'readonly'));
     });
+  }
+
+  // Read the committed state under the same lock as the snapshot and patch.
+  function readCurrent(tx) {
+    return Promise.all([
+      all(tx.objectStore('records')), all(tx.objectStore('unmatched')),
+      all(tx.objectStore('idMap')), all(tx.objectStore('meta'))
+    ]).then(function (r) {
+      state.records = keyValues(r[0]);
+      state.unmatched = keyValues(r[1]);
+      state.idMap = keyValues(r[2]);
+      var meta = {};
+      r[3].forEach(function (m) { meta[m.key] = m.value === undefined ? m : m.value; });
+      meta.version = (r[3].find(function (m) { return m.key === 'schema'; }) || {}).version || 0;
+      state.meta = meta;
+      return clone(state);
+    });
+  }
+
+  function withCurrent(tx, apply) {
+    var done = txPromise(tx);
+    var work = readCurrent(tx).then(function () {
+      if (!state.meta.migration || !state.meta.migration.done) throw migrationError();
+      return apply();
+    }).catch(function (err) {
+      try { tx.abort(); } catch (_) {}
+      throw err;
+    });
+    return Promise.all([work, done]).then(function (result) { return result[0]; });
   }
 
   // ---------- legacy migration ----------
   // Backup raw localStorage first, then migrate in ONE transaction.
   // The "migration done" flag lives in the same transaction: an aborted
   // migration never sets it, so a restart retries safely without duplication.
-  function migrateLegacy() {
-    return openDB().then(function (d) {
-      var raw = {};
-      LEGACY_KEYS.forEach(function (k) {
-        try { raw[k] = localStorage.getItem(k); } catch (e) { raw[k] = null; }
-      });
-      var hasAny = LEGACY_KEYS.some(function (k) { return raw[k] !== null && raw[k] !== undefined; });
-      var metaTx = d.transaction(['meta'], 'readwrite');
-      var metaStore = metaTx.objectStore('meta');
-      var readDone = reqPromise(metaStore.get('migration')).then(function (m) { return m || null; });
-      return Promise.all([readDone, txPromise(metaTx)]).then(function (r) {
-        var migration = r[0];
-        if (migration && migration.done) return { done: true, skipped: true, backedUp: !!(migration.backedUp) };
-        if (!hasAny) {
-          // Nothing to migrate, but record the flag so migration never runs twice.
-          return setMigrationFlag({ done: true, backedUp: false, at: now(), reason: 'no-legacy-data' });
-        }
-        // Always keep the raw backup, including on repeated attempts.
-        return setMigrationFlag({ done: false, backedUp: true, at: now(), raw: raw }, true)
-          .then(function () { return doMigrate(raw); });
-      });
-    });
+  function migrationError() {
+    return new Error(document.documentElement.lang.startsWith('en') ?
+      'Legacy records unreadable. Migration stopped. Original data retained.' :
+      '无法读取旧足迹，迁移已停止，原始数据已保留。');
   }
 
-  function setMigrationFlag(value, withRaw) {
+  function migrateLegacy() {
     return openDB().then(function (d) {
       var tx = d.transaction(['meta'], 'readwrite');
       var st = tx.objectStore('meta');
-      st.put({ key: 'legacyBackup', value: { at: now(), raw: withRaw ? value.raw : (value.raw || null), done: value.done } });
-      st.put({ key: 'migration', value: { done: !!value.done, backedUp: !!value.backedUp, at: value.at, reason: value.reason || '' }, done: !!value.done, backedUp: !!value.backedUp });
-      return txPromise(tx);
+      var done = txPromise(tx);
+      var prepare = Promise.all([reqPromise(st.get('migration')), reqPromise(st.get('legacyBackup'))])
+        .then(function (results) {
+          if (results[0] && results[0].done) return null;
+          var raw = {};
+          try {
+            LEGACY_KEYS.forEach(function (k) { raw[k] = localStorage.getItem(k); });
+          } catch (_) { throw migrationError(); }
+          var any = LEGACY_KEYS.some(function (k) { return raw[k] !== null; });
+          if (!any && results[1]) throw migrationError();
+          if (any && !results[1]) st.put({ key: 'legacyBackup', value: { at: now(), raw: raw, done: false } });
+          var flag = { done: !any, backedUp: any, at: now() };
+          st.put({ key: 'migration', value: flag, done: !any, backedUp: any });
+          return any ? raw : null;
+        });
+      return Promise.all([prepare, done]).then(function (r) {
+        if (r[0]) return doMigrate(r[0]);
+      });
     });
   }
 
   function doMigrate(raw) {
-    var checked = [], dates = {}, wish = [];
-    try { checked = JSON.parse(raw.prison_checked || '[]'); } catch (e) { checked = []; }
-    if (!Array.isArray(checked)) checked = [];
-    try { dates = JSON.parse(raw.prison_checked_dates || '{}'); } catch (e) { dates = {}; }
-    if (!dates || typeof dates !== 'object' || Array.isArray(dates)) dates = {};
-    try { wish = JSON.parse(raw.prison_wishlist || '[]'); } catch (e) { wish = []; }
-    if (!Array.isArray(wish)) wish = [];
+    var checked, dates, wish;
+    function validId(id) {
+      return (Number.isSafeInteger(id) || (typeof id === 'string' && id.trim().length > 0)) &&
+        !Object.prototype.hasOwnProperty.call(Object.prototype, id);
+    }
+    try {
+      checked = JSON.parse(raw.prison_checked === null ? '[]' : raw.prison_checked);
+      dates = JSON.parse(raw.prison_checked_dates === null ? '{}' : raw.prison_checked_dates);
+      wish = JSON.parse(raw.prison_wishlist === null ? '[]' : raw.prison_wishlist);
+    } catch (_) { throw migrationError(); }
+    if (!Array.isArray(checked) || !checked.every(validId) ||
+        !Array.isArray(wish) || !wish.every(validId) ||
+        !dates || typeof dates !== 'object' || Array.isArray(dates) ||
+        !Object.keys(dates).every(function (id) { return validId(id) && validDate(dates[id]); })) {
+      throw migrationError();
+    }
 
-    var seen = {};
+    var seen = Object.create(null);
     var rows = [];
     checked.forEach(function (id) {
       var key = String(id);
@@ -244,15 +267,18 @@
       var tx = d.transaction(['records', 'unmatched', 'idMap', 'snapshots', 'meta'], 'readwrite');
       var rs = tx.objectStore('records'), ss = tx.objectStore('snapshots'), mt = tx.objectStore('meta');
       var done = txPromise(tx);
-      ss.add({ ts: now(), day: localDate(), reason: 'pre-migration', payload: { records: {}, unmatched: {}, idMap: {} } });
-      rows.forEach(function (r) { rs.put(r); });
-      var ver = (state.meta.version || 0) + 1;
-      mt.put({ key: 'schema', value: DB_VERSION, version: ver });
-      mt.put({ key: 'lastModified', value: now(), version: ver });
-      // The completion flag is written in THIS transaction only.
-      mt.put({ key: 'migration', value: { done: true, backedUp: true, at: now(), count: rows.length }, done: true, backedUp: true });
-      return done.then(function () {
-        state.meta.version = ver;
+      // Another tab may already have completed migration after our backup.
+      var write = reqPromise(mt.get('migration')).then(function (flag) {
+        if (flag && flag.done) return;
+        ss.add({ ts: now(), day: localDate(), reason: 'pre-migration', payload: { records: {}, unmatched: {}, idMap: {} } });
+        rows.forEach(function (r) { rs.put(r); });
+        var ver = (state.meta.version || 0) + 1;
+        mt.put({ key: 'schema', value: DB_VERSION, version: ver });
+        mt.put({ key: 'lastModified', value: now(), version: ver });
+        // The completion flag is written in THIS transaction only.
+        mt.put({ key: 'migration', value: { done: true, backedUp: true, at: now(), count: rows.length }, done: true, backedUp: true });
+      });
+      return Promise.all([write, done]).then(function () {
         return { done: true, skipped: false, backedUp: true, count: rows.length };
       });
     }).then(function (r) {
@@ -273,6 +299,7 @@
     if (!toMove.length && !toRestore.length) return Promise.resolve({ moved: 0, restored: 0 });
     return mutate('reconcile', function (rs, us) {
       toMove.forEach(function (id) {
+        if (!state.records[id]) return;
         var r = clone(state.records[id]);
         r.reason = 'no-match';
         us.put(r);
@@ -281,6 +308,7 @@
         state.unmatched[id] = r;
       });
       toRestore.forEach(function (id) {
+        if (!state.unmatched[id] || state.unmatched[id].linked) return;
         var r = clone(state.unmatched[id]);
         delete r.reason;
         delete r.linked;
@@ -315,7 +343,7 @@
 
   function setVisited(id, visited, date) {
     var patch = { visited: !!visited };
-    if (date !== undefined) patch.date = date || '';
+    if (date !== undefined && (!visited || date)) patch.date = date || '';
     return writeRecord(id, patch, visited ? 'check-in' : 'check-out');
   }
   function setDate(id, date) { return writeRecord(id, { date: date || '' }, 'set-date'); }
@@ -367,17 +395,18 @@
         var tx = d.transaction(['records', 'unmatched', 'idMap', 'snapshots', 'meta'], 'readwrite');
         var rs = tx.objectStore('records'), us = tx.objectStore('unmatched'), ms = tx.objectStore('idMap'),
             ss = tx.objectStore('snapshots'), mt = tx.objectStore('meta');
-        var done = txPromise(tx);
-        ss.add({ ts: now(), day: localDate(), reason: 'pre-restore', payload: snapshotPayload() });
-        rs.clear(); us.clear(); ms.clear();
-        var payload = snap.payload;
-        Object.keys(payload.records || {}).forEach(function (k) { rs.put(payload.records[k]); });
-        Object.keys(payload.unmatched || {}).forEach(function (k) { us.put(payload.unmatched[k]); });
-        Object.keys(payload.idMap || {}).forEach(function (k) { ms.put(payload.idMap[k]); });
-        var ver = (state.meta.version || 0) + 1;
-        mt.put({ key: 'schema', value: DB_VERSION, version: ver });
-        mt.put({ key: 'lastModified', value: now(), version: ver });
-        return done.then(function () {
+        return withCurrent(tx, function () {
+          ss.add({ ts: now(), day: localDate(), reason: 'pre-restore', payload: snapshotPayload() });
+          rs.clear(); us.clear(); ms.clear();
+          var payload = snap.payload;
+          Object.keys(payload.records || {}).forEach(function (k) { rs.put(payload.records[k]); });
+          Object.keys(payload.unmatched || {}).forEach(function (k) { us.put(payload.unmatched[k]); });
+          Object.keys(payload.idMap || {}).forEach(function (k) { ms.put(payload.idMap[k]); });
+          var ver = (state.meta.version || 0) + 1;
+          mt.put({ key: 'schema', value: DB_VERSION, version: ver });
+          mt.put({ key: 'lastModified', value: now(), version: ver });
+          return ver;
+        }).then(function (ver) {
           state.meta.version = ver;
           return loadState().then(function () {
             notify({ kind: 'restore', seq: seq });

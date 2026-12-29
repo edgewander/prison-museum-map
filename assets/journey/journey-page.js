@@ -3,6 +3,15 @@
   'use strict';
   var J = window.PrisonJourney;
   if (!J) return;
+  // The atlas and Leaflet are intentionally outside the offline shell.
+  var mapFrame = document.getElementById('journey-map');
+  if (mapFrame && !navigator.onLine) {
+    var mapURL = mapFrame.getAttribute('src');
+    mapFrame.removeAttribute('src');
+    window.addEventListener('online', function () {
+      mapFrame.setAttribute('src', mapURL);
+    }, { once: true });
+  }
   var english = document.documentElement.lang === 'en';
   var T = english ? {
     visited: 'Places visited', countries: 'Countries visited', wishes: 'Places on wishlist',

@@ -44,10 +44,46 @@ def call(page, expr, *args):
     return page.evaluate(expr, *args)
 
 
+def check_storage_safety(browser):
+    ctx = browser.new_context()
+    ctx.route('**/store-test', lambda r: r.fulfill(
+        content_type='text/html', body='<script src="/assets/journey/journey-store.js"></script>'))
+    # Simulate a suspended tab that missed peer notifications.
+    ctx.add_init_script('window.BroadcastChannel = undefined')
+    first = ctx.new_page()
+    first.goto(BASE + '/store-test')
+    first.evaluate("localStorage.prison_checked = '[1,2,'")
+    assert first.evaluate("""async () => {
+      const j = window.PrisonJourney;
+      try { await j.ready(); return false; } catch (_) {}
+      await j.refresh();
+      const m = j.migrationStatus();
+      return !m.done && m.backedUp && j.getState().meta.legacyBackup.raw.prison_checked === '[1,2,';
+    }""")
+    first.evaluate("localStorage.prison_checked = '[1,2]'; window.PrisonJourney.ready()")
+    second = ctx.new_page()
+    second.goto(BASE + '/store-test')
+    second.evaluate('window.PrisonJourney.ready()')
+    first.evaluate("window.PrisonJourney.setVisited('53', true)")
+    assert second.evaluate("""async () => {
+      const j = window.PrisonJourney;
+      await j.setDate('53', '2024-01-01');
+      const current = j.getState().records;
+      const before = (await j.snapshot((await j.snapshots())[0].seq)).payload.records;
+      return current[1].visited && current[2].visited && current[53].visited &&
+        current[53].date === '2024-01-01' && before[53].visited && !before[53].date;
+    }""")
+    second.evaluate("window.PrisonJourney.setDate(54, '2024-02-01')")
+    first.evaluate("window.PrisonJourney.setVisited(54, true, '')")
+    assert first.evaluate("window.PrisonJourney.getState().records[54].date") == "2024-02-01"
+    ctx.close()
+
+
 def main():
     with sync_playwright() as pw:
         exe = os.environ.get('CHROMIUM_PATH') or None
         browser = pw.chromium.launch(headless=True, executable_path=exe, args=['--no-sandbox'])
+        check_storage_safety(browser)
         ctx = browser.new_context(viewport={'width': 1280, 'height': 900})
         page, errors = open_page(ctx)
         J = 'window.PrisonJourney'
