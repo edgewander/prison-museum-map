@@ -1197,124 +1197,49 @@ window.PRISON_SHARED = {
    }
   ],
   "eat": [
-   {
-    "placeId": 55,
-    "image": "assets/places/55.webp",
-    "name": "在旧监狱大门旁吃牛角包",
-    "country": "马来西亚 · 吉隆坡",
-    "hint": "CHEF KECIK 面包坊 · 半山芭监狱残门",
-    "tags": [
-     "heritage-eatery"
-    ],
-    "hookZh": "在旧监狱大门旁吃牛角包",
-    "hookEn": "Croissant by the old prison gate"
-   },
-   {
-    "placeId": 219,
-    "image": "assets/places/219.webp",
-    "name": "在铁栅装饰的餐厅吃晚餐",
-    "country": "美国 · 波士顿",
-    "hint": "自由酒店（原查尔斯街监狱）· 对非住客开放",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在铁栅装饰的餐厅吃晚餐",
-    "hookEn": "Dinner behind decorative cell bars"
-   },
-   {
-    "placeId": 185,
-    "image": "assets/places/185.webp",
-    "name": "在旧监狱里吃 D’arrêt 餐厅",
-    "country": "荷兰 · 阿尔克马尔",
-    "hint": "法伦酒店（原 Schutterswei 监狱）",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在旧监狱里吃 D’arrêt 餐厅",
-    "hookEn": "Eat at D’arrêt inside an old prison"
-   },
-   {
-    "placeId": 192,
-    "image": "assets/places/192.webp",
-    "name": "在牢房门旁吃 Damianz 餐厅",
-    "country": "荷兰 · 鲁尔蒙德",
-    "hint": "赫塔利耶监狱酒店（原监狱）",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在牢房门旁吃 Damianz 餐厅",
-    "hookEn": "Dine beside original cell doors"
-   },
-   {
-    "placeId": 173,
-    "image": "assets/places/173.webp",
-    "name": "在牛津城堡里吃一顿酒店晚餐",
-    "country": "英国 · 牛津",
-    "hint": "马尔梅森监狱酒店（原牛津监狱）",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在牛津城堡里吃一顿酒店晚餐",
-    "hookEn": "A castle dinner in Oxford"
-   },
-   {
-    "placeId": 296,
-    "image": "assets/places/296.webp",
-    "name": "在康提博甘巴拉监狱旁吃一顿",
-    "country": "斯里兰卡 · 康提",
-    "hint": "Prison Park Bogambara · Laksam 经营，不在监区内",
-    "tags": [
-     "heritage-eatery"
-    ],
-    "hookZh": "在康提博甘巴拉监狱旁吃一顿",
-    "hookEn": "Lunch beside Bogambara Prison, Kandy"
-   }
+     {
+        "placeId": 55,
+        "image": "assets/places/55-sm.webp",
+        "tags": [
+           "heritage-eatery"
+        ]
+     },
+     {
+        "placeId": 296,
+        "image": "assets/places/296-sm.webp",
+        "tags": [
+           "heritage-eatery"
+        ]
+     },
+     {
+        "placeId": 310,
+        "image": "assets/places/310.webp",
+        "tags": [
+           "heritage-eatery"
+        ]
+     },
+     {
+        "placeId": 313,
+        "image": "",
+        "tags": [
+           "heritage-eatery"
+        ]
+     },
+     {
+        "placeId": 334,
+        "image": "",
+        "tags": [
+           "prison-restaurant"
+        ]
+     },
+     {
+        "placeId": 339,
+        "image": "assets/places/339.webp",
+        "tags": [
+           "heritage-eatery"
+        ]
+     }
   ]
- },
- "sectionsEn": {
-  "discover": "The Other Side of Prison",
-  "museums": "Museums & cultural spaces",
-  "stay": "Staying in prison",
-  "eat": "Eating in prison",
-  "routes": "Through Prisons, Discover the World",
-  "heritage": "Vanished prisons",
-  "stories": "Stories",
-  "map": "World prison museums map",
-  "merch": "Merch"
- },
- "filters": {
-  "museums": [
-   {
-    "id": "all",
-    "zh": "全部",
-    "en": "All"
-   },
-   {
-    "id": "prison-museum",
-    "zh": "监狱博物馆",
-    "en": "Prison museums"
-   },
-   {
-    "id": "art-space",
-    "zh": "美术馆",
-    "en": "Art galleries"
-   },
-   {
-    "id": "cultural-space",
-    "zh": "文化与公共空间",
-    "en": "Cultural & public spaces"
-   },
-   {
-    "id": "castle",
-    "zh": "古堡与要塞",
-    "en": "Castles & fortresses"
-   },
-   {
-    "id": "memorial",
-    "zh": "纪念馆",
-    "en": "Memorials"
-   }
-  ],
   "stay": [
    {
     "id": "all",
