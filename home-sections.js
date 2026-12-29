@@ -8,6 +8,12 @@
   var en = document.documentElement.lang === 'en';
   var names = (en ? shared.sectionsEn : shared.sections) || shared.sections || {};
   var activeFilters = {};
+  var RESP = window.HOME_RESPONSIVE || {};
+  function respAttrs(src, big) {
+    var e = RESP['/' + String(src || '').replace(/^\/+/, '')];
+    if (!e) return '';
+    return ' srcset="' + e.srcset + '" sizes="' + (big && e.sizesBig ? e.sizesBig : e.sizes) + '"';
+  }
 
   function otherSections(ids, current) {
     if (!Array.isArray(ids)) return [];
@@ -116,10 +122,11 @@
         : (item.articleId != null ? shared.articles[String(item.articleId)] : null);
       var tags = registry ? registry.sections : [];
       var detail = item.placeId != null ? placeHref(item.placeId) : '';
+      var photoSrc = thumbSrc(item.image, item.placeId);
       var photo = item.image
         ? (detail
-          ? '<a class="brief-detail" href="' + detail + '" tabindex="-1" aria-hidden="true"><img class="brief-photo" src="' + thumbSrc(item.image, item.placeId) + '" alt="' + item.title + '"' + imgDims(item.image, item.placeId) + ' loading="lazy" decoding="async"></a>'
-          : '<img class="brief-photo" src="' + thumbSrc(item.image, item.placeId) + '" alt="' + item.title + '"' + imgDims(item.image, item.placeId) + ' loading="lazy" decoding="async">')
+          ? '<a class="brief-detail" href="' + detail + '" tabindex="-1" aria-hidden="true"><img class="brief-photo" src="' + photoSrc + '" alt="' + item.title + '"' + imgDims(item.image, item.placeId) + respAttrs(photoSrc) + ' loading="lazy" decoding="async"></a>'
+          : '<img class="brief-photo" src="' + photoSrc + '" alt="' + item.title + '"' + imgDims(item.image, item.placeId) + respAttrs(photoSrc) + ' loading="lazy" decoding="async">')
         : '';
       return '<article class="brief" data-shared-id="' + id + '" data-shared-sections="' + tags.join(',') + '">'
         + photo
@@ -138,8 +145,9 @@
       var where = en ? (item.whereEn || (info && info.country_en)) : (item.whereZh || (info && info.country_zh));
       var title = en ? item.en : item.zh;
       var big = idx < 2 ? ' exp-card-big' : '';
+      var photoSrc = thumbSrc(item.image, item.placeId);
       return '<a class="exp-card' + big + '" href="' + placeHref(item.placeId) + '" data-place-id="' + item.placeId + '" data-shared-id="' + item.placeId + '">'
-        + '<span class="exp-media"><img src="' + thumbSrc(item.image, item.placeId) + '" alt="' + title + '"' + imgDims(item.image, item.placeId) + ' loading="lazy" decoding="async"></span>'
+        + '<span class="exp-media"><img src="' + photoSrc + '" alt="' + title + '"' + imgDims(item.image, item.placeId) + respAttrs(photoSrc, !!big) + ' loading="lazy" decoding="async"></span>'
         + '<span class="exp-body"><span class="exp-where">' + where + '</span>'
         + '<strong>' + title + '</strong></span></a>';
     }).join('');
@@ -152,8 +160,9 @@
     var country = info ? (en ? info.country_en : info.country_zh) : item.country;
     var hint = info ? (en ? info.type_en : info.type_zh) : (item.hint || '');
     var tags = itemTags(item);
+    var photoSrc = thumbSrc(item.image, pid);
     var photo = item.image
-      ? '<img src="' + thumbSrc(item.image, pid) + '" alt="' + name + '"' + imgDims(item.image, pid) + ' loading="lazy" decoding="async">'
+      ? '<img src="' + photoSrc + '" alt="' + name + '"' + imgDims(item.image, pid) + respAttrs(photoSrc) + ' loading="lazy" decoding="async">'
       : '';
     var cardClass = item.image ? 'photo-card' : 'photo-card text-only-card';
     return '<a class="' + cardClass + '" href="' + placeHref(pid) + '"'
