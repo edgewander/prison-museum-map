@@ -144,7 +144,7 @@ def render_gallery(shared, key, limit, exclude, en, pages, info):
         pinfo = info.get(pid) or {}
         name = pinfo.get('en' if en else 'zh') or item.get('name')
         country = pinfo.get('country_en' if en else 'country_zh') or item.get('country')
-        hint = pinfo.get('type_en') if en else (item.get('hint') or '')
+        hint = (pinfo.get('type_en') if en else pinfo.get('type_zh')) or (item.get('hint') or '')
         path = pages.get(pid)
         href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
         span = country + (' · ' + hint if hint else '')
