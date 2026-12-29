@@ -448,8 +448,16 @@ with sync_playwright() as pw:
             mus_art = page.locator('#museums .photo-card')
             assert mus_art.count() == 2, ('art-space filter', mus_art.count())
             assert set(mus_art.evaluate_all('(els)=>els.map(e=>e.dataset.placeId)')) == {'201', '207'}
-            assert page.locator('#museums .gallery-expand').count() == 0, 'no expand button while filtered'
+            assert page.locator('#museums .gallery-expand').count() == 0, 'no expand button when filtered results fit the display limit'
             assert '2' in page.locator('[data-filter-count="museums"]').inner_text()
+            page.locator('#museums .filter-chip[data-filter="prison-museum"]').click()
+            assert page.locator('#museums .photo-card').count() == 12
+            assert '13' in page.locator('[data-filter-count="museums"]').inner_text(), 'filter count should include hidden matching cards'
+            assert page.locator('#museums .gallery-expand').count() == 1, 'filtered results above the limit need a More control'
+            page.locator('#museums .gallery-expand').click()
+            assert page.locator('#museums .photo-card').count() == 13, 'More should reveal every matching museum'
+            page.locator('#museums .gallery-expand').click()
+            assert page.locator('#museums .photo-card').count() == 12, 'Less should collapse the filtered gallery'
             page.locator('#museums .filter-chip[data-filter="all"]').click()
             assert page.locator('#museums .photo-card').count() == 12
             assert page.locator('#museums .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
