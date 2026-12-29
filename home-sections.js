@@ -150,7 +150,7 @@
     var info = placeInfo(pid);
     var name = info ? (en ? info.en : info.zh) : item.name;
     var country = info ? (en ? info.country_en : info.country_zh) : item.country;
-    var hint = en ? (info ? info.type_en : '') : (item.hint || '');
+    var hint = info ? (en ? info.type_en : info.type_zh) : (item.hint || '');
     var tags = itemTags(item);
     var photo = item.image
       ? '<img src="' + thumbSrc(item.image, pid) + '" alt="' + name + '"' + imgDims(item.image, pid) + ' loading="lazy" decoding="async">'
