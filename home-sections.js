@@ -202,7 +202,10 @@
     document.querySelectorAll('[data-filter-count="' + group + '"]').forEach(function (el) {
       var container = document.querySelector('[data-shared-gallery="' + group + '"]');
       if (!container) return;
-      var total = container.querySelectorAll('.photo-card').length;
+      var allItems = (shared.galleries || {})[group] || [];
+      var exclude = (container.getAttribute('data-exclude') || '').split(',').filter(Boolean);
+      if (exclude.length) allItems = allItems.filter(function (item) { return exclude.indexOf(String(item.placeId)) < 0; });
+      var total = value === 'all' ? allItems.length : allItems.filter(function (item) { return itemTags(item).indexOf(value) >= 0; }).length;
       el.textContent = value === 'all'
         ? (en ? 'Showing ' + total + ' selected places' : '显示 ' + total + ' 处精选')
         : (en ? total + (total === 1 ? ' place in this category' : ' places in this category') : '这一分类下有 ' + total + ' 处');
