@@ -582,4 +582,25 @@ for rel in ('index.html', 'en/index.html'):
             text = unescape(inner)
             assert PLACE_INFO[pid]['country_en'] in text and PLACE_INFO[pid]['type_en'] in text, (rel, 'en card metadata', pid)
 print('PASS homepages: shared cards and galleries are pre-rendered in static HTML with real links, names, alt text')
+# ---------------------------------------------------------------- 8) audit diagnostic: generic placeholders across every bilingual place detail page
+placeholder_patterns = (
+    '待核实', '尚待核实', '具体可参观区域与体验项目',
+    '建置年代、建筑沿革与人物故事', '资料尚未独立复核',
+    'to be confirmed', 'to be verified',
+    'What can be seen or experienced on site',
+    'Founding date, architectural history and people',
+    'This section will grow as reliable sources are added',
+)
+placeholder_hits = []
+for zh_path in sorted(PLACE_PAGES.values()):
+    for rel in (zh_path.lstrip('/'), 'en' + zh_path):
+        page_html = read(rel)
+        found = [phrase for phrase in placeholder_patterns if phrase in page_html]
+        if found:
+            placeholder_hits.append((rel, found))
+print(f'AUDIT PLACEHOLDERS: {len(placeholder_hits)} / {len(PLACE_PAGES) * 2} bilingual detail pages contain generic placeholder wording')
+for rel, found in placeholder_hits[:80]:
+    print('AUDIT PLACEHOLDER PAGE:', rel, '|', ', '.join(found))
+if len(placeholder_hits) > 80:
+    print(f'... and {len(placeholder_hits) - 80} more placeholder pages')
 print('SEO ALL PASSED')
