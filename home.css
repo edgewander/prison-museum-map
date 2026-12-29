@@ -862,3 +862,11 @@ html[lang="en"] #stay .photo-grid .photo-card:nth-child(n+4){display:none}
  .planet-v2 .home-search .purpose-chip,.planet-v2 .header-tools a,.planet-v2 nav.theme-index.catalog-band a{min-height:40px;display:inline-flex;align-items:center}
  .planet-v2 .header-tools .lang-switch{min-width:40px;justify-content:center}
 }
+
+.planet-v2 .stay-eat-wrap{align-items:stretch}
+.planet-v2 .stay-eat-wrap #eat .shared-gallery-wrap{margin-top:0}
+.planet-v2 .stay-eat-wrap #stay .shared-gallery-wrap{margin-top:10px}
+.planet-v2 .stay-eat-wrap .photo-card strong{margin:0}
+.planet-v2 .stay-eat-wrap .photo-card.text-only-card{min-height:90px;flex-direction:row;justify-content:flex-start;padding-inline-start:107px}
+.planet-v2 .stay-eat-wrap .brief,.planet-v2 .stay-eat-wrap .photo-card{min-height:90px}
+.planet-v2 .stay-eat-wrap .brief-photo{margin-bottom:0}

@@ -422,6 +422,15 @@ with sync_playwright() as pw:
                 assert page.locator('#stay .brief h4 a').count() == 3
             assert page.locator('#stay .photo-card').count() == 12
             assert page.locator('#museums .photo-card').count() == 12
+            assert page.locator('#eat .section-intro').count() == 0
+            if width == 1440:
+                left = page.locator('#stay').bounding_box()
+                right = page.locator('#eat').bounding_box()
+                assert abs(left['height']-right['height']) < 2, (left,right)
+                rows = lambda selector: page.locator(selector).evaluate_all('els=>els.map(e=>e.getBoundingClientRect().top)')
+                lhs = rows('#stay .brief:visible, #stay .photo-card:visible')
+                rhs = rows('#eat .photo-card:visible')
+                assert all(abs(a-b)<2 for a,b in zip(lhs,rhs)), (lhs,rhs)
             # V4: stays and eating show six proper-name picks each in side-by-side columns;
             # the full shared galleries stay in the HTML source for crawlers and CMS pre-render.
             assert page.locator('#stay .brief:visible').count() + page.locator('#stay .photo-card:visible').count() == 6
