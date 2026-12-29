@@ -315,6 +315,23 @@ with site() as base, sync_playwright() as pw:
     if exe:
         launch['executable_path'] = exe
     br = pw.chromium.launch(**launch)
+    for prefix in ('/', '/en/'):
+        for width in (320, 390, 1440):
+            page = br.new_page(viewport={'width': width, 'height': 844})
+            page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+            page.goto(base + prefix + 'stays.html')
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (prefix, width, 'listing')
+            cards = page.locator('img[srcset*="responsive/stay-"]')
+            assert cards.count() >= 18
+            cards.evaluate_all('imgs => Promise.all(imgs.map(i => {i.loading="eager"; return i.decode()}))')
+            assert cards.evaluate_all('imgs => imgs.every(i => i.currentSrc.includes("/assets/responsive/"))')
+            page.locator('a.stay-photo-link[href$="/barabas-hotel-luzern.html"]').click(timeout=5000)
+            image = page.locator('.stay-photo img')
+            image.evaluate('i => i.decode()', timeout=5000)
+            assert ('/assets/responsive/' in image.evaluate('i => i.currentSrc')) == (width <= 700)
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (prefix, width, 'detail')
+            page.close()
+    print('PASS bilingual stay listings and detail image selection')
     for route in TOPIC_PAGES:
         for width, height in ((1440, 900), (390, 844), (320, 568)):
             ctx = br.new_context(viewport={'width': width, 'height': height}, is_mobile=width < 700, has_touch=width < 700)
