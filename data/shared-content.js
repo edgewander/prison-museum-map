@@ -1404,6 +1404,9 @@ window.PRISON_SHARED = {
   "26": [
    "cultural-space"
   ],
+  "257": [
+   "prison-museum"
+  ],
   "263": [
    "cultural-space"
   ],
@@ -1522,6 +1525,9 @@ window.PRISON_SHARED = {
   ],
   "120": [
    "original-cell",
+   "hostel"
+  ],
+  "121": [
    "hostel"
   ],
   "273": [
