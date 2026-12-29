@@ -42,7 +42,7 @@
     search.placeholder='Search names, countries or regions';
     search.setAttribute('aria-label','Search places');
     const note=document.createElement('p');
-    note.textContent='418 places · English summaries and visitor notes.';
+    note.textContent=`${MUSEUMS.length} places · English summaries and visitor notes.`;
     note.style.cssText='font-size:11px;color:#adb5bd;margin:6px 0';
     search.after(note);
     const originalFilter=getFilteredMuseums;
@@ -80,7 +80,7 @@
   const detailOf = id => accessById[id] || 'unknown';
   const closedTrustIds = new Set([...accessIds.closed, ...accessIds.construction, ...accessIds.lost]);
   const verifiedTrustIds = new Set(MUSEUMS.filter(m => m.verifiedAt || catalogue[m.id]?.visitChecked).map(m => m.id));
-  const trustOf = id => closedTrustIds.has(id) ? 'closed' : (verifiedTrustIds.has(id) ? 'verified' : 'unconfirmed');
+  const trustOf = id => window.PLACE_INFO?.[id]?.status || (closedTrustIds.has(id) ? 'closed' : (verifiedTrustIds.has(id) ? 'verified' : 'unconfirmed'));
   const trustLabels = {
     all:['全部核验状态','All verification states'],
     verified:['已核','Verified'],

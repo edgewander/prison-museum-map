@@ -251,7 +251,13 @@ for p in idx['places']:
     assert p['status'] in ('verified', 'unconfirmed', 'closed'), p
     assert p['name'] and p['en'] and p['country'] and p['region'], p
 counts = {s: sum(1 for p in idx['places'] if p['status'] == s) for s in ('verified', 'unconfirmed', 'closed')}
-assert counts == {'verified': 180, 'unconfirmed': 252, 'closed': 9}, counts
+assert counts == {'verified': 192, 'unconfirmed': 237, 'closed': 12}, counts
+place_info_src = read('data/place-pages.js').split('window.PLACE_INFO = ', 1)[1]
+place_info = json.loads(place_info_src.rstrip().removesuffix(';'))
+assert set(place_info) == {str(i) for i in ids}
+assert all(place_info[str(p['id'])]['status'] == p['status'] for p in idx['places'])
+assert place_info['253']['status'] == 'verified'
+assert place_info['55']['status'] == 'verified'  # public gate remains visible
 print('PASS search index 441 places', counts)
 
 # 6) Light browser check: essay layout at desktop and narrow widths.

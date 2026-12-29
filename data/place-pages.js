@@ -449,7 +449,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "2": {
 "zh": "抚顺战犯管理所旧址陈列馆",
@@ -457,7 +458,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "3": {
 "zh": "沈阳二战盟军战俘营旧址陈列馆",
@@ -465,7 +467,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "4": {
 "zh": "旅顺日俄监狱旧址博物馆",
@@ -473,7 +476,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "5": {
 "zh": "德令哈农垦文化博物馆",
@@ -481,7 +485,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "6": {
 "zh": "潍县乐道院侨民集中营",
@@ -489,7 +494,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "7": {
 "zh": "苏三监狱",
@@ -497,7 +503,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "8": {
 "zh": "青岛德国监狱旧址博物馆",
@@ -505,7 +512,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "9": {
 "zh": "明潞简王陵",
@@ -513,7 +521,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "10": {
 "zh": "新密县衙",
@@ -521,7 +530,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "11": {
 "zh": "合柴1972 文创园",
@@ -529,7 +539,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "12": {
 "zh": "芜湖模范监狱",
@@ -537,7 +548,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "13": {
 "zh": "饮马塘监狱旧址",
@@ -545,7 +557,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "14": {
 "zh": "白公馆",
@@ -553,7 +566,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "15": {
 "zh": "渣滓洞",
@@ -561,7 +575,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "16": {
 "zh": "雷马屏监狱陈列馆",
@@ -569,7 +584,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "17": {
 "zh": "上饶集中营",
@@ -577,7 +593,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "18": {
 "zh": "息烽集中营",
@@ -585,7 +602,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "19": {
 "zh": "福州梅园监狱",
@@ -593,7 +611,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "20": {
 "zh": "白色恐怖景美纪念园区",
@@ -601,7 +620,8 @@ window.PLACE_INFO = {
 "country_zh": "中国台湾",
 "country_en": "Taiwan, China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "21": {
 "zh": "狱政博物馆（嘉义旧监狱）",
@@ -609,7 +629,8 @@ window.PLACE_INFO = {
 "country_zh": "中国台湾",
 "country_en": "Taiwan, China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "22": {
 "zh": "白色恐怖绿岛纪念园区",
@@ -617,7 +638,8 @@ window.PLACE_INFO = {
 "country_zh": "中国台湾",
 "country_en": "Taiwan, China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "23": {
 "zh": "香港大馆",
@@ -625,7 +647,8 @@ window.PLACE_INFO = {
 "country_zh": "中国香港",
 "country_en": "Hong Kong, China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "24": {
 "zh": "网走监狱博物馆：北疆苦役见证",
@@ -633,7 +656,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "25": {
 "zh": "CAPIC狱中制品商店",
@@ -641,7 +665,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "26": {
 "zh": "江户传马町牢屋敷",
@@ -649,7 +674,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "27": {
 "zh": "明治博物馆村",
@@ -657,7 +683,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "28": {
 "zh": "奈良少年刑务所（虹夕诺雅 奈良监狱）",
@@ -665,7 +692,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "29": {
 "zh": "广岛拘置役外墙壁画",
@@ -673,7 +701,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "30": {
 "zh": "福冈旧三池集治监外墙",
@@ -681,7 +710,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "31": {
 "zh": "浦上分局遗址",
@@ -689,7 +719,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "32": {
 "zh": "韩国·西大门刑务所历史馆",
@@ -697,7 +728,8 @@ window.PLACE_INFO = {
 "country_zh": "韩国",
 "country_en": "South Korea",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "33": {
 "zh": "益山监狱拍摄基地",
@@ -705,7 +737,8 @@ window.PLACE_INFO = {
 "country_zh": "韩国",
 "country_en": "South Korea",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "34": {
 "zh": "韩国巨济岛战俘营",
@@ -713,7 +746,8 @@ window.PLACE_INFO = {
 "country_zh": "韩国",
 "country_en": "South Korea",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "35": {
 "zh": "5・18 自由公园",
@@ -721,7 +755,8 @@ window.PLACE_INFO = {
 "country_zh": "韩国",
 "country_en": "South Korea",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "36": {
 "zh": "雅加达历史博物馆",
@@ -729,7 +764,8 @@ window.PLACE_INFO = {
 "country_zh": "印尼",
 "country_en": "Indonesia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "37": {
 "zh": "布鲁岛",
@@ -737,7 +773,8 @@ window.PLACE_INFO = {
 "country_zh": "印度尼西亚",
 "country_en": "Indonesia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "38": {
 "zh": "万隆班丘伊监狱遗址",
@@ -745,7 +782,8 @@ window.PLACE_INFO = {
 "country_zh": "印度尼西亚",
 "country_en": "Indonesia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "39": {
 "zh": "泗水古城penjara监狱",
@@ -753,7 +791,8 @@ window.PLACE_INFO = {
 "country_zh": "印度尼西亚",
 "country_en": "Indonesia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "40": {
 "zh": "努萨康邦甘岛",
@@ -761,7 +800,8 @@ window.PLACE_INFO = {
 "country_zh": "印度尼西亚",
 "country_en": "Indonesia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "41": {
 "zh": "日惹Wirogunan监狱",
@@ -769,7 +809,8 @@ window.PLACE_INFO = {
 "country_zh": "印度尼西亚",
 "country_en": "Indonesia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "42": {
 "zh": "新加坡樟宜礼拜堂与博物馆",
@@ -777,7 +818,8 @@ window.PLACE_INFO = {
 "country_zh": "新加坡",
 "country_en": "Singapore",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "43": {
 "zh": "柬埔寨·吐斯廉屠杀博物馆",
@@ -785,7 +827,8 @@ window.PLACE_INFO = {
 "country_zh": "柬埔寨",
 "country_en": "Cambodia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "44": {
 "zh": "琼邑克杀戮场",
@@ -793,7 +836,8 @@ window.PLACE_INFO = {
 "country_zh": "柬埔寨",
 "country_en": "Cambodia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "45": {
 "zh": "泰国女子监狱按摩",
@@ -801,7 +845,8 @@ window.PLACE_INFO = {
 "country_zh": "泰国",
 "country_en": "Thailand",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "46": {
 "zh": "泰国惩教博物馆",
@@ -809,7 +854,8 @@ window.PLACE_INFO = {
 "country_zh": "泰国",
 "country_en": "Thailand",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "47": {
 "zh": "缅甸“过去的记忆”博物馆",
@@ -817,7 +863,8 @@ window.PLACE_INFO = {
 "country_zh": "缅甸",
 "country_en": "Myanmar",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "48": {
 "zh": "维甘旧监狱博物馆",
@@ -825,7 +872,8 @@ window.PLACE_INFO = {
 "country_zh": "菲律宾",
 "country_en": "Philippines",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "49": {
 "zh": "圣迭戈古堡",
@@ -833,7 +881,8 @@ window.PLACE_INFO = {
 "country_zh": "菲律宾",
 "country_en": "Philippines",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "50": {
 "zh": "索尔索贡省博物馆",
@@ -841,7 +890,8 @@ window.PLACE_INFO = {
 "country_zh": "菲律宾",
 "country_en": "Philippines",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "51": {
 "zh": "西维萨亚斯国家博物馆分馆",
@@ -849,7 +899,8 @@ window.PLACE_INFO = {
 "country_zh": "菲律宾",
 "country_en": "Philippines",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "52": {
 "zh": "菲律宾·宿务省博物馆（旧监狱）",
@@ -857,7 +908,8 @@ window.PLACE_INFO = {
 "country_zh": "菲律宾",
 "country_en": "Philippines",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "53": {
 "zh": "越南·火炉监狱博物馆",
@@ -865,7 +917,8 @@ window.PLACE_INFO = {
 "country_zh": "越南",
 "country_en": "Vietnam",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "54": {
 "zh": "富国岛监狱",
@@ -873,7 +926,8 @@ window.PLACE_INFO = {
 "country_zh": "越南",
 "country_en": "Vietnam",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "55": {
 "zh": "吉隆坡半山芭监狱遗址",
@@ -881,7 +935,8 @@ window.PLACE_INFO = {
 "country_zh": "马来西亚",
 "country_en": "Malaysia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "56": {
 "zh": "马来西亚监狱博物馆",
@@ -889,7 +944,8 @@ window.PLACE_INFO = {
 "country_zh": "马来西亚",
 "country_en": "Malaysia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "57": {
 "zh": "哥打监狱博物馆",
@@ -897,7 +953,8 @@ window.PLACE_INFO = {
 "country_zh": "马来西亚",
 "country_en": "Malaysia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "58": {
 "zh": "达格沙伊中央监狱博物馆",
@@ -905,7 +962,8 @@ window.PLACE_INFO = {
 "country_zh": "印度",
 "country_en": "India",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "59": {
 "zh": "比尔萨·蒙达监狱公园",
@@ -913,7 +971,8 @@ window.PLACE_INFO = {
 "country_zh": "印度",
 "country_en": "India",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "60": {
 "zh": "桑加雷迪遗产监狱博物馆",
@@ -921,7 +980,8 @@ window.PLACE_INFO = {
 "country_zh": "印度",
 "country_en": "India",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "61": {
 "zh": "印度·蜂窝监狱纪念馆",
@@ -929,7 +989,8 @@ window.PLACE_INFO = {
 "country_zh": "印度",
 "country_en": "India",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "62": {
 "zh": "康提博甘巴拉监狱旧址",
@@ -937,7 +998,8 @@ window.PLACE_INFO = {
 "country_zh": "斯里兰卡",
 "country_en": "Sri Lanka",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "63": {
 "zh": "Rajasinha Guard / King’s Prison Cell",
@@ -945,7 +1007,8 @@ window.PLACE_INFO = {
 "country_zh": "斯里兰卡",
 "country_en": "Sri Lanka",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "64": {
 "zh": "科伦坡港航海博物馆",
@@ -953,7 +1016,8 @@ window.PLACE_INFO = {
 "country_zh": "斯里兰卡",
 "country_en": "Sri Lanka",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "65": {
 "zh": "乌兹别克斯坦·布哈拉监狱遗址",
@@ -961,7 +1025,8 @@ window.PLACE_INFO = {
 "country_zh": "乌兹别克斯坦",
 "country_en": "Uzbekistan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "66": {
 "zh": "阿尔日尔博物馆",
@@ -969,7 +1034,8 @@ window.PLACE_INFO = {
 "country_zh": "哈萨克斯坦",
 "country_en": "Kazakhstan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "67": {
 "zh": "哈萨克斯坦·卡拉格博物馆",
@@ -977,7 +1043,8 @@ window.PLACE_INFO = {
 "country_zh": "哈萨克斯坦",
 "country_en": "Kazakhstan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "68": {
 "zh": "兰卡兰老监狱",
@@ -985,7 +1052,8 @@ window.PLACE_INFO = {
 "country_zh": "阿塞拜疆",
 "country_en": "Azerbaijan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "69": {
 "zh": "以色列·耶路撒冷地下囚徒博物馆",
@@ -993,7 +1061,8 @@ window.PLACE_INFO = {
 "country_zh": "以色列",
 "country_en": "Israel",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "70": {
 "zh": "伊拉克·阿姆纳·索拉卡博物馆",
@@ -1001,7 +1070,8 @@ window.PLACE_INFO = {
 "country_zh": "伊拉克",
 "country_en": "Iraq",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "71": {
 "zh": "伊朗·卡萨尔监狱博物馆",
@@ -1009,7 +1079,8 @@ window.PLACE_INFO = {
 "country_zh": "伊朗",
 "country_en": "Iran",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "72": {
 "zh": "德黑兰埃博拉特博物馆",
@@ -1017,7 +1088,8 @@ window.PLACE_INFO = {
 "country_zh": "伊朗",
 "country_en": "Iran",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "73": {
 "zh": "锡诺普堡垒监狱博物馆",
@@ -1025,7 +1097,8 @@ window.PLACE_INFO = {
 "country_zh": "土耳其",
 "country_en": "Türkiye",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "74": {
 "zh": "土耳其四季酒店",
@@ -1033,7 +1106,8 @@ window.PLACE_INFO = {
 "country_zh": "土耳其",
 "country_en": "Türkiye",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "75": {
 "zh": "土耳其·乌鲁贾拉尔监狱博物馆",
@@ -1041,7 +1115,8 @@ window.PLACE_INFO = {
 "country_zh": "土耳其",
 "country_en": "Türkiye",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "76": {
 "zh": "格鲁吉亚·苏联占领博物馆",
@@ -1049,7 +1124,8 @@ window.PLACE_INFO = {
 "country_zh": "格鲁吉亚",
 "country_en": "Georgia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "77": {
 "zh": "阿塞拜疆·政治压迫受害者博物馆",
@@ -1057,7 +1133,8 @@ window.PLACE_INFO = {
 "country_zh": "阿塞拜疆",
 "country_en": "Azerbaijan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "78": {
 "zh": "霍尔森斯监狱酒店",
@@ -1065,7 +1142,8 @@ window.PLACE_INFO = {
 "country_zh": "丹麦",
 "country_en": "Denmark",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "79": {
 "zh": "丹麦·霍尔森斯监狱博物馆",
@@ -1073,7 +1151,8 @@ window.PLACE_INFO = {
 "country_zh": "丹麦",
 "country_en": "Denmark",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "80": {
 "zh": "乌克兰·兰茨基街监狱国家纪念博物馆",
@@ -1081,7 +1160,8 @@ window.PLACE_INFO = {
 "country_zh": "乌克兰",
 "country_en": "Ukraine",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "81": {
 "zh": "诺里尔斯克古拉格纪念馆",
@@ -1089,7 +1169,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "82": {
 "zh": "沃库塔古拉格遗址",
@@ -1097,7 +1178,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "83": {
 "zh": "因塔古拉格遗址",
@@ -1105,7 +1187,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "84": {
 "zh": "白海- 波罗的海运河遗址",
@@ -1113,7 +1196,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "85": {
 "zh": "乌赫塔古拉格遗址",
@@ -1121,7 +1205,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "86": {
 "zh": "尸骨之路",
@@ -1129,7 +1214,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "87": {
 "zh": "布坦达营遗址",
@@ -1137,7 +1223,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "88": {
 "zh": "杜涅普罗夫斯基营遗址",
@@ -1145,7 +1232,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "89": {
 "zh": "特鲁别茨科伊棱堡监狱博物馆",
@@ -1153,7 +1241,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "90": {
 "zh": "十字监狱（Kresty）",
@@ -1161,7 +1250,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "91": {
 "zh": "基里洛- 别洛泽尔斯基修道院博物馆",
@@ -1169,7 +1259,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "92": {
 "zh": "科雷马地区遗址：远东的死亡冰原",
@@ -1177,7 +1268,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "93": {
 "zh": "马加丹地方博物馆",
@@ -1185,7 +1277,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "94": {
 "zh": "彼尔姆-36 监狱博物馆",
@@ -1193,7 +1286,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "96": {
 "zh": "俄罗斯·索洛韦茨基修道院",
@@ -1201,7 +1295,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "97": {
 "zh": "保加利亚·大特尔诺沃监狱博物馆",
@@ -1209,7 +1304,8 @@ window.PLACE_INFO = {
 "country_zh": "保加利亚",
 "country_en": "Bulgaria",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "98": {
 "zh": "克罗地亚·戈利岛",
@@ -1217,7 +1313,8 @@ window.PLACE_INFO = {
 "country_zh": "克罗地亚",
 "country_en": "Croatia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "99": {
 "zh": "冰岛·赫宁加胡斯监狱博物馆",
@@ -1225,7 +1322,8 @@ window.PLACE_INFO = {
 "country_zh": "冰岛",
 "country_en": "Iceland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "100": {
 "zh": "匈牙利·监狱服务博物馆",
@@ -1233,7 +1331,8 @@ window.PLACE_INFO = {
 "country_zh": "匈牙利",
 "country_en": "Hungary",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "101": {
 "zh": "塞尔维亚·斯雷姆斯卡米特罗维察监狱博物馆",
@@ -1241,7 +1340,8 @@ window.PLACE_INFO = {
 "country_zh": "塞尔维亚",
 "country_en": "Serbia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "102": {
 "zh": "奥地利·毛特豪森纪念馆",
@@ -1249,7 +1349,8 @@ window.PLACE_INFO = {
 "country_zh": "奥地利",
 "country_en": "Austria",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "103": {
 "zh": "安德烈亚斯街监狱纪念与教育中心",
@@ -1257,7 +1358,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "104": {
 "zh": "柏林霍恩舍恩豪森监狱纪念馆",
@@ -1265,7 +1367,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "105": {
 "zh": "布痕瓦尔德集中营纪念馆",
@@ -1273,7 +1376,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "106": {
 "zh": "威尔米娜监狱酒店",
@@ -1281,7 +1385,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "107": {
 "zh": "弗洛森堡集中营纪念馆",
@@ -1289,7 +1394,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "108": {
 "zh": "拉文斯布吕克集中营纪念馆",
@@ -1297,7 +1403,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "109": {
 "zh": "萨赫森豪森集中营纪念馆",
@@ -1305,7 +1412,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "110": {
 "zh": "达豪集中营纪念馆",
@@ -1313,7 +1421,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "111": {
 "zh": "贝尔根－贝尔森集中营纪念馆",
@@ -1321,7 +1430,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "112": {
 "zh": "凯撒斯劳滕恶魔岛监狱酒店",
@@ -1329,7 +1439,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "113": {
 "zh": "圣天使堡监狱",
@@ -1337,7 +1448,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "114": {
 "zh": "意大利·圣利奥堡垒",
@@ -1345,7 +1457,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "115": {
 "zh": "威尼斯总督宫秘密监狱",
@@ -1353,7 +1466,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "116": {
 "zh": "意大利·马梅尔蒂诺监狱",
@@ -1361,7 +1475,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "117": {
 "zh": "拉脱维亚·卡罗斯塔海军监狱博物馆",
@@ -1369,7 +1484,8 @@ window.PLACE_INFO = {
 "country_zh": "拉脱维亚",
 "country_en": "Latvia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "118": {
 "zh": "卡罗斯塔酒店（Karosta Prison Hotel）",
@@ -1377,7 +1493,8 @@ window.PLACE_INFO = {
 "country_zh": "拉脱维亚",
 "country_en": "Latvia",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "119": {
 "zh": "斯洛文尼亚·斯塔里- 皮斯卡监狱博物馆",
@@ -1385,7 +1502,8 @@ window.PLACE_INFO = {
 "country_zh": "斯洛文尼亚",
 "country_en": "Slovenia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "120": {
 "zh": "塞丽卡酒店（Hostel Celica）",
@@ -1393,7 +1511,8 @@ window.PLACE_INFO = {
 "country_zh": "斯洛文尼亚",
 "country_en": "Slovenia",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "121": {
 "zh": "阿尔卡特兹监狱青旅（Alcatraz Jail Hostel）",
@@ -1401,7 +1520,8 @@ window.PLACE_INFO = {
 "country_zh": "格鲁吉亚",
 "country_en": "Georgia",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "122": {
 "zh": "比利时·布兰登克堡",
@@ -1409,7 +1529,8 @@ window.PLACE_INFO = {
 "country_zh": "比利时",
 "country_en": "Belgium",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "123": {
 "zh": "梅克斯普拉斯监狱博物馆",
@@ -1417,7 +1538,8 @@ window.PLACE_INFO = {
 "country_zh": "比利时",
 "country_en": "Belgium",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "124": {
 "zh": "蓬莱韦克监狱博物馆",
@@ -1425,7 +1547,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "125": {
 "zh": "法国·巴黎古监狱",
@@ -1433,7 +1556,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "126": {
 "zh": "蒙卢克监狱",
@@ -1441,7 +1565,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "127": {
 "zh": "圣米歇尔监狱",
@@ -1449,7 +1574,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "128": {
 "zh": "伊夫堡监狱",
@@ -1457,7 +1583,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "129": {
 "zh": "新喀里多尼亚监狱",
@@ -1465,7 +1592,8 @@ window.PLACE_INFO = {
 "country_zh": "法国（新喀里多尼亚）",
 "country_en": "New Caledonia (France)",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "130": {
 "zh": "救赎群岛",
@@ -1473,7 +1601,8 @@ window.PLACE_INFO = {
 "country_zh": "法国（法属圭亚那）",
 "country_en": "French Guiana (France)",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "131": {
 "zh": "Pawiak监狱博物馆",
@@ -1481,7 +1610,8 @@ window.PLACE_INFO = {
 "country_zh": "波兰",
 "country_en": "Poland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "132": {
 "zh": "索比堡灭绝营遗址",
@@ -1489,7 +1619,8 @@ window.PLACE_INFO = {
 "country_zh": "波兰",
 "country_en": "Poland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "133": {
 "zh": "华沙莫科图夫监狱旧址（Muzeum Żołnierzy Wyklętych i Więźniów Politycznych PRL）",
@@ -1497,7 +1628,8 @@ window.PLACE_INFO = {
 "country_zh": "波兰",
 "country_en": "Poland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "134": {
 "zh": "马伊达内克集中营纪念馆",
@@ -1505,7 +1637,8 @@ window.PLACE_INFO = {
 "country_zh": "波兰",
 "country_en": "Poland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "135": {
 "zh": "特雷布林卡灭绝营遗址",
@@ -1513,7 +1646,8 @@ window.PLACE_INFO = {
 "country_zh": "波兰",
 "country_en": "Poland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "136": {
 "zh": "贝乌泽克灭绝营遗址",
@@ -1521,7 +1655,8 @@ window.PLACE_INFO = {
 "country_zh": "波兰",
 "country_en": "Poland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "137": {
 "zh": "波兰·奥斯维辛集中营",
@@ -1529,7 +1664,8 @@ window.PLACE_INFO = {
 "country_zh": "波兰",
 "country_en": "Poland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "138": {
 "zh": "爱尔兰·凯尔梅尼监狱",
@@ -1537,7 +1673,8 @@ window.PLACE_INFO = {
 "country_zh": "爱尔兰",
 "country_en": "Ireland",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "139": {
 "zh": "爱沙尼亚·帕塔雷监狱博物馆",
@@ -1545,7 +1682,8 @@ window.PLACE_INFO = {
 "country_zh": "爱沙尼亚",
 "country_en": "Estonia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "140": {
 "zh": "兰霍尔曼酒店（Långholmen Hotell）",
@@ -1553,7 +1691,8 @@ window.PLACE_INFO = {
 "country_zh": "瑞典",
 "country_en": "Sweden",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "141": {
 "zh": "瑞典监狱博物馆",
@@ -1561,7 +1700,8 @@ window.PLACE_INFO = {
 "country_zh": "瑞典",
 "country_en": "Sweden",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "142": {
 "zh": "瑞典·朗霍尔门监狱博物馆",
@@ -1569,7 +1709,8 @@ window.PLACE_INFO = {
 "country_zh": "瑞典",
 "country_en": "Sweden",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "143": {
 "zh": "巴拉巴斯酒店（Barabas Hotel Luzern）",
@@ -1577,7 +1718,8 @@ window.PLACE_INFO = {
 "country_zh": "瑞士",
 "country_en": "Switzerland",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "144": {
 "zh": "第九堡监狱博物馆",
@@ -1585,7 +1727,8 @@ window.PLACE_INFO = {
 "country_zh": "立陶宛",
 "country_en": "Lithuania",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "145": {
 "zh": "马奇凯战俘与古拉格集中营博物馆",
@@ -1593,7 +1736,8 @@ window.PLACE_INFO = {
 "country_zh": "立陶宛",
 "country_en": "Lithuania",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "146": {
 "zh": "立陶宛·占领与自由斗争博物馆",
@@ -1601,7 +1745,8 @@ window.PLACE_INFO = {
 "country_zh": "立陶宛",
 "country_en": "Lithuania",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "147": {
 "zh": "Lukiškių kalėjimas 2.0",
@@ -1609,7 +1754,8 @@ window.PLACE_INFO = {
 "country_zh": "立陶宛",
 "country_en": "Lithuania",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "148": {
 "zh": "卡塔亚诺卡监狱主题酒店（Katajanokka Hotel）",
@@ -1617,7 +1763,8 @@ window.PLACE_INFO = {
 "country_zh": "芬兰",
 "country_en": "Finland",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "149": {
 "zh": "芬兰·赫梅林纳监狱博物馆",
@@ -1625,7 +1772,8 @@ window.PLACE_INFO = {
 "country_zh": "芬兰",
 "country_en": "Finland",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "150": {
 "zh": "彼得黑德监狱博物馆",
@@ -1633,7 +1781,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "151": {
 "zh": "阿伯丁托尔布斯博物馆",
@@ -1641,7 +1790,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "closed"
 },
 "152": {
 "zh": "爱丁堡城堡监狱博物馆",
@@ -1649,7 +1799,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "153": {
 "zh": "杰德堡城堡监狱博物馆",
@@ -1657,7 +1808,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "154": {
 "zh": "赫克瑟姆旧监狱博物馆",
@@ -1665,7 +1817,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "155": {
 "zh": "圣约翰城堡博物馆",
@@ -1673,7 +1826,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "156": {
 "zh": "伊甸营现代历史博物馆",
@@ -1681,7 +1835,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "157": {
 "zh": "兰开斯特城堡",
@@ -1689,7 +1844,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "158": {
 "zh": "约克债务人监狱博物馆",
@@ -1697,7 +1853,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "159": {
 "zh": "约克女子监狱",
@@ -1705,7 +1862,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "160": {
 "zh": "布赖德韦尔卡罗短租公寓",
@@ -1713,7 +1871,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "161": {
 "zh": "博马里斯监狱博物馆",
@@ -1721,7 +1880,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "162": {
 "zh": "英国国家司法博物馆",
@@ -1729,7 +1889,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "163": {
 "zh": "林肯城堡博物馆",
@@ -1737,7 +1898,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "164": {
 "zh": "因弗雷监狱",
@@ -1745,7 +1907,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "165": {
 "zh": "鲁辛监狱博物馆",
@@ -1753,7 +1916,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "166": {
 "zh": "牛津城堡与监狱",
@@ -1761,7 +1925,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "167": {
 "zh": "克鲁姆林路监狱博物馆",
@@ -1769,7 +1934,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "168": {
 "zh": "德比监狱博物馆",
@@ -1777,7 +1943,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "169": {
 "zh": "莱斯特市政厅",
@@ -1785,7 +1952,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "170": {
 "zh": "诺里奇城堡博物馆",
@@ -1793,7 +1961,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "171": {
 "zh": "温德姆布赖德韦尔遗产博物馆",
@@ -1801,7 +1970,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "172": {
 "zh": "白金汉旧监狱博物馆",
@@ -1809,7 +1979,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "173": {
 "zh": "牛津马尔梅森监狱酒店（Malmaison Oxford）",
@@ -1817,7 +1988,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "174": {
 "zh": "Clink 78旅馆",
@@ -1825,7 +1997,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "closed"
 },
 "175": {
 "zh": "法院大楼酒店（Courthouse Hotel London）",
@@ -1833,7 +2006,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "176": {
 "zh": "伦敦塔",
@@ -1841,7 +2015,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "177": {
 "zh": "伦敦克林克监狱博物馆",
@@ -1849,7 +2024,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "178": {
 "zh": "米尔班克监狱",
@@ -1857,7 +2033,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "179": {
 "zh": "西门塔博物馆",
@@ -1865,7 +2042,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "180": {
 "zh": "谢普顿马利特监狱博物馆",
@@ -1873,7 +2051,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "181": {
 "zh": "达特穆尔监狱博物馆",
@@ -1881,7 +2060,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "182": {
 "zh": "英国波德明监狱",
@@ -1889,7 +2069,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "183": {
 "zh": "波德明监狱酒店（Bodmin Jail Hotel）",
@@ -1897,7 +2078,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "184": {
 "zh": "阿里比青年旅舍（Alibi Hostel）",
@@ -1905,7 +2087,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "185": {
 "zh": "法伦酒店（The Fallon Hotel）",
@@ -1913,7 +2096,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "186": {
 "zh": "劳埃德酒店（Lloyd Hotel）",
@@ -1921,7 +2105,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "187": {
 "zh": "看守所酒店（Huis van Bewaring Hotel）",
@@ -1929,7 +2114,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "188": {
 "zh": "荷兰·海牙监狱博物馆",
@@ -1937,7 +2123,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "189": {
 "zh": "哈勒姆圆顶监狱",
@@ -1945,7 +2132,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "190": {
 "zh": "布里尔历史博物馆",
@@ -1953,7 +2141,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "191": {
 "zh": "芬赫伊曾国家监狱博物馆",
@@ -1961,7 +2150,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "192": {
 "zh": "赫塔利耶监狱酒店（Hotel Het Arresthuis）",
@@ -1969,7 +2159,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "193": {
 "zh": "葡萄牙·佩尼谢堡垒监狱博物馆",
@@ -1977,7 +2168,8 @@ window.PLACE_INFO = {
 "country_zh": "葡萄牙",
 "country_en": "Portugal",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "194": {
 "zh": "西班牙·莫雷利亚监狱",
@@ -1985,7 +2177,8 @@ window.PLACE_INFO = {
 "country_zh": "西班牙",
 "country_en": "Spain",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "195": {
 "zh": "阿尔巴尼亚·见证与记忆遗址博物馆",
@@ -1993,7 +2186,8 @@ window.PLACE_INFO = {
 "country_zh": "阿尔巴尼亚",
 "country_en": "Albania",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "196": {
 "zh": "加纳·开普海岸城堡",
@@ -2001,7 +2195,8 @@ window.PLACE_INFO = {
 "country_zh": "加纳",
 "country_en": "Ghana",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "197": {
 "zh": "南非·罗本岛与曼德拉",
@@ -2009,7 +2204,8 @@ window.PLACE_INFO = {
 "country_zh": "南非",
 "country_en": "South Africa",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "198": {
 "zh": "塞内加尔·戈雷岛奴隶之家",
@@ -2017,7 +2213,8 @@ window.PLACE_INFO = {
 "country_zh": "塞内加尔",
 "country_en": "Senegal",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "199": {
 "zh": "自由公园",
@@ -2025,7 +2222,8 @@ window.PLACE_INFO = {
 "country_zh": "尼日利亚",
 "country_en": "Nigeria",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "200": {
 "zh": "尼日利亚·巴达格里奴隶监狱",
@@ -2033,7 +2231,8 @@ window.PLACE_INFO = {
 "country_zh": "尼日利亚",
 "country_en": "Nigeria",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "201": {
 "zh": "摩洛哥·卡斯巴当代艺术博物馆",
@@ -2041,7 +2240,8 @@ window.PLACE_INFO = {
 "country_zh": "摩洛哥",
 "country_en": "Morocco",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "202": {
 "zh": "多切斯特监狱民宿",
@@ -2049,7 +2249,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "203": {
 "zh": "蒙特利尔爱国者监狱（皮耶杜库朗）",
@@ -2057,7 +2258,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "204": {
 "zh": "渥太华监狱青年旅舍（Saintlo）",
@@ -2065,7 +2267,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "205": {
 "zh": "金斯顿监狱",
@@ -2073,7 +2276,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "206": {
 "zh": "休伦历史监狱博物馆",
@@ -2081,7 +2285,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "207": {
 "zh": "布兰普顿皮尔县监狱（PAMA）",
@@ -2089,7 +2294,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "208": {
 "zh": "古巴·青年岛模范监狱",
@@ -2097,7 +2303,8 @@ window.PLACE_INFO = {
 "country_zh": "古巴",
 "country_en": "Cuba",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "209": {
 "zh": "墨西哥·黑宫监狱",
@@ -2105,7 +2312,8 @@ window.PLACE_INFO = {
 "country_zh": "墨西哥",
 "country_en": "Mexico",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "210": {
 "zh": "尼加拉瓜·传统与传说博物馆",
@@ -2113,7 +2321,8 @@ window.PLACE_INFO = {
 "country_zh": "尼加拉瓜",
 "country_en": "Nicaragua",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "211": {
 "zh": "法拉格特州立公园布里格博物馆",
@@ -2121,7 +2330,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "212": {
 "zh": "黄石艺术博物馆",
@@ -2129,7 +2339,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "213": {
 "zh": "五橡树博物馆（原华盛顿县博物馆）",
@@ -2137,7 +2348,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "214": {
 "zh": "1897克拉克县监狱博物馆",
@@ -2145,7 +2357,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "215": {
 "zh": "1811林肯县博物馆及旧监狱",
@@ -2153,7 +2366,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "216": {
 "zh": "老爱达荷州教养所",
@@ -2161,7 +2375,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "217": {
 "zh": "赫基默县1834年监狱博物馆",
@@ -2169,7 +2384,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "218": {
 "zh": "迪比克县老监狱博物馆",
@@ -2177,7 +2393,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "219": {
 "zh": "自由酒店（The Liberty Hotel）",
@@ -2185,7 +2402,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "220": {
 "zh": "爱荷华州松鼠笼监狱",
@@ -2193,7 +2411,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "221": {
 "zh": "老纽盖特监狱",
@@ -2201,7 +2420,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "222": {
 "zh": "布拉德福德县博物馆",
@@ -2209,7 +2429,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "223": {
 "zh": "怀俄明边疆监狱",
@@ -2217,7 +2438,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "224": {
 "zh": "布里斯托尔县监狱博物馆",
@@ -2225,7 +2447,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "225": {
 "zh": "旧朱丽叶监狱",
@@ -2233,7 +2456,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "226": {
 "zh": "新港监狱酒店（Jailhouse Inn）",
@@ -2241,7 +2465,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "227": {
 "zh": "波特县博物馆",
@@ -2249,7 +2474,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "228": {
 "zh": "约翰逊岛相关博物馆",
@@ -2257,7 +2483,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "229": {
 "zh": "科西阿斯科县监狱博物馆",
@@ -2265,7 +2492,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "230": {
 "zh": "卡本县老监狱博物馆",
@@ -2273,7 +2501,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "231": {
 "zh": "曼斯菲尔德感化院：肖申克的救赎",
@@ -2281,7 +2510,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "232": {
 "zh": "卡萨奇监狱博物馆",
@@ -2289,7 +2519,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "233": {
 "zh": "东州监狱：改革先驱",
@@ -2297,7 +2528,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "234": {
 "zh": "西弗吉尼亚州立监狱博物馆",
@@ -2305,7 +2537,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "235": {
 "zh": "1859杰克逊县监狱博物馆",
@@ -2313,7 +2546,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "236": {
 "zh": "夏延县监狱博物馆",
@@ -2321,7 +2555,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "237": {
 "zh": "露西·伯恩斯博物馆",
@@ -2329,7 +2564,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "238": {
 "zh": "密苏里州立监狱博物馆",
@@ -2337,7 +2573,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "239": {
 "zh": "蒙哥马利县旋转监狱",
@@ -2345,7 +2582,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "240": {
 "zh": "圣昆廷州立监狱博物馆",
@@ -2353,7 +2591,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "241": {
 "zh": "阿尔卡特兹监狱：恶魔岛",
@@ -2361,7 +2600,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "242": {
 "zh": "加勒德县监狱博物馆",
@@ -2369,7 +2609,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "243": {
 "zh": "卡姆登县历史监狱博物馆",
@@ -2377,7 +2618,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "244": {
 "zh": "老威尔克斯县监狱博物馆",
@@ -2385,7 +2627,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "245": {
 "zh": "切罗基国家监狱博物馆",
@@ -2393,7 +2636,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "246": {
 "zh": "国家犯罪与惩罚博物馆（阿尔卡特拉斯东）",
@@ -2401,7 +2645,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "247": {
 "zh": "旧交易所与教务长地牢博物馆",
@@ -2409,7 +2654,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "248": {
 "zh": "科罗拉多州监狱博物馆",
@@ -2417,7 +2663,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "249": {
 "zh": "尤马领地监狱州立历史公园",
@@ -2425,7 +2672,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "250": {
 "zh": "安德森维尔国家历史遗址博物馆",
@@ -2433,7 +2681,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "251": {
 "zh": "德州之心历史博物馆",
@@ -2441,7 +2690,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "252": {
 "zh": "路易斯安那州立监狱博物馆",
@@ -2449,7 +2699,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "253": {
 "zh": "安哥拉监狱牛仔竞技",
@@ -2457,7 +2708,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "254": {
 "zh": "德克萨斯监狱博物馆",
@@ -2465,7 +2717,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "255": {
 "zh": "卡比维尔卡拉布斯博物馆",
@@ -2473,7 +2726,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "256": {
 "zh": "圣哈辛托县老监狱博物馆",
@@ -2481,7 +2735,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "257": {
 "zh": "圣奥古斯丁旧监狱博物馆",
@@ -2489,7 +2744,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "258": {
 "zh": "老圣约翰斯县监狱博物馆",
@@ -2497,7 +2753,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "259": {
 "zh": "威尔逊县法院与监狱",
@@ -2505,7 +2762,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "260": {
 "zh": "哥伦比亚国家博物馆",
@@ -2513,7 +2771,8 @@ window.PLACE_INFO = {
 "country_zh": "哥伦比亚",
 "country_en": "Colombia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "261": {
 "zh": "戈尔戈纳岛监狱遗址",
@@ -2521,7 +2780,8 @@ window.PLACE_INFO = {
 "country_zh": "哥伦比亚",
 "country_en": "Colombia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "262": {
 "zh": "巴西·圣保罗州刑博物馆",
@@ -2529,7 +2789,8 @@ window.PLACE_INFO = {
 "country_zh": "巴西",
 "country_en": "Brazil",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "263": {
 "zh": "瓦尔帕莱索文化公园",
@@ -2537,7 +2798,8 @@ window.PLACE_INFO = {
 "country_zh": "智利",
 "country_en": "Chile",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "264": {
 "zh": "智利·记忆与人权博物馆",
@@ -2545,7 +2807,8 @@ window.PLACE_INFO = {
 "country_zh": "智利",
 "country_en": "Chile",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "265": {
 "zh": "阿根廷·ESMA 博物馆和纪念遗址",
@@ -2553,7 +2816,8 @@ window.PLACE_INFO = {
 "country_zh": "阿根廷",
 "country_en": "Argentina",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "266": {
 "zh": "世界尽头的监狱博物馆——乌斯怀亚监狱博物馆",
@@ -2561,7 +2825,8 @@ window.PLACE_INFO = {
 "country_zh": "阿根廷",
 "country_en": "Argentina",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "267": {
 "zh": "新西兰监狱青旅（Jailhouse Accommodation）",
@@ -2569,7 +2834,8 @@ window.PLACE_INFO = {
 "country_zh": "新西兰",
 "country_en": "New Zealand",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "268": {
 "zh": "纳皮尔监狱",
@@ -2577,7 +2843,8 @@ window.PLACE_INFO = {
 "country_zh": "新西兰",
 "country_en": "New Zealand",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "269": {
 "zh": "特赖尔湾监狱",
@@ -2585,7 +2852,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "270": {
 "zh": "圣赫勒拿岛国家公园",
@@ -2593,7 +2861,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "271": {
 "zh": "金斯顿和亚瑟谷历史区",
@@ -2601,7 +2870,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "272": {
 "zh": "墨尔本旧监狱",
@@ -2609,7 +2879,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "273": {
 "zh": "弗里曼特尔监狱青年旅舍（Fremantle Prison YHA）",
@@ -2617,7 +2888,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "274": {
 "zh": "弗里曼特尔监狱",
@@ -2625,7 +2897,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "275": {
 "zh": "老达博监狱",
@@ -2633,7 +2906,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "276": {
 "zh": "卡图岛囚犯遗址",
@@ -2641,7 +2915,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "277": {
 "zh": "澳大利亚司法与警察博物馆",
@@ -2649,7 +2924,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "278": {
 "zh": "比奇沃思监狱",
@@ -2657,7 +2933,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "279": {
 "zh": "J 号病房：从淘金监狱到疯人院的暗黑传奇",
@@ -2665,7 +2942,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "unconfirmed"
 },
 "280": {
 "zh": "艾迪娜公寓酒店（Adina Apartment Hotel Pentridge）",
@@ -2673,7 +2951,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "281": {
 "zh": "海德公园兵营",
@@ -2681,7 +2960,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "282": {
 "zh": "老甘比亚山监狱酒店",
@@ -2689,7 +2969,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "unconfirmed"
 },
 "283": {
 "zh": "罗斯女子工厂",
@@ -2697,7 +2978,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "284": {
 "zh": "澳大利亚里士满监狱",
@@ -2705,7 +2987,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "285": {
 "zh": "亚瑟港监狱",
@@ -2713,7 +2996,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "unconfirmed"
 },
 "286": {
 "zh": "尼什红十字集中营纪念馆（Crveni Krst）",
@@ -2721,7 +3005,8 @@ window.PLACE_INFO = {
 "country_zh": "塞尔维亚",
 "country_en": "Serbia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "287": {
 "zh": "贝尔格莱德班尼察集中营博物馆（Banjica）",
@@ -2729,7 +3014,8 @@ window.PLACE_INFO = {
 "country_zh": "塞尔维亚",
 "country_en": "Serbia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "288": {
 "zh": "拉萨雪监狱（布达拉宫雪城）",
@@ -2737,7 +3023,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "289": {
 "zh": "朗孜厦陈列馆（朗孜夏，Nangtseshar）",
@@ -2745,7 +3032,8 @@ window.PLACE_INFO = {
 "country_zh": "中国",
 "country_en": "China",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "290": {
 "zh": "康提旧还押监狱／Ehelepola Walawwa 蜡像馆",
@@ -2753,7 +3041,8 @@ window.PLACE_INFO = {
 "country_zh": "斯里兰卡",
 "country_en": "Sri Lanka",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "291": {
 "zh": "伊尔比德达尔萨拉亚考古博物馆（Dar Al Saraya）",
@@ -2761,7 +3050,8 @@ window.PLACE_INFO = {
 "country_zh": "约旦",
 "country_en": "Jordan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "292": {
 "zh": "尼什城堡旧监狱（Niš Fortress）",
@@ -2769,7 +3059,8 @@ window.PLACE_INFO = {
 "country_zh": "塞尔维亚",
 "country_en": "Serbia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "293": {
 "zh": "地拉那 Bunk’Art 2 地堡博物馆（监狱与政治迫害展）",
@@ -2777,7 +3068,8 @@ window.PLACE_INFO = {
 "country_zh": "阿尔巴尼亚",
 "country_en": "Albania",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "294": {
 "zh": "吉诺卡斯特城堡旧监狱与武器博物馆",
@@ -2785,7 +3077,8 @@ window.PLACE_INFO = {
 "country_zh": "阿尔巴尼亚",
 "country_en": "Albania",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "295": {
 "zh": "波德戈里察尤索瓦察旧监狱（Jusovača）",
@@ -2793,7 +3086,8 @@ window.PLACE_INFO = {
 "country_zh": "黑山",
 "country_en": "Montenegro",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "296": {
 "zh": "康提博甘巴拉监狱旁餐厅（Prison Park Bogambara by Laksam）",
@@ -2801,7 +3095,8 @@ window.PLACE_INFO = {
 "country_zh": "斯里兰卡",
 "country_en": "Sri Lanka",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "297": {
 "zh": "都灵老监狱博物馆（Le Nuove）",
@@ -2809,7 +3104,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "298": {
 "zh": "圣斯特凡诺岛波旁监狱",
@@ -2817,7 +3113,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "299": {
 "zh": "费拉拉旧监狱（意大利犹太教与大屠杀国家博物馆）",
@@ -2825,7 +3122,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "300": {
 "zh": "的里雅斯特圣萨巴集中营纪念馆",
@@ -2833,7 +3131,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "301": {
 "zh": "佛罗伦萨穆拉特旧监狱文化区",
@@ -2841,7 +3140,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "302": {
 "zh": "切萨雷·龙勃罗梭犯罪人类学博物馆",
@@ -2849,7 +3149,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "303": {
 "zh": "普罗奇达岛达瓦洛斯宫旧监狱",
@@ -2857,7 +3158,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "304": {
 "zh": "巴勒莫斯泰里宫宗教裁判所监狱",
@@ -2865,7 +3167,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "305": {
 "zh": "佛罗伦萨巴杰罗国家博物馆（旧监狱）",
@@ -2873,7 +3176,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "306": {
 "zh": "卡斯凯兹女子工场",
@@ -2881,7 +3185,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "307": {
 "zh": "阿德莱德监狱",
@@ -2889,7 +3194,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "308": {
 "zh": "塔斯马尼亚煤矿惩罚遗址",
@@ -2897,7 +3203,8 @@ window.PLACE_INFO = {
 "country_zh": "澳大利亚",
 "country_en": "Australia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "309": {
 "zh": "雷丁监狱",
@@ -2905,7 +3212,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "310": {
 "zh": "卡农门托尔布斯旧监狱酒馆",
@@ -2913,7 +3221,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "311": {
 "zh": "爱丁堡老托尔布斯监狱旧址",
@@ -2921,7 +3230,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "312": {
 "zh": "什鲁斯伯里监狱",
@@ -2929,7 +3239,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "313": {
 "zh": "利物浦布赖德韦尔酒馆",
@@ -2937,7 +3248,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "旧警察拘留所改造酒馆",
-"type_en": "Former police lock-up pub"
+"type_en": "Former police lock-up pub",
+"status": "verified"
 },
 "314": {
 "zh": "贝德福德约翰·霍华德雕像",
@@ -2945,7 +3257,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "315": {
 "zh": "克鲁姆林路旧法院",
@@ -2953,7 +3266,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "316": {
 "zh": "约翰·班扬博物馆",
@@ -2961,7 +3275,8 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "317": {
 "zh": "巴士底狱旧址",
@@ -2969,7 +3284,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "318": {
 "zh": "巴士底狱自由塔遗迹（亨利-加利广场）",
@@ -2977,7 +3293,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "319": {
 "zh": "圣拉扎尔监狱旧址（弗朗索瓦丝·萨冈媒体图书馆）",
@@ -2985,7 +3302,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "320": {
 "zh": "甘冈旧监狱摄影艺术中心（GwinZegal）",
@@ -2993,7 +3311,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "321": {
 "zh": "吕内尔监狱塔博物馆",
@@ -3001,7 +3320,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "322": {
 "zh": "戛纳皇家堡垒铁面人博物馆",
@@ -3009,7 +3329,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "323": {
 "zh": "卡迪亚克公爵城堡",
@@ -3017,7 +3338,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "324": {
 "zh": "安纳西岛宫",
@@ -3025,7 +3347,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "325": {
 "zh": "圣米歇尔山修道院",
@@ -3033,7 +3356,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "326": {
 "zh": "丰特夫罗皇家修道院",
@@ -3041,7 +3365,8 @@ window.PLACE_INFO = {
 "country_zh": "法国",
 "country_en": "France",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "327": {
 "zh": "皮亚诺萨岛阿格里帕监狱",
@@ -3049,7 +3374,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "328": {
 "zh": "戈尔戈纳监狱岛",
@@ -3057,7 +3383,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "329": {
 "zh": "萨卢佐卡斯蒂利亚监狱记忆博物馆",
@@ -3065,7 +3392,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "330": {
 "zh": "阿韦利诺波旁监狱",
@@ -3073,7 +3401,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "331": {
 "zh": "威尼斯囚产商店（Store Malefatte e Meraviglie di Rio Terà）",
@@ -3081,7 +3410,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "332": {
 "zh": "费内斯特雷莱要塞",
@@ -3089,7 +3419,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "333": {
 "zh": "罗马犯罪学博物馆",
@@ -3097,7 +3428,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "334": {
 "zh": "InGalera监狱餐厅",
@@ -3105,7 +3437,8 @@ window.PLACE_INFO = {
 "country_zh": "意大利",
 "country_en": "Italy",
 "type_zh": "现役监狱内部餐厅",
-"type_en": "Restaurant inside an active prison"
+"type_en": "Restaurant inside an active prison",
+"status": "verified"
 },
 "335": {
 "zh": "伯灵顿县监狱博物馆",
@@ -3113,7 +3446,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "336": {
 "zh": "内华达州立监狱",
@@ -3121,7 +3455,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "337": {
 "zh": "福尔瑟姆监狱博物馆",
@@ -3129,7 +3464,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "338": {
 "zh": "老蒙大拿监狱博物馆",
@@ -3137,7 +3473,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "closed"
 },
 "339": {
 "zh": "布拉希山州立监狱历史遗址",
@@ -3145,7 +3482,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "340": {
 "zh": "俄勒冈电影博物馆",
@@ -3153,7 +3491,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "341": {
 "zh": "胡桃街监狱旧址纪念牌",
@@ -3161,7 +3500,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "342": {
 "zh": "怀俄明领地监狱州立历史遗址",
@@ -3169,7 +3509,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "343": {
 "zh": "史密斯堡国家历史遗址",
@@ -3177,7 +3518,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "344": {
 "zh": "自由监狱原址复原馆",
@@ -3185,7 +3527,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "345": {
 "zh": "查尔斯顿旧城市监狱",
@@ -3193,7 +3536,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "346": {
 "zh": "沃拉沃拉堡博物馆监狱展",
@@ -3201,7 +3545,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "347": {
 "zh": "遗产博物馆（蒙哥马利）",
@@ -3209,7 +3554,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "348": {
 "zh": "戴维斯县旋转监狱",
@@ -3217,7 +3563,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "349": {
 "zh": "新墨西哥州旧主监狱",
@@ -3225,7 +3572,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "350": {
 "zh": "格利森监狱",
@@ -3233,7 +3581,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "351": {
 "zh": "曼扎纳尔日裔拘禁营遗址",
@@ -3241,7 +3590,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "352": {
 "zh": "图勒湖日裔拘禁营遗址",
@@ -3249,7 +3599,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "353": {
 "zh": "心山日裔拘禁营遗址",
@@ -3257,7 +3608,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "354": {
 "zh": "米尼多卡日裔拘禁营遗址",
@@ -3265,7 +3617,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "355": {
 "zh": "托帕兹日裔拘禁营遗址",
@@ -3273,7 +3626,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "356": {
 "zh": "阿马奇（格拉纳达）日裔拘禁营遗址",
@@ -3281,7 +3635,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "357": {
 "zh": "波斯顿日裔拘禁营遗址",
@@ -3289,7 +3644,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "358": {
 "zh": "希拉河日裔拘禁营遗址",
@@ -3297,7 +3653,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "359": {
 "zh": "罗韦尔日裔拘禁营遗址",
@@ -3305,7 +3662,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "360": {
 "zh": "杰罗姆日裔拘禁营遗址",
@@ -3313,7 +3671,8 @@ window.PLACE_INFO = {
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "361": {
 "zh": "托博尔斯克监狱城堡",
@@ -3321,7 +3680,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "362": {
 "zh": "托木斯克内务人民委员部监狱博物馆",
@@ -3329,7 +3689,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "363": {
 "zh": "什利谢利堡要塞（旧监狱与新监狱）",
@@ -3337,7 +3698,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "364": {
 "zh": "莫斯科索洛韦茨基石",
@@ -3345,7 +3707,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "365": {
 "zh": "阿赫玛托娃纪念雕像",
@@ -3353,7 +3716,8 @@ window.PLACE_INFO = {
 "country_zh": "俄罗斯",
 "country_en": "Russia",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "366": {
 "zh": "莫阿比特监狱历史公园",
@@ -3361,7 +3725,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "367": {
 "zh": "THE KNAST 旧女子监狱",
@@ -3369,7 +3734,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "368": {
 "zh": "普勒岑湖监狱纪念馆",
@@ -3377,7 +3743,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "369": {
 "zh": "波茨坦林登街监狱纪念馆",
@@ -3385,7 +3752,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "370": {
 "zh": "施潘道城堡监狱历史展",
@@ -3393,7 +3761,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "371": {
 "zh": "汉堡监狱博物馆与 SANTA FU",
@@ -3401,7 +3770,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "372": {
 "zh": "福尔斯比特尔监狱纪念馆",
@@ -3409,7 +3779,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "373": {
 "zh": "哈勒红牛监狱纪念馆",
@@ -3417,7 +3788,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "374": {
 "zh": "马格德堡莫里茨广场监狱纪念馆",
@@ -3425,7 +3797,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "375": {
 "zh": "莱比锡圆角楼博物馆",
@@ -3433,7 +3806,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "376": {
 "zh": "莱比锡东德中央死刑执行场所",
@@ -3441,7 +3815,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "377": {
 "zh": "托尔高封闭式少年劳动教养机构纪念馆",
@@ -3449,7 +3824,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "378": {
 "zh": "托尔高纪念馆（哈滕费尔斯城堡）",
@@ -3457,7 +3833,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "379": {
 "zh": "包岑第二监狱纪念馆",
@@ -3465,7 +3842,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "380": {
 "zh": "国王石堡垒",
@@ -3473,7 +3851,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "381": {
 "zh": "科尔迪茨城堡与青年旅舍",
@@ -3481,7 +3860,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "382": {
 "zh": "霍恩埃克女子监狱纪念馆",
@@ -3489,7 +3869,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "383": {
 "zh": "纽伦堡中世纪地下监狱",
@@ -3497,7 +3878,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "384": {
 "zh": "纽伦堡审判纪念馆",
@@ -3505,7 +3887,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "385": {
 "zh": "安贝格弗龙费斯特监狱酒店",
@@ -3513,7 +3896,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "386": {
 "zh": "路德维希堡刑罚博物馆",
@@ -3521,7 +3905,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "387": {
 "zh": "霍恩阿斯佩格堡垒监狱博物馆",
@@ -3529,7 +3914,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "388": {
 "zh": "奥芬堡自由监狱酒店",
@@ -3537,7 +3923,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "389": {
 "zh": "海德堡大学学生监狱",
@@ -3545,7 +3932,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "390": {
 "zh": "诺因加默集中营纪念馆",
@@ -3553,7 +3941,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "391": {
 "zh": "科特布斯监狱纪念馆",
@@ -3561,7 +3950,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "392": {
 "zh": "罗斯托克国家安全部监狱纪念馆",
@@ -3569,7 +3959,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "393": {
 "zh": "巴特弗雷德堡司法博物馆",
@@ -3577,7 +3968,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "394": {
 "zh": "柏林莫阿比特旧女子监狱艺术工作室",
@@ -3585,7 +3977,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "395": {
 "zh": "多伦多唐监狱旧址",
@@ -3593,7 +3986,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "396": {
 "zh": "伍德兰文化中心（莫霍克寄宿学校旧址）",
@@ -3601,7 +3995,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "397": {
 "zh": "卡沃萨湖博物馆与档案馆（维多利亚县旧监狱）",
@@ -3609,7 +4004,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "398": {
 "zh": "加拿大监狱博物馆",
@@ -3617,7 +4013,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "399": {
 "zh": "金斯顿女子监狱旧址",
@@ -3625,7 +4022,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "400": {
 "zh": "亨利堡",
@@ -3633,7 +4031,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "401": {
 "zh": "洛里尼昂老监狱",
@@ -3641,7 +4040,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "402": {
 "zh": "三河市旧监狱",
@@ -3649,7 +4049,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "403": {
 "zh": "莫林中心（魁北克旧监狱）",
@@ -3657,7 +4058,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "404": {
 "zh": "魁北克国家美术馆旧监狱展馆",
@@ -3665,7 +4067,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "405": {
 "zh": "夏洛特县旧监狱",
@@ -3673,7 +4076,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "406": {
 "zh": "金斯县博物馆与旧监狱",
@@ -3681,7 +4085,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "407": {
 "zh": "哈利法克斯城堡",
@@ -3689,7 +4094,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "408": {
 "zh": "阿盖尔法院与监狱博物馆",
@@ -3697,7 +4103,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "409": {
 "zh": "温哥华警察博物馆",
@@ -3705,7 +4112,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "410": {
 "zh": "日裔加拿大人拘禁纪念中心",
@@ -3713,7 +4121,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "411": {
 "zh": "班夫一战拘禁历史展",
@@ -3721,7 +4130,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "412": {
 "zh": "萨斯喀彻温堡历史文化区",
@@ -3729,7 +4139,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "413": {
 "zh": "辛格瓦克寄宿学校纪念中心",
@@ -3737,7 +4148,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "414": {
 "zh": "伦诺克斯堡",
@@ -3745,7 +4157,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "415": {
 "zh": "艾伯特王子城警察与惩教博物馆",
@@ -3753,7 +4166,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "416": {
 "zh": "范德胡夫博物馆默里住宅与监狱",
@@ -3761,7 +4175,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "417": {
 "zh": "圣约翰堡北和平博物馆旧警察营房与监狱",
@@ -3769,7 +4184,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "418": {
 "zh": "彼得斯哈根旧监狱住宿",
@@ -3777,7 +4193,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱住宿",
-"type_en": "Prison hotel & stay"
+"type_en": "Prison hotel & stay",
+"status": "verified"
 },
 "419": {
 "zh": "比措政治监禁历史展（Krummes Haus）",
@@ -3785,7 +4202,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "420": {
 "zh": "月形樺户博物馆",
@@ -3793,7 +4211,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "421": {
 "zh": "巢鸭监狱旧址纪念碑",
@@ -3801,7 +4220,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "422": {
 "zh": "野山狱与岩仓狱遗址",
@@ -3809,7 +4229,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "423": {
 "zh": "旧鹿儿岛刑务所正门",
@@ -3817,7 +4238,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "424": {
 "zh": "德累斯顿慕尼黑广场纪念馆",
@@ -3825,7 +4247,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "425": {
 "zh": "橙色酒店国家纪念馆",
@@ -3833,7 +4256,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "426": {
 "zh": "霍恩东岛旧监狱文化空间",
@@ -3841,7 +4265,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "427": {
 "zh": "阿纳姆圆顶监狱",
@@ -3849,7 +4274,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "428": {
 "zh": "布雷达圆顶监狱",
@@ -3857,7 +4283,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "429": {
 "zh": "阿默斯福特集中营国家纪念馆",
@@ -3865,7 +4292,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "430": {
 "zh": "沃赫特集中营国家纪念馆",
@@ -3873,7 +4301,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "431": {
 "zh": "格罗恩洛市政厅地下监狱",
@@ -3881,7 +4310,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "432": {
 "zh": "康沃尔历史监狱",
@@ -3889,7 +4319,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "433": {
 "zh": "彼得伯勒县旧监狱历史公园",
@@ -3897,7 +4328,8 @@ window.PLACE_INFO = {
 "country_zh": "加拿大",
 "country_en": "Canada",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "434": {
 "zh": "东京旧中野监狱正门",
@@ -3905,7 +4337,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "closed"
 },
 "435": {
 "zh": "旧长崎监狱正门",
@@ -3913,7 +4346,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "436": {
 "zh": "小河滋次郎博士胸像",
@@ -3921,7 +4355,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "437": {
 "zh": "函馆 MARUGOKU 囚产商品展示销售店",
@@ -3929,7 +4364,8 @@ window.PLACE_INFO = {
 "country_zh": "日本",
 "country_en": "Japan",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "438": {
 "zh": "马尔堡大学学生监狱",
@@ -3937,7 +4373,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "439": {
 "zh": "维特利希监狱博物馆",
@@ -3945,7 +4382,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱博物馆",
-"type_en": "Prison museum"
+"type_en": "Prison museum",
+"status": "verified"
 },
 "440": {
 "zh": "阿多夫旧监狱创意文化空间（Fronfeste）",
@@ -3953,7 +4391,8 @@ window.PLACE_INFO = {
 "country_zh": "德国",
 "country_en": "Germany",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "441": {
 "zh": "芬赫伊曾红瓦监狱（De Rode Pannen）",
@@ -3961,7 +4400,8 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 },
 "442": {
 "zh": "杜廷赫姆克鲁伊斯贝赫旧监狱艺术空间",
@@ -3969,6 +4409,7 @@ window.PLACE_INFO = {
 "country_zh": "荷兰",
 "country_en": "Netherlands",
 "type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_en": "Former prison site",
+"status": "verified"
 }
 };

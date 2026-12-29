@@ -170,6 +170,15 @@ def place_type(museum, en):
 
 def trust_status(museum, en):
     from build_stay_pages import CLOSED_IDS
+    from v17_place import rec_for
+    rec = rec_for(museum['id'])
+    level = {'open': 'verified', 'reservation': 'verified', 'specific-days': 'verified',
+             'closed': 'closed', 'demolished': 'closed'}.get(rec.get('status') or '')
+    # A demolished building can still have a verified publicly visible gate or marker.
+    if rec.get('status') == 'demolished' and museum['id'] in {55, 311, 317, 341}:
+        return 'verified'
+    if level:
+        return level
     if museum['id'] in CLOSED_IDS:
         return 'closed'
     if museum.get('verifiedAt') or (en or {}).get('visitChecked'):
@@ -214,11 +223,7 @@ def build_registry(data):
         status = trust_status(m, en)
         from v17_place import rec_for
         rec = rec_for(mid)
-        level = {'open': 'verified', 'reservation': 'verified', 'specific-days': 'verified',
-                 'closed': 'closed', 'demolished': 'closed'}.get(rec.get('status') or '')
-        if level:
-            status = level
-        verified_at = ((rec.get('checked') or '') if level == 'verified' else '') or (m.get('verifiedAt') or '').strip()
+        verified_at = ((rec.get('checked') or '') if status == 'verified' else '') or (m.get('verifiedAt') or '').strip()
         zh_path = f'/stays/{slug}.html' if stay_slug else f'/places/{slug}.html'
         en_path = f'/en/stays/{slug}.html' if stay_slug else f'/en/places/{slug}.html'
         entries.append({

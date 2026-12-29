@@ -106,7 +106,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 5,
@@ -423,7 +423,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "merch"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 26,
@@ -1730,7 +1730,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "heritage"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 114,
@@ -1760,7 +1760,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "heritage"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 116,
@@ -1805,7 +1805,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "stay"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 119,
@@ -2301,7 +2301,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "verified"
+   "status": "closed"
   },
   {
    "id": 152,
@@ -2541,7 +2541,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 168,
@@ -2632,7 +2632,7 @@ window.PRISON_SEARCH = {
     "stay",
     "eat"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 174,
@@ -3326,7 +3326,7 @@ window.PRISON_SEARCH = {
     "stay",
     "eat"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 220,
@@ -3536,7 +3536,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 234,
@@ -3836,7 +3836,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "other"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 254,
@@ -4136,7 +4136,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "stay"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 274,
@@ -4684,7 +4684,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "heritage"
    ],
-   "status": "verified"
+   "status": "closed"
   },
   {
    "id": 310,
@@ -5136,7 +5136,7 @@ window.PRISON_SEARCH = {
     "museum",
     "heritage"
    ],
-   "status": "verified"
+   "status": "closed"
   },
   {
    "id": 339,
@@ -5600,7 +5600,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 369,
@@ -5676,7 +5676,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 374,
@@ -5691,7 +5691,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 375,
@@ -6342,7 +6342,7 @@ window.PRISON_SEARCH = {
    "purpose": [
     "museum"
    ],
-   "status": "unconfirmed"
+   "status": "verified"
   },
   {
    "id": 418,
