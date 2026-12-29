@@ -369,3 +369,24 @@ for page, expected in CURATED_PLACE_PAGES.items():
     assert 'Founding date, architectural history and people: to be confirmed' not in h, page
 print('PASS curated InGalera and Bridewell pages: no generic placeholders; visitor details present')
 print('PAGES ALL PASSED')
+
+# Regenerate in memory, never overwrite editorial files in CI.
+import sys
+sys.path.insert(0, str(ROOT / 'tools'))
+import build_places as bp
+source = bp.read_atlas()
+entries, by_id = bp.build_registry(source)
+assert {str(e['id']): e['zh_path'] for e in entries} == json.loads(
+    read('data/place-pages.js').split('window.PLACE_PAGES = ')[1].split(';')[0])
+assert set(ids) == {m['id'] for m in source['museums']} == {int(k) for k in source['en']}
+for section in ('travel','history'):
+    records = source[section]
+    index = json.loads(read('data/essays.js').split('window.PRISON_ESSAYS = ')[1].strip().rstrip(';'))
+    assert [a['id'] for a in records] == [e['id'] for e in index.values() if e['panel']==section]
+    assert all(a['content'].strip() for a in records)
+manifest = json.loads(bp.IMAGE_MANIFEST.read_text(encoding='utf-8'))
+hubs = {g['slug'] for g in bp.country_hubs(entries)}
+for lang, name in [('zh','places.html'), ('en','en/places.html')]:
+    generated = bp.directory_html(lang, entries, manifest, hubs)
+    assert generated.strip() == read(name).strip(), name + ' differs from generated directory'
+print('PASS generated directories, bilingual IDs, article index and place URLs')

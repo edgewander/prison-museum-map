@@ -581,7 +581,7 @@ def directory_html(lang, entries, manifest, hub_slugs):
 
     sections = ''
     for r in ordered_regions:
-        sections += f'<h2 id="{region_ids[r]}">{esc(r if not is_zh else REGION_ZH[r])}</h2>'
+        sections += f'<h2 id="{region_ids[r]}">{esc(r if not is_zh else REGION_ZH[r])}<a class="region-return" href="#region-index">↑ {"地区索引" if is_zh else "Regions"}</a></h2>'
         for g in by_region[r]:
             cname = g['zh'] if is_zh else g['en']
             unit = '处' if is_zh else ('place' if g['count'] == 1 else 'places')
@@ -658,7 +658,7 @@ def directory_html(lang, entries, manifest, hub_slugs):
 <h1>{esc(h1)}</h1>
 <p class="hub-lead">{esc(lead)}</p>
 <p class="meta-line">{esc(meta_line)}</p>
-<ul class="toc" aria-label="{"按地区跳转" if is_zh else "Jump to region"}">{''.join(toc)}</ul>
+<ul class="toc" id="region-index" aria-label="{"按地区跳转" if is_zh else "Jump to region"}">{''.join(toc)}</ul>
 <nav aria-label="{chips_h}"><ul class="chip-row">{chips}</ul></nav>
 {sections}
 <div class="stay-actions"><a href="{"/atlas.html" if is_zh else "/en/atlas.html"}">{"← 打开世界监狱博物馆地图" if is_zh else "← Open the world map"}</a><a href="{"/stays.html" if is_zh else "/en/stays.html"}">{"住在监狱" if is_zh else "Staying in prison"}</a></div>

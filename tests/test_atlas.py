@@ -2,6 +2,15 @@ from playwright.sync_api import sync_playwright
 from pathlib import Path
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 import threading, json, os
+def mapped_count(page):
+ return page.evaluate("""() => {
+   const ids = Object.keys(markers).filter(id=>map.hasLayer(markers[id])).map(Number);
+   map.eachLayer(l=>{if(l.atlasIds) ids.push(...l.atlasIds)});
+   const expected = getFilteredMuseums().filter(m=>markers[m.id]).map(m=>m.id);
+   if(ids.sort().join()!==expected.sort().join()) throw Error('Missing, extra or duplicated map pins');
+   return ids.length;
+ }""")
+
 class Handler(SimpleHTTPRequestHandler):
  def log_message(self,*a): pass
 server=ThreadingHTTPServer(('127.0.0.1',0),Handler)
@@ -26,6 +35,14 @@ with sync_playwright() as pw:
   page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===441',timeout=20000)
   page.wait_for_timeout(1200)
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
+  assert page.locator('.atlas-cluster').count()>0
+  assert mapped_count(page)==page.evaluate('Object.keys(markers).length')
+  assert page.evaluate("typeof window.atlasArticles==='undefined'")
+  if width==390:
+   page.evaluate("document.querySelector('.atlas-cluster').click()")
+   page.wait_for_function('map.getZoom()>1.5')
+   page.wait_for_timeout(500)
+   assert mapped_count(page)>0
   assert page.evaluate('MUSEUMS.every(m=>PLACE_PAGES[m.id] && PLACE_INFO[m.id] && ATLAS_EN[m.id])')
   assert page.locator('#total-count').inner_text()=='441'
   assert page.evaluate('MUSEUMS.length===441 && new Set(MUSEUMS.map(m=>m.id)).size===441')
@@ -57,7 +74,7 @@ with sync_playwright() as pw:
   assert '已核' in page.locator('.trust-legend').inner_text() and '待核' in page.locator('.trust-legend').inner_text() and '暂停开放' in page.locator('.trust-legend').inner_text()
   page.locator('#access-select').select_option('closed')
   assert page.locator('.museum-item').count()==12
-  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==12
+  assert mapped_count(page)==12
   assert page.locator('#item-295 .access-badge').inner_text()=='暂停开放'
   assert 'status=closed' in page.url
   page.locator('#btn-timeline').click()
@@ -72,7 +89,7 @@ with sync_playwright() as pw:
   assert page.locator('.museum-item').count()==441
   page.locator('#search-box').fill('东州监狱')
   assert page.locator('.museum-item').count()==1
-  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==1
+  assert mapped_count(page)==1
   page.locator('.museum-item .item-info').click()
   page.wait_for_function('floatingVisible', timeout=5000)
   page.wait_for_timeout(300)
@@ -211,7 +228,7 @@ with sync_playwright() as pw:
   assert page.locator('#access-select option').all_inner_texts()==['All verification states · 441','Verified · 192','To confirm · 237','Closed · 12']
   page.locator('#access-select').select_option('verified')
   assert page.locator('.museum-item').count()==192
-  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==192
+  assert mapped_count(page)==192
   assert page.locator('#item-55 .access-badge').inner_text()=='Verified'
   page.locator('#search-box').fill('Pudu Prison Gate')
   assert page.locator('.museum-item').count()==1

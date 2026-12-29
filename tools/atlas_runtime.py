@@ -57,6 +57,7 @@ def read_atlas():
         page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
         page.goto(base + '/atlas.html', wait_until='domcontentloaded', timeout=30000)
         page.wait_for_function('typeof MUSEUMS !== "undefined" && MUSEUMS.length > 0', timeout=20000)
-        data = page.evaluate('({museums: MUSEUMS, en: ATLAS_EN, history: historyArticles, travel: travelArticles})')
+        page.evaluate('loadAtlasArticles()')
+        data = page.evaluate('({museums: MUSEUMS, en: ATLAS_EN, history: atlasArticles.history, travel: atlasArticles.travel})')
         browser.close()
     return data
