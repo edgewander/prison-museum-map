@@ -870,3 +870,8 @@ html[lang="en"] #stay .photo-grid .photo-card:nth-child(n+4){display:none}
 .planet-v2 .stay-eat-wrap .photo-card.text-only-card{min-height:90px;flex-direction:row;justify-content:flex-start;padding-inline-start:107px}
 .planet-v2 .stay-eat-wrap .brief,.planet-v2 .stay-eat-wrap .photo-card{min-height:90px}
 .planet-v2 .stay-eat-wrap .brief-photo{margin-bottom:0}
+
+/* My Prison Journey: a quiet header entry, no new homepage section */
+.planet-v2 .header-journey{font-size:13px;font-weight:650;color:var(--v4-teal,#1d4a57);white-space:nowrap;padding:7px 10px;border:1px solid var(--v4-line,#e5ddcb);border-radius:8px;background:transparent}
+.planet-v2 .header-journey:hover{color:#c4542a;border-color:#c4542a}
+@media(max-width:680px){.planet-v2 .header-journey{font-size:11px;padding:5px 6px}}

@@ -24,6 +24,9 @@ on:
       - atlas.html
       - prison-planet-logo.webp
       - home.css
+      - journey.html
+      - sw.js
+      - assets/journey/**
       - english.css
       - home.js
       - home-search.js
@@ -74,6 +77,7 @@ jobs:
       - run: python tests/test_pages.py
       - run: python tests/test_atlas.py
       - run: python tests/test_home.py
+      - run: python tests/test_journey.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
