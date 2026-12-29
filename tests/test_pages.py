@@ -293,4 +293,38 @@ with site() as base, sync_playwright() as pw:
             ctx.close()
     br.close()
 print('PASS essay layout at 1440 / 390 / 320')
+
+# 7) Topic hub pages: real browser render at desktop and mobile widths.
+TOPIC_PAGES = (
+    '/experiences.html', '/en/experiences.html',
+    '/merch.html', '/en/merch.html',
+    '/eat.html', '/en/eat.html',
+)
+with site() as base, sync_playwright() as pw:
+    import os
+    exe = os.environ.get('CHROMIUM_PATH')
+    launch = {'headless': True, 'args': ['--no-sandbox']}
+    if exe:
+        launch['executable_path'] = exe
+    br = pw.chromium.launch(**launch)
+    for route in TOPIC_PAGES:
+        for width, height in ((1440, 900), (390, 844), (320, 568)):
+            ctx = br.new_context(viewport={'width': width, 'height': height}, is_mobile=width < 700, has_touch=width < 700)
+            ctx.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+            page = ctx.new_page()
+            errors = []
+            page.on('pageerror', lambda e: errors.append(str(e)))
+            page.goto(base + route, wait_until='load', timeout=20000)
+            page.wait_for_timeout(100)
+            dims = page.evaluate('({sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth})')
+            assert dims['sw'] <= dims['cw'], (route, width, dims)
+            assert page.locator('h1').count() == 1, (route, 'one h1 required')
+            assert page.locator('a[href="/"]').count() or page.locator('a[href="/en/"]').count(), (route, 'home navigation missing')
+            for img in page.locator('main img').all():
+                img.scroll_into_view_if_needed()
+                assert img.evaluate('(el)=>el.complete && el.naturalWidth>0'), (route, 'broken content image', img.get_attribute('src'))
+            assert not errors, (route, errors)
+            ctx.close()
+    br.close()
+print('PASS six bilingual topic pages at 1440 / 390 / 320; no overflow, broken images or JS errors')
 print('PAGES ALL PASSED')
