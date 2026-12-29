@@ -189,7 +189,7 @@
       try { obj = JSON.parse(reader.result); } catch (e) { window.alert(T.invalid); return; }
       J.inspectImport(obj).then(function (ins) {
         if (!ins.ok) { window.alert(T.invalid + ': ' + ins.error); return; }
-        if (!ins.conflicts.length) { applyImport(obj, {}); return; }
+        if (!ins.conflicts.length) { applyImport(obj, {}, ins.revision); return; }
         var rows = ins.conflicts.map(function (c) {
           return '<li>#' + esc(c.id) + ' · ' + esc(nameOf(c.id)) +
             ' <small>(' + esc(c.current) + ' → ' + esc(c.incoming) + ')</small>' +
@@ -206,15 +206,15 @@
           var res = {};
           document.querySelectorAll('[data-conflict]').forEach(function (s) { res[s.dataset.conflict] = s.value; });
           if (!window.confirm(T.confirmImport)) return;
-          hideModal(); applyImport(obj, res);
+          hideModal(); applyImport(obj, res, ins.revision);
         };
         $('journey-conflict-cancel').onclick = hideModal;
       }).catch(fail);
     };
     reader.readAsText(file);
   }
-  function applyImport(obj, res) {
-    J.importBackup(obj, res).then(function (r) {
+  function applyImport(obj, res, revision) {
+    J.importBackup(obj, res, revision).then(function (r) {
       $('journey-import-result').textContent = T.importDone + ': ' + T.added + ' ' + r.added + ' · ' +
         T.duplicate + ' ' + r.duplicate + ' · ' + T.conflicts + ' ' + r.conflicts + ' · ' +
         T.unmatchable + ' ' + r.unmatchable + ' · ' + T.applied + ' ' + r.applied;

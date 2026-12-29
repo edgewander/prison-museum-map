@@ -76,6 +76,15 @@ def check_storage_safety(browser):
     second.evaluate("window.PrisonJourney.setDate(54, '2024-02-01')")
     first.evaluate("window.PrisonJourney.setVisited(54, true, '')")
     assert first.evaluate("window.PrisonJourney.getState().records[54].date") == "2024-02-01"
+    assert first.evaluate("""async () => {
+      const j = window.PrisonJourney, backup = j.exportBackup();
+      delete backup.records[54].date;
+      const preview = await j.inspectImport(backup);
+      if (!preview.conflicts.some(c => c.id === '54')) return false;
+      await j.setDate(54, '2024-03-01');
+      try { await j.importBackup(backup, {'54':'incoming'}, preview.revision); return false; }
+      catch (_) { await j.refresh(); return j.getState().records[54].date === '2024-03-01'; }
+    }""")
     ctx.close()
 
 

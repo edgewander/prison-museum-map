@@ -453,14 +453,15 @@
       var r = obj.records[id], cur = state.records[id];
       if (!cur) { added.push(id); return; }
       var a = cur.date || '', b = r.date || '';
-      if (a && b && a !== b) conflicts.push({ id: id, current: a, incoming: b, currentVisited: !!cur.visited, incomingVisited: !!r.visited });
+      if (a !== b || !!cur.visited !== !!r.visited || !!cur.wish !== !!r.wish) conflicts.push({ id: id, current: a, incoming: b, currentVisited: !!cur.visited, incomingVisited: !!r.visited });
       else duplicate.push(id);
     });
     Object.keys(obj.unmatched || {}).forEach(function (id) { unmatchable.push(id); });
-    return Promise.resolve({ ok: true, added: added, duplicate: duplicate, conflicts: conflicts, unmatchable: unmatchable });
+    return Promise.resolve({ ok: true, revision: state.meta.version || 0, added: added, duplicate: duplicate, conflicts: conflicts, unmatchable: unmatchable });
   }
   // resolutions: { [id]: 'keep' | 'incoming' | 'clear' | 'skip' } for each conflict.
-  function importBackup(obj, resolutions) {
+  function importBackup(obj, resolutions, revision) {
+    if (revision === undefined) revision = state.meta.version || 0;
     resolutions = resolutions || {};
     return inspectImport(obj).then(function (ins) {
       if (!ins.ok) return Promise.reject(new Error(ins.error));
@@ -476,6 +477,11 @@
         if (how === 'clear') plan.push({ id: c.id, r: Object.assign({}, cur, { date: '' }) });
       });
       return mutate('import', function (rs, us, ms) {
+        // A conflict decision is only valid for the version the user saw.
+        if (revision !== (state.meta.version || 0)) {
+          throw new Error(document.documentElement.lang.startsWith('en') ?
+            'Records changed. Review the backup again.' : '足迹已变化，请重新核对备份后导入。');
+        }
         plan.forEach(function (p) {
           var r = clone(p.r); r.id = p.id; r.updatedAt = now(); r.source = r.source || 'import';
           if (r.visited) r.wish = false;
