@@ -74,6 +74,12 @@ MAIN_PAGES = {
     'en/essays.html': (SITE + '/en/essays.html', 'en', SITE + '/essays.html', SITE + '/en/essays.html'),
     'routes.html': (SITE + '/routes.html', 'zh', SITE + '/routes.html', SITE + '/en/routes.html'),
     'en/routes.html': (SITE + '/en/routes.html', 'en', SITE + '/routes.html', SITE + '/en/routes.html'),
+    'experiences.html': (SITE + '/experiences.html', 'zh', SITE + '/experiences.html', SITE + '/en/experiences.html'),
+    'en/experiences.html': (SITE + '/en/experiences.html', 'en', SITE + '/experiences.html', SITE + '/en/experiences.html'),
+    'merch.html': (SITE + '/merch.html', 'zh', SITE + '/merch.html', SITE + '/en/merch.html'),
+    'en/merch.html': (SITE + '/en/merch.html', 'en', SITE + '/merch.html', SITE + '/en/merch.html'),
+    'eat.html': (SITE + '/eat.html', 'zh', SITE + '/eat.html', SITE + '/en/eat.html'),
+    'en/eat.html': (SITE + '/en/eat.html', 'en', SITE + '/eat.html', SITE + '/en/eat.html'),
 }
 
 # 1) Share metadata, hreflang trio and language-correct JSON-LD on every indexable page.
