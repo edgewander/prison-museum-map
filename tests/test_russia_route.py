@@ -35,7 +35,8 @@ try:
                 page.close()
             page=browser.new_page(viewport={'width':390,'height':900})
             page.goto(base+en+'/')
-            assert page.locator('.route-list .route-card:visible').nth(6).get_attribute('href')==en+'/routes/russia-prison-travel/'
+            assert page.locator(f'.route-list .route-card[href="{en}/routes/russia-prison-travel/"]').count() == 1
+            assert page.locator(f'.route-list .route-card[href="{en}/routes/russia-prison-travel/"]').is_hidden()
             page.goto(base+en+'/routes.html')
             assert page.locator('article.itinerary#russia-seven').count()==1
             page.locator('#russia-seven h2 a').click()

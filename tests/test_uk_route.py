@@ -34,7 +34,7 @@ with sync_playwright() as pw:
  for en in (False,True):
   p=b.new_page(viewport={'width':390,'height':900})
   p.goto('http://127.0.0.1:8767'+('/en' if en else '')+'/')
-  assert [a.get_attribute('href').split('/')[-2] for a in p.locator('.route-list .route-card:visible').all()]==['netherlands-prison-travel','japan-prison-travel','canada-prison-travel','germany-prison-travel','italy-15-days','usa-prison-travel','russia-prison-travel']
+  assert [a.get_attribute('href').split('/')[-2] for a in p.locator('.route-list .route-card:visible').all()]==['spain-prison-travel','netherlands-prison-travel','japan-prison-travel','canada-prison-travel','germany-prison-travel','italy-15-days','usa-prison-travel']
   p.goto('http://127.0.0.1:8767'+('/en' if en else '')+'/routes.html')
   p.locator('#uk-15').get_by_role('link').first.click()
   assert 'uk-15-days' in p.url

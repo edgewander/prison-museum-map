@@ -1,0 +1,222 @@
+{
+  "model-aerial": {
+    "source": "https://commons.wikimedia.org/wiki/File:Centre_Penitenciari_d%27Homes_de_Barcelona_%28la_Model%29%2C_situat_a_l%27Esquerra_de_l%27Eixample.jpg",
+    "author": "Generalitat de Catalunya",
+    "license": "Attribution",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:Attribution-gencat",
+    "width": 960,
+    "height": 640,
+    "caption_zh": "巴塞罗那模范监狱鸟瞰",
+    "caption_en": "Elevated view of La Model"
+  },
+  "model-dome": {
+    "source": "https://commons.wikimedia.org/wiki/File:04_Pres%C3%B3_Model_%28Barcelona%29%2C_c%C3%BApula_del_pan%C3%B2ptic.jpg",
+    "author": "Enric",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "模范监狱中央穹顶",
+    "caption_en": "Central dome of La Model"
+  },
+  "model": {
+    "source": "https://commons.wikimedia.org/wiki/File:08_Pres%C3%B3_Model_%28Barcelona%29%2C_galeria.jpg",
+    "author": "Enric",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 675,
+    "height": 900,
+    "caption_zh": "模范监狱牢房回廊",
+    "caption_en": "Cell gallery at La Model"
+  },
+  "girona": {
+    "source": "https://commons.wikimedia.org/wiki/File:Girona_-_episcopal_palace_and_art_museum.jpg",
+    "author": "Joe Mabel",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 960,
+    "height": 640,
+    "caption_zh": "赫罗纳主教宫与艺术博物馆",
+    "caption_en": "Girona episcopal palace and art museum"
+  },
+  "curia": {
+    "source": "https://commons.wikimedia.org/wiki/File:085_C%C3%BAria_Pres%C3%B3%2C_Museu_d%27Hist%C3%B2ria_Medieval%2C_pl._Jaume_I_-_c._Pres%C3%B3_%28Castell%C3%B3_d%27Emp%C3%BAries%29.jpg",
+    "author": "Enric",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 675,
+    "height": 900,
+    "caption_zh": "卡斯特略德恩普里耶斯中世纪法院与监狱",
+    "caption_en": "Medieval courthouse and prison"
+  },
+  "ferran": {
+    "source": "https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Ferran_de_Figueres.jpg",
+    "author": "Asarola",
+    "license": "CC BY-SA 3.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 960,
+    "height": 640,
+    "caption_zh": "圣费兰城堡外部",
+    "caption_en": "Exterior of Sant Ferran Castle"
+  },
+  "dali": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dal%C3%AD_Theatre_and_Museum.jpg",
+    "author": "No machine-readable author provided. Hullie assumed (based on copyright claims).",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 675,
+    "height": 900,
+    "caption_zh": "达利剧院博物馆",
+    "caption_en": "Dalí Theatre-Museum"
+  },
+  "sort": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sort._Pla%C3%A7a_de_Sant_Eloi_1.JPG",
+    "author": "Gustau Erill i Pinyot",
+    "license": "CC BY-SA 3.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 675,
+    "height": 900,
+    "caption_zh": "索尔特自由之路监狱博物馆外观",
+    "caption_en": "Exterior of the Freedom Trail Prison Museum"
+  },
+  "segovia-royal": {
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%A1rcel_Real_de_Segovia.jpg",
+    "author": "Arturo Francisco Barbero",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "塞哥维亚皇家监狱图书馆外观",
+    "caption_en": "Royal Prison, now the Casa de la Lectura"
+  },
+  "segovia-arts": {
+    "source": "https://commons.wikimedia.org/wiki/File:Antigua_c%C3%A1rcel_de_Segovia.jpg",
+    "author": "Arturo Francisco Barbero",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 960,
+    "height": 540,
+    "caption_zh": "塞哥维亚旧监狱艺术中心外观",
+    "caption_en": "Former Segovia prison"
+  },
+  "pedraza": {
+    "source": "https://commons.wikimedia.org/wiki/File:Puerta_de_la_Villa._Pedraza_%28Segovia%29.jpg",
+    "author": "Jose Luis Filpo Cabana",
+    "license": "CC BY 3.0 ",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 900,
+    "height": 900,
+    "caption_zh": "佩德拉萨城门与监狱",
+    "caption_en": "Pedraza town gate and prison"
+  },
+  "sepulveda": {
+    "source": "https://commons.wikimedia.org/wiki/File:Vieja_c%C3%A1rcel_de_Sep%C3%BAlveda%2C_Segovia%2C_Espa%C3%B1a%2C_2016_24.jpg",
+    "author": "Benjamín Núñez González",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 675,
+    "height": 900,
+    "caption_zh": "塞普尔韦达旧监狱内的木门",
+    "caption_en": "Wooden door inside the old Sepúlveda prison"
+  },
+  "fresneda": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_La_Fresneda%2C_Teruel.jpg",
+    "author": "Juan Emilio Prades Bel",
+    "license": "CC BY 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "拉弗雷斯内达市政厅（旧监狱所在建筑）",
+    "caption_en": "La Fresneda town hall, housing the former prison"
+  },
+  "morella": {
+    "source": "https://commons.wikimedia.org/wiki/File:Morella%2C_Spain._Medieval_Castle._OC.jpg",
+    "author": "Pabernosmatao",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "莫雷利亚山城与城堡",
+    "caption_en": "Morella hill town and castle"
+  },
+  "murcia": {
+    "source": "https://commons.wikimedia.org/wiki/File:Carcel_Vieja_Murcia_01.jpg",
+    "author": "Pedro J Pacheco",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "穆尔西亚旧监狱外观",
+    "caption_en": "Murcia’s old prison exterior"
+  },
+  "cervantes": {
+    "source": "https://commons.wikimedia.org/wiki/File:Monumento_a_Cervantes_01.jpg",
+    "author": "CarlosVdeHabsburgo",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 675,
+    "height": 900,
+    "caption_zh": "塞维利亚塞万提斯纪念雕像",
+    "caption_en": "Cervantes memorial, Seville"
+  },
+  "sanjorge": {
+    "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_San_Jorge_de_Sevilla.JPG",
+    "author": "CarlosVdeHabsburgo",
+    "license": "CC BY-SA 3.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "圣乔治城堡遗址与特里亚纳市场一带",
+    "caption_en": "San Jorge castle site and Triana market area"
+  },
+  "haro": {
+    "source": "https://commons.wikimedia.org/wiki/File:Haro_-_Claustro_del_ex_Convento_de_San_Agust%C3%ADn%2C_actual_Hotel_Los_Agustinos_01.jpg",
+    "author": "Zarateman",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 675,
+    "height": 900,
+    "caption_zh": "洛斯阿古斯蒂诺斯酒店回廊",
+    "caption_en": "Cloister of Los Agustinos hotel"
+  },
+  "wine": {
+    "source": "https://commons.wikimedia.org/wiki/File:Batalla_del_Vino_-_Haro_-_La_Rioja.jpg",
+    "author": "BigSus",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "哈罗葡萄酒大战",
+    "caption_en": "Haro Wine Battle"
+  },
+  "simon": {
+    "source": "https://commons.wikimedia.org/wiki/File:Isla_de_San_Sim%C3%B3n_%28414775380%29.jpg",
+    "author": "José Antonio Gil Martínez from Vigo, Spain",
+    "license": "CC BY 2.0 ",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 960,
+    "height": 720,
+    "caption_zh": "维戈湾中的圣西蒙岛",
+    "caption_en": "San Simón Island in the Vigo estuary"
+  },
+  "dali-red": {
+    "source": "https://commons.wikimedia.org/wiki/File:Le_th%C3%A9%C3%A2tre-mus%C3%A9e_Dali_%28Figueres%2C_Espagne%29_%288859735037%29.jpg",
+    "author": "Jean-Pierre Dalbéra from Paris, France",
+    "license": "CC BY 2.0 ",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 960,
+    "height": 718,
+    "caption_zh": "达利剧院博物馆外观",
+    "caption_en": "Dalí Theatre-Museum exterior"
+  },
+  "simon-bridge": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ponte_de_San_Sim%C3%B3n_02.jpg",
+    "author": "Bene Riobó",
+    "license": "CC BY-SA 4.0 ",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 960,
+    "height": 640,
+    "caption_zh": "连接两岛的石桥",
+    "caption_en": "Stone bridge linking the two islands"
+  }
+}

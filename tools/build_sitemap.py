@@ -25,6 +25,7 @@ from place_registry import build_registry  # noqa: E402
 LASTMOD = datetime.date.today().isoformat()
 
 BASE_PAIRS = [
+    ('/routes/spain-prison-travel/', '/en/routes/spain-prison-travel/'),
     ('/merch/santa-fu/', '/en/merch/santa-fu/'),
     ('/', '/en/'),
     ('/atlas.html', '/en/atlas.html'),
