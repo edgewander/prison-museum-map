@@ -852,3 +852,13 @@ html[lang="en"] #stay .photo-grid .photo-card:nth-child(n+4){display:none}
 .planet-v2 #merch .merch-entry-thumbs img{width:100%;padding:0}
 .planet-v2 #merch .merch-cat-card>button{margin:4px 12px 0;padding:5px 10px;font-size:12px}
 @media(max-width:800px){.planet-v2 #merch .merch-trio{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+
+@media(max-width:700px){
+ .planet-v2 .hero-photo .slider-dots{gap:0;right:2px;top:2px}
+ .planet-v2 .hero-photo .slider-dots button,
+ .planet-v2 .hero-photo .slider-dots button.on{width:44px;height:44px;border:0;background:transparent;display:grid;place-items:center}
+ .planet-v2 .hero-photo .slider-dots button::before{content:"";box-sizing:border-box;width:9px;height:9px;border-radius:50%;border:1.5px solid white;background:rgba(0,0,0,.25)}
+ .planet-v2 .hero-photo .slider-dots button.on::before{background:white}
+ .planet-v2 .home-search .purpose-chip,.planet-v2 .header-tools a,.planet-v2 nav.theme-index.catalog-band a{min-height:40px;display:inline-flex;align-items:center}
+ .planet-v2 .header-tools .lang-switch{min-width:40px;justify-content:center}
+}

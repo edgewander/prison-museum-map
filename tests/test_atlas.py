@@ -14,9 +14,7 @@ with sync_playwright() as pw:
   ctx=br.new_context(viewport={'width':width,'height':height}, device_scale_factor=1, is_mobile=width<769, has_touch=width<769,ignore_https_errors=True)
   def route(r):
    u=r.request.url
-   if 'unpkg.com/leaflet@1.9.4/dist/leaflet.js' in u:r.fulfill(path='/tmp/map-leaflet.js',content_type='application/javascript')
-   elif 'unpkg.com/leaflet@1.9.4/dist/leaflet.css' in u:r.fulfill(path='/tmp/map-leaflet.css',content_type='text/css')
-   elif 'giscus.app/client.js' in u or 'html2canvas' in u:r.fulfill(body='',content_type='application/javascript')
+   if 'giscus.app/client.js' in u:r.fulfill(body='',content_type='application/javascript')
    elif 'tile.openstreetmap.org/' in u:r.abort()  # deterministic network-outage simulation
    elif 'basemaps.cartocdn.com/' in u:raise AssertionError('Deprecated authenticated tiles requested')
    else:r.continue_()
@@ -28,6 +26,7 @@ with sync_playwright() as pw:
   page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===441',timeout=20000)
   page.wait_for_timeout(1200)
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
+  assert page.evaluate('MUSEUMS.every(m=>PLACE_PAGES[m.id] && PLACE_INFO[m.id] && ATLAS_EN[m.id])')
   assert page.locator('#total-count').inner_text()=='441'
   assert page.evaluate('MUSEUMS.length===441 && new Set(MUSEUMS.map(m=>m.id)).size===441')
   assert page.evaluate("MUSEUMS.find(m=>m.id===295).hours.includes('暂不开放') && MUSEUMS.find(m=>m.id===295).hours.includes('实地确认')")
@@ -86,6 +85,13 @@ with sync_playwright() as pw:
   page.locator('.popup-check-btn').click()
   assert page.locator('#checked-count').inner_text()=='1'
   assert page.locator('.popup-share-btn').is_visible()
+  if width==390:
+   assert page.evaluate('typeof html2canvas')=='undefined'
+   assert page.locator('script[src*="giscus.app"]').count()==0
+   page.locator('.popup-share-btn').click()
+   with page.expect_download(timeout=15000) as event:
+    page.locator('.btn-save').first.click()
+   assert event.value.path().read_bytes().startswith(bytes([137,80,78,71]))
   saved=page.evaluate('localStorage.getItem("prison_checked")')
   page.reload(wait_until='domcontentloaded')
   page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===441')

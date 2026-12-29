@@ -198,6 +198,7 @@
     if (key === openPanel && key !== 'map') key = 'map';
     closeDetails();
     openPanel = key;
+    if (key === 'giscus') loadAtlasComments();
     bottom.classList.toggle('atlas-open', key !== 'map');
     bottom.querySelectorAll('.panel-col,.panel-sub').forEach(el => el.classList.remove('atlas-active'));
     const active = panelNames[key] && document.getElementById(panelNames[key]);

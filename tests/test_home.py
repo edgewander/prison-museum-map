@@ -49,11 +49,7 @@ PURPOSES = ['all', 'museum', 'heritage', 'merch', 'stay', 'eat', 'other']
 
 def mock_route(r):
     u = r.request.url
-    if 'unpkg.com/leaflet@1.9.4/dist/leaflet.js' in u:
-        r.fulfill(path='/tmp/map-leaflet.js', content_type='application/javascript')
-    elif 'unpkg.com/leaflet@1.9.4/dist/leaflet.css' in u:
-        r.fulfill(path='/tmp/map-leaflet.css', content_type='text/css')
-    elif 'giscus.app/client.js' in u or 'html2canvas' in u:
+    if 'giscus.app/client.js' in u:
         r.fulfill(body='', content_type='application/javascript')
     elif 'tile.openstreetmap.org/' in u:
         r.abort()
@@ -115,6 +111,10 @@ with sync_playwright() as pw:
                     f'{page_name} {width}: hero should stack in one column'
             assert page.locator('.hero-slider img').count() == 3
             assert page.locator('.slider-dots button').count() == 3
+            if width <= 700:
+                assert page.locator('.slider-dots button').evaluate_all('(bs)=>bs.every(b=>b.offsetWidth>=44 && b.offsetHeight>=44)')
+                assert page.locator('.home-search .purpose-chip').evaluate_all('(bs)=>bs.every(b=>b.offsetHeight>=40)')
+            assert page.locator('.hero-slider img').evaluate_all('(imgs)=>imgs.every(i=>i.srcset.includes("480w"))')
             assert page.locator('.hero-slider img.on').count() == 1
             # Load performance: preloaded high-priority LCP hero, lazy secondary slides,
             # explicit dimensions on every image, and deferred iframe initialization.
