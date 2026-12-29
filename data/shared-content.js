@@ -1309,8 +1309,8 @@ window.PRISON_SHARED = {
     },
     {
      "id": "prison-restaurant",
-     "zh": "监狱改造餐厅",
-     "en": "In a converted prison"
+     "zh": "现役监狱内部餐厅",
+     "en": "Inside an active prison"
     }
    ],
    "merch": [
