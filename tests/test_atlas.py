@@ -378,7 +378,7 @@ with sync_playwright() as pw:
  page.goto(url+'?status=closed',wait_until='domcontentloaded')
  page.wait_for_function('typeof map !== "undefined" && !!map')
  assert page.locator('#access-select').input_value()=='closed'
- assert page.evaluate('getFilteredMuseums().every(m=>[62,174,178,203,268,295,404,414,434].includes(m.id))')
+ assert page.evaluate('getFilteredMuseums().map(m=>m.id).sort((a,b)=>a-b)') == [62,151,174,178,203,268,295,309,338,404,414,434]
  page.locator('#access-select').evaluate("(el)=>{el.value='verified';el.dispatchEvent(new Event('change'))}")
  assert 'status=verified' in page.url
  assert 'status=verified' in page.locator('a[aria-label="Switch to English"]').get_attribute('href')
