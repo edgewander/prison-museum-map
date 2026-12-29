@@ -71,7 +71,7 @@ def patch_file(path, image_map):
 
 def main():
     image_map = json.loads(MAP_FILE.read_text(encoding='utf-8'))
-    for rel in ('atlas.html', 'en/atlas.html'):
+    for rel in ('data/atlas-articles.js',):
         before, left = patch_file(ROOT / rel, image_map)
         print(f'{rel}: legacy refs {before} -> {left}')
 

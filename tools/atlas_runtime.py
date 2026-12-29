@@ -1,6 +1,6 @@
 """Read the runtime datasets embedded in atlas.html without duplicating them.
 
-The atlas keeps its catalogue and essays inline. Build scripts open it in headless
+The catalogue is inline. Article bodies load on demand. Build scripts open it in headless
 Chrome, read the live values, and close the page again, so atlas.html stays the
 single source of truth.
 """
@@ -57,6 +57,7 @@ def read_atlas():
         page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
         page.goto(base + '/atlas.html', wait_until='domcontentloaded', timeout=30000)
         page.wait_for_function('typeof MUSEUMS !== "undefined" && MUSEUMS.length > 0', timeout=20000)
-        data = page.evaluate('({museums: MUSEUMS, en: ATLAS_EN, history: historyArticles, travel: travelArticles})')
+        page.evaluate('loadAtlasArticles()')
+        data = page.evaluate('({museums: MUSEUMS, en: ATLAS_EN, history: atlasArticles.history, travel: atlasArticles.travel})')
         browser.close()
     return data

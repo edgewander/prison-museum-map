@@ -197,6 +197,7 @@
     if (key !== 'map' && !panelNames[key]) return;
     if (key === openPanel && key !== 'map') key = 'map';
     closeDetails();
+    articleRequest++;
     openPanel = key;
     if (key === 'giscus') loadAtlasComments();
     bottom.classList.toggle('atlas-open', key !== 'map');
@@ -269,15 +270,43 @@
     previousSmallMarkers = small;
     Object.keys(markers).forEach(id => updateMarker(Number(id)));
   }
+  const groups = [];
   function syncMapMarkers() {
     if (!map) return;
-    const visible = new Set(getFilteredMuseums().map(m => m.id));
-    Object.keys(markers).forEach(id => {
-      const marker = markers[id];
-      if (visible.has(Number(id))) {
-        if (!map.hasLayer(marker)) marker.addTo(map);
-      } else if (map.hasLayer(marker)) map.removeLayer(marker);
-    });
+    while (groups.length) groups.pop().remove();
+    const zoom = map.getZoom();
+    const radius = narrow.matches ? 43 : 35;
+    const bins = [];
+    const singles = new Set();
+    for (const m of getFilteredMuseums()) {
+      const pin = markers[m.id];
+      if (!pin) continue;
+      if (zoom >= 12) { singles.add(pin); continue; }
+      const ll = pin.getLatLng(), pt = map.project(ll, zoom);
+      const near = bins.find(b => b.pt.distanceTo(pt) < radius);
+      if (near) { near.bounds.extend(ll); near.ids.push(m.id); }
+      else bins.push({pt, bounds:L.latLngBounds([ll]), ids:[m.id], pin});
+    }
+    for (const b of bins) {
+      const n = b.ids.length;
+      if (n === 1) { singles.add(b.pin); continue; }
+      const label = english ? 'Zoom to '+n+' places' : '放大查看 '+n+' 处地点';
+      const icon = L.divIcon({className:'atlas-cluster',iconSize:[radius,radius],
+        html:'<span>'+n+'</span>'});
+      const group = L.marker(b.pin.getLatLng(),{icon,title:label,riseOnHover:true}).addTo(map);
+      group.getElement().setAttribute('aria-label',label);
+      group.atlasIds = b.ids;
+      group.on('click', () => {
+        closeDetails();
+        const level = Math.max(zoom+1, Math.min(zoom+4,map.getBoundsZoom(b.bounds,false,[60,60])));
+        map.setView(b.bounds.getCenter(),Math.min(12,level));
+      });
+      groups.push(group);
+    }
+    for (const pin of Object.values(markers)) {
+      if (singles.has(pin)) { if (!map.hasLayer(pin)) pin.addTo(map); }
+      else if (map.hasLayer(pin)) pin.remove();
+    }
   }
   const originalRender = renderList;
   window.renderList = function () {
@@ -445,6 +474,8 @@
     else map.fitBounds([[-65,-175],[78,175]],{padding:[16,16],maxZoom:3});
     refreshMarkerScale();
     map.on('zoomend',refreshMarkerScale);
+    map.on('zoomend',syncMapMarkers);
+    narrow.addEventListener('change',syncMapMarkers);
     resizeMap();
     const closer = document.querySelector('.floating-popup-close');
     if (closer) closer.setAttribute('aria-label',english?'Close place details':'关闭地点详情');

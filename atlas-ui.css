@@ -216,3 +216,13 @@ html.atlas-embed #map{height:100%;width:100%}
 .access-detail p{font-size:12px;color:var(--muted);margin:5px 0}
 .access-detail a{font-size:12px;color:#315d4b;text-decoration:underline}
 @media(max-width:768px){#access-filter{padding:0 16px 8px}#access-select{min-height:40px;font-size:16px}#sidebar-header{padding-bottom:8px}#region-filter{padding-bottom:7px}.region-btn{min-height:34px}}
+
+.atlas-cluster{display:grid;place-items:center}
+.atlas-cluster span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#414d44;color:white;border:2px solid #fff;box-shadow:0 1px 5px #0005;font:600 13px/1 system-ui}
+.atlas-cluster:hover span,.atlas-cluster:focus span{background:#885331}
+@media(max-width:768px){
+ #main-content .leaflet-control-zoom a{width:44px;height:44px;line-height:44px}
+ #region-filter .region-btn,#access-select{min-height:40px}
+ #access-filter button,#hamburger-btn{min-height:44px}
+ .atlas-map-dot:before{content:"";position:absolute;inset:-12px}
+}
