@@ -282,8 +282,6 @@ def rewrite_html(path, manifest):
         if not item:
             continue
         in_hero = any('hero-slider' == (s[1] if isinstance(s, tuple) else s) for s in stack)
-        if 'srcset=' in raw and not in_hero:
-            continue
         if in_hero:
             # Cap hero candidates at 1024w: 390px @3x needs ~1100px, 1024w is visually equivalent
             # and avoids transferring the 1200w full-resolution hero on high-DPR phones.
@@ -295,16 +293,32 @@ def rewrite_html(path, manifest):
             touched += 1
             continue
         sizes = sizes_for_context((attrs.get('class') or '',) + stack)
-        new_attrs = f' srcset="{html.escape(srcset_for(item), quote=True)}" sizes="{html.escape(sizes, quote=True)}"'
+        srcset_attr = f' srcset="{html.escape(srcset_for(item), quote=True)}"'
+        sizes_attr = f' sizes="{html.escape(sizes, quote=True)}"'
+        new_tag = raw
+        if re.search(r'\s+srcset="[^"]*"', new_tag):
+            new_tag = re.sub(r'\s+srcset="[^"]*"', srcset_attr, new_tag, count=1)
+        else:
+            close = '/>' if new_tag.rstrip().endswith('/>') else '>'
+            idx = new_tag.rfind(close)
+            new_tag = new_tag[:idx] + srcset_attr + new_tag[idx:]
+        if re.search(r'\s+sizes="[^"]*"', new_tag):
+            new_tag = re.sub(r'\s+sizes="[^"]*"', sizes_attr, new_tag, count=1)
+        else:
+            close = '/>' if new_tag.rstrip().endswith('/>') else '>'
+            idx = new_tag.rfind(close)
+            new_tag = new_tag[:idx] + sizes_attr + new_tag[idx:]
+        new_attrs = ''
         if not attrs.get('width'):
             new_attrs += f' width="{item["w"]}" height="{item["h"]}"'
         if 'loading=' not in raw and 'fetchpriority=' not in raw:
             new_attrs += ' loading="lazy"'
         if 'decoding=' not in raw:
             new_attrs += ' decoding="async"'
-        close = '/>' if raw.rstrip().endswith('/>') else '>'
-        idx = raw.rfind(close)
-        new_tag = raw[:idx] + new_attrs + raw[idx:]
+        if new_attrs:
+            close = '/>' if new_tag.rstrip().endswith('/>') else '>'
+            idx = new_tag.rfind(close)
+            new_tag = new_tag[:idx] + new_attrs + new_tag[idx:]
         replacements.append((start, end, new_tag))
         touched += 1
     for start, end, new_tag in reversed(replacements):
