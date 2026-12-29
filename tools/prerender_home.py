@@ -100,7 +100,22 @@ def load_js_object(text, marker):
     return json.JSONDecoder().raw_decode(text, start)[0]
 
 
-def render_cards(shared, key, en=False, pages=None):
+def load_responsive():
+    p = ROOT / 'data' / 'home-responsive.js'
+    if not p.exists():
+        return {}
+    return load_js_object(p.read_text(encoding='utf-8'), 'window.HOME_RESPONSIVE')
+
+
+def resp_attrs(src, resp, big=False):
+    e = resp.get('/' + str(src).lstrip('/'))
+    if not e:
+        return ''
+    sizes = (e.get('sizesBig') or e['sizes']) if big else e['sizes']
+    return f' srcset="{esc(e["srcset"])}" sizes="{esc(sizes)}"'
+
+
+def render_cards(shared, key, en=False, pages=None, resp=None):
     out = []
     for item in (shared.get('cards') or {}).get(key, []):
         pid = item.get('placeId')
@@ -112,7 +127,8 @@ def render_cards(shared, key, en=False, pages=None):
         detail = ('/en' + path if en and path else path) if path else ''
         photo = ''
         if item.get('image'):
-            img = f'<img class="brief-photo" src="{thumb_src(item["image"], item.get("placeId"))}" alt="{esc(item.get("title"))}"{img_dims(item.get("image"), item.get("placeId"))} loading="lazy" decoding="async">'
+            src = thumb_src(item['image'], item.get('placeId'))
+            img = f'<img class="brief-photo" src="{src}" alt="{esc(item.get("title"))}"{img_dims(item.get("image"), item.get("placeId"))}{resp_attrs(src, resp)} loading="lazy" decoding="async">'
             photo = (f'<a class="brief-detail" href="{esc(detail)}" tabindex="-1" aria-hidden="true">{img}</a>'
                      if detail else img)
         title_html = f'<a href="{esc(detail)}">{esc(item.get("title"))}</a>' if detail else esc(item.get("title"))
@@ -131,7 +147,7 @@ def render_cards(shared, key, en=False, pages=None):
     return ''.join(out)
 
 
-def render_gallery(shared, key, limit, exclude, en, pages, info):
+def render_gallery(shared, key, limit, exclude, en, pages, info, resp=None):
     items = list((shared.get('galleries') or {}).get(key, []))
     if exclude:
         items = [it for it in items if str(it.get('placeId')) not in exclude]
@@ -149,7 +165,7 @@ def render_gallery(shared, key, limit, exclude, en, pages, info):
         href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
         span = country + (' · ' + hint if hint else '')
         image = item.get('image') or ''
-        photo = (f'<img src="{thumb_src(image, item.get("placeId"))}" alt="{esc(name)}"{img_dims(image, item.get("placeId"))} loading="lazy" decoding="async">'
+        photo = (f'<img src="{thumb_src(image, item.get("placeId"))}" alt="{esc(name)}"{img_dims(image, item.get("placeId"))}{resp_attrs(thumb_src(image, item.get("placeId")), resp or {})} loading="lazy" decoding="async">'
                  if image else '')
         card_class = 'photo-card' if image else 'photo-card text-only-card'
         out.append(f'<a class="{card_class}" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}" data-tags="{esc(" ".join(tags))}" data-shared-sections="{esc(",".join(tags))}">'
@@ -157,7 +173,7 @@ def render_gallery(shared, key, limit, exclude, en, pages, info):
     return ''.join(out)
 
 
-def render_featured(shared, en, pages, info):
+def render_featured(shared, en, pages, info, resp=None):
     out = []
     for idx, item in enumerate(shared.get('featured') or []):
         pid = str(item.get('placeId'))
@@ -167,29 +183,30 @@ def render_featured(shared, en, pages, info):
         path = pages.get(pid)
         href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
         big = ' exp-card-big' if idx < 2 else ''
+        src = thumb_src(item.get('image'), item.get('placeId'))
         out.append(f'<a class="exp-card{big}" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}">'
-                   f'<span class="exp-media"><img src="{thumb_src(item.get("image"), item.get("placeId"))}" alt="{esc(title)}"{img_dims(item.get("image"), item.get("placeId"))} loading="lazy" decoding="async"></span>'
+                   f'<span class="exp-media"><img src="{src}" alt="{esc(title)}"{img_dims(item.get("image"), item.get("placeId"))}{resp_attrs(src, resp or {}, idx < 2)} loading="lazy" decoding="async"></span>'
                    f'<span class="exp-body"><span class="exp-where">{esc(where)}</span>'
                    f'<strong>{esc(title)}</strong></span></a>')
     return ''.join(out)
 
 
-def fill(path, shared, en, pages, info):
+def fill(path, shared, en, pages, info, resp=None):
     src = path.read_text(encoding='utf-8')
 
     def cards_repl(m):
         open_tag, key = m.group(1), m.group(2)
-        return open_tag + render_cards(shared, key, en, pages) + '</div>'
+        return open_tag + render_cards(shared, key, en, pages, resp) + '</div>'
 
     def gallery_repl(m):
         open_tag, key = m.group(1), m.group(2)
         limit = re.search(r'data-limit="(\d+)"', open_tag)
         excl = re.search(r'data-exclude="([^"]*)"', open_tag)
         exclude = set(filter(None, excl.group(1).split(','))) if excl else set()
-        return open_tag + render_gallery(shared, key, int(limit.group(1)) if limit else 0, exclude, en, pages, info) + '</div>'
+        return open_tag + render_gallery(shared, key, int(limit.group(1)) if limit else 0, exclude, en, pages, info, resp) + '</div>'
 
     def featured_repl(m):
-        return m.group(1) + render_featured(shared, en, pages, info) + '</div>'
+        return m.group(1) + render_featured(shared, en, pages, info, resp) + '</div>'
 
     # Brief cards contain a nested <div class="card-meta">, so match whole <article> children instead of .*?</div>.
     src = re.sub(r'(<div[^>]*data-shared-cards="([^"]+)"[^>]*>)(?:\s*<article\b.*?</article>)*\s*</div>', cards_repl, src, flags=re.S)
@@ -208,8 +225,9 @@ def main():
     text = (ROOT / 'data' / 'place-pages.js').read_text(encoding='utf-8')
     place_js = load_js_object(text, 'window.PLACE_PAGES')
     info = load_js_object(text, 'window.PLACE_INFO')
-    fill(ROOT / 'index.html', shared, False, place_js, info)
-    fill(ROOT / 'en' / 'index.html', shared, True, place_js, info)
+    resp = load_responsive()
+    fill(ROOT / 'index.html', shared, False, place_js, info, resp)
+    fill(ROOT / 'en' / 'index.html', shared, True, place_js, info, resp)
     print('pre-rendered shared cards + galleries into index.html and en/index.html')
 
 
