@@ -94,9 +94,9 @@
 }
 </script>
 
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<link rel="stylesheet" href="/assets/vendor/leaflet-1.9.4/leaflet.css"/>
+<script src="/assets/vendor/leaflet-1.9.4/leaflet.js"></script>
+<script src="/atlas-dependencies.js"></script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #f0f2f5; color: #222; }
@@ -952,7 +952,7 @@
       </div>
       <div class="panel-col" id="panel-giscus">
         <div class="panel-header"><span class="panel-header-icon">💬</span> 留言板</div>
-        <div class="panel-body giscus-body"><div class="giscus"></div></div>
+        <div class="panel-body giscus-body"><a href="https://github.com/edgewander/prison-museum-map/discussions" target="_blank" rel="noopener" style="color:#fff;display:block;padding:10px">前往 GitHub 留言 ↗</a><div class="giscus"></div></div>
       </div>
     </div>
     <nav id="atlas-dock" aria-label="地图内容导航">
@@ -5205,7 +5205,7 @@ function downloadShareCard() {
   var btn = document.querySelector('.btn-save');
   btn.textContent = '⏳ 生成中...';
   btn.disabled = true;
-  html2canvas(card, {backgroundColor:null, scale:2, useCORS:true}).then(function(canvas){
+  renderShareImage(card, {backgroundColor:null, scale:2, useCORS:true}).then(function(canvas){
     var link = document.createElement('a');
     link.download = 'prison-checkin-'+(_shareMuseum?String(_shareMuseum.id).padStart(3,'0'):'card')+'.png';
     link.href = canvas.toDataURL('image/png');
@@ -5289,7 +5289,7 @@ function downloadStatsShare() {
   var btn = document.querySelector('.btn-stats-save');
   btn.textContent = '⏳ 生成中...';
   btn.disabled = true;
-  html2canvas(card, {backgroundColor:null, scale:2, useCORS:true}).then(function(canvas){
+  renderShareImage(card, {backgroundColor:null, scale:2, useCORS:true}).then(function(canvas){
     var link = document.createElement('a');
     link.download = 'prison-stats-share.png';
     link.href = canvas.toDataURL('image/png');
@@ -5375,21 +5375,7 @@ window.onload = function() {
 </div>
 
 <!-- ===== GISCUS COMMENTS ===== -->
-<script src="https://giscus.app/client.js"
-        data-repo="edgewander/prison-museum-map"
-        data-repo-id="1254435392"
-        data-category="General"
-        data-category-id=""
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="dark"
-        data-lang="zh-CN"
-        crossorigin="anonymous"
-        async>
-</script>
+
 
 <script src="atlas-en.js"></script>
 <script src="data/place-pages.js"></script>

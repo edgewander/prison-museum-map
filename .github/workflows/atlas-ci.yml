@@ -39,6 +39,11 @@ on:
       - assets/routes/**
       - atlas-ui.css
       - atlas-ui.js
+      - atlas-dependencies.js
+      - home-perf.js
+      - assets/vendor/**
+      - assets/responsive/**
+      - favicon.ico
       - atlas-world.js
       - admin/**
       - tools/**
@@ -58,10 +63,6 @@ jobs:
           python-version: '3.12'
       - run: pip install playwright pillow
       - run: python -m playwright install --with-deps chromium
-      - name: Fetch pinned Leaflet assets for deterministic browser tests
-        run: |
-          curl -fL --retry 3 https://unpkg.com/leaflet@1.9.4/dist/leaflet.js -o /tmp/map-leaflet.js
-          curl -fL --retry 3 https://unpkg.com/leaflet@1.9.4/dist/leaflet.css -o /tmp/map-leaflet.css
       - run: python tests/test_architecture.py
       - run: python tests/test_uk_route.py
       - run: python tests/test_australia_route.py

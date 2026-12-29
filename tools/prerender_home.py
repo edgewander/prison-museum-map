@@ -35,9 +35,9 @@ def img_src(file):
 
 
 OPT_MAP = {
-    'rodeo-hero.webp': 'rodeo-hero-opt.webp',
+    'rodeo-hero.webp': 'assets/responsive/hero0-760.webp',
     'cebu-jail.webp': 'cebu-jail-opt.webp',
-    '泰国女子监狱按摩.jpg': 'chiang-mai-massage-opt.webp',
+    '泰国女子监狱按摩.jpg': 'assets/responsive/hero2-480.webp',
     '4. 牛津马尔梅森监狱（Malmaison Oxford）.webp': 'malmaison-oxford-opt.webp',
     'assets/heritage/pudu-2011.jpg': 'assets/heritage/pudu-2011.webp',
 }
