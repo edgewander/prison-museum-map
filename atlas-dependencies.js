@@ -17,7 +17,7 @@ function loadAtlasComments() {
   const client = document.createElement('script');
   client.src = 'https://giscus.app/client.js';
   Object.assign(client.dataset, {repo:'edgewander/prison-museum-map', repoId:'R_kgDOSsUqQA',
-    category:'General', mapping:'pathname', strict:'0', reactionsEnabled:'1',
+    category:'General', categoryId:'DIC_kwDOSsUqQM4C-XlB', mapping:'pathname', strict:'0', reactionsEnabled:'1',
     emitMetadata:'0', inputPosition:'bottom', theme:'dark', lang:document.documentElement.lang === 'en' ? 'en' : 'zh-CN'});
   client.crossOrigin = 'anonymous';
   client.async = true;
