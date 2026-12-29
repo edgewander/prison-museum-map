@@ -868,3 +868,5 @@ html[lang="en"] #stay .photo-grid .photo-card:nth-child(n+4){display:none}
 .planet-v2 .stay-eat-wrap #stay .shared-gallery-wrap{margin-top:10px}
 .planet-v2 .stay-eat-wrap .photo-card strong{margin:0}
 .planet-v2 .stay-eat-wrap .photo-card.text-only-card{min-height:90px;flex-direction:row;justify-content:flex-start;padding-inline-start:107px}
+.planet-v2 .stay-eat-wrap .brief,.planet-v2 .stay-eat-wrap .photo-card{min-height:90px}
+.planet-v2 .stay-eat-wrap .brief-photo{margin-bottom:0}
