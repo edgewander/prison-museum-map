@@ -1239,7 +1239,7 @@ window.PRISON_SHARED = {
            "heritage-eatery"
         ]
      }
-  ]
+  ],
   "stay": [
    {
     "id": "all",
