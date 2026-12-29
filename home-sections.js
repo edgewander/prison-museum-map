@@ -152,9 +152,13 @@
     var country = info ? (en ? info.country_en : info.country_zh) : item.country;
     var hint = en ? (info ? info.type_en : '') : (item.hint || '');
     var tags = itemTags(item);
-    return '<a class="photo-card" href="' + placeHref(pid) + '"'
+    var photo = item.image
+      ? '<img src="' + thumbSrc(item.image, pid) + '" alt="' + name + '"' + imgDims(item.image, pid) + ' loading="lazy" decoding="async">'
+      : '';
+    var cardClass = item.image ? 'photo-card' : 'photo-card text-only-card';
+    return '<a class="' + cardClass + '" href="' + placeHref(pid) + '"'
       + ' data-place-id="' + pid + '" data-shared-id="' + pid + '" data-tags="' + tags.join(' ') + '" data-shared-sections="' + tags.join(',') + '">'
-      + '<img src="' + thumbSrc(item.image, pid) + '" alt="' + name + '"' + imgDims(item.image, pid) + ' loading="lazy" decoding="async">'
+      + photo
       + '<strong>' + name + '</strong>'
       + '<span>' + country + (hint ? ' · ' + hint : '') + '</span>'
       + tagHtml(tags, key)
