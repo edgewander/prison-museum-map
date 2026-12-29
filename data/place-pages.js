@@ -2936,8 +2936,8 @@ window.PLACE_INFO = {
 "en": "The Bridewell Pub",
 "country_zh": "英国",
 "country_en": "United Kingdom",
-"type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_zh": "旧警察拘留所改造酒馆",
+"type_en": "Former police lock-up pub"
 },
 "314": {
 "zh": "贝德福德约翰·霍华德雕像",
@@ -3104,8 +3104,8 @@ window.PLACE_INFO = {
 "en": "InGalera",
 "country_zh": "意大利",
 "country_en": "Italy",
-"type_zh": "监狱旧址",
-"type_en": "Former prison site"
+"type_zh": "现役监狱内部餐厅",
+"type_en": "Restaurant inside an active prison"
 },
 "335": {
 "zh": "伯灵顿县监狱博物馆",
