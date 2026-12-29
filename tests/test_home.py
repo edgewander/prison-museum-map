@@ -432,6 +432,15 @@ with sync_playwright() as pw:
             assert page.locator('#stay .filter-chip').count() == 4
             assert page.locator('#eat .filter-chip').count() == 3
             assert page.locator('#eat .photo-card').count() == 6
+            eat_ids = set(page.locator('#eat .photo-card').evaluate_all('(els)=>els.map(e=>e.dataset.placeId)'))
+            assert eat_ids == {'55', '296', '310', '313', '334', '339'}, ('dining gallery IDs', eat_ids)
+            assert page.locator('#eat .photo-card.text-only-card img').count() == 0, 'text-only venues must not render empty images'
+            assert page.locator('#eat .photo-card:not(.text-only-card) img').count() == 4
+            page.locator('#eat .filter-chip[data-filter="prison-restaurant"]').click()
+            assert page.locator('#eat .photo-card').count() == 1
+            assert page.locator('#eat .photo-card').get_attribute('data-place-id') == '334'
+            page.locator('#eat .filter-chip[data-filter="all"]').click()
+            assert page.locator('#eat .photo-card').count() == 6
             assert page.locator('#museums .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
             page.locator('#museums .filter-chip[data-filter="art-space"]').click()
             assert page.locator('#museums .filter-chip[data-filter="art-space"]').get_attribute('aria-pressed') == 'true'
