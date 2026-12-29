@@ -7,7 +7,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED = ["netherlands-9","canada-10","germany-15","italy-15","usa-ten","russia-seven","france-15","uk-15","australia-15","london","chile","malaysia","japan","fremantle","serbia","albania"]
+EXPECTED = ["spain-regional","netherlands-9","canada-10","germany-15","italy-15","usa-ten","russia-seven","france-15","uk-15","australia-15","london","chile","malaysia","japan","fremantle","serbia","albania"]
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_):
         pass
@@ -32,6 +32,6 @@ try:
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (path, width)
                 page.close()
         browser.close()
-    print('PASS compact bilingual route index: visible title only, all 16 itineraries and anchor IDs, mobile and desktop.')
+    print('PASS compact bilingual route index: visible title only, all 17 itineraries and anchor IDs, mobile and desktop.')
 finally:
     server.shutdown()
