@@ -15,7 +15,18 @@ window.PRISON_SHARED = {
   "map": "世界监狱博物馆地图",
   "merch": "监狱文创&纪念品"
  },
- "places": {
+"sectionsEn": {
+  "discover": "The Other Side of Prison",
+  "museums": "Museums & cultural spaces",
+  "stay": "Staying in prison",
+  "eat": "Eating in prison",
+  "routes": "Through Prisons, Discover the World",
+  "heritage": "Vanished prisons",
+  "stories": "Stories",
+  "map": "World prison museums map",
+  "merch": "Merch"
+ },
+  "places": {
   "28": {
    "sections": [
     "stay"
@@ -723,660 +734,619 @@ window.PRISON_SHARED = {
   ]
  },
  "galleries": {
-  "stay": [
-   {
-    "placeId": 219,
-    "image": "1. 自由酒店（The Liberty Hotel）.jpg",
-    "name": "自由酒店（The Liberty Hotel）",
-    "country": "美国",
-    "hint": "原查尔斯街监狱 · 中央大厅与牢房餐厅"
-   },
-   {
-    "placeId": 173,
-    "image": "4. 牛津马尔梅森监狱（Malmaison Oxford）.webp",
-    "name": "牛津马尔梅森监狱酒店（Malmaison Oxford）",
-    "country": "英国",
-    "hint": "牛津城堡 A 翼 · 原牢房客房"
-   },
-   {
-    "placeId": 183,
-    "image": "7.英国波德明监狱（Bodmin Jail Hotel）.jpg",
-    "name": "波德明监狱酒店（Bodmin Jail Hotel）",
-    "country": "英国",
-    "hint": "三间原牢房合并为客房"
-   },
-   {
-    "placeId": 148,
-    "image": "14.卡塔亚诺卡监狱主题酒店（Katajanokka Hotel）2_.jpg",
-    "name": "卡塔亚诺卡监狱主题酒店（Katajanokka Hotel）",
-    "country": "芬兰",
-    "hint": "原赫尔辛基县监狱 · 106 间客房"
-   },
-   {
-    "placeId": 185,
-    "image": "16.法伦酒店（The Fallon Hotel）.png",
-    "name": "法伦酒店（The Fallon Hotel）",
-    "country": "荷兰",
-    "hint": "原 Schutterswei 监狱 · D’arrêt 餐厅"
-   },
-   {
-    "placeId": 192,
-    "image": "17.赫塔利耶监狱酒店（Hotel Het Arresthuis）.jpg",
-    "name": "赫塔利耶监狱酒店（Hotel Het Arresthuis）",
-    "country": "荷兰",
-    "hint": "原牢房合并客房 · Damianz 餐厅"
-   },
-   {
-    "placeId": 140,
-    "image": "12. 兰霍尔曼酒店（Långholmen Hotell & Vandrarhem）.jpg",
-    "name": "兰霍尔曼酒店（Långholmen Hotell）",
-    "country": "瑞典",
-    "hint": "原监狱 · 酒店、旅舍与博物馆"
-   },
-   {
-    "placeId": 143,
-    "image": "11.巴拉巴斯酒店（Barabas Hotel Luzern）.png",
-    "name": "巴拉巴斯酒店（Barabas Hotel Luzern）",
-    "country": "瑞士",
-    "hint": "60 间牢房房型 · 27 号牢房壁画"
-   },
-   {
-    "placeId": 106,
-    "image": "9.威尔米娜酒店.png",
-    "name": "威尔米娜酒店（Wilmina Hotel）",
-    "country": "德国",
-    "hint": "前女子监狱 · 艺术文化空间"
-   },
-   {
-    "placeId": 118,
-    "image": "22.卡罗斯塔酒店（Karosta Prison Hotel）.jpg",
-    "name": "卡罗斯塔酒店（Karosta Prison Hotel）",
-    "country": "拉脱维亚",
-    "hint": "预约制牢房住宿 · Behind Bars"
-   },
-   {
-    "placeId": 120,
-    "image": "21.塞丽卡酒店（Hostel Celica）.jpg",
-    "name": "塞丽卡酒店（Hostel Celica）",
-    "country": "斯洛文尼亚",
-    "hint": "艺术家改造的军事监狱牢房"
-   },
-   {
-    "placeId": 273,
-    "image": "25. 弗里曼特尔监狱青年旅舍（Fremantle Prison YHA）.jpg",
-    "name": "弗里曼特尔监狱青年旅舍（Fremantle Prison YHA）",
-    "country": "澳大利亚",
-    "hint": "原女子监区 · 真实牢房房型"
-   },
-   {
-    "placeId": 204,
-    "image": "3.渥太华监狱酒店（HI Ottawa Jail Hostel）.jpg",
-    "name": "渥太华监狱酒店（HI Ottawa Jail Hostel）",
-    "country": "加拿大",
-    "hint": "1862 年石砌监狱 · 单人及双人牢房"
-   },
-   {
-    "placeId": 226,
-    "image": "2.新港监狱酒店（Jailhouse Inn）.jpg",
-    "name": "新港监狱酒店（Jailhouse Inn）",
-    "country": "美国",
-    "hint": "1772 年旧监狱 · 23 间现代客房"
-   },
-   {
-    "placeId": 280,
-    "image": "24.艾迪娜公寓酒店（Adina Apartment Hotel Pentridge Melbourne）.jpg",
-    "name": "艾迪娜公寓酒店（Adina Apartment Hotel Pentridge）",
-    "country": "澳大利亚",
-    "hint": "Pentridge 旧监狱园区公寓酒店"
-   },
-   {
-    "placeId": 282,
-    "image": "26.老甘比亚山监狱酒店.jpg",
-    "name": "老甘比亚山监狱酒店",
-    "country": "澳大利亚",
-    "hint": "原牢房双人房、家庭房与宿舍"
-   },
-   {
-    "placeId": 267,
-    "image": "27. 新西兰青旅（Jailhouse Accommodation）.jpg",
-    "name": "新西兰监狱青旅（Jailhouse Accommodation）",
-    "country": "新西兰",
-    "hint": "原阿丁顿监狱 · 步行可达火车站"
-   },
-   {
-    "placeId": 174,
-    "image": "6.Clink 78旅馆.jpg",
-    "name": "Clink 78旅馆",
-    "country": "英国",
-    "hint": "伦敦 Clink 78 · 翻修中"
-   },
-   {
-    "placeId": 175,
-    "image": "5.法院大楼酒店（Courthouse Hotel London）.jpg",
-    "name": "法院大楼酒店（Courthouse Hotel London）",
-    "country": "英国",
-    "hint": "原法院改建 · 酒吧保留拘留室"
-   },
-   {
-    "placeId": 160,
-    "image": "8.布赖德韦尔卡罗短租公寓（Caro Short Stay Main Bridewell）.jpg",
-    "name": "布赖德韦尔卡罗短租公寓",
-    "country": "英国",
-    "hint": "Bridewell 旧监狱短租公寓"
-   },
-   {
-    "placeId": 112,
-    "image": "10.Alcatraz Hotel.jpg",
-    "name": "恶魔岛酒店（Alcatraz Hotel）",
-    "country": "德国",
-    "hint": "牢房、舒适客房及套房"
-   },
-   {
-    "placeId": 78,
-    "image": "13.霍尔森斯监狱酒店.jpg",
-    "name": "霍尔森斯监狱酒店",
-    "country": "丹麦",
-    "hint": "原医务区 22 间客房 · 毗邻博物馆"
-   },
-   {
-    "placeId": 74,
-    "image": "20.土耳其四季酒店.jpg",
-    "name": "土耳其四季酒店",
-    "country": "土耳其",
-    "hint": "1918 年建筑 · 西南翼保留历史元素"
-   },
-   {
-    "placeId": 121,
-    "image": "23.阿尔卡特兹监狱青旅（Alcatraz Jail Hostel）.jpg",
-    "name": "阿尔卡特兹监狱青旅（Alcatraz Jail Hostel）",
-    "country": "格鲁吉亚",
-    "hint": "第比利斯旧监狱改造青旅"
-   },
-   {
-    "placeId": 184,
-    "image": "19.阿里比青年旅舍（Alibi Hostel）.jpg",
-    "name": "阿里比青年旅舍（Alibi Hostel）",
-    "country": "荷兰",
-    "hint": "1875 年监区 · 牢房旅舍与图书馆"
-   },
-   {
-    "placeId": 186,
-    "image": "15.劳埃德酒店（Lloyd Hotel ）.jpg",
-    "name": "劳埃德酒店（Lloyd Hotel）",
-    "country": "荷兰",
-    "hint": "最初为航运公司兴建 · 监禁历史待核查"
-   },
-   {
-    "placeId": 187,
-    "image": "18.看守所酒店（Huis van Bewaring Hotel ）.jpg",
-    "name": "看守所酒店（Huis van Bewaring Hotel）",
-    "country": "荷兰",
-    "hint": "32 间客房 · 监区主题房型"
-   },
-   {
-    "placeId": 28,
-    "image": "奈良少年刑务所.jpg",
-    "name": "虹夕诺雅 奈良监狱（HOSHINOYA Nara Prison）",
-    "country": "日本",
-    "hint": "旧奈良监狱 · 48 间套房由独居牢房改造"
-   }
-  ],
-  "museums": [
-   {
-    "placeId": 55,
-    "image": "吉隆坡半山芭监狱遗址.jpg",
-    "name": "吉隆坡半山芭监狱遗址",
-    "country": "马来西亚",
-    "hint": "仅存旧门 · 今 CHEF KECIK 面包坊"
-   },
-   {
-    "placeId": 57,
-    "image": "kota Jail.jpg",
-    "name": "哥打监狱博物馆",
-    "country": "马来西亚",
-    "hint": "殖民时期监狱博物馆"
-   },
-   {
-    "placeId": 26,
-    "image": "江户传马町牢屋敷.jpg",
-    "name": "江户传马町牢屋敷",
-    "country": "日本",
-    "hint": "江户时代牢屋敷遗址"
-   },
-   {
-    "placeId": 34,
-    "image": "巨济岛战俘营.jpg",
-    "name": "韩国巨济岛战俘营",
-    "country": "韩国",
-    "hint": "战俘营历史纪念馆"
-   },
-   {
-    "placeId": 49,
-    "image": "圣迭戈古堡.jpg",
-    "name": "圣迭戈古堡",
-    "country": "菲律宾",
-    "hint": "西班牙殖民时期古堡监狱"
-   },
-   {
-    "placeId": 54,
-    "image": "富国岛监狱.jpg",
-    "name": "富国岛监狱",
-    "country": "越南",
-    "hint": "法属殖民时期监狱遗址"
-   },
-   {
-    "placeId": 75,
-    "image": "土耳其·乌鲁贾拉尔监狱博物馆.jpg",
-    "name": "土耳其·乌鲁贾拉尔监狱博物馆",
-    "country": "土耳其",
-    "hint": "奥斯曼时期监狱博物馆"
-   },
-   {
-    "placeId": 90,
-    "image": "十字监狱（kresty）.jpg",
-    "name": "十字监狱（Kresty）",
-    "country": "俄罗斯",
-    "hint": "圣彼得堡「十字」监狱"
-   },
-   {
-    "placeId": 119,
-    "image": "斯塔里·皮斯卡监狱博物馆.jpg",
-    "name": "斯洛文尼亚·斯塔里- 皮斯卡监狱博物馆",
-    "country": "斯洛文尼亚",
-    "hint": "混凝土政治监狱博物馆"
-   },
-   {
-    "placeId": 194,
-    "image": "西班牙莫雷利亚监狱.jpg",
-    "name": "西班牙·莫雷利亚监狱",
-    "country": "西班牙",
-    "hint": "山城中的旧监狱"
-   },
-   {
-    "placeId": 263,
-    "image": "瓦尔帕莱索文化公园.jpg",
-    "name": "瓦尔帕莱索文化公园",
-    "country": "智利",
-    "hint": "旧监狱变成公共文化公园"
-   },
-   {
-    "placeId": 275,
-    "image": "老达博监狱.jpg",
-    "name": "老达博监狱",
-    "country": "澳大利亚",
-    "hint": "19 世纪流放监狱遗址"
-   },
-   {
-    "placeId": 284,
-    "image": "澳大利亚里士满监狱.jpg",
-    "name": "澳大利亚里士满监狱",
-    "country": "澳大利亚",
-    "hint": "殖民时期监狱建筑"
-   },
-   {
-    "placeId": 19,
-    "image": "福州梅园监狱.jpg",
-    "name": "福州梅园监狱",
-    "country": "中国",
-    "hint": "福州梅园监狱"
-   },
-   {
-    "placeId": 41,
-    "image": "日惹Wirogunan监狱.jpg",
-    "name": "日惹Wirogunan监狱",
-    "country": "印度尼西亚",
-    "hint": "殖民时期监狱改博物馆"
-   },
-   {
-    "placeId": 37,
-    "image": "布鲁岛.jpg",
-    "name": "布鲁岛",
-    "country": "印度尼西亚",
-    "hint": "流放岛监狱遗址"
-   },
-   {
-    "placeId": 39,
-    "image": "泗水penjara废弃监狱.jpg",
-    "name": "泗水古城penjara监狱",
-    "country": "印度尼西亚",
-    "hint": "废弃监狱建筑"
-   },
-   {
-    "placeId": 70,
-    "image": "伊拉克·阿姆纳·索拉卡博物馆.jpg",
-    "name": "伊拉克·阿姆纳·索拉卡博物馆",
-    "country": "伊拉克",
-    "hint": "改建为博物馆的旧监狱"
-   },
-   {
-    "placeId": 102,
-    "image": "奥地利·毛特豪森纪念馆.jpg",
-    "name": "奥地利·毛特豪森纪念馆",
-    "country": "奥地利",
-    "hint": "纳粹集中营纪念地"
-   },
-   {
-    "placeId": 257,
-    "image": "圣奥古斯丁旧监狱博物馆.jpg",
-    "name": "圣奥古斯丁旧监狱博物馆",
-    "country": "美国",
-    "hint": "旧监狱历史博物馆"
-   },
-   {
-    "placeId": 210,
-    "image": "尼加拉瓜 传统与传说博物馆.jpg",
-    "name": "尼加拉瓜·传统与传说博物馆",
-    "country": "尼加拉瓜",
-    "hint": "旧监狱与传说博物馆"
-   },
-   {
-    "placeId": 207,
-    "image": "布兰普顿监狱.jpg",
-    "name": "布兰普顿监狱",
-    "country": "加拿大",
-    "hint": "19 世纪监狱建筑"
-   },
-   {
-    "placeId": 283,
-    "image": "罗斯女子工厂.jpg",
-    "name": "罗斯女子工厂",
-    "country": "澳大利亚",
-    "hint": "流放女犯工厂旧址"
-   },
-   {
-    "placeId": 277,
-    "image": "澳大利亚司法与警察博物馆.jpg",
-    "name": "澳大利亚司法与警察博物馆",
-    "country": "澳大利亚",
-    "hint": "司法与警察历史博物馆"
-   },
-   {
-    "placeId": 27,
-    "image": "明治博物馆村.jpg",
-    "name": "明治博物馆村",
-    "country": "日本",
-    "hint": "明治村迁移保存的监狱建筑"
-   },
-   {
-    "placeId": 29,
-    "image": "广岛拘置役外墙壁画.jpg",
-    "name": "广岛拘置役外墙壁画",
-    "country": "日本",
-    "hint": "监狱外墙壁画"
-   },
-   {
-    "placeId": 30,
-    "image": "福冈旧三池集治监外墙.jpg",
-    "name": "福冈旧三池集治监外墙",
-    "country": "日本",
-    "hint": "旧三池集治监外墙"
-   },
-   {
-    "placeId": 31,
-    "image": "长崎监狱浦上分局.jpg",
-    "name": "浦上分局遗址",
-    "country": "日本",
-    "hint": "长崎监狱浦上分局遗址"
-   },
-   {
-    "placeId": 33,
-    "image": "益山监狱拍摄基地.jpg",
-    "name": "益山监狱拍摄基地",
-    "country": "韩国",
-    "hint": "监狱题材拍摄基地"
-   },
-   {
-    "placeId": 36,
-    "image": "法塔希拉博物馆.jpg",
-    "name": "雅加达历史博物馆",
-    "country": "印尼",
-    "hint": "监狱改建的博物馆"
-   },
-   {
-    "placeId": 38,
-    "image": "万隆班丘伊监狱遗址.jpg",
-    "name": "万隆班丘伊监狱遗址",
-    "country": "印度尼西亚",
-    "hint": "班丘伊监狱遗址"
-   },
-   {
-    "placeId": 50,
-    "image": "索尔索贡省博物馆.jpg",
-    "name": "索尔索贡省博物馆",
-    "country": "菲律宾",
-    "hint": "省博物馆与监狱历史"
-   },
-   {
-    "placeId": 35,
-    "image": "5.18自由公园.jpg",
-    "name": "5・18 自由公园",
-    "country": "韩国",
-    "hint": "纪念馆与自由公园"
-   },
-   {
-    "placeId": 201,
-    "image": "assets/places/201.webp",
-    "name": "丹吉尔卡斯巴当代艺术博物馆",
-    "country": "摩洛哥",
-    "hint": "17 世纪监狱改建的当代艺术馆"
-   },
-   {
-    "placeId": 113,
-    "image": "assets/places/113.webp",
-    "name": "罗马圣天使堡",
-    "country": "意大利",
-    "hint": "哈德良陵墓 · 教宗堡垒与监狱"
-   },
-   {
-    "placeId": 176,
-    "image": "assets/places/176.webp",
-    "name": "伦敦塔",
-    "country": "英国",
-    "hint": "皇家堡垒 · 曾关押王公囚徒"
-   },
-   {
-    "placeId": 128,
-    "image": "assets/places/128.webp",
-    "name": "伊夫堡",
-    "country": "法国",
-    "hint": "马赛外海的岛屿要塞与监狱"
-   },
-   {
-    "placeId": 157,
-    "image": "assets/places/157.webp",
-    "name": "兰开斯特城堡",
-    "country": "英国",
-    "hint": "城堡内的旧法庭与郡监狱"
-   },
-   {
-    "placeId": 144,
-    "image": "assets/places/144.webp",
-    "name": "考纳斯第九堡",
-    "country": "立陶宛",
-    "hint": "沙俄要塞 · 二战纪念地"
-   }
-  ],
-  "eat": [
-   {
-    "placeId": 55,
-    "image": "assets/places/55.webp",
-    "name": "在旧监狱大门旁吃牛角包",
-    "country": "马来西亚 · 吉隆坡",
-    "hint": "CHEF KECIK 面包坊 · 半山芭监狱残门",
-    "tags": [
-     "heritage-eatery"
-    ],
-    "hookZh": "在旧监狱大门旁吃牛角包",
-    "hookEn": "Croissant by the old prison gate"
-   },
-   {
-    "placeId": 219,
-    "image": "assets/places/219.webp",
-    "name": "在铁栅装饰的餐厅吃晚餐",
-    "country": "美国 · 波士顿",
-    "hint": "自由酒店（原查尔斯街监狱）· 对非住客开放",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在铁栅装饰的餐厅吃晚餐",
-    "hookEn": "Dinner behind decorative cell bars"
-   },
-   {
-    "placeId": 185,
-    "image": "assets/places/185.webp",
-    "name": "在旧监狱里吃 D’arrêt 餐厅",
-    "country": "荷兰 · 阿尔克马尔",
-    "hint": "法伦酒店（原 Schutterswei 监狱）",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在旧监狱里吃 D’arrêt 餐厅",
-    "hookEn": "Eat at D’arrêt inside an old prison"
-   },
-   {
-    "placeId": 192,
-    "image": "assets/places/192.webp",
-    "name": "在牢房门旁吃 Damianz 餐厅",
-    "country": "荷兰 · 鲁尔蒙德",
-    "hint": "赫塔利耶监狱酒店（原监狱）",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在牢房门旁吃 Damianz 餐厅",
-    "hookEn": "Dine beside original cell doors"
-   },
-   {
-    "placeId": 173,
-    "image": "assets/places/173.webp",
-    "name": "在牛津城堡里吃一顿酒店晚餐",
-    "country": "英国 · 牛津",
-    "hint": "马尔梅森监狱酒店（原牛津监狱）",
-    "tags": [
-     "prison-restaurant"
-    ],
-    "hookZh": "在牛津城堡里吃一顿酒店晚餐",
-    "hookEn": "A castle dinner in Oxford"
-   },
-   {
-    "placeId": 296,
-    "image": "assets/places/296.webp",
-    "name": "在康提博甘巴拉监狱旁吃一顿",
-    "country": "斯里兰卡 · 康提",
-    "hint": "Prison Park Bogambara · Laksam 经营，不在监区内",
-    "tags": [
-     "heritage-eatery"
-    ],
-    "hookZh": "在康提博甘巴拉监狱旁吃一顿",
-    "hookEn": "Lunch beside Bogambara Prison, Kandy"
-   }
-  ]
- },
- "sectionsEn": {
-  "discover": "The Other Side of Prison",
-  "museums": "Museums & cultural spaces",
-  "stay": "Staying in prison",
-  "eat": "Eating in prison",
-  "routes": "Through Prisons, Discover the World",
-  "heritage": "Vanished prisons",
-  "stories": "Stories",
-  "map": "World prison museums map",
-  "merch": "Merch"
- },
+   "stay": [
+    {
+     "placeId": 219,
+     "image": "1. 自由酒店（The Liberty Hotel）.jpg",
+     "name": "自由酒店（The Liberty Hotel）",
+     "country": "美国",
+     "hint": "原查尔斯街监狱 · 中央大厅与牢房餐厅"
+    },
+    {
+     "placeId": 173,
+     "image": "4. 牛津马尔梅森监狱（Malmaison Oxford）.webp",
+     "name": "牛津马尔梅森监狱酒店（Malmaison Oxford）",
+     "country": "英国",
+     "hint": "牛津城堡 A 翼 · 原牢房客房"
+    },
+    {
+     "placeId": 183,
+     "image": "7.英国波德明监狱（Bodmin Jail Hotel）.jpg",
+     "name": "波德明监狱酒店（Bodmin Jail Hotel）",
+     "country": "英国",
+     "hint": "三间原牢房合并为客房"
+    },
+    {
+     "placeId": 148,
+     "image": "14.卡塔亚诺卡监狱主题酒店（Katajanokka Hotel）2_.jpg",
+     "name": "卡塔亚诺卡监狱主题酒店（Katajanokka Hotel）",
+     "country": "芬兰",
+     "hint": "原赫尔辛基县监狱 · 106 间客房"
+    },
+    {
+     "placeId": 185,
+     "image": "16.法伦酒店（The Fallon Hotel）.png",
+     "name": "法伦酒店（The Fallon Hotel）",
+     "country": "荷兰",
+     "hint": "原 Schutterswei 监狱 · D’arrêt 餐厅"
+    },
+    {
+     "placeId": 192,
+     "image": "17.赫塔利耶监狱酒店（Hotel Het Arresthuis）.jpg",
+     "name": "赫塔利耶监狱酒店（Hotel Het Arresthuis）",
+     "country": "荷兰",
+     "hint": "原牢房合并客房 · Damianz 餐厅"
+    },
+    {
+     "placeId": 140,
+     "image": "12. 兰霍尔曼酒店（Långholmen Hotell & Vandrarhem）.jpg",
+     "name": "兰霍尔曼酒店（Långholmen Hotell）",
+     "country": "瑞典",
+     "hint": "原监狱 · 酒店、旅舍与博物馆"
+    },
+    {
+     "placeId": 143,
+     "image": "11.巴拉巴斯酒店（Barabas Hotel Luzern）.png",
+     "name": "巴拉巴斯酒店（Barabas Hotel Luzern）",
+     "country": "瑞士",
+     "hint": "60 间牢房房型 · 27 号牢房壁画"
+    },
+    {
+     "placeId": 106,
+     "image": "9.威尔米娜酒店.png",
+     "name": "威尔米娜酒店（Wilmina Hotel）",
+     "country": "德国",
+     "hint": "前女子监狱 · 艺术文化空间"
+    },
+    {
+     "placeId": 118,
+     "image": "22.卡罗斯塔酒店（Karosta Prison Hotel）.jpg",
+     "name": "卡罗斯塔酒店（Karosta Prison Hotel）",
+     "country": "拉脱维亚",
+     "hint": "预约制牢房住宿 · Behind Bars"
+    },
+    {
+     "placeId": 120,
+     "image": "21.塞丽卡酒店（Hostel Celica）.jpg",
+     "name": "塞丽卡酒店（Hostel Celica）",
+     "country": "斯洛文尼亚",
+     "hint": "艺术家改造的军事监狱牢房"
+    },
+    {
+     "placeId": 273,
+     "image": "25. 弗里曼特尔监狱青年旅舍（Fremantle Prison YHA）.jpg",
+     "name": "弗里曼特尔监狱青年旅舍（Fremantle Prison YHA）",
+     "country": "澳大利亚",
+     "hint": "原女子监区 · 真实牢房房型"
+    },
+    {
+     "placeId": 204,
+     "image": "3.渥太华监狱酒店（HI Ottawa Jail Hostel）.jpg",
+     "name": "渥太华监狱酒店（HI Ottawa Jail Hostel）",
+     "country": "加拿大",
+     "hint": "1862 年石砌监狱 · 单人及双人牢房"
+    },
+    {
+     "placeId": 226,
+     "image": "2.新港监狱酒店（Jailhouse Inn）.jpg",
+     "name": "新港监狱酒店（Jailhouse Inn）",
+     "country": "美国",
+     "hint": "1772 年旧监狱 · 23 间现代客房"
+    },
+    {
+     "placeId": 280,
+     "image": "24.艾迪娜公寓酒店（Adina Apartment Hotel Pentridge Melbourne）.jpg",
+     "name": "艾迪娜公寓酒店（Adina Apartment Hotel Pentridge）",
+     "country": "澳大利亚",
+     "hint": "Pentridge 旧监狱园区公寓酒店"
+    },
+    {
+     "placeId": 282,
+     "image": "26.老甘比亚山监狱酒店.jpg",
+     "name": "老甘比亚山监狱酒店",
+     "country": "澳大利亚",
+     "hint": "原牢房双人房、家庭房与宿舍"
+    },
+    {
+     "placeId": 267,
+     "image": "27. 新西兰青旅（Jailhouse Accommodation）.jpg",
+     "name": "新西兰监狱青旅（Jailhouse Accommodation）",
+     "country": "新西兰",
+     "hint": "原阿丁顿监狱 · 步行可达火车站"
+    },
+    {
+     "placeId": 174,
+     "image": "6.Clink 78旅馆.jpg",
+     "name": "Clink 78旅馆",
+     "country": "英国",
+     "hint": "伦敦 Clink 78 · 翻修中"
+    },
+    {
+     "placeId": 175,
+     "image": "5.法院大楼酒店（Courthouse Hotel London）.jpg",
+     "name": "法院大楼酒店（Courthouse Hotel London）",
+     "country": "英国",
+     "hint": "原法院改建 · 酒吧保留拘留室"
+    },
+    {
+     "placeId": 160,
+     "image": "8.布赖德韦尔卡罗短租公寓（Caro Short Stay Main Bridewell）.jpg",
+     "name": "布赖德韦尔卡罗短租公寓",
+     "country": "英国",
+     "hint": "Bridewell 旧监狱短租公寓"
+    },
+    {
+     "placeId": 112,
+     "image": "10.Alcatraz Hotel.jpg",
+     "name": "恶魔岛酒店（Alcatraz Hotel）",
+     "country": "德国",
+     "hint": "牢房、舒适客房及套房"
+    },
+    {
+     "placeId": 78,
+     "image": "13.霍尔森斯监狱酒店.jpg",
+     "name": "霍尔森斯监狱酒店",
+     "country": "丹麦",
+     "hint": "原医务区 22 间客房 · 毗邻博物馆"
+    },
+    {
+     "placeId": 74,
+     "image": "20.土耳其四季酒店.jpg",
+     "name": "土耳其四季酒店",
+     "country": "土耳其",
+     "hint": "1918 年建筑 · 西南翼保留历史元素"
+    },
+    {
+     "placeId": 121,
+     "image": "23.阿尔卡特兹监狱青旅（Alcatraz Jail Hostel）.jpg",
+     "name": "阿尔卡特兹监狱青旅（Alcatraz Jail Hostel）",
+     "country": "格鲁吉亚",
+     "hint": "第比利斯旧监狱改造青旅"
+    },
+    {
+     "placeId": 184,
+     "image": "19.阿里比青年旅舍（Alibi Hostel）.jpg",
+     "name": "阿里比青年旅舍（Alibi Hostel）",
+     "country": "荷兰",
+     "hint": "1875 年监区 · 牢房旅舍与图书馆"
+    },
+    {
+     "placeId": 186,
+     "image": "15.劳埃德酒店（Lloyd Hotel ）.jpg",
+     "name": "劳埃德酒店（Lloyd Hotel）",
+     "country": "荷兰",
+     "hint": "最初为航运公司兴建 · 监禁历史待核查"
+    },
+    {
+     "placeId": 187,
+     "image": "18.看守所酒店（Huis van Bewaring Hotel ）.jpg",
+     "name": "看守所酒店（Huis van Bewaring Hotel）",
+     "country": "荷兰",
+     "hint": "32 间客房 · 监区主题房型"
+    },
+    {
+     "placeId": 28,
+     "image": "奈良少年刑务所.jpg",
+     "name": "虹夕诺雅 奈良监狱（HOSHINOYA Nara Prison）",
+     "country": "日本",
+     "hint": "旧奈良监狱 · 48 间套房由独居牢房改造"
+    }
+   ],
+   "museums": [
+    {
+     "placeId": 55,
+     "image": "吉隆坡半山芭监狱遗址.jpg",
+     "name": "吉隆坡半山芭监狱遗址",
+     "country": "马来西亚",
+     "hint": "仅存旧门 · 今 CHEF KECIK 面包坊"
+    },
+    {
+     "placeId": 57,
+     "image": "kota Jail.jpg",
+     "name": "哥打监狱博物馆",
+     "country": "马来西亚",
+     "hint": "殖民时期监狱博物馆"
+    },
+    {
+     "placeId": 26,
+     "image": "江户传马町牢屋敷.jpg",
+     "name": "江户传马町牢屋敷",
+     "country": "日本",
+     "hint": "江户时代牢屋敷遗址"
+    },
+    {
+     "placeId": 34,
+     "image": "巨济岛战俘营.jpg",
+     "name": "韩国巨济岛战俘营",
+     "country": "韩国",
+     "hint": "战俘营历史纪念馆"
+    },
+    {
+     "placeId": 49,
+     "image": "圣迭戈古堡.jpg",
+     "name": "圣迭戈古堡",
+     "country": "菲律宾",
+     "hint": "西班牙殖民时期古堡监狱"
+    },
+    {
+     "placeId": 54,
+     "image": "富国岛监狱.jpg",
+     "name": "富国岛监狱",
+     "country": "越南",
+     "hint": "法属殖民时期监狱遗址"
+    },
+    {
+     "placeId": 75,
+     "image": "土耳其·乌鲁贾拉尔监狱博物馆.jpg",
+     "name": "土耳其·乌鲁贾拉尔监狱博物馆",
+     "country": "土耳其",
+     "hint": "奥斯曼时期监狱博物馆"
+    },
+    {
+     "placeId": 90,
+     "image": "十字监狱（kresty）.jpg",
+     "name": "十字监狱（Kresty）",
+     "country": "俄罗斯",
+     "hint": "圣彼得堡「十字」监狱"
+    },
+    {
+     "placeId": 119,
+     "image": "斯塔里·皮斯卡监狱博物馆.jpg",
+     "name": "斯洛文尼亚·斯塔里- 皮斯卡监狱博物馆",
+     "country": "斯洛文尼亚",
+     "hint": "混凝土政治监狱博物馆"
+    },
+    {
+     "placeId": 194,
+     "image": "西班牙莫雷利亚监狱.jpg",
+     "name": "西班牙·莫雷利亚监狱",
+     "country": "西班牙",
+     "hint": "山城中的旧监狱"
+    },
+    {
+     "placeId": 263,
+     "image": "瓦尔帕莱索文化公园.jpg",
+     "name": "瓦尔帕莱索文化公园",
+     "country": "智利",
+     "hint": "旧监狱变成公共文化公园"
+    },
+    {
+     "placeId": 275,
+     "image": "老达博监狱.jpg",
+     "name": "老达博监狱",
+     "country": "澳大利亚",
+     "hint": "19 世纪流放监狱遗址"
+    },
+    {
+     "placeId": 284,
+     "image": "澳大利亚里士满监狱.jpg",
+     "name": "澳大利亚里士满监狱",
+     "country": "澳大利亚",
+     "hint": "殖民时期监狱建筑"
+    },
+    {
+     "placeId": 19,
+     "image": "福州梅园监狱.jpg",
+     "name": "福州梅园监狱",
+     "country": "中国",
+     "hint": "福州梅园监狱"
+    },
+    {
+     "placeId": 41,
+     "image": "日惹Wirogunan监狱.jpg",
+     "name": "日惹Wirogunan监狱",
+     "country": "印度尼西亚",
+     "hint": "殖民时期监狱改博物馆"
+    },
+    {
+     "placeId": 37,
+     "image": "布鲁岛.jpg",
+     "name": "布鲁岛",
+     "country": "印度尼西亚",
+     "hint": "流放岛监狱遗址"
+    },
+    {
+     "placeId": 39,
+     "image": "泗水penjara废弃监狱.jpg",
+     "name": "泗水古城penjara监狱",
+     "country": "印度尼西亚",
+     "hint": "废弃监狱建筑"
+    },
+    {
+     "placeId": 70,
+     "image": "伊拉克·阿姆纳·索拉卡博物馆.jpg",
+     "name": "伊拉克·阿姆纳·索拉卡博物馆",
+     "country": "伊拉克",
+     "hint": "改建为博物馆的旧监狱"
+    },
+    {
+     "placeId": 102,
+     "image": "奥地利·毛特豪森纪念馆.jpg",
+     "name": "奥地利·毛特豪森纪念馆",
+     "country": "奥地利",
+     "hint": "纳粹集中营纪念地"
+    },
+    {
+     "placeId": 257,
+     "image": "圣奥古斯丁旧监狱博物馆.jpg",
+     "name": "圣奥古斯丁旧监狱博物馆",
+     "country": "美国",
+     "hint": "旧监狱历史博物馆"
+    },
+    {
+     "placeId": 210,
+     "image": "尼加拉瓜 传统与传说博物馆.jpg",
+     "name": "尼加拉瓜·传统与传说博物馆",
+     "country": "尼加拉瓜",
+     "hint": "旧监狱与传说博物馆"
+    },
+    {
+     "placeId": 207,
+     "image": "布兰普顿监狱.jpg",
+     "name": "布兰普顿监狱",
+     "country": "加拿大",
+     "hint": "19 世纪监狱建筑"
+    },
+    {
+     "placeId": 283,
+     "image": "罗斯女子工厂.jpg",
+     "name": "罗斯女子工厂",
+     "country": "澳大利亚",
+     "hint": "流放女犯工厂旧址"
+    },
+    {
+     "placeId": 277,
+     "image": "澳大利亚司法与警察博物馆.jpg",
+     "name": "澳大利亚司法与警察博物馆",
+     "country": "澳大利亚",
+     "hint": "司法与警察历史博物馆"
+    },
+    {
+     "placeId": 27,
+     "image": "明治博物馆村.jpg",
+     "name": "明治博物馆村",
+     "country": "日本",
+     "hint": "明治村迁移保存的监狱建筑"
+    },
+    {
+     "placeId": 29,
+     "image": "广岛拘置役外墙壁画.jpg",
+     "name": "广岛拘置役外墙壁画",
+     "country": "日本",
+     "hint": "监狱外墙壁画"
+    },
+    {
+     "placeId": 30,
+     "image": "福冈旧三池集治监外墙.jpg",
+     "name": "福冈旧三池集治监外墙",
+     "country": "日本",
+     "hint": "旧三池集治监外墙"
+    },
+    {
+     "placeId": 31,
+     "image": "长崎监狱浦上分局.jpg",
+     "name": "浦上分局遗址",
+     "country": "日本",
+     "hint": "长崎监狱浦上分局遗址"
+    },
+    {
+     "placeId": 33,
+     "image": "益山监狱拍摄基地.jpg",
+     "name": "益山监狱拍摄基地",
+     "country": "韩国",
+     "hint": "监狱题材拍摄基地"
+    },
+    {
+     "placeId": 36,
+     "image": "法塔希拉博物馆.jpg",
+     "name": "雅加达历史博物馆",
+     "country": "印尼",
+     "hint": "监狱改建的博物馆"
+    },
+    {
+     "placeId": 38,
+     "image": "万隆班丘伊监狱遗址.jpg",
+     "name": "万隆班丘伊监狱遗址",
+     "country": "印度尼西亚",
+     "hint": "班丘伊监狱遗址"
+    },
+    {
+     "placeId": 50,
+     "image": "索尔索贡省博物馆.jpg",
+     "name": "索尔索贡省博物馆",
+     "country": "菲律宾",
+     "hint": "省博物馆与监狱历史"
+    },
+    {
+     "placeId": 35,
+     "image": "5.18自由公园.jpg",
+     "name": "5・18 自由公园",
+     "country": "韩国",
+     "hint": "纪念馆与自由公园"
+    },
+    {
+     "placeId": 201,
+     "image": "assets/places/201.webp",
+     "name": "丹吉尔卡斯巴当代艺术博物馆",
+     "country": "摩洛哥",
+     "hint": "17 世纪监狱改建的当代艺术馆"
+    },
+    {
+     "placeId": 113,
+     "image": "assets/places/113.webp",
+     "name": "罗马圣天使堡",
+     "country": "意大利",
+     "hint": "哈德良陵墓 · 教宗堡垒与监狱"
+    },
+    {
+     "placeId": 176,
+     "image": "assets/places/176.webp",
+     "name": "伦敦塔",
+     "country": "英国",
+     "hint": "皇家堡垒 · 曾关押王公囚徒"
+    },
+    {
+     "placeId": 128,
+     "image": "assets/places/128.webp",
+     "name": "伊夫堡",
+     "country": "法国",
+     "hint": "马赛外海的岛屿要塞与监狱"
+    },
+    {
+     "placeId": 157,
+     "image": "assets/places/157.webp",
+     "name": "兰开斯特城堡",
+     "country": "英国",
+     "hint": "城堡内的旧法庭与郡监狱"
+    },
+    {
+     "placeId": 144,
+     "image": "assets/places/144.webp",
+     "name": "考纳斯第九堡",
+     "country": "立陶宛",
+     "hint": "沙俄要塞 · 二战纪念地"
+    }
+   ],
+   "eat": [
+    {
+     "placeId": 55,
+     "image": "assets/places/55-sm.webp",
+     "tags": [
+      "heritage-eatery"
+     ]
+    },
+    {
+     "placeId": 296,
+     "image": "assets/places/296-sm.webp",
+     "tags": [
+      "heritage-eatery"
+     ]
+    },
+    {
+     "placeId": 310,
+     "image": "assets/places/310.webp",
+     "tags": [
+      "heritage-eatery"
+     ]
+    },
+    {
+     "placeId": 313,
+     "image": "",
+     "tags": [
+      "heritage-eatery"
+     ]
+    },
+    {
+     "placeId": 334,
+     "image": "",
+     "tags": [
+      "prison-restaurant"
+     ]
+    },
+    {
+     "placeId": 339,
+     "image": "assets/places/339.webp",
+     "tags": [
+      "heritage-eatery"
+     ]
+    }
+   ]
+  },
  "filters": {
-  "museums": [
-   {
-    "id": "all",
-    "zh": "全部",
-    "en": "All"
-   },
-   {
-    "id": "prison-museum",
-    "zh": "监狱博物馆",
-    "en": "Prison museums"
-   },
-   {
-    "id": "art-space",
-    "zh": "美术馆",
-    "en": "Art galleries"
-   },
-   {
-    "id": "cultural-space",
-    "zh": "文化与公共空间",
-    "en": "Cultural & public spaces"
-   },
-   {
-    "id": "castle",
-    "zh": "古堡与要塞",
-    "en": "Castles & fortresses"
-   },
-   {
-    "id": "memorial",
-    "zh": "纪念馆",
-    "en": "Memorials"
-   }
-  ],
-  "stay": [
-   {
-    "id": "all",
-    "zh": "全部",
-    "en": "All"
-   },
-   {
-    "id": "luxury-hotel",
-    "zh": "豪华监狱酒店",
-    "en": "Prison hotels"
-   },
-   {
-    "id": "original-cell",
-    "zh": "原牢房住宿",
-    "en": "Sleep in an original cell"
-   },
-   {
-    "id": "hostel",
-    "zh": "监狱青年旅舍",
-    "en": "Prison hostels"
-   }
-  ],
-  "eat": [
-   {
-    "id": "all",
-    "zh": "全部",
-    "en": "All"
-   },
-   {
-    "id": "heritage-eatery",
-    "zh": "旧监狱遗址餐饮",
-    "en": "On a former prison site"
-   },
-   {
-    "id": "prison-restaurant",
-    "zh": "监狱改造餐厅",
-    "en": "In a converted prison"
-   }
-  ],
-  "merch": [
-   {
-    "id": "all",
-    "zh": "全部",
-    "en": "All"
-   },
-   {
-    "id": "inmate-made",
-    "zh": "囚犯制作的产品",
-    "en": "Made by prisoners"
-   },
-   {
-    "id": "museum-shop",
-    "zh": "监狱博物馆纪念品",
-    "en": "Museum shop souvenirs"
-   },
-   {
-    "id": "prison-art-original",
-    "zh": "狱望原创",
-    "en": "Prison Art originals"
-   }
-  ]
- },
+   "museums": [
+    {
+     "id": "all",
+     "zh": "全部",
+     "en": "All"
+    },
+    {
+     "id": "prison-museum",
+     "zh": "监狱博物馆",
+     "en": "Prison museums"
+    },
+    {
+     "id": "art-space",
+     "zh": "美术馆",
+     "en": "Art galleries"
+    },
+    {
+     "id": "cultural-space",
+     "zh": "文化与公共空间",
+     "en": "Cultural & public spaces"
+    },
+    {
+     "id": "castle",
+     "zh": "古堡与要塞",
+     "en": "Castles & fortresses"
+    },
+    {
+     "id": "memorial",
+     "zh": "纪念馆",
+     "en": "Memorials"
+    }
+   ],
+   "stay": [
+    {
+     "id": "all",
+     "zh": "全部",
+     "en": "All"
+    },
+    {
+     "id": "luxury-hotel",
+     "zh": "豪华监狱酒店",
+     "en": "Prison hotels"
+    },
+    {
+     "id": "original-cell",
+     "zh": "原牢房住宿",
+     "en": "Sleep in an original cell"
+    },
+    {
+     "id": "hostel",
+     "zh": "监狱青年旅舍",
+     "en": "Prison hostels"
+    }
+   ],
+   "eat": [
+    {
+     "id": "all",
+     "zh": "全部",
+     "en": "All"
+    },
+    {
+     "id": "heritage-eatery",
+     "zh": "旧监狱遗址餐饮",
+     "en": "On a former prison site"
+    },
+    {
+     "id": "prison-restaurant",
+     "zh": "现役监狱内部餐厅",
+     "en": "Inside an active prison"
+    }
+   ],
+   "merch": [
+    {
+     "id": "all",
+     "zh": "全部",
+     "en": "All"
+    },
+    {
+     "id": "inmate-made",
+     "zh": "囚犯制作的产品",
+     "en": "Made by prisoners"
+    },
+    {
+     "id": "museum-shop",
+     "zh": "监狱博物馆纪念品",
+     "en": "Museum shop souvenirs"
+    },
+    {
+     "id": "prison-art-original",
+     "zh": "狱望原创",
+     "en": "Prison Art originals"
+    }
+   ]
+  },
  "placeTags": {
   "57": [
    "prison-museum"
@@ -1433,6 +1403,9 @@ window.PRISON_SHARED = {
   ],
   "26": [
    "cultural-space"
+  ],
+  "257": [
+   "prison-museum"
   ],
   "263": [
    "cultural-space"
@@ -1552,6 +1525,9 @@ window.PRISON_SHARED = {
   ],
   "120": [
    "original-cell",
+   "hostel"
+  ],
+  "121": [
    "hostel"
   ],
   "273": [
@@ -1707,7 +1683,7 @@ window.PRISON_SHARED = {
   ],
   "339": [
    "prison-museum",
-   "prison-restaurant"
+   "heritage-eatery"
   ],
   "340": [
    "prison-museum"

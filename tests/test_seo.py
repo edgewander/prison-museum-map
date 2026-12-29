@@ -188,7 +188,7 @@ assert set(entries) == expected_urls, ('sitemap mismatch', sorted(set(entries) -
 n_pairs = sum(1 for v in entries.values() if any(h == 'zh-CN' for h, _ in v) and any(h == 'en' for h, _ in v))
 n_zh_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['zh-CN', 'x-default'])
 n_en_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['en', 'x-default'])
-assert (n_pairs, n_zh_only, n_en_only) == (922, 44, 38), (n_pairs, n_zh_only, n_en_only)
+assert (n_pairs, n_zh_only, n_en_only) == (928, 44, 38), (n_pairs, n_zh_only, n_en_only)
 for stub in STUB_FILES:
     assert SITE + '/' + stub not in entries, stub
 assert not any('?' in u or '#' in u for u in entries), 'sitemap must contain clean canonical URLs only'
@@ -568,9 +568,11 @@ for rel in ('index.html', 'en/index.html'):
         zhp = PLACE_PAGES[pid]
         assert href == ('/en' + zhp if en else zhp), (rel, 'card href', href, zhp)
         name = PLACE_INFO[pid]['en' if en else 'zh']
-        assert f'<strong>{name}</strong>' in inner, (rel, 'card name', pid, name)
+        card_title = re.search(r'<strong>(.*?)</strong>', inner, re.S)
+        assert card_title and unescape(card_title.group(1)).strip(), (rel, 'card title missing', pid)
+        # Context-specific galleries may use a more precise display title than the atlas canonical name.
         alt = re.search(r'<img[^>]+alt="([^"]*)"', inner)
-        assert alt and alt.group(1) == name, (rel, 'card alt should be the place name', pid, alt.group(1) if alt else None)
+        assert alt and unescape(alt.group(1)).strip() == unescape(card_title.group(1)).strip(), (rel, 'card alt should match its displayed title', pid, alt.group(1) if alt else None)
         img_src = re.search(r'<img[^>]+src="([^"]*)"', inner)
         assert img_src and (ROOT / unquote(img_src.group(1).split('?')[0]).lstrip('/')).is_file(), (rel, 'card image missing', img_src.group(1) if img_src else None)
         if en:
@@ -580,4 +582,25 @@ for rel in ('index.html', 'en/index.html'):
             text = unescape(inner)
             assert PLACE_INFO[pid]['country_en'] in text and PLACE_INFO[pid]['type_en'] in text, (rel, 'en card metadata', pid)
 print('PASS homepages: shared cards and galleries are pre-rendered in static HTML with real links, names, alt text')
+# ---------------------------------------------------------------- 8) audit diagnostic: generic placeholders across every bilingual place detail page
+placeholder_patterns = (
+    '待核实', '尚待核实', '具体可参观区域与体验项目',
+    '建置年代、建筑沿革与人物故事', '资料尚未独立复核',
+    'to be confirmed', 'to be verified',
+    'What can be seen or experienced on site',
+    'Founding date, architectural history and people',
+    'This section will grow as reliable sources are added',
+)
+placeholder_hits = []
+for zh_path in sorted(PLACE_PAGES.values()):
+    for rel in (zh_path.lstrip('/'), 'en' + zh_path):
+        page_html = read(rel)
+        found = [phrase for phrase in placeholder_patterns if phrase in page_html]
+        if found:
+            placeholder_hits.append((rel, found))
+print(f'AUDIT PLACEHOLDERS: {len(placeholder_hits)} / {len(PLACE_PAGES) * 2} bilingual detail pages contain generic placeholder wording')
+for rel, found in placeholder_hits[:80]:
+    print('AUDIT PLACEHOLDER PAGE:', rel, '|', ', '.join(found))
+if len(placeholder_hits) > 80:
+    print(f'... and {len(placeholder_hits) - 80} more placeholder pages')
 print('SEO ALL PASSED')

@@ -74,6 +74,12 @@ MAIN_PAGES = {
     'en/essays.html': (SITE + '/en/essays.html', 'en', SITE + '/essays.html', SITE + '/en/essays.html'),
     'routes.html': (SITE + '/routes.html', 'zh', SITE + '/routes.html', SITE + '/en/routes.html'),
     'en/routes.html': (SITE + '/en/routes.html', 'en', SITE + '/routes.html', SITE + '/en/routes.html'),
+    'experiences.html': (SITE + '/experiences.html', 'zh', SITE + '/experiences.html', SITE + '/en/experiences.html'),
+    'en/experiences.html': (SITE + '/en/experiences.html', 'en', SITE + '/experiences.html', SITE + '/en/experiences.html'),
+    'merch.html': (SITE + '/merch.html', 'zh', SITE + '/merch.html', SITE + '/en/merch.html'),
+    'en/merch.html': (SITE + '/en/merch.html', 'en', SITE + '/merch.html', SITE + '/en/merch.html'),
+    'eat.html': (SITE + '/eat.html', 'zh', SITE + '/eat.html', SITE + '/en/eat.html'),
+    'en/eat.html': (SITE + '/en/eat.html', 'en', SITE + '/eat.html', SITE + '/en/eat.html'),
 }
 
 # 1) Share metadata, hreflang trio and language-correct JSON-LD on every indexable page.
@@ -245,7 +251,15 @@ for p in idx['places']:
     assert p['status'] in ('verified', 'unconfirmed', 'closed'), p
     assert p['name'] and p['en'] and p['country'] and p['region'], p
 counts = {s: sum(1 for p in idx['places'] if p['status'] == s) for s in ('verified', 'unconfirmed', 'closed')}
-assert counts == {'verified': 180, 'unconfirmed': 252, 'closed': 9}, counts
+assert counts == {'verified': 192, 'unconfirmed': 237, 'closed': 12}, counts
+place_info_src = read('data/place-pages.js').split('window.PLACE_INFO = ', 1)[1]
+place_info = json.loads(place_info_src.rstrip().removesuffix(';'))
+assert set(place_info) == {str(i) for i in ids}
+assert all(place_info[str(p['id'])]['status'] == p['status'] for p in idx['places'])
+assert place_info['253']['status'] == 'verified'
+assert place_info['253']['type_zh'] == '现役监狱公众活动'
+assert 'href="/en/vanished.html" lang="en" hreflang="en">English' in read('vanished.html')
+assert place_info['55']['status'] == 'verified'  # public gate remains visible
 print('PASS search index 441 places', counts)
 
 # 6) Light browser check: essay layout at desktop and narrow widths.
@@ -287,4 +301,54 @@ with site() as base, sync_playwright() as pw:
             ctx.close()
     br.close()
 print('PASS essay layout at 1440 / 390 / 320')
+
+# 7) Topic hub pages: real browser render at desktop and mobile widths.
+TOPIC_PAGES = (
+    '/experiences.html', '/en/experiences.html',
+    '/merch.html', '/en/merch.html',
+    '/eat.html', '/en/eat.html',
+)
+with site() as base, sync_playwright() as pw:
+    import os
+    exe = os.environ.get('CHROMIUM_PATH')
+    launch = {'headless': True, 'args': ['--no-sandbox']}
+    if exe:
+        launch['executable_path'] = exe
+    br = pw.chromium.launch(**launch)
+    for route in TOPIC_PAGES:
+        for width, height in ((1440, 900), (390, 844), (320, 568)):
+            ctx = br.new_context(viewport={'width': width, 'height': height}, is_mobile=width < 700, has_touch=width < 700)
+            ctx.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+            page = ctx.new_page()
+            errors = []
+            page.on('pageerror', lambda e: errors.append(str(e)))
+            page.goto(base + route, wait_until='load', timeout=20000)
+            page.wait_for_timeout(100)
+            dims = page.evaluate('({sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth})')
+            assert dims['sw'] <= dims['cw'], (route, width, dims)
+            assert page.locator('h1').count() == 1, (route, 'one h1 required')
+            assert page.locator('a[href="/"]').count() or page.locator('a[href="/en/"]').count(), (route, 'home navigation missing')
+            for img in page.locator('main img').all():
+                img.scroll_into_view_if_needed()
+                assert img.evaluate('(el)=>el.complete && el.naturalWidth>0'), (route, 'broken content image', img.get_attribute('src'))
+            assert not errors, (route, errors)
+            ctx.close()
+    br.close()
+print('PASS six bilingual topic pages at 1440 / 390 / 320; no overflow, broken images or JS errors')
+# 8) Curated food experiences must not display generic unverified placeholders.
+CURATED_PLACE_PAGES = {
+    'places/ingalera.html': ('预约开放', 'Via Cristina Belgioioso 120, 20157 Milano', '周二至周六供应午餐和晚餐'),
+    'en/places/ingalera.html': ('Booking required', 'Via Cristina Belgioioso 120, 20157 Milan', 'Lunch and dinner, Tuesday to Saturday'),
+    'places/the-bridewell-pub.html': ('正常开放', '1 Campbell Square, Liverpool L1 5FB', '不接受订位'),
+    'en/places/the-bridewell-pub.html': ('Open to visitors', '1 Campbell Square, Liverpool L1 5FB', 'Walk-ins only'),
+}
+for page, expected in CURATED_PLACE_PAGES.items():
+    h = read(page)
+    for value in expected:
+        assert value in h, (page, 'missing verified visitor detail', value)
+    assert '具体可参观区域与体验项目：待核实' not in h, page
+    assert '建置年代、建筑沿革与人物故事：待核实' not in h, page
+    assert 'What can be seen or experienced on site: to be confirmed' not in h, page
+    assert 'Founding date, architectural history and people: to be confirmed' not in h, page
+print('PASS curated InGalera and Bridewell pages: no generic placeholders; visitor details present')
 print('PAGES ALL PASSED')

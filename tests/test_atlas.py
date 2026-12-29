@@ -54,19 +54,19 @@ with sync_playwright() as pw:
    assert page.locator('#sidebar').evaluate('(el)=>el.classList.contains("drawer-open")')
    if width==390:page.screenshot(path=str(out/'atlas-mobile-list.png'))
   # Three-state editorial verification (已核 / 待核 / 暂停开放) is independent of check-ins, shared by pins, list and timeline.
-  assert page.locator('#access-select option').all_inner_texts()==['全部核验状态 · 441','已核 · 180','待核 · 252','暂停开放 · 9']
+  assert page.locator('#access-select option').all_inner_texts()==['全部核验状态 · 441','已核 · 192','待核 · 237','暂停开放 · 12']
   assert '已核' in page.locator('.trust-legend').inner_text() and '待核' in page.locator('.trust-legend').inner_text() and '暂停开放' in page.locator('.trust-legend').inner_text()
   page.locator('#access-select').select_option('closed')
-  assert page.locator('.museum-item').count()==9
-  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==9
+  assert page.locator('.museum-item').count()==12
+  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==12
   assert page.locator('#item-295 .access-badge').inner_text()=='暂停开放'
   assert 'status=closed' in page.url
   page.locator('#btn-timeline').click()
-  assert page.locator('.tl-item').count()==9
-  assert page.locator('.tl-item .access-badge').count()==9
+  assert page.locator('.tl-item').count()==12
+  assert page.locator('.tl-item .access-badge').count()==12
   page.locator('#btn-all').click()
   page.locator('#access-select').select_option('verified')
-  assert page.locator('.museum-item').count()==180
+  assert page.locator('.museum-item').count()==192
   assert page.locator('#btn-timeline').inner_text()=='时间轴'
   assert page.locator('.museum-item .access-badge').first.inner_text()=='已核'
   page.locator('#access-select').select_option('all')
@@ -78,7 +78,7 @@ with sync_playwright() as pw:
   page.wait_for_function('floatingVisible', timeout=5000)
   page.wait_for_timeout(300)
   assert page.locator('.floating-popup .popup-name').inner_text().find('东州监狱')>=0
-  assert '资料核验' in page.locator('.floating-popup .access-detail').inner_text() and '待核' in page.locator('.floating-popup .access-detail').inner_text()
+  assert '资料核验' in page.locator('.floating-popup .access-detail').inner_text() and '已核' in page.locator('.floating-popup .access-detail').inner_text()
   page.wait_for_function("document.querySelector('.atlas-world-note').textContent.includes('暂不可用')", timeout=10000)
   b=page.locator('.floating-popup-inner').bounding_box()
   assert b['x']>=-1 and b['x']+b['width']<=width+1 and b['y']>=-1 and b['y']+b['height']<=height+1,(width,b)
@@ -202,10 +202,10 @@ with sync_playwright() as pw:
   assert page.locator('html').get_attribute('lang')=='en'
   assert page.locator('#total-count').inner_text()=='441'
   if width<769: page.locator('#hamburger-btn').click()
-  assert page.locator('#access-select option').all_inner_texts()==['All verification states · 441','Verified · 180','To confirm · 252','Closed · 9']
+  assert page.locator('#access-select option').all_inner_texts()==['All verification states · 441','Verified · 192','To confirm · 237','Closed · 12']
   page.locator('#access-select').select_option('verified')
-  assert page.locator('.museum-item').count()==180
-  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==180
+  assert page.locator('.museum-item').count()==192
+  assert page.evaluate('Object.values(markers).filter(m=>map.hasLayer(m)).length')==192
   assert page.locator('#item-55 .access-badge').inner_text()=='Verified'
   page.locator('#search-box').fill('Pudu Prison Gate')
   assert page.locator('.museum-item').count()==1
@@ -378,7 +378,7 @@ with sync_playwright() as pw:
  page.goto(url+'?status=closed',wait_until='domcontentloaded')
  page.wait_for_function('typeof map !== "undefined" && !!map')
  assert page.locator('#access-select').input_value()=='closed'
- assert page.evaluate('getFilteredMuseums().every(m=>[62,174,178,203,268,295,404,414,434].includes(m.id))')
+ assert page.evaluate('getFilteredMuseums().map(m=>m.id).sort((a,b)=>a-b)') == [62,151,174,178,203,268,295,309,338,404,414,434]
  page.locator('#access-select').evaluate("(el)=>{el.value='verified';el.dispatchEvent(new Event('change'))}")
  assert 'status=verified' in page.url
  assert 'status=verified' in page.locator('a[aria-label="Switch to English"]').get_attribute('href')

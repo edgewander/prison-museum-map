@@ -1,8 +1,16 @@
 name: Atlas mobile regression
 on:
+  push:
+    branches:
+      - main
   pull_request:
     paths:
       - index.html
+      - experiences.html
+      - merch.html
+      - eat.html
+      - assets/merch/**
+      - merch/**
       - en.html
       - vanished.html
       - en/**

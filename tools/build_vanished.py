@@ -82,7 +82,7 @@ CASES = [
         'chipEn': 'Demolished · small peace memorial in the park',
         'happenedZh': '巢鸭监狱 1895 年设立，后改称巢鸭刑务所、东京拘留所。二战后被盟军接管，成为关押东京审判甲级战犯的主要场所；1948 年 12 月 23 日，东条英机等 7 名甲级战犯在此被执行死刑。1958 年监狱关闭，1971 年原有建筑被拆除。',
         'happenedEn': 'Sugamo Prison opened in 1895 and was later renamed Sugamo Penitentiary and Tokyo Detention House. After the Second World War the Allied occupation turned it into the main holding site for Class-A war-crimes suspects at the Tokyo Trial; seven defendants, including Tōjō Hideki, were hanged there on 23 December 1948. The prison closed in 1958 and its buildings were demolished in 1971.',
-        'nowZh': '原址上盖起了池袋太阳城（Sunshine City，1978 年落成）和东池袋中央公园，几乎没有监狱痕迹。你提到的慰灵碑就在东池袋中央公园的西北角：一块不大的石碑，正面刻着“祈愿永久和平”，背面只有几行与东京审判有关的文字，周围没有系统说明。据公开报道，这块碑立于 1980 年 6 月 21 日。',
+        'nowZh': '原址上盖起了池袋太阳城（Sunshine City，1978 年落成）和东池袋中央公园，几乎没有监狱痕迹。慰灵碑就在东池袋中央公园的西北角：一块不大的石碑，正面刻着“祈愿永久和平”，背面只有几行与东京审判有关的文字，周围没有系统说明。据公开报道，这块碑立于 1980 年 6 月 21 日。',
         'nowEn': 'Sunshine City (completed 1978) and Higashi-Ikebukuro Central Park now cover the site, and almost nothing recalls the prison. The memorial you asked about is a small stone in the park’s north-west corner inscribed “Pray for eternal peace”, with only a few lines about the Tokyo Trial on the back and no broader explanation around it. Public reports date the stone to 21 June 1980.',
         'linksZh': '<a href="https://www.news.cn/world/20260504/6d68d67d84a844909a629a70570f9d17/c.html" target="_blank" rel="noopener noreferrer">新华社：消失的巢鸭监狱（2026-05-04） ↗</a>',
         'linksEn': '<a href="https://www.news.cn/world/20260504/6d68d67d84a844909a629a70570f9d17/c.html" target="_blank" rel="noopener noreferrer">Xinhua report on vanished Sugamo Prison (2026-05-04, zh) ↗</a>',
@@ -259,7 +259,7 @@ def page_html(lang):
 </head>
 <body>
 <a class="stay-skip" href="#hub-main">{'跳到正文' if is_zh else 'Skip to content'}</a>
-{header_html(lang, None, 'places')}
+{header_html(lang, None, 'places').replace('href="/en/places.html" lang="en"', 'href="/en/vanished.html" lang="en"').replace('href="/stays.html" lang="zh-CN"', 'href="/vanished.html" lang="zh-CN"')}
 <main id="hub-main" class="hub vanished">
 <nav class="place-crumbs" aria-label="{"面包屑" if is_zh else "Breadcrumb"}"><a href="{"/" if is_zh else "/en/"}">{"首页" if is_zh else "Prison Planet"}</a> / <span aria-current="page">{esc(crumb2)}</span></nav>
 <h1>{esc(h1)}</h1>

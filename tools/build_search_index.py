@@ -96,14 +96,7 @@ def classify(museum, en):
     return sorted(set(purposes), key=order.index)
 
 
-def trust_status(museum, en):
-    # Mirrors the three-state editorial standard in atlas-ui.js.
-    closed = {62, 268, 174, 295, 178, 203, 404, 414, 434}
-    if museum['id'] in closed:
-        return 'closed'
-    if museum.get('verifiedAt') or (en or {}).get('visitChecked'):
-        return 'verified'
-    return 'unconfirmed'
+from place_registry import trust_status
 
 
 def main():

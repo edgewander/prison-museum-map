@@ -131,10 +131,15 @@ TYPE_GUIDES = {
     'hotel': ['prison-hotels', 'former-prisons-reimagined', 'prison-experiences'],
     'museum': ['prison-museums', 'former-prisons-you-can-visit', 'prison-tourism-guide'],
     'site': ['former-prisons-you-can-visit', 'prison-tourism-guide', 'prison-architecture'],
+    'experience': ['prison-experiences', 'prison-tourism-guide'],
+    'pub': ['prison-experiences'],
+    'restaurant': ['prison-experiences'],
 }
 
-TYPE_ZH = {'hotel': '监狱住宿', 'museum': '监狱博物馆', 'site': '监狱旧址'}
-TYPE_EN = {'hotel': 'Prison hotel & stay', 'museum': 'Prison museum', 'site': 'Former prison site'}
+TYPE_ZH = {'hotel': '监狱住宿', 'museum': '监狱博物馆', 'site': '监狱旧址',
+           'experience': '现役监狱公众活动', 'pub': '旧警察拘留所改造酒馆', 'restaurant': '现役监狱内部餐厅'}
+TYPE_EN = {'hotel': 'Prison hotel & stay', 'museum': 'Prison museum', 'site': 'Former prison site',
+           'experience': 'Public event at an active prison', 'pub': 'Pub in a former police lock-up', 'restaurant': 'Restaurant inside an active prison'}
 
 MUSEUM_RE = re.compile(
     r'博物馆|纪念馆|陈列馆|展览馆|博物院|纪念园|纪念公园|历史馆|展示馆|陈列室|'
@@ -153,6 +158,13 @@ def slugify(text):
 
 
 def place_type(museum, en):
+    # These are genuine dining venues, not generic former-prison sites.
+    if museum['id'] == 253:
+        return 'experience'
+    if museum['id'] == 313:
+        return 'pub'
+    if museum['id'] == 334:
+        return 'restaurant'
     if museum.get('category') == 'hotel':
         return 'hotel'
     hay = f"{museum['name']} {en['name']}"
@@ -163,6 +175,15 @@ def place_type(museum, en):
 
 def trust_status(museum, en):
     from build_stay_pages import CLOSED_IDS
+    from v17_place import rec_for
+    rec = rec_for(museum['id'])
+    level = {'open': 'verified', 'reservation': 'verified', 'specific-days': 'verified',
+             'closed': 'closed', 'demolished': 'closed'}.get(rec.get('status') or '')
+    # A demolished building can still have a verified publicly visible gate or marker.
+    if rec.get('status') == 'demolished' and museum['id'] in {55, 311, 317, 341}:
+        return 'verified'
+    if level:
+        return level
     if museum['id'] in CLOSED_IDS:
         return 'closed'
     if museum.get('verifiedAt') or (en or {}).get('visitChecked'):
@@ -207,11 +228,7 @@ def build_registry(data):
         status = trust_status(m, en)
         from v17_place import rec_for
         rec = rec_for(mid)
-        level = {'open': 'verified', 'reservation': 'verified', 'specific-days': 'verified',
-                 'closed': 'closed', 'demolished': 'closed'}.get(rec.get('status') or '')
-        if level:
-            status = level
-        verified_at = ((rec.get('checked') or '') if level == 'verified' else '') or (m.get('verifiedAt') or '').strip()
+        verified_at = ((rec.get('checked') or '') if status == 'verified' else '') or (m.get('verifiedAt') or '').strip()
         zh_path = f'/stays/{slug}.html' if stay_slug else f'/places/{slug}.html'
         en_path = f'/en/stays/{slug}.html' if stay_slug else f'/en/places/{slug}.html'
         entries.append({

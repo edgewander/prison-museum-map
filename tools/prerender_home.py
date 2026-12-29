@@ -144,13 +144,16 @@ def render_gallery(shared, key, limit, exclude, en, pages, info):
         pinfo = info.get(pid) or {}
         name = pinfo.get('en' if en else 'zh') or item.get('name')
         country = pinfo.get('country_en' if en else 'country_zh') or item.get('country')
-        hint = pinfo.get('type_en') if en else (item.get('hint') or '')
+        hint = (pinfo.get('type_en') if en else pinfo.get('type_zh')) or (item.get('hint') or '')
         path = pages.get(pid)
         href = ('/en' + path if en and path else path) if path else ((('/en/atlas.html?museum=' if en else '/atlas.html?museum=') + pid))
         span = country + (' · ' + hint if hint else '')
-        out.append(f'<a class="photo-card" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}" data-tags="{esc(" ".join(tags))}" data-shared-sections="{esc(",".join(tags))}">'
-                   f'<img src="{thumb_src(item["image"], item.get("placeId"))}" alt="{esc(name)}"{img_dims(item.get("image"), item.get("placeId"))} loading="lazy" decoding="async">'
-                   f'<strong>{esc(name)}</strong><span>{esc(span)}</span></a>')
+        image = item.get('image') or ''
+        photo = (f'<img src="{thumb_src(image, item.get("placeId"))}" alt="{esc(name)}"{img_dims(image, item.get("placeId"))} loading="lazy" decoding="async">'
+                 if image else '')
+        card_class = 'photo-card' if image else 'photo-card text-only-card'
+        out.append(f'<a class="{card_class}" href="{esc(href)}" data-place-id="{esc(pid)}" data-shared-id="{esc(pid)}" data-tags="{esc(" ".join(tags))}" data-shared-sections="{esc(",".join(tags))}">'
+                   f'{photo}<strong>{esc(name)}</strong><span>{esc(span)}</span></a>')
     return ''.join(out)
 
 

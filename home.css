@@ -369,7 +369,7 @@ body.planet-v2{--paper:#fffaf2;--ink:#153b4c;--green:#07546a;--accent:#b94a19;--
 .planet-v2 .photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .planet-v2 .photo-card{display:block;min-width:0;border:1px solid var(--rule);background:var(--white);padding:8px;transition:border-color .2s,transform .2s}
 .planet-v2 .photo-card:hover{border-color:var(--accent);transform:translateY(-2px)}
-.planet-v2 .photo-card img{width:100%;aspect-ratio:1.3;object-fit:cover;border-radius:2px}
+.planet-v2 .photo-card img{width:100%;aspect-ratio:1.3;object-fit:cover;border-radius:2px}.planet-v2 .photo-card.text-only-card{min-height:150px;display:flex;flex-direction:column;justify-content:center;padding:18px}.planet-v2 .photo-card.text-only-card strong{margin-top:0}
 .planet-v2 .photo-card strong{display:block;font-size:13px;line-height:1.45;font-weight:650;color:var(--green);margin-top:8px}
 .planet-v2 .photo-card span:not(.shared-tag){display:block;font-size:11px;line-height:1.5;color:var(--muted);margin-top:3px}
 .planet-v2 .photo-card .shared-tags{margin-top:6px}

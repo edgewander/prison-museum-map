@@ -697,7 +697,7 @@ def main():
     mapping = {str(e['id']): e['zh_path'] for e in entries}
     info = {str(e['id']): {
         'zh': e['name_zh'], 'en': e['name_en'], 'country_zh': e['country_zh'], 'country_en': e['country_en'],
-        'type_zh': e['type_zh'], 'type_en': e['type_en'],
+        'type_zh': e['type_zh'], 'type_en': e['type_en'], 'status': e['status'],
     } for e in entries}
     js = ('/* 地点静态页面映射（id → 中文站路径；英文站加 /en 前缀）与中英文名称。由 tools/build_places.py 生成，请勿手改。 */\n'
           'window.PLACE_PAGES = ' + json.dumps(mapping, ensure_ascii=False, indent=0) + ';\n'

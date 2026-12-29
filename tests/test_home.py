@@ -28,7 +28,7 @@ EDITIONS = {
         'lang': 'en',
         'headline': 'Prisons, can be this fun.',
         'labels': ['The Other Side of Prison', 'The Evolution of Prison Architecture', 'Through Prisons, Discover the World',
-                   'Museums & cultural spaces', 'Staying in prison', 'Eating in prison', 'Vanished prisons',
+                   'Museums & cultural spaces', 'Staying in prison', 'Eat in a prison', 'Vanished prisons',
                    'World prison museums map',
                    'Prison creative goods & souvenirs'],
         'switch': '/',
@@ -157,6 +157,9 @@ with sync_playwright() as pw:
             assert section_ids.index('merch') == 8, 'creative goods must be the final section'
             assert page.locator('#essays').count() == 0, 'the Other/Essays band must be gone'
             assert page.locator('#routes .side-more').count() == 1
+            routes_more = '更多 ↗' if spec['lang'] == 'zh-CN' else 'More ↗'
+            assert page.locator('#routes .section-head a.more-link').inner_text().strip() == routes_more, 'routes entry must use the concise More label'
+            assert page.locator('#routes .section-head a.more-link').get_attribute('href') == ('/routes.html' if spec['lang'] == 'zh-CN' else '/en/routes.html')
             assert '游记' not in page.locator('main .section-head h2').all_inner_texts(), 'a second Stories section is back'
             assert 'reimagined' not in section_ids and page.locator('#reimagined').count() == 0
             expected_map = '世界监狱博物馆地图' if spec['lang'] == 'zh-CN' else 'World prison museums map'
@@ -429,6 +432,12 @@ with sync_playwright() as pw:
             assert page.locator('#stay .filter-chip').count() == 4
             assert page.locator('#eat .filter-chip').count() == 3
             assert page.locator('#eat .photo-card').count() == 6
+            eat_ids = set(page.locator('#eat .photo-card').evaluate_all('(els)=>els.map(e=>e.dataset.placeId)'))
+            assert eat_ids == {'55', '296', '310', '313', '334', '339'}, ('dining gallery IDs', eat_ids)
+            assert page.locator('#eat .photo-card.text-only-card img').count() == 0, 'text-only venues must not render empty images'
+            assert page.locator('#eat .photo-card:not(.text-only-card) img').count() == 4
+            # Dining cards are curated homepage highlights; category controls are intentionally hidden here.
+            assert page.locator('#eat .filter-bar').is_hidden()
             assert page.locator('#museums .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
             page.locator('#museums .filter-chip[data-filter="art-space"]').click()
             assert page.locator('#museums .filter-chip[data-filter="art-space"]').get_attribute('aria-pressed') == 'true'
@@ -436,8 +445,16 @@ with sync_playwright() as pw:
             mus_art = page.locator('#museums .photo-card')
             assert mus_art.count() == 2, ('art-space filter', mus_art.count())
             assert set(mus_art.evaluate_all('(els)=>els.map(e=>e.dataset.placeId)')) == {'201', '207'}
-            assert page.locator('#museums .gallery-expand').count() == 0, 'no expand button while filtered'
+            assert page.locator('#museums .gallery-expand').count() == 0, 'no expand button when filtered results fit the display limit'
             assert '2' in page.locator('[data-filter-count="museums"]').inner_text()
+            page.locator('#museums .filter-chip[data-filter="prison-museum"]').click()
+            assert page.locator('#museums .photo-card').count() == 12
+            assert '13' in page.locator('[data-filter-count="museums"]').inner_text(), 'filter count should include hidden matching cards'
+            assert page.locator('#museums .gallery-expand').count() == 1, 'filtered results above the limit need a More control'
+            page.locator('#museums .gallery-expand').click()
+            assert page.locator('#museums .photo-card').count() == 13, 'More should reveal every matching museum'
+            page.locator('#museums .gallery-expand').click()
+            assert page.locator('#museums .photo-card').count() == 12, 'Less should collapse the filtered gallery'
             page.locator('#museums .filter-chip[data-filter="all"]').click()
             assert page.locator('#museums .photo-card').count() == 12
             assert page.locator('#museums .filter-chip[data-filter="all"]').get_attribute('aria-pressed') == 'true'
