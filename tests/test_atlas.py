@@ -290,12 +290,12 @@ with sync_playwright() as pw:
   assert page.locator('.visit-facts a[href^="https://"]').count()==14
   assert '¥3,500' in page.locator('#japan').inner_text()
   assert '£38' in page.locator('#london').inner_text()
-  assert '23 December 2026' in page.locator('.itinerary-intro').inner_text()
+  assert page.locator('.itinerary-intro h1').inner_text() == 'Through Prisons, Discover the World'
+  assert page.locator('.itinerary-intro > *').count() == 1
+  assert page.locator('.notebook-index').count() == 0
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English routes overflow'
   assert set(ids_on_page()) <= set(valid_ids)
   assert len(ids_on_page())>=20
-  for link in page.locator('.notebook-index a').all():
-   assert page.locator(link.get_attribute('href')).count()==1
   if width in [1440,390]: page.screenshot(path=str(out/f'en-routes-{width}.png'),full_page=True)
   page.locator('#malaysia a[href="/en/atlas.html?museum=55"]').click()
   page.wait_for_url('**/en/atlas.html?museum=55',timeout=12000)
