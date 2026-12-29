@@ -1666,7 +1666,7 @@ window.PRISON_SHARED = {
   ],
   "339": [
    "prison-museum",
-   "prison-restaurant"
+   "heritage-eatery"
   ],
   "340": [
    "prison-museum"
