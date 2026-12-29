@@ -366,8 +366,13 @@ def place_html(e, lang, entries, manifest, hub_slugs, city_by_id):
                          if is_zh else
                          f'Photo: <a href="{esc(credit_url)}" target="_blank" rel="noopener noreferrer">{esc(credit_text)} ↗</a>')
             credit_html = f'<figcaption class="photo-credit" style="font-size:12px;color:#6b7a72;margin-top:6px">{label}</figcaption>'
+        responsive = ''
+        small = ROOT / f"assets/responsive/place-{e['id']}-780.webp"
+        if small.is_file():
+            responsive = (f' srcset="/{small.relative_to(ROOT).as_posix()} 780w, {hero} {w}w" '
+                          'sizes="(max-width: 700px) 96vw, 1200px"')
         photo_html = (f'<figure class="stay-photo"><img src="{hero}" alt="{esc(alt)}" width="{w}" height="{h}" '
-                      f'loading="eager" decoding="async" fetchpriority="high">{credit_html}</figure>')
+                      f'loading="eager" decoding="async" fetchpriority="high"{responsive}>{credit_html}</figure>')
 
     # related
     rel_kind, rel = related_entries(e, entries)

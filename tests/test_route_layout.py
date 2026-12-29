@@ -117,6 +117,18 @@ try:
                                 assert sec['dayWidths'] and max(sec['dayWidths']) < sec['w'] * 0.55, (path, width, sec['dayWidths'])
                     page.close()
                     print(f'{width:4} {path:38} PASS')
+        for lang in ('', '/en'):
+            for route in ('/routes/australia-15-days/', '/routes/russia-prison-travel/',
+                          '/places/fort-smith-national-historic-site.html'):
+                page = browser.new_page(viewport={'width': 390, 'height': 844}, device_scale_factor=2)
+                page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+                page.goto(base + lang + route)
+                images = page.locator('img[srcset*="/assets/responsive/"]')
+                assert images.count(), (lang, route)
+                images.evaluate_all("imgs => Promise.all(imgs.map(i => {i.loading='eager';return i.decode()}))")
+                assert images.evaluate_all("imgs => imgs.every(i => i.currentSrc.includes('/assets/responsive/'))"), (lang, route)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (lang, route)
+                page.close()
         browser.close()
 finally:
     server.shutdown()
