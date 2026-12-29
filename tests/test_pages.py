@@ -327,4 +327,20 @@ with site() as base, sync_playwright() as pw:
             ctx.close()
     br.close()
 print('PASS six bilingual topic pages at 1440 / 390 / 320; no overflow, broken images or JS errors')
+# 8) Curated food experiences must not display generic unverified placeholders.
+CURATED_PLACE_PAGES = {
+    'places/ingalera.html': ('预约开放', 'Via Cristina Belgioioso 120, 20157 Milano', '周二至周六供应午餐和晚餐'),
+    'en/places/ingalera.html': ('Booking required', 'Via Cristina Belgioioso 120, 20157 Milan', 'Lunch and dinner, Tuesday to Saturday'),
+    'places/the-bridewell-pub.html': ('正常开放', '1 Campbell Square, Liverpool L1 5FB', '不接受订位'),
+    'en/places/the-bridewell-pub.html': ('Open to visitors', '1 Campbell Square, Liverpool L1 5FB', 'Walk-ins only'),
+}
+for page, expected in CURATED_PLACE_PAGES.items():
+    h = read(page)
+    for value in expected:
+        assert value in h, (page, 'missing verified visitor detail', value)
+    assert '具体可参观区域与体验项目：待核实' not in h, page
+    assert '建置年代、建筑沿革与人物故事：待核实' not in h, page
+    assert 'What can be seen or experienced on site: to be confirmed' not in h, page
+    assert 'Founding date, architectural history and people: to be confirmed' not in h, page
+print('PASS curated InGalera and Bridewell pages: no generic placeholders; visitor details present')
 print('PAGES ALL PASSED')
