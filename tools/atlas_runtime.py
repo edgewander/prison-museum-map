@@ -1,6 +1,6 @@
 """Read the runtime datasets embedded in atlas.html without duplicating them.
 
-The atlas keeps its catalogue and essays inline. Build scripts open it in headless
+The catalogue is inline. Article bodies load on demand. Build scripts open it in headless
 Chrome, read the live values, and close the page again, so atlas.html stays the
 single source of truth.
 """
