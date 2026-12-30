@@ -383,7 +383,40 @@ def test_worker_orphan_cleanup(tmp):
     print('PASS worker prunes only unreferenced cms-*.jpg uploads; data and failed-request refs are kept')
 
 
+def test_place_schema_types():
+    from build_places import schema_graph
+    from place_registry import TYPE_ZH, TYPE_EN, build_registry
+    # Exercise every supported classification, using the real special-case IDs.
+    cases = [(1, 'museum', 'Museum'), (2, 'site', 'TouristAttraction'),
+             (3, 'hotel', 'Hotel'), (253, 'experience', 'TouristAttraction'),
+             (313, 'pub', 'TouristAttraction'), (334, 'restaurant', 'TouristAttraction')]
+    assert {kind for _, kind, _ in cases} == set(TYPE_ZH) == set(TYPE_EN)
+    import copy
+    data = {'museums': [], 'en': {}}
+    for mid, kind, expected in cases:
+        m = copy.deepcopy(DATA['museums'][0])
+        en = copy.deepcopy(DATA['en']['1'])
+        m.update(id=mid, name='测试场所')
+        en['name'] = 'Test Prison Site'
+        if kind == 'museum':
+            m['name'] = '测试监狱博物馆'
+            en['name'] = 'Test Prison Museum'
+        elif kind == 'hotel':
+            m['category'] = 'hotel'
+        data['museums'].append(m)
+        data['en'][str(mid)] = en
+    entries, _ = build_registry(data)
+    for entry, (_, kind, expected) in zip(entries, cases):
+        assert entry['type'] == kind, entry
+        for lang in ('zh', 'en'):
+            graph = schema_graph(entry, lang, {}, set())['@graph']
+            place = next(n for n in graph if n['@id'].endswith('#place'))
+            assert place['@type'] == expected, (entry['id'], lang, place)
+    print('PASS all six place classifications generate bilingual schema')
+
+
 def main():
+    test_place_schema_types()
     with tempfile.TemporaryDirectory() as tmp:
         for fn in (test_roundtrip_and_idempotency, test_update_fields_and_categories, test_update_validation,
                    test_date_normalization_and_upload_ref, test_create_move_and_restore, test_stay_guards,
