@@ -1,0 +1,15 @@
+CMS_ERROR: 构建步骤 tools/build_places.py 失败：
+
+Traceback (most recent call last):
+  File "/home/runner/work/prison-museum-map/prison-museum-map/tools/build_places.py", line 715, in <module>
+    main()
+  File "/home/runner/work/prison-museum-map/prison-museum-map/tools/build_places.py", line 688, in main
+    out.write_text(place_html(e, lang, entries, manifest, hub_slugs, city_by_id), encoding='utf-8', newline='\n')
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/prison-museum-map/prison-museum-map/tools/build_places.py", line 421, in place_html
+    graph = schema_graph(e, lang, manifest, hub_slugs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/prison-museum-map/prison-museum-map/tools/build_places.py", line 180, in schema_graph
+    schema_type = {'museum': 'Museum', 'site': 'TouristAttraction', 'hotel': 'Hotel'}[e['type']]
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'experience'
