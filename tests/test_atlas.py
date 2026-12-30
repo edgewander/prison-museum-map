@@ -313,17 +313,18 @@ with sync_playwright() as pw:
   page.wait_for_url('**/en/routes.html#malaysia')
   page.wait_for_function("document.querySelectorAll('.itinerary').length===17", timeout=15000)
   assert page.locator('.itinerary').evaluate_all("(els)=>els.map(el=>el.id)")==[
-   'spain-regional','netherlands-9','canada-10','germany-15','italy-15','usa-ten','russia-seven',
-   'france-15','uk-15','australia-15','london','chile','malaysia','japan','fremantle','serbia','albania']
-  assert page.locator('.visit-facts a[href^="https://"]').count()==14
-  assert '¥3,500' in page.locator('#japan').inner_text()
+   'spain-regional','netherlands-9','japan','canada-10','germany-15','italy-15','usa-ten','russia-seven',
+   'france-15','uk-15','australia-15','london','chile','malaysia','fremantle','serbia','albania']
+  assert page.locator('.visit-facts a[href^="https://"]').count()==12
+  assert page.locator('#japan h2 a').get_attribute('href') == '/en/routes/japan-prison-travel/'
+  assert page.locator('#japan a.text-link').get_attribute('href') == '/en/routes/japan-prison-travel/'
   assert '£38' in page.locator('#london').inner_text()
   assert page.locator('.itinerary-intro h1').inner_text() == 'Through Prisons, Discover the World'
   assert page.locator('.itinerary-intro > *').count() == 1
   assert page.locator('.notebook-index').count() == 0
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} English routes overflow'
   assert set(ids_on_page()) <= set(valid_ids)
-  assert len(ids_on_page())>=20
+  assert set(ids_on_page()) == {27,176,177,166,173,264,263,55,56,57,274,273,287,286,292,293,294}
   if width in [1440,390]: page.screenshot(path=str(out/f'en-routes-{width}.png'),full_page=True)
   page.locator('#malaysia a[href="/en/atlas.html?museum=55"]').click()
   page.wait_for_url('**/en/atlas.html?museum=55',timeout=12000)
