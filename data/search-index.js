@@ -8,13 +8,13 @@ window.PRISON_SEARCH = {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 456
+   "count": 458
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 269
+   "count": 271
   },
   {
    "id": "heritage",
@@ -6942,6 +6942,36 @@ window.PRISON_SEARCH = {
    "address": "Gaol Square, Armagh, Northern Ireland",
    "purpose": [
     "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 460,
+   "name": "阿纳莫萨州立监狱博物馆",
+   "en": "Anamosa State Penitentiary Museum",
+   "country": "美国",
+   "countryEn": "United States",
+   "region": "北美",
+   "regionEn": "North America",
+   "location": "406 N High St, Anamosa, IA 52205",
+   "address": "406 N High St, Anamosa, IA 52205",
+   "purpose": [
+    "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 461,
+   "name": "格罗夫监狱博物馆",
+   "en": "Grove Prison Museum",
+   "country": "英国",
+   "countryEn": "United Kingdom",
+   "region": "欧洲",
+   "regionEn": "Europe",
+   "location": "104 Grove Road, Portland, Dorset",
+   "address": "104 Grove Road, Portland, Dorset",
+   "purpose": [
+    "museum"
    ],
    "status": "verified"
   }
