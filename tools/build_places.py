@@ -177,7 +177,8 @@ def schema_graph(e, lang, manifest, hub_slugs):
     page_title = title_zh(e) if is_zh else title_en(e)
     meta = meta_desc_zh(e) if is_zh else meta_desc_en(e)
     images = ([hero] if hero else []) + [share]
-    schema_type = {'museum': 'Museum', 'site': 'TouristAttraction', 'hotel': 'Hotel'}[e['type']]
+    schema_type = {'museum': 'Museum', 'site': 'TouristAttraction', 'hotel': 'Hotel',
+                   'experience': 'TouristAttraction', 'pub': 'TouristAttraction', 'restaurant': 'TouristAttraction'}[e['type']]
     place = {
         '@type': schema_type,
         '@id': url + '#place',
