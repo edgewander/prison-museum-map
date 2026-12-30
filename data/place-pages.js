@@ -63,7 +63,6 @@ window.PLACE_PAGES = {
 "61": "/places/cellular-jail-national-memorial.html",
 "62": "/places/former-bogambara-prison.html",
 "63": "/places/rajasinha-guard-king-s-prison-cell.html",
-"64": "/places/colombo-port-maritime-museum.html",
 "65": "/places/bukhara-zindan-museum-of-legal-and-judicial-history.html",
 "66": "/places/alzhir-memorial-museum.html",
 "67": "/places/karlag-museum.html",
@@ -1008,15 +1007,6 @@ window.PLACE_INFO = {
 "country_en": "Sri Lanka",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site",
-"status": "unconfirmed"
-},
-"64": {
-"zh": "科伦坡港航海博物馆",
-"en": "Colombo Port Maritime Museum",
-"country_zh": "斯里兰卡",
-"country_en": "Sri Lanka",
-"type_zh": "监狱博物馆",
-"type_en": "Prison museum",
 "status": "unconfirmed"
 },
 "65": {
@@ -3248,7 +3238,7 @@ window.PLACE_INFO = {
 "country_zh": "英国",
 "country_en": "United Kingdom",
 "type_zh": "旧警察拘留所改造酒馆",
-"type_en": "Former police lock-up pub",
+"type_en": "Pub in a former police lock-up",
 "status": "verified"
 },
 "314": {

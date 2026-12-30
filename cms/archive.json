@@ -1,4 +1,38 @@
 {
  "hidden": [],
- "deleted": []
+ "deleted": [
+  {
+   "id": 64,
+   "at": "2026-12-30T02:33:19Z",
+   "stay": false,
+   "state": "deleted",
+   "record": {
+    "zh": {
+     "id": 64,
+     "name": "科伦坡港航海博物馆",
+     "region": "南亚",
+     "country": "斯里兰卡",
+     "lat": 6.93,
+     "lng": 79.84,
+     "address": "",
+     "ticket": "",
+     "hours": "",
+     "image": "",
+     "desc": ""
+    },
+    "en": {
+     "name": "Colombo Port Maritime Museum",
+     "location": "Colombo",
+     "desc": "A maritime museum included as a prison-history lead. The specific connection and visiting arrangements require further research.",
+     "travel": "Admission, opening hours and access have not yet been confirmed in the catalogue. Check the operator or local heritage authority before travel."
+    }
+   },
+   "enrich": null,
+   "shared": {
+    "place": null,
+    "tags": null
+   },
+   "galleries": []
+  }
+ ]
 }

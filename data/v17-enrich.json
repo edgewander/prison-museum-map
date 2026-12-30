@@ -1,2399 +1,2399 @@
 {
-  "meta": {
-    "updated": "2026-12-27",
-    "note": "V17 样板地点编辑资料。仅收录有公开资料可对照的内容；不确定处写明待核实。动态信息（票价、时间、房型、预约）以官方为准。"
+ "meta": {
+  "updated": "2026-12-27",
+  "note": "V17 样板地点编辑资料。仅收录有公开资料可对照的内容；不确定处写明待核实。动态信息（票价、时间、房型、预约）以官方为准。"
+ },
+ "status": {
+  "open": {
+   "zh": "正常开放",
+   "en": "Open to visitors",
+   "noteZh": "目前正常对公众开放，按场所开放时间前往即可。",
+   "noteEn": "Currently open to the public during regular visiting hours."
   },
-  "status": {
-    "open": {
-      "zh": "正常开放",
-      "en": "Open to visitors",
-      "noteZh": "目前正常对公众开放，按场所开放时间前往即可。",
-      "noteEn": "Currently open to the public during regular visiting hours."
-    },
-    "reservation": {
-      "zh": "需要预约",
-      "en": "Advance booking required",
-      "noteZh": "需要提前预约或预订，按预约场次前往。",
-      "noteEn": "Visitors must book ahead; entry or stays are arranged by reservation."
-    },
-    "specific-days": {
-      "zh": "特定日期开放",
-      "en": "Open on selected days",
-      "noteZh": "只在特定日期、时段或季节开放，出发前核对当季安排。",
-      "noteEn": "Open only on specific days, times or seasons — check the current schedule before travelling."
-    },
-    "exterior-only": {
-      "zh": "仅可参观外部",
-      "en": "Exterior viewing only",
-      "noteZh": "内部不开放，只能从外部观看建筑或遗迹。",
-      "noteEn": "The interior is closed; the building or remains can only be seen from outside."
-    },
-    "closed": {
-      "zh": "暂时关闭",
-      "en": "Temporarily closed",
-      "noteZh": "目前关闭、施工或暂停接待，重新开放时间待核实。",
-      "noteEn": "Closed, under works or not receiving visitors at present; reopening date to be confirmed."
-    },
-    "demolished": {
-      "zh": "已拆除 · 遗迹或纪念标志尚存",
-      "en": "Demolished — traces or memorial remain",
-      "noteZh": "原建筑已拆除，现场仅存部分遗迹、构件或纪念标志。",
-      "noteEn": "The prison building has been demolished; only fragments, traces or a memorial remain on site."
-    },
-    "unverified": {
-      "zh": "现状待核实",
-      "en": "Current status to be confirmed",
-      "noteZh": "目录资料尚未独立复核，是否开放、如何参观需出行前确认。",
-      "noteEn": "This record has not been independently rechecked; confirm whether and how it can be visited before travelling."
-    }
+  "reservation": {
+   "zh": "需要预约",
+   "en": "Advance booking required",
+   "noteZh": "需要提前预约或预订，按预约场次前往。",
+   "noteEn": "Visitors must book ahead; entry or stays are arranged by reservation."
   },
-  "places": {
-    "233": {
-      "status": "open",
-      "checked": "2026-12-26",
-      "source": "https://www.easternstate.org/",
-      "sourceLabel": {
-        "zh": "东州监狱官网",
-        "en": "Eastern State Penitentiary official site"
-      },
-      "see": {
-        "zh": [
-          "沿 Cellblock 1–15 的放射状走廊走进单人牢房：拱形天花、天窗与厚重的囚室门保留了 19 世纪的原貌。",
-          "Al Capone 住过的牢房按 1929 年前后的样子布置；“Prisons Today”展览讨论美国大规模监禁的现状。",
-          "春秋两季常设艺术装置，万圣节期间有夜场“Terror Behind the Walls”，日期与场次以官网为准。"
-        ],
-        "en": [
-          "Walk the radial corridors of Cellblocks 1–15 into individual cells: vaulted ceilings, skylights and heavy cell doors survive from the 19th century.",
-          "Al Capone’s cell is displayed as it was around 1929, while the “Prisons Today” exhibit examines mass incarceration in the United States.",
-          "Site-specific art installations run in spring and autumn, and the Halloween-season “Terror Behind the Walls” night event is ticketed separately — check dates on the official site."
-        ]
-      },
-      "history": {
-        "zh": [
-          "1829 年启用，由建筑师 John Haviland 设计。中央瞭望厅向四周放射的布局，加上“单独监禁、静默反省”的宾夕法尼亚体系，让它成为现代监狱建筑的样板，影响了世界各地。",
-          "1913 年结束严格单独监禁，之后改为普通监区；1971 年关闭，1994 年作为博物馆向公众开放。"
-        ],
-        "en": [
-          "Opened in 1829 to a design by John Haviland. Its radial plan — a central hub watching over wings of single cells — and the “Pennsylvania system” of separate confinement made it a model for prison architecture worldwide.",
-          "Strict solitary confinement ended in 1913 and the prison later operated as a conventional institution. It closed in 1971 and reopened as a museum in 1994."
-        ]
-      },
-      "transport": {
-        "zh": "位于费城 Fairmount 区 2027 Fairmount Avenue。可乘地铁 Broad Street Line 至 Fairmount 站后向西步行约 10 分钟，或乘 43/48 路公交；具体线路以 SEPTA 与地图导航为准。",
-        "en": "2027 Fairmount Avenue in Philadelphia’s Fairmount neighbourhood. Take the Broad Street Line to Fairmount station and walk west about 10 minutes, or bus routes 43/48; check SEPTA and a map for current routes."
-      },
-      "booking": {
-        "zh": "官网提供在线购票与当日开放安排；旺季与夜场活动建议提前购票，票价与场次以官网为准。",
-        "en": "Tickets and daily hours are posted on the official site; book ahead for peak dates and evening events. Prices and times follow the official site."
-      },
-      "essays": [
-        "american-prison-architecture"
-      ]
-    },
-    "4": {
-      "status": "open",
-      "checked": "2026-12-26",
-      "source": "",
-      "sourceLabel": {
-        "zh": "",
-        "en": ""
-      },
-      "see": {
-        "zh": [
-          "原监狱建筑群保存完整：牢房、暗牢、检身室、刑讯室、医务室与绞刑场都能沿参观路线步行看到。",
-          "旧址内设史料陈列，介绍俄日殖民时期的监狱制度与被关押者；另有原监狱工场等附属建筑。"
-        ],
-        "en": [
-          "The prison complex survives largely intact: cells, dark punishment cells, search rooms, interrogation rooms, infirmary and execution ground can all be walked on the visitor route.",
-          "Exhibits inside document the prison system under Russian and Japanese colonial rule and the people held here; workshops and service buildings also remain."
-        ]
-      },
-      "history": {
-        "zh": [
-          "1902 年沙俄在旅顺始建监狱，1907 年日本扩建为“旅顺刑务所”，关押中国、朝鲜、俄罗斯等地的抗日志士与普通囚犯。",
-          "1945 年后旧址由苏军接管，后辟为陈列馆；1988 年列为全国重点文物保护单位，是研究近代东北殖民监狱的重要实物。"
-        ],
-        "en": [
-          "Russia began the prison at Lüshun in 1902; from 1907 Japan expanded it as the Lüshun Penitentiary, holding Chinese, Korean and Russian resisters alongside ordinary prisoners.",
-          "After 1945 the site passed to Soviet control and was later opened as a museum. It is listed as a Major Historical and Cultural Site Protected at the National Level (1988) and is a key physical record of colonial prisons in northeast China."
-        ]
-      },
-      "transport": {
-        "zh": "位于大连市旅顺口区向阳街 139 号。从大连市区可乘旅顺方向公交或自驾前往旅顺老城区，馆前道路较窄；具体线路以地图导航为准。",
-        "en": "139 Xiangyang Street, Lüshunkou District, Dalian. Buses towards Lüshun or a car from central Dalian reach the old town; streets near the museum are narrow. Check a map for current routes."
-      },
-      "booking": {
-        "zh": "免费开放；开放时间、闭馆日与团体预约方式以馆方最新公告为准。",
-        "en": "Free admission. Opening hours, closing days and group bookings follow the museum’s current notices."
-      }
-    },
-    "263": {
-      "status": "specific-days",
-      "checked": "2026-12-23",
-      "source": "https://parquecultural.cl/",
-      "sourceLabel": {
-        "zh": "公园官网节目与开放时间",
-        "en": "Park programme & hours"
-      },
-      "see": {
-        "zh": [
-          "原监狱的岗楼（torreón）与院落仍在，院内改作展览厅、剧场、排练房与工作坊。",
-          "常设与巡回当代艺术展、音乐会、舞蹈和戏剧演出不断；部分活动免费，部分需购票。",
-          "公园位于山丘上，从平台可以俯瞰瓦尔帕莱索港与城市，本身也是市民的公共空间。"
-        ],
-        "en": [
-          "The old prison watchtower (torreón) and yards remain, now housing exhibition rooms, a theatre, rehearsal rooms and workshops.",
-          "Contemporary art shows, concerts, dance and theatre run year-round; some events are free and others ticketed.",
-          "The park sits on a hill above the port, with views over Valparaíso — it also works as an ordinary public space for the city."
-        ]
-      },
-      "history": {
-        "zh": [
-          "1807–1810 年西班牙殖民政府在此建火药库；1840 年代改为瓦尔帕莱索公共监狱，是智利国家历史纪念建筑。",
-          "1973–1990 年皮诺切特军政府时期关押政治犯，是智利人权迫害的见证地。",
-          "2000 年代启动改造，2012 年以文化公园重新开放；2019 年被定为“国家记忆遗址”。"
-        ],
-        "en": [
-          "A Spanish colonial powder magazine stood here from 1807–1810; from the 1840s the site became Valparaíso’s public prison and is a listed national monument.",
-          "Under Pinochet’s dictatorship (1973–1990) it held political prisoners and is a witness site of state violence.",
-          "Redevelopment began in the 2000s and the cultural park opened in 2012; in 2019 it was designated a National Site of Memory."
-        ]
-      },
-      "transport": {
-        "zh": "位于瓦尔帕莱索 Cerro Cárcel，入口在 Calle Cumming 590 / Calle Cárcel 471。从市中心可乘缆车或出租车上山，步行需爬坡；具体以地图为准。",
-        "en": "On Cerro Cárcel, Valparaíso, with entrances at Calle Cumming 590 and Calle Cárcel 471. Take the lift or a taxi up from the centre; walking involves steep climbs. Check a map for the best route."
-      },
-      "booking": {
-        "zh": "公园免费进入，周二至周日 10:00–20:00（官网资料）；展厅开放时间与演出安排另见官网，部分演出需购票或预约。",
-        "en": "General park entry is free, Tuesday to Sunday 10:00–20:00 (official site); gallery hours and performance schedule differ, and some events need tickets or reservations."
-      },
-      "essays": [
-        "chile-memory-museum"
-      ]
-    },
-    "45": {
-      "status": "unverified",
-      "checked": "2026-12-26",
-      "source": "",
-      "sourceLabel": {
-        "zh": "",
-        "en": ""
-      },
-      "see": {
-        "zh": [
-          "由清迈女子惩教所培训项目提供的泰式按摩与足底按摩（以长期公开资料为准）。",
-          "门店位于清迈古城东北角，附近是护城河与塔佩门一带；项目时长与价格以现场为准。"
-        ],
-        "en": [
-          "Thai and foot massages given as part of a training programme linked to Chiang Mai Women’s Correctional Institution, as long reported.",
-          "The shop sits at the north-east corner of the old city near the moat and Tha Phae Gate; session lengths and prices are set on site."
-        ]
-      },
-      "history": {
-        "zh": [
-          "2008 年在王室“激励计划”支持下启动，作为女性在押人员的职业技能培训项目，并获得泰国公共卫生部认证。",
-          "项目长期受到旅行者关注；近年是否更名、搬迁或调整，公开资料尚不明确。"
-        ],
-        "en": [
-          "Launched in 2008 with royal patronage as a vocational training scheme for women in custody, and certified by Thailand’s Ministry of Public Health.",
-          "It has long drawn visitors, but recent renames, moves or changes to the programme are not clear from public sources."
-        ]
-      },
-      "transport": {
-        "zh": "地址：100 Rachawithi Road, Si Phum, Mueang Chiang Mai；在清迈古城东北角，从塔佩门步行约 15 分钟或乘双条车前往。",
-        "en": "100 Rachawithi Road, Si Phum, Mueang Chiang Mai — at the old city’s north-east corner, about 15 minutes on foot from Tha Phae Gate or a short songthaew ride."
-      },
-      "booking": {
-        "zh": "早期资料显示不接受预约、需现场排队；目前是否仍照常营业、是否改为预约制，出行前请先核实。",
-        "en": "Earlier sources say walk-in only, with a queue. Whether the programme still runs and whether booking is now required should be confirmed before you go."
-      },
-      "essays": [
-        "southeast-asia-prison-trip"
-      ]
-    },
-    "253": {
-      "status": "specific-days",
-      "checked": "2026-12-26",
-      "source": "https://www.angolarodeo.com/",
-      "sourceLabel": {
-        "zh": "Angola Rodeo 官方票务页",
-        "en": "Angola Rodeo official site"
-      },
-      "see": {
-        "zh": [
-          "比赛日可进入安哥拉监狱内的竞技场，观看囚犯骑野马、骑蛮牛、战车赛等节目。",
-          "场外设有囚犯手工艺品与绘画作品的售卖和拍卖区域，是活动的重要部分。",
-          "入场需按官方规定安检，随身物品有限制，以票务页面说明为准。"
-        ],
-        "en": [
-          "On event days visitors enter the rodeo arena inside Angola prison for bronc riding, bull riding and chariot races.",
-          "An outside area sells and auctions inmate crafts and artwork — a major part of the event.",
-          "Security rules and restrictions on bags follow the official ticket page."
-        ]
-      },
-      "history": {
-        "zh": [
-          "安哥拉监狱（路易斯安那州立监狱）位于密西西比河畔的旧种植园，是美国规模最大的最高戒备监狱之一。",
-          "监狱牛仔竞技创办于 1965 年，是少数对公众开放的在押监狱活动；收入用于囚犯福利、教育等项目（以官方说明为准）。"
-        ],
-        "en": [
-          "Angola — the Louisiana State Penitentiary — occupies a former plantation beside the Mississippi and is one of the largest maximum-security prisons in the United States.",
-          "The rodeo began in 1965 and is one of very few prison events open to the public; proceeds support inmate welfare and education programmes, according to the operator."
-        ]
-      },
-      "transport": {
-        "zh": "位于路易斯安那州安哥拉（Angola, LA），需自驾前往，从巴吞鲁日约 1 小时车程；具体路线以官方票务页与导航为准。",
-        "en": "Angola, Louisiana — reached by car, roughly an hour from Baton Rouge. Follow the official ticket page and a map for the route."
-      },
-      "booking": {
-        "zh": "每人 20 美元，通过电话或官网购票，无退换（原资料）；场次、日期与票务规则以官网公布为准。",
-        "en": "USD 20 per person, sold by phone or the official site, non-refundable (earlier record). Dates and ticketing rules follow the official site."
-      },
-      "essays": [
-        "angola-prison-rodeo"
-      ]
-    },
-    "219": {
-      "status": "open",
-      "checked": "2026-12-26",
-      "source": "https://www.libertyhotel.com/",
-      "sourceLabel": {
-        "zh": "自由酒店官网",
-        "en": "The Liberty Hotel official site"
-      },
-      "see": {
-        "zh": [
-          "原监狱的中央圆形大厅（现已是大堂）、花岗岩外墙与瞭望塔都保留下来，走廊里仍能看到原牢房铁栅与拱窗。",
-          "餐厅与酒吧以铁栅装饰，对非住客开放；部分客房由原牢房改造。"
-        ],
-        "en": [
-          "The jail’s great central rotunda (now the lobby), granite façade and watchtower survive, and cell bars and arched windows remain visible along the corridors.",
-          "The restaurant and bar use the old bars as decor and serve non-guests; some guest rooms occupy former cells."
-        ]
-      },
-      "history": {
-        "zh": [
-          "1851 年查尔斯街监狱启用，由建筑师 Gridley J. F. Bryant 设计，以花岗岩十字形平面著称。",
-          "1990 年监狱关闭，2007 年改建为自由酒店；民权活动家马尔科姆·X 于 1946 年曾被关押于此。"
-        ],
-        "en": [
-          "Charles Street Jail opened in 1851 to a design by Gridley J. F. Bryant, notable for its granite cross-shaped plan.",
-          "It closed in 1990 and reopened as The Liberty Hotel in 2007. Civil-rights leader Malcolm X was held here in 1946."
-        ]
-      },
-      "transport": {
-        "zh": "215 Charles Street, Boston；紧邻地铁红线 Charles/MGH 站，出站即到。",
-        "en": "215 Charles Street, Boston, next door to the Red Line’s Charles/MGH station."
-      },
-      "booking": {
-        "zh": "可在酒店官网预订客房；历史导览与参观安排以酒店前台为准，非住客可使用餐厅与酒吧。",
-        "en": "Book rooms on the hotel’s official site; tours of the historic spaces depend on the front desk. Non-guests can use the restaurant and bar."
-      },
-      "stay": {
-        "rooms": {
-          "zh": "客房位于原监狱建筑内，部分房间由原牢房改造，保留了拱窗与铁栏；具体房型与是否原牢房以官网预订页为准。",
-          "en": "Rooms occupy the former jail building, some converted from original cells with arched windows and bars; check each room type on the booking page."
-        },
-        "preserved": {
-          "zh": "中央圆形大厅、瞭望塔、花岗岩外墙，以及部分牢房墙与铁栅。",
-          "en": "The central rotunda, watchtower and granite façade, plus sections of cell walls and bars."
-        },
-        "nonGuest": {
-          "zh": "餐厅与酒吧对非住客开放；历史导览是否对非住客开放，请向酒店确认。",
-          "en": "The restaurant and bar are open to non-guests; ask the hotel whether historic tours are open to non-guests."
-        },
-        "bookingUrl": "https://www.libertyhotel.com/",
-        "bookingLabel": {
-          "zh": "自由酒店官网预订",
-          "en": "Book on the Liberty Hotel site"
-        }
-      },
-      "essays": [
-        "american-prison-architecture"
-      ]
-    },
-    "173": {
-      "status": "open",
-      "checked": "2026-12-26",
-      "source": "https://www.malmaison.com/",
-      "sourceLabel": {
-        "zh": "Malmaison 官网",
-        "en": "Malmaison official site"
-      },
-      "see": {
-        "zh": [
-          "酒店位于牛津城堡 A 翼，部分客房由原牢房改造，保留牢房门、铁栅窗与石墙；另有非牢房房型。",
-          "酒店设餐厅与酒吧。",
-          "旁边的牛津城堡与监狱（Oxford Castle & Prison）可另行购票参观，包括地下室原始牢房与城堡土丘。"
-        ],
-        "en": [
-          "The hotel occupies the A Wing of Oxford Castle: some rooms are converted prison cells retaining cell doors, barred windows and stone walls, alongside non-cell rooms.",
-          "The hotel has a restaurant and bar.",
-          "Next door, Oxford Castle & Prison is a separately ticketed attraction covering the original basement cells and castle mound."
-        ]
-      },
-      "history": {
-        "zh": [
-          "牛津城堡始建于 1071 年；1785 年起城堡的一部分改作郡监狱（Oxford Prison），并陆续扩建。",
-          "1996 年监狱关闭；2006 年 Malmaison Oxford 酒店在 A 翼开业，城堡其余部分作为景点与商业空间开放。"
-        ],
-        "en": [
-          "Oxford Castle was founded in 1071; from 1785 part of it was used as the county prison and later extended.",
-          "The prison closed in 1996. Malmaison Oxford opened in the A Wing in 2006, while the rest of the castle became a visitor attraction and commercial quarter."
-        ]
-      },
-      "transport": {
-        "zh": "44–46 Oxford Castle, Oxford；从牛津火车站步行约 10 分钟，从市中心步行约 5 分钟。",
-        "en": "44–46 Oxford Castle, Oxford — about 10 minutes on foot from the railway station and 5 from the city centre."
-      },
-      "booking": {
-        "zh": "通过酒店官网预订；原牢房房型数量有限，预订时请在房型说明中确认，房价以官网为准。",
-        "en": "Book through the official site; original-cell rooms are limited, so check the room description when booking. Rates follow the official site."
-      },
-      "stay": {
-        "rooms": {
-          "zh": "A 翼客房由原牢房改造（保留牢门与铁窗），另有非牢房房型；具体房型以官网为准。",
-          "en": "A Wing rooms are converted cells retaining cell doors and barred windows; non-cell rooms are also available. See the official site for room types."
-        },
-        "preserved": {
-          "zh": "原牢房门、铁栅窗、19 世纪监狱石墙与城堡遗构。",
-          "en": "Original cell doors, barred windows, 19th-century prison stonework and castle fabric."
-        },
-        "nonGuest": {
-          "zh": "酒店餐厅与酒吧对非住客开放；牛津城堡与监狱由景点方独立售票（成人导览约 £16.20 起，以官网为准）。",
-          "en": "The restaurant and bar welcome non-guests; Oxford Castle & Prison sells its own tickets (guided tours from about £16.20 adult — check the official site)."
-        },
-        "bookingUrl": "https://www.malmaison.com/",
-        "bookingLabel": {
-          "zh": "Malmaison 官网",
-          "en": "Malmaison official site"
-        }
-      },
-      "essays": []
-    },
-    "273": {
-      "status": "open",
-      "checked": "2026-12-26",
-      "source": "https://www.yha.com.au/",
-      "sourceLabel": {
-        "zh": "YHA Australia",
-        "en": "YHA Australia"
-      },
-      "see": {
-        "zh": [
-          "旅舍位于弗里曼特尔监狱旧女子监区，提供真实牢房改造的多人间与客房，保留牢房墙体与门洞。",
-          "有公共厨房、休息区与洗衣设施；步行可到弗里曼特尔监狱博物馆参加日间导览与周三、五晚的火把导览（另购票）。"
-        ],
-        "en": [
-          "The hostel occupies the former women’s wing of Fremantle Prison, with dorms and rooms converted from real cells that keep the original walls and door openings.",
-          "There is a shared kitchen, lounge and laundry; the Fremantle Prison museum, daytime tours and Wednesday/Friday torchlight tours (separately ticketed) are a short walk away."
-        ]
-      },
-      "history": {
-        "zh": [
-          "弗里曼特尔监狱 1850 年启用，由流放犯参与建造，曾是西澳大利亚最大的监狱，1991 年关闭。",
-          "旧女子监区后来改作青年旅舍，由 YHA 运营，与监狱博物馆同属旧监狱建筑群。"
-        ],
-        "en": [
-          "Fremantle Prison opened in 1850, built with convict labour, and was Western Australia’s largest prison until it closed in 1991.",
-          "The former women’s wing later became a YHA hostel, part of the same prison complex as the museum."
-        ]
-      },
-      "transport": {
-        "zh": "1 The Terrace, Fremantle；从珀斯乘火车 Fremantle Line 至 Fremantle 站，步行约 10–15 分钟。",
-        "en": "1 The Terrace, Fremantle — take the Fremantle Line from Perth and walk 10–15 minutes from Fremantle station."
-      },
-      "booking": {
-        "zh": "通过 YHA 官网或前台预订；牢房房型有限，价格以官网为准。",
-        "en": "Book via the YHA site or at reception; cell rooms are limited. Rates follow the YHA site."
-      },
-      "stay": {
-        "rooms": {
-          "zh": "真实牢房改造的多人间／宿舍与少量独立客房；具体房型与可订日期以 YHA 页面为准。",
-          "en": "Dorms and a few private rooms converted from real cells; see the YHA page for current room types and availability."
-        },
-        "preserved": {
-          "zh": "旧女子监区牢房墙体、门洞与走廊格局。",
-          "en": "Cell walls, door openings and the corridor plan of the old women’s wing."
-        },
-        "nonGuest": {
-          "zh": "非住客可参观弗里曼特尔监狱（成人 AUD 25 起）并参加火把导览（AUD 30，周三、五晚，以官网为准）。",
-          "en": "Non-guests can visit Fremantle Prison (adult AUD 25) and join torchlight tours (AUD 30, Wednesday and Friday evenings — check the prison site)."
-        },
-        "bookingUrl": "https://www.yha.com.au/",
-        "bookingLabel": {
-          "zh": "YHA Australia 官网",
-          "en": "YHA Australia site"
-        }
-      },
-      "essays": []
-    },
-    "118": {
-      "status": "reservation",
-      "checked": "2026-12-26",
-      "source": "https://karosta.lv/",
-      "sourceLabel": {
-        "zh": "Karosta Prison 官网",
-        "en": "Karosta Prison official site"
-      },
-      "see": {
-        "zh": [
-          "牢房式住宿：简朴的牢房与集体房间，部分体验项目要求穿囚服、接受“警卫”训话并吃牢饭（Behind Bars）。",
-          "另有 Extreme Night 等强度更高的夜间体验项目，内容与时长以官网安排为准。"
-        ],
-        "en": [
-          "Cell-style accommodation in plain rooms, with staged experiences such as “Behind Bars”, where guests wear prison clothes, are briefed by “guards” and eat prison food.",
-          "More intense overnight options such as “Extreme Night” run subject to the operator’s schedule."
-        ]
-      },
-      "history": {
-        "zh": [
-          "卡罗斯塔海军监狱建于 1890–1900 年代，位于沙俄海军基地卡罗斯塔，曾关押水兵与后来各时期的囚犯。",
-          "1997 年监狱关闭，此后逐步向游客开放，以监狱主题住宿与体验项目闻名。"
-        ],
-        "en": [
-          "Karosta Naval Prison was built in the 1890s–1900s at the Russian naval base of Karosta and held sailors and, in later periods, other prisoners.",
-          "It closed in 1997 and later opened to visitors, becoming known for prison-themed stays and experiences."
-        ]
-      },
-      "transport": {
-        "zh": "Invalīdu iela 4, Liepāja（利耶帕亚北部卡罗斯塔区）；从市中心乘公交或出租车前往，具体以地图为准。",
-        "en": "Invalīdu iela 4, Liepāja, in the Karosta district north of the centre; take a bus or taxi from town and check a map."
-      },
-      "booking": {
-        "zh": "需提前预约，住宿与体验项目按时段和人数安排，价格与条件以官网为准。",
-        "en": "Advance booking is required; stays and experiences run by time slot and group size. Prices and conditions follow the official site."
-      },
-      "stay": {
-        "rooms": {
-          "zh": "牢房式房间与集体住宿，设施简朴；具体房型与卫浴条件以官网为准。",
-          "en": "Cell-style rooms and shared accommodation with basic facilities; see the official site for room types and bathroom arrangements."
-        },
-        "preserved": {
-          "zh": "原海军监狱的监区走廊、牢房门与铁栏。",
-          "en": "Cellblock corridors, cell doors and bars of the former naval prison."
-        },
-        "nonGuest": {
-          "zh": "参观与体验项目需预约并随导览进行。",
-          "en": "Visits and experiences must be booked and take place with a guide."
-        },
-        "bookingUrl": "https://karosta.lv/",
-        "bookingLabel": {
-          "zh": "Karosta Prison 官网",
-          "en": "Karosta Prison official site"
-        }
-      },
-      "essays": []
-    },
-    "55": {
-      "status": "demolished",
-      "checked": "2026-12-23",
-      "source": "https://mitsui-shopping-park.com.my/lalaportbbcc/",
-      "sourceLabel": {
-        "zh": "LaLaport BBCC 商场目录",
-        "en": "LaLaport BBCC mall directory"
-      },
-      "see": {
-        "zh": [
-          "保留的 1895 年监狱大门与一小段旧墙，大门围合成小院（Gate Plaza），内有 CHEF KECIK 面包坊。",
-          "原址其余部分为 LaLaport BBCC 商场；商场内关于旧址的介绍标识以现场为准。"
-        ],
-        "en": [
-          "The surviving 1895 prison gate and a short stretch of wall frame a small courtyard (Gate Plaza) occupied by CHEF KECIK bakery.",
-          "The rest of the site is the LaLaport BBCC mall; any on-site heritage signage depends on the mall."
-        ]
-      },
-      "history": {
-        "zh": [
-          "1895 年由英殖民政府启用，是吉隆坡历史最久的监狱之一，1996 年关闭。",
-          "监狱外墙曾有 270 公尺长的壁画，由三名囚犯在 1983 年完成，一度号称世界最长。",
-          "2009–2012 年拆除，仅保留大门等残迹；原址兴建 LaLaport 商场。"
-        ],
-        "en": [
-          "Opened by the British colonial administration in 1895, it was one of Kuala Lumpur’s oldest prisons and closed in 1996.",
-          "Its outer wall carried a 270-metre mural painted by three inmates in 1983 and once billed as the world’s longest.",
-          "It was demolished between 2009 and 2012, keeping only the gate and fragments; LaLaport mall rose on the site."
-        ]
-      },
-      "transport": {
-        "zh": "LaLaport Bukit Bintang City Centre, 2 Jalan Hang Tuah, Kuala Lumpur；近 MRT Merdeka 站与单轨 Hang Tuah 站，步行可达（以现场指引为准）。",
-        "en": "LaLaport Bukit Bintang City Centre, 2 Jalan Hang Tuah, Kuala Lumpur — within walking distance of MRT Merdeka and the Hang Tuah monorail station; follow on-site signs."
-      },
-      "booking": {
-        "zh": "公共区域与大门无需预约；CHEF KECIK 的营业时间以商场目录与店家公告为准。",
-        "en": "The gate and public plaza need no booking; check the mall directory for CHEF KECIK’s current hours."
-      },
-      "essays": [
-        "pudu-prison-mural"
-      ]
-    },
-    "178": {
-      "status": "demolished",
-      "checked": "2026-12-26",
-      "source": "https://www.tate.org.uk/visit/tate-britain",
-      "sourceLabel": {
-        "zh": "泰特英国美术馆参观信息",
-        "en": "Tate Britain visitor information"
-      },
-      "see": {
-        "zh": [
-          "原址没有可辨认的监狱建筑：今天是泰特英国美术馆（Tate Britain）与米尔班克街区。",
-          "泰特英国美术馆免费开放常设展（特展另行售票）；馆内是否陈列与米尔班克监狱相关的展项，请向馆方确认。"
-        ],
-        "en": [
-          "No identifiable prison building survives: the site is now Tate Britain and the surrounding Millbank streets.",
-          "Tate Britain’s permanent collection is free (special exhibitions are ticketed); ask the gallery whether any Millbank Prison material is on display."
-        ]
-      },
-      "history": {
-        "zh": [
-          "1816 年启用的米尔班克国家感化院是英国第一座国家级感化院，六角形围墙内以同心环排列牢房，实践单独监禁与劳动改造。",
-          "1890 年关闭，1892 年起拆除；原址随后建起米尔班克住宅区与泰特英国美术馆（1897 年开馆）。"
-        ],
-        "en": [
-          "Millbank National Penitentiary opened in 1816 as Britain’s first national penitentiary: concentric rings of cells inside a hexagonal wall, built around solitary confinement and hard labour.",
-          "It closed in 1890 and was demolished from 1892; the Millbank Estate housing and Tate Britain (opened 1897) followed on the site."
-        ]
-      },
-      "transport": {
-        "zh": "位于伦敦威斯敏斯特区 Millbank；可乘地铁至 Pimlico 或 Vauxhall 站后步行约 10 分钟，或乘沿 Millbank 行驶的公交。",
-        "en": "Millbank, Westminster. Pimlico or Vauxhall stations are about 10 minutes’ walk away, or take a bus along Millbank."
-      },
-      "booking": {
-        "zh": "无监狱遗址可预约；泰特英国美术馆免费入场，特展与活动以官网为准。",
-        "en": "There is no prison site to book. Tate Britain is free to enter; special exhibitions and events follow its official site."
-      },
-      "essays": [
-        "millbank-penitentiary"
-      ]
-    },
-    "25": {
-      "status": "open",
-      "checked": "2026-12-26",
-      "source": "https://www.capic.or.jp/",
-      "sourceLabel": {
-        "zh": "CAPIC 官网",
-        "en": "CAPIC official site"
-      },
-      "see": {
-        "zh": [
-          "店内陈列约 1000 个品类的监狱劳动产品：木工家具与小物、缝纫布艺、日用杂货、食品等。",
-          "商品来自日本各地刑务所的作业工场，价格平实；部分商品随季节与库存变化。"
-        ],
-        "en": [
-          "Roughly a thousand lines of prison-made goods are on display: woodwork and small furniture, sewn textiles, household items and food.",
-          "Products come from prison workshops across Japan and are modestly priced; some vary by season and stock."
-        ]
-      },
-      "history": {
-        "zh": [
-          "CAPIC 是日本公益财团法人矫正协会下设的刑务作业协力事业部，负责销售全国刑务所服刑人员制作的产品。",
-          "销售所得用于支持服刑人员的作业训练与回归社会（以机构说明为准）。"
-        ],
-        "en": [
-          "CAPIC is the prison-industry division of Japan’s Correctional Association, selling goods made by people in prisons nationwide.",
-          "Proceeds support vocational training and resettlement work, according to the organisation."
-        ]
-      },
-      "transport": {
-        "zh": "東京都中野区新井 3-37-2；近西武新宿线新井药师前站，具体步行路线以地图为准。",
-        "en": "3-37-2 Arai, Nakano-ku, Tokyo, near Araiyakushi-mae station on the Seibu Shinjuku Line; check a map for the walk."
-      },
-      "booking": {
-        "zh": "无需预约，直接到店；营业时间为周二至周六 9:30–17:00（原资料），节假日以店内公告为准。",
-        "en": "No booking needed — walk in. Listed hours are Tuesday to Saturday 09:30–17:00; check notices for holidays."
-      },
-      "essays": []
-    },
-    "28": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyanarakangoku/",
-      "sourceLabel": {
-        "zh": "虹夕诺雅 奈良监狱官网",
-        "en": "HOSHINOYA Nara Prison official site"
-      },
-      "see": {
-        "zh": [
-          "全馆 48 间客房均为套房，由多间原独居牢房横向连通：The 9-Cell、The 10-Cell（由 10 间独居牢房连通，保留约 3.5 米高的拱形天花与红砖墙）和面积最大的 The 11-Cell Deluxe（另设更衣休息区）。",
-          "Main Lounge 由挑高大空间改造，全天分时段提供饮品与点心，陈列旅行与建筑类藏书；餐厅位于独立楼栋，由原独居房与接见室改造，设半开放雅座。",
-          "园内的奈良监狱博物馆（2026 年 4 月 27 日开馆）展示监狱历史与艺术；中央看守所参观需另行预约。"
-        ],
-        "en": [
-          "All 48 rooms are suites formed by joining original single cells: The 9-Cell, The 10-Cell (ten cells combined, keeping vaulted ceilings about 3.5 m high and brick walls) and the largest, The 11-Cell Deluxe, with its own dressing lounge.",
-          "The Main Lounge occupies a lofty hall and serves drinks and sweets through the day alongside travel and architecture books; the restaurant sits in a separate building converted from solitary cells and interview rooms, with semi-private seating.",
-          "The Nara Prison Museum (opened 27 April 2026) interprets penal history and art on site; the central guard station is visited by separate reservation."
-        ]
-      },
-      "history": {
-        "zh": [
-          "旧奈良监狱 1908 年（明治 41）竣工，属明治政府规划的「五大监狱」，由英国式红砖与放射状「哈维兰系统」构成，是五大监狱中唯一完整保存至今的建筑。",
-          "1946 年改称奈良少年刑务所，2017 年关闭，同年被指定为国家重要文化财；2026 年 4 月 27 日奈良监狱博物馆开馆，6 月 25 日虹夕诺雅 奈良监狱开业。"
-        ],
-        "en": [
-          "The Former Nara Prison was completed in 1908 as one of the Meiji government’s Five Great Prisons, built in red brick on the radial Haviland plan; it is the only one to survive intact.",
-          "Renamed Nara Juvenile Prison in 1946, it closed in 2017 and was designated a National Important Cultural Property the same year. The Nara Prison Museum opened on 27 April 2026 and HOSHINOYA Nara Prison on 25 June 2026."
-        ]
-      },
-      "transport": {
-        "zh": "奈良县奈良市般若寺町 18；距 JR 奈良站车程约 10 分钟、近铁奈良站约 6 分钟；官网列有无接驳班车、免费户外停车场。",
-        "en": "18 Hannyaji-cho, Nara; about 10 minutes by car from JR Nara Station and 6 minutes from Kintetsu Nara Station. No shuttle; free outdoor parking."
-      },
-      "booking": {
-        "zh": "客房在官网预订。非住客参观奈良监狱博物馆需提前购票（9:00–17:00，最终入馆 16:00；成人 3,500 日元）；住客免费且无需预约。",
-        "en": "Book rooms on the official site. Non-guests need an advance museum ticket (09:00–17:00, last entry 16:00; general admission ¥3,500); hotel guests enter free without a reservation."
-      },
-      "stay": {
-        "rooms": {
-          "zh": "全馆 48 间套房，由原独居牢房横向打通：The 9-Cell、The 10-Cell、The 11-Cell Deluxe（面积最大，带更衣休息区）。官网房价 147,000 日元起/晚（每间，含税及服务费、不含餐）。",
-          "en": "48 suites made by joining former single cells: The 9-Cell, The 10-Cell and The 11-Cell Deluxe (the largest, with a dressing lounge). Official rates from ¥147,000 per room per night, tax and service included, meals excluded."
-        },
-        "preserved": {
-          "zh": "红砖外墙、拱形天花与中央看守所向五条舍房放射的「哈维兰系统」格局；客房内露出修缮后重现的手砌红砖与加固钢柱，并保留原天花线脚。",
-          "en": "Red-brick walls, vaulted ceilings and the radial Haviland plan from the central guard station; guest rooms expose the restored hand-laid brickwork, steel reinforcement and original ceiling mouldings."
-        },
-        "nonGuest": {
-          "zh": "非住客可购票参观奈良监狱博物馆（需预约；中央看守所另需预约）；酒店餐厅、客房与住客专属通道仅供住客使用。",
-          "en": "Non-guests can visit the Nara Prison Museum by advance ticket (the central guard station needs another reservation); guest rooms, the restaurant and guest-only museum entry are for hotel guests."
-        },
-        "bookingUrl": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyanarakangoku/",
-        "bookingLabel": {
-          "zh": "虹夕诺雅官网预订",
-          "en": "Book on the HOSHINOYA site"
-        }
-      },
-      "essays": []
-    },
-    "296": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://wanderlog.com/place/details/7090071/prison-park-bogambara-by-laksam",
-      "sourceLabel": {
-        "zh": "Wanderlog 商户页（Google 评论汇总）与作者 2026-08 实地到访",
-        "en": "Wanderlog listing (Google reviews) and an August 2026 visit"
-      },
-      "see": {
-        "zh": [
-          "餐厅在博甘巴拉监狱围墙之外，不在监区内，无需进入监狱即可用餐；可望见旧监狱建筑。",
-          "咖喱、Kottu 等斯里兰卡餐点与意面、汉堡等西式餐食以陶制餐具盛装；周边是康提湖与康提火车站一带。"
-        ],
-        "en": [
-          "The restaurant stands outside the walls of Bogambara Prison, not inside the compound; no prison visit is needed to eat there, and the old prison building can be seen nearby.",
-          "Sri Lankan dishes such as curry and kottu alongside Western options are served in earthenware. It lies near Kandy Lake and the railway station."
-        ]
-      },
-      "history": {
-        "zh": [
-          "博甘巴拉监狱 1876 年在英国殖民统治下启用，2014 年关闭并迁往 Pallekele；围墙外的 Prison Park 餐厅由 Laksam 经营，作者 2026 年 8 月到访时正常营业。",
-          "2026 年 7 月政府特别公报重新将该监狱列为运行中的监狱，9 月 27 日起转移首批在押人员，改造后的监狱可容纳约 750 人；监狱恢复运营并不影响墙外餐厅对外营业。"
-        ],
-        "en": [
-          "Bogambara Prison opened in 1876 under British colonial rule and closed in 2014 when inmates moved to Pallekele. Prison Park, run by Laksam, sits outside the prison walls and was open when visited in August 2026.",
-          "In July 2026 an extraordinary gazette re-established the prison as a working facility, and inmate transfers began on 27 September 2026; the renovated prison can hold about 750 people. Its return to service does not affect the restaurant outside the walls."
-        ]
-      },
-      "transport": {
-        "zh": "康提 Ahalepola Kumarihami Mawatha，博甘巴拉监狱围墙外；靠近康提火车站与康提湖，步行可达。",
-        "en": "Ahalepola Kumarihami Mawatha in the Bogambara area of Kandy, just outside the prison walls and within walking distance of Kandy railway station and Kandy Lake."
-      },
-      "booking": {
-        "zh": "餐厅对外营业，无需购票或预约；营业时间各平台记录不一，以现场为准。",
-        "en": "Open to the public with no ticket or booking needed; opening hours differ between platforms."
-      }
-    },
-    "292": {
-      "status": "unverified"
-    },
-    "295": {
-      "status": "exterior-only",
-      "checked": "2026-10-10"
-    },
-    "297": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://turismotorino.org/it/visita/cosa-fare-e-vedere/musei-e-cultura/museo-del-carcere-le-nuove",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "298": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.invitalia.it/news-media/news/ex-carcere-di-santo-stefano-consegnato-al-comune-il-panopticon-restaurato",
-      "sourceLabel": {
-        "zh": "Invitalia：圣斯特凡诺监狱移交",
-        "en": "Invitalia news release"
-      }
-    },
-    "299": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://meis.museum/en/museum/the-building/",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "300": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.comune.trieste.it/it/vivere-il-comune-227106/luoghi-227107/risiera-di-san-sabba-217932",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "301": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.lemurate.it/",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "302": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.museolombroso.unito.it/en/museum/intro/",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "303": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.visitprocida.com/en/experiences/history/old-prison-guided-tour/",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "304": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.musei.unipa.it/en/carceri-dei-penitenziati",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "305": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://bargellomusei.it/en/museum/museo-nazionale-del-bargello/",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "113": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://direzionemuseiroma.cultura.gov.it/en/museo-nazionale-di-castel-santangelo/",
-      "sourceLabel": {
-        "zh": "官方博物馆网站",
-        "en": "Official museum website"
-      }
-    },
-    "115": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://palazzoducale.visitmuve.it/en/layout-and-collections/prisons/",
-      "sourceLabel": {
-        "zh": "官方博物馆网站",
-        "en": "Official museum website"
-      }
-    },
-    "116": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.turismoroma.it/en/node/1023",
-      "sourceLabel": {
-        "zh": "罗马官方旅游网站",
-        "en": "Rome official tourism"
-      }
-    },
-    "306": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://femalefactory.org.au/",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "307": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.adelaidegaol.sa.gov.au/visiting-the-gaol/visitor-information",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "308": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://parks.tas.gov.au/things-to-do/60-great-short-walks/coal-mines-historic-site",
-      "sourceLabel": {
-        "zh": "官方参观资料",
-        "en": "Official visitor information"
-      }
-    },
-    "151": {
-      "status": "closed",
-      "checked": "2026-12-27",
-      "source": "https://sites.aberdeencity.gov.uk/AAGM/plan-your-visit/tolbooth-museum",
-      "sourceLabel": {
-        "zh": "阿伯丁市议会",
-        "en": "Aberdeen City Council"
-      }
-    },
-    "167": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://crumlinroadgaol.com/",
-      "sourceLabel": {
-        "zh": "监狱博物馆官网",
-        "en": "Crumlin Road Gaol official site"
-      }
-    },
-    "309": {
-      "status": "closed",
-      "checked": "2026-12-27",
-      "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321948",
-      "sourceLabel": {
-        "zh": "英格兰历史遗产名录",
-        "en": "Historic England listing"
-      }
-    },
-    "310": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.tolboothtavern.co.uk/about-tolbooth-tavern",
-      "sourceLabel": {
-        "zh": "酒馆官网",
-        "en": "Tolbooth Tavern official site"
-      }
-    },
-    "311": {
-      "status": "demolished",
-      "checked": "2026-12-27",
-      "source": "https://oldedinburghclub.org.uk/who-was-jailed-in-the-old-tolbooth/",
-      "sourceLabel": {
-        "zh": "Old Edinburgh Club 历史资料",
-        "en": "Old Edinburgh Club"
-      }
-    },
-    "312": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.shrewsburyprison.com/",
-      "sourceLabel": {
-        "zh": "监狱官网",
-        "en": "Shrewsbury Prison official site"
-      }
-    },
-    "313": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://thebridewellpub.co.uk/",
-      "sourceLabel": {
-        "zh": "酒馆官网",
-        "en": "The Bridewell Pub official site"
-      }
-    },
-    "314": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321437",
-      "sourceLabel": {
-        "zh": "英格兰历史遗产名录",
-        "en": "Historic England listing"
-      }
-    },
-    "315": {
-      "status": "exterior-only",
-      "checked": "2026-12-27",
-      "source": "https://www.communities-ni.gov.uk/",
-      "sourceLabel": {
-        "zh": "北爱尔兰社区部",
-        "en": "NI Department for Communities"
-      }
-    },
-    "316": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.bunyanmeeting.co.uk/museum",
-      "sourceLabel": {
-        "zh": "Bunyan Meeting 博物馆页",
-        "en": "Bunyan Meeting museum page"
-      }
-    },
-    "317": {
-      "status": "demolished",
-      "checked": "2026-12-27",
-      "source": "https://www.ratp.fr/decouvrir/patrimoine/histoire-station-bastille",
-      "sourceLabel": {
-        "zh": "RATP 遗产资料",
-        "en": "RATP heritage page"
-      }
-    },
-    "318": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.paris.fr/lieux/square-henri-galli-34",
-      "sourceLabel": {
-        "zh": "巴黎市政府",
-        "en": "City of Paris"
-      }
-    },
-    "319": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://parcoursrevolution.paris.fr/fr/points-interet/119-une-prison-sous-la-revolution",
-      "sourceLabel": {
-        "zh": "巴黎大革命步道",
-        "en": "Paris revolutionary heritage trail"
-      }
-    },
-    "320": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://gwinzegal.com/infos-pratiques",
-      "sourceLabel": {
-        "zh": "GwinZegal 官网",
-        "en": "GwinZegal official site"
-      }
-    },
-    "321": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.ot-paysdelunel.fr/12071-la-tour-des-prisons.htm",
-      "sourceLabel": {
-        "zh": "吕内尔旅游局",
-        "en": "Lunel tourist office"
-      }
-    },
-    "322": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-du-masque-de-fer-et-du-fort-royal.html",
-      "sourceLabel": {
-        "zh": "戛纳市政府",
-        "en": "City of Cannes"
-      }
-    },
-    "323": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.chateau-cadillac.fr/agenda/p-comme-prison",
-      "sourceLabel": {
-        "zh": "城堡官网",
-        "en": "Chateau de Cadillac official site"
-      }
-    },
-    "324": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.annecy-ville.fr/palais-isle-annecy/",
-      "sourceLabel": {
-        "zh": "安纳西市政府",
-        "en": "City of Annecy"
-      }
-    },
-    "325": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.abbaye-mont-saint-michel.fr/en/discover/history-of-the-monument",
-      "sourceLabel": {
-        "zh": "修道院官网",
-        "en": "Abbey official site"
-      }
-    },
-    "326": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.fontevraud.fr/prison-de-fontevraud-quand-la-vie-monastique-devient-carcerale/",
-      "sourceLabel": {
-        "zh": "修道院官网",
-        "en": "Abbaye de Fontevraud official site"
-      }
-    },
-    "327": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.parcoarcipelago.info/isola-di-pianosa/",
-      "sourceLabel": {
-        "zh": "国家公园官网",
-        "en": "Tuscan Archipelago National Park"
-      }
-    },
-    "328": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.giustizia.it/giustizia/page/it/dettaglio_scheda_istituto_penitenziario?s=MII177498",
-      "sourceLabel": {
-        "zh": "意大利司法部",
-        "en": "Italian Ministry of Justice"
-      }
-    },
-    "329": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://comune.saluzzo.cn.it/vivere-il-comune/luoghi/la-castiglia/",
-      "sourceLabel": {
-        "zh": "萨卢佐市政府",
-        "en": "Comune di Saluzzo"
-      }
-    },
-    "330": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://sistemairpinia.provincia.avellino.it/en/places/carcere-borbonico-di-avellino",
-      "sourceLabel": {
-        "zh": "阿韦利诺省文化系统",
-        "en": "Province of Avellino cultural system"
-      }
-    },
-    "331": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.rioteradeipensieri.org/attivita/store-malefatte-e-meraviglie-di-rio-tera/",
-      "sourceLabel": {
-        "zh": "合作社官网",
-        "en": "Rio Tera dei Pensieri"
-      }
-    },
-    "332": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.fortedifenestrelle.it/le-visite/",
-      "sourceLabel": {
-        "zh": "要塞官网",
-        "en": "Forte di Fenestrelle official site"
-      }
-    },
-    "333": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://cultura.gov.it/luogo/museo-criminologico-di-roma",
-      "sourceLabel": {
-        "zh": "意大利文化部",
-        "en": "Italian Ministry of Culture"
-      }
-    },
-    "334": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.ingalera.it/",
-      "sourceLabel": {
-        "zh": "餐厅官网",
-        "en": "InGalera official site"
-      }
-    },
-    "335": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.burlingtoncountynj.gov/956/Prison-Museum",
-      "sourceLabel": {
-        "zh": "伯灵顿县政府",
-        "en": "Burlington County"
-      }
-    },
-    "336": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://nevadastateprison.org/pages/visit",
-      "sourceLabel": {
-        "zh": "监狱官网",
-        "en": "Nevada State Prison visitor page"
-      }
-    },
-    "337": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.fspmuseum.org/public/",
-      "sourceLabel": {
-        "zh": "博物馆官网",
-        "en": "Folsom Prison Museum official site"
-      }
-    },
-    "338": {
-      "status": "closed",
-      "checked": "2026-12-27",
-      "source": "https://www.pcmaf.org/plan-your-visit",
-      "sourceLabel": {
-        "zh": "博物馆基金会",
-        "en": "Powell County Museum Foundation"
-      }
-    },
-    "339": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://tourbrushy.com/visit-brushy/tours",
-      "sourceLabel": {
-        "zh": "景区官网",
-        "en": "Brushy Mountain visitor site"
-      }
-    },
-    "340": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://astoriamuseums.org/explore/oregon-film-museum/",
-      "sourceLabel": {
-        "zh": "Astoria Museums",
-        "en": "Astoria Museums"
-      }
-    },
-    "341": {
-      "status": "demolished",
-      "checked": "2026-12-27",
-      "source": "https://www.hmdb.org/m.asp?m=30718",
-      "sourceLabel": {
-        "zh": "历史纪念牌数据库",
-        "en": "Historical Marker Database"
-      }
-    },
-    "342": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/264/",
-      "sourceLabel": {
-        "zh": "Visit Laramie",
-        "en": "Visit Laramie"
-      }
-    },
-    "343": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/fosm/planyourvisit/basicinfo.htm",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "344": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.churchofjesuschrist.org/learn/locations/liberty-jail?lang=eng",
-      "sourceLabel": {
-        "zh": "场馆官方页面",
-        "en": "Liberty Jail official page"
-      }
-    },
-    "345": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.bulldogtours.com/tours/charleston-haunted-jail-tour/3",
-      "sourceLabel": {
-        "zh": "导览运营方",
-        "en": "Bulldog Tours"
-      }
-    },
-    "346": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.fwwm.org/exhibit-index/penitentiary-5wh76",
-      "sourceLabel": {
-        "zh": "博物馆官网",
-        "en": "Fort Walla Walla Museum"
-      }
-    },
-    "347": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://legacysites.eji.org/visit/",
-      "sourceLabel": {
-        "zh": "Legacy Sites",
-        "en": "Legacy Sites"
-      }
-    },
-    "348": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://rotaryjail.com/",
-      "sourceLabel": {
-        "zh": "监狱官网",
-        "en": "Rotary Jail official site"
-      }
-    },
-    "349": {
-      "status": "reservation",
-      "checked": "2026-12-27",
-      "source": "https://www.cd.nm.gov/divisions/corrections-industries/old-main/old-main-filming-tours/",
-      "sourceLabel": {
-        "zh": "新墨西哥州惩教部",
-        "en": "New Mexico Corrections Department"
-      }
-    },
-    "350": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://gleesonarizona.com/WalkingTour.pdf",
-      "sourceLabel": {
-        "zh": "Gleeson 步行导览资料",
-        "en": "Gleeson walking tour PDF"
-      }
-    },
-    "351": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/manz/",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "352": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/tule/",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "353": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.heartmountain.org/",
-      "sourceLabel": {
-        "zh": "Heart Mountain 基金会",
-        "en": "Heart Mountain Foundation"
-      }
-    },
-    "354": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/miin/",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "355": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/places/central-utah-relocation-center-site.htm",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "356": {
-      "status": "open",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/amch/",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "357": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "358": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "359": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "360": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
-      "sourceLabel": {
-        "zh": "美国国家公园管理局",
-        "en": "US National Park Service"
-      }
-    },
-    "361": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://tobolsk-city.ru/about_tobolsk/area/285/2896/",
-      "sourceLabel": {
-        "zh": "托博尔斯克市政府",
-        "en": "Tobolsk city administration"
-      }
-    },
-    "362": {
-      "status": "specific-days",
-      "checked": "2026-12-27",
-      "source": "https://tomskmuseum.ru/nkvd/about_nkvd/",
-      "sourceLabel": {
-        "zh": "托木斯克博物馆官网",
-        "en": "Tomsk Museum official site"
-      }
-    },
-    "363": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://spbmuseum.ru/exhibits_and_exhibitions/permanent_displays/1243/?lang_ui=en",
-      "sourceLabel": {
-        "zh": "圣彼得堡历史博物馆",
-        "en": "State Museum of the History of St Petersburg"
-      }
-    },
-    "364": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://en.wikipedia.org/wiki/Solovetsky_Stone",
-      "sourceLabel": {
-        "zh": "Wikipedia",
-        "en": "Wikipedia"
-      }
-    },
-    "365": {
-      "status": "unverified",
-      "checked": "2026-12-27",
-      "source": "https://petersburg24.ru/eng/place/pamyatnik-anne-ahmatovoj-naprotiv-tyurmy-kresty",
-      "sourceLabel": {
-        "zh": "Petersburg24",
-        "en": "Petersburg24"
-      }
-    },
-    "366": {
-      "status": "open",
-      "source": "https://www.berlin.de/ba-mitte/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "367": {
-      "status": "reservation",
-      "source": "https://theknast.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "104": {
-      "status": "open",
-      "source": "https://www.stiftung-hsh.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "368": {
-      "status": "open",
-      "source": "https://www.gedenkstaette-ploetzensee.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "369": {
-      "status": "open",
-      "source": "https://www.gedenkstaette-lindenstrasse.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "370": {
-      "status": "specific-days",
-      "source": "https://www.zitadelle-berlin.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "371": {
-      "status": "reservation",
-      "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/gefaengnismuseum-hamburg-214928",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "372": {
-      "status": "specific-days",
-      "source": "https://www.kz-gedenkstaette-neuengamme.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "373": {
-      "status": "open",
-      "source": "https://gedenkstaette-roter-ochse.sachsen-anhalt.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "374": {
-      "status": "open",
-      "source": "https://gedenkstaette-moritzplatz.sachsen-anhalt.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "375": {
-      "status": "open",
-      "source": "https://www.runde-ecke-leipzig.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "376": {
-      "status": "specific-days",
-      "source": "https://www.runde-ecke-leipzig.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "377": {
-      "status": "open",
-      "source": "https://www.jugendwerkhof-torgau.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "378": {
-      "status": "open",
-      "source": "https://www.stsg.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "379": {
-      "status": "open",
-      "source": "https://www.stsg.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "380": {
-      "status": "open",
-      "source": "https://www.festung-koenigstein.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "381": {
-      "status": "reservation",
-      "source": "https://www.schloss-colditz.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "382": {
-      "status": "reservation",
-      "source": "https://www.stollberg-erzgebirge.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "103": {
-      "status": "open",
-      "source": "https://stiftung-ettersberg.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "383": {
-      "status": "reservation",
-      "source": "https://museen.nuernberg.de/lochgefaengnisse/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "384": {
-      "status": "open",
-      "source": "https://museums.nuernberg.de/memorium-nuremberg-trials",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "385": {
-      "status": "reservation",
-      "source": "https://hotel-fronfeste.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "386": {
-      "status": "specific-days",
-      "source": "https://www.ludwigsburg.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "387": {
-      "status": "specific-days",
-      "source": "https://www.hdgbw.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "388": {
-      "status": "reservation",
-      "source": "https://hotel-liberty.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "389": {
-      "status": "open",
-      "source": "https://www.heicollections.uni-heidelberg.de/en/museums-collections/the-student-karzer",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "109": {
-      "status": "open",
-      "source": "https://www.sachsenhausen-sbg.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "108": {
-      "status": "open",
-      "source": "https://www.ravensbrueck-sbg.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "390": {
-      "status": "open",
-      "source": "https://www.kz-gedenkstaette-neuengamme.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "111": {
-      "status": "open",
-      "source": "https://www.bergen-belsen.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "105": {
-      "status": "open",
-      "source": "https://www.buchenwald.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "107": {
-      "status": "open",
-      "source": "https://www.gedenkstaette-flossenbuerg.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "110": {
-      "status": "open",
-      "source": "https://www.kz-gedenkstaette-dachau.de/en/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "391": {
-      "status": "open",
-      "source": "https://www.menschenrechtszentrum-cottbus.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "392": {
-      "status": "specific-days",
-      "source": "https://www.stasi-unterlagen-archiv.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "393": {
-      "status": "specific-days",
-      "source": "https://www.schmallenberger-sauerland.de/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "394": {
-      "status": "specific-days",
-      "source": "https://www.berlin.de/sen/kultur/infrastruktur/artikel.1496650.php",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "395": {
-      "status": "specific-days",
-      "source": "https://www.sinaihealth.ca/news/doors-open-for-the-historic-don-jail-may-23-24",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "207": {
-      "status": "open",
-      "source": "https://www.pama.peelregion.ca/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "396": {
-      "status": "reservation",
-      "source": "https://woodlandculturalcentre.ca/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "206": {
-      "status": "specific-days",
-      "source": "https://www.huroncountymuseum.ca/huron-historic-gaol/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "397": {
-      "status": "specific-days",
-      "source": "https://www.klmuseumarchives.ca/jail",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "205": {
-      "status": "reservation",
-      "source": "https://www.kingstonpentours.com/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "398": {
-      "status": "specific-days",
-      "source": "https://www.penitentiarymuseum.ca/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "399": {
-      "status": "exterior-only",
-      "source": "https://www.canada.ca/en/correctional-service/programs/offenders/women/history-womens-corrections.html",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "400": {
-      "status": "specific-days",
-      "source": "https://www.forthenry.com/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "204": {
-      "status": "reservation",
-      "source": "https://saintlo.ca/en/hostels/ottawa-jail/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "401": {
-      "status": "specific-days",
-      "source": "https://www.lorignalprison.com/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "203": {
-      "status": "closed",
-      "source": "https://www.mndp.qc.ca/planifiez-votre-visite/heures-douverture/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "402": {
-      "status": "reservation",
-      "source": "https://museepop.ca/en/the-old-prison/guided-visit-in-the-big-house",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "403": {
-      "status": "reservation",
-      "source": "https://www.morrin.org/en/guided-tours/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "404": {
-      "status": "closed",
-      "source": "https://www.mnbaq.org/en/plan-your-visit/practical-information",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "405": {
-      "status": "specific-days",
-      "source": "https://ccarchives.ca/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "406": {
-      "status": "specific-days",
-      "source": "https://sites.google.com/view/kings-county-museum/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "202": {
-      "status": "reservation",
-      "source": "https://dorchesterjail.com/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "407": {
-      "status": "open",
-      "source": "https://parks.canada.ca/lhn-nhs/ns/halifax/culture/histoire-history/intern",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "408": {
-      "status": "specific-days",
-      "source": "https://argylecourthouse.com/court-house-museum",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "409": {
-      "status": "open",
-      "source": "https://www.vancouverpolicemuseum.ca/plan-your-visit",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "410": {
-      "status": "specific-days",
-      "source": "https://www.nikkeicentre.ca/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "411": {
-      "status": "open",
-      "source": "https://parks.canada.ca/lhn-nhs/ab/caveandbasin/culture/internement-internment",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "412": {
-      "status": "specific-days",
-      "source": "https://fortheritageprecinct.ca/about/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "413": {
-      "status": "reservation",
-      "source": "https://algomau.ca/research/shingwauk-residential-schools-centre/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "414": {
-      "status": "closed",
-      "source": "https://parks.canada.ca/lhn-nhs/qc/lennox/visit.aspx",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "415": {
-      "status": "specific-days",
-      "source": "https://www.citypa.ca/parks-recreation-and-culture/museums/rotary-museum-of-police-and-corrections/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "416": {
-      "status": "specific-days",
-      "source": "https://www.vanderhoofmuseum.ca/murray-house-jail",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "417": {
-      "status": "specific-days",
-      "source": "https://www.fsjmuseum.com/heritage-buildings-outdoor-equipment/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "106": {
-      "status": "reservation",
-      "source": "https://wilmina.com/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "112": {
-      "status": "reservation",
-      "source": "https://www.alcatraz-hotel.com/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "418": {
-      "status": "reservation",
-      "source": "https://www.muehlenkreis.de/St%C3%A4dte-Gemeinden/Petershagen/index.php?FID=3147.226.1&ModID=9&NavID=3147.54&object=tx%2C3147.1",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      },
-      "checked": "2026-12-28"
-    },
-    "419": {
-      "status": "specific-days",
-      "checked": "2026-12-28",
-      "source": "https://www.buetzow.de/Kultur-und-Tourismus/Krummes-Haus-/Dokumentationsst%C3%A4tte-zum-politischen-Missbrauch-des-Strafvollzuges/",
-      "sourceLabel": {
-        "zh": "官方网站",
-        "en": "Official website"
-      }
-    },
-    "420": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.japan47go.travel/en/detail/f82ef64c-3dd7-4fd1-800c-825ea6718d02",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "旧樺户集治监的历史展览，介绍北海道开拓与囚犯劳动。"
-        ],
-        "en": [
-          "Former Kabato prison museum documenting Hokkaido settlement and convict labour."
-        ]
-      }
-    },
-    "421": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.city.toshima.lg.jp/340/shisetsu/koen/022.html",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "昔日巢鸭监狱所在地如今是公园，保存纪念碑；原监狱建筑不存。"
-        ],
-        "en": [
-          "A public park with a memorial marking the former Sugamo Prison site; the prison buildings no longer survive."
-        ]
-      }
-    },
-    "422": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://yamaguchi-tourism.jp/spot/detail_15423.html",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "江户时代相邻的两处牢狱旧址，野山狱曾关押吉田松阴。现存纪念碑。"
-        ],
-        "en": [
-          "Adjacent Edo-period prison sites; Yoshida Shōin was held at Noyama. Memorial stones remain."
-        ]
-      }
-    },
-    "423": {
-      "status": "exterior-only",
-      "checked": "2026-12-28",
-      "source": "https://www.kcic.jp/kan/keimusyo-seimon",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "1908年建成的石造监狱正门，由山下启次郎设计；监狱迁移后正门留存。"
-        ],
-        "en": [
-          "Stone gateway of the former prison, designed by Keijirō Yamashita and completed in 1908; the gate survives after relocation of the prison."
-        ]
-      }
-    },
-    "424": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.stsg.de/cms/dresden/besucherinfo/oeffnung",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "旧法院与监禁场所纪念馆，介绍1907年以来建筑的历史以及纳粹、苏占和东德时期的政治司法。"
-        ],
-        "en": [
-          "Former court and jail memorial documenting politicised justice under Nazi rule, Soviet occupation and the early GDR."
-        ]
-      }
-    },
-    "425": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.oranjehotel.nl/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "二战时期关押抵抗运动成员等人士的斯海弗宁恩监狱，现为国家纪念馆。"
-        ],
-        "en": [
-          "Former Scheveningen prison used during WWII to detain resistance members and others; now a national memorial."
-        ]
-      }
-    },
-    "426": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.museumhoorn.nl/en/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "东岛旧监狱建筑群经过改造，二十世纪博物馆在旧牢房中展示日常生活物件；同一建筑群另有监狱酒店。"
-        ],
-        "en": [
-          "Restored prison complex on Oostereiland; the Museum of the 20th Century displays everyday objects in the former cells. A prison hotel is in the complex."
-        ]
-      }
-    },
-    "427": {
-      "status": "exterior-only",
-      "checked": "2026-12-28",
-      "source": "https://mapcarta.com/W1020211177",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "1886年建成的圆顶监狱，属荷兰三座同类历史建筑之一；目前主要用于预约活动，内部参观需确认。"
-        ],
-        "en": [
-          "Domed prison completed in 1886, one of three Dutch examples; confirm scheduled events and access before travelling."
-        ]
-      }
-    },
-    "428": {
-      "status": "exterior-only",
-      "checked": "2026-12-28",
-      "source": "https://commons.wikimedia.org/wiki/Category:Koepelgevangenis_(Breda)",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "历史圆顶监狱，部分空间已转作其他用途；不保证常规参观。"
-        ],
-        "en": [
-          "Historic domed prison partly repurposed for other uses; regular tours are not guaranteed."
-        ]
-      }
-    },
-    "429": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://kampamersfoort.nl/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "二战集中营旧址及地下博物馆，展示被拘禁者的遭遇与营地历史。"
-        ],
-        "en": [
-          "Former WWII concentration camp with an underground museum documenting imprisonment and the history of the site."
-        ]
-      }
-    },
-    "430": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.nmkampvught.nl/opening-hours-ticket-prices/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "二战集中营纪念馆，保存营地遗址并以展览介绍受迫害者的经历。"
-        ],
-        "en": [
-          "WWII camp memorial with preserved grounds and exhibitions centred on the experiences of the persecuted."
-        ]
-      }
-    },
-    "431": {
-      "status": "reservation",
-      "checked": "2026-12-28",
-      "source": "https://www.dagjeweg.nl/arrangement/2851172/Rondleiding-kerkers-via-stadmuseum",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "旧市政厅地下的17世纪牢房，可关注当地博物馆安排的导览。"
-        ],
-        "en": [
-          "Seventeenth-century detention cells beneath the town hall; ask the local museum about scheduled tours."
-        ]
-      }
-    },
-    "432": {
-      "status": "reservation",
-      "checked": "2026-12-28",
-      "source": "https://www.historicsdgjail.com/intro",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "1833年建成，2002年关闭，现为历史监狱景点，提供季节性导览及团体预约。"
-        ],
-        "en": [
-          "Built in 1833 and closed in 2002; now a historic jail offering seasonal guided visits and private group bookings."
-        ]
-      }
-    },
-    "433": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.ptbocounty.ca/recreation-culture-lifestyle/peterborough-county-heritage-jail-park/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "县监狱关闭后经过选择性拆除、转为历史公园；保留部分遗迹并讲述监禁历史。坐标为旧址历史标牌附近。"
-        ],
-        "en": [
-          "The former county jail was selectively demolished and converted to a heritage park, with remnants and interpretation. Pin marks the vicinity of the historical plaque."
-        ]
-      }
-    },
-    "434": {
-      "status": "closed",
-      "checked": "2026-12-28",
-      "source": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/kyunakanokeimusyo/seimon_ichiku_shuufuku.html",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "旧中野监狱的砖砌正门正在移设及修复，计划于2028财年开放；坐标为依据移设方向估算的位置，不代表入口。"
-        ],
-        "en": [
-          "The former brick prison gate is being relocated and restored; public opening is planned for fiscal 2028. The marker is an approximate relocated site, not an entrance."
-        ]
-      }
-    },
-    "435": {
-      "status": "unverified",
-      "checked": "2026-12-28",
-      "source": "https://www.nagasakicitylegacy.info/heritage/1450/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "旧长崎监狱的正门遗存，其他主要建筑已不存。地图坐标为遗存近似位置；目前未证实可近距离参观。"
-        ],
-        "en": [
-          "The gate survives from the former Nagasaki Prison. Approximate location of the remains; close-up public access has not been confirmed."
-        ]
-      }
-    },
-    "436": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.city.ueda.nagano.jp/uploaded/attachment/69445.pdf#page=89",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "日本监狱制度改良研究者小河滋次郎的纪念胸像，位于上田城址公园二之丸。坐标为公园入口附近，具体位置参照公园文物图。"
-        ],
-        "en": [
-          "A bronze memorial to Shigejiro Ogawa, a scholar and prison reformer, in the Ninomaru of Ueda Castle Park. The marker is near the park entrance; consult the municipal site plan."
-        ]
-      }
-    },
-    "437": {
-      "status": "open",
-      "checked": "2026-12-28",
-      "source": "https://www.e-capic.jp/shop/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "函馆刑务所监狱文创品牌 MARUGOKU（マル獄）及其他囚产商品的公开常设展示销售点，坐标取自CAPIC官方店铺地图。并非监狱参观入口。"
-        ],
-        "en": [
-          "Public showroom and shop for MARUGOKU and other prison-made goods. The marker comes from CAPIC’s official shop map, not a prison tour entrance."
-        ]
-      }
-    },
-    "438": {
-      "status": "specific-days",
-      "checked": "2026-12-28",
-      "source": "https://www.uni-marburg.de/de/uniarchiv/karzer",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "马尔堡旧大学建筑内保留的学生禁闭室，展示昔日大学纪律制度及学生留下的痕迹。坐标为旧大学建筑。"
-        ],
-        "en": [
-          "Historic student detention room in the old university building, associated with university disciplinary practices and student inscriptions."
-        ]
-      }
-    },
-    "439": {
-      "status": "reservation",
-      "checked": "2026-12-28",
-      "source": "https://www.museumsportal-rlp.de/museen/justizvollzugsmuseum-wittlich",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "以维特利希监狱历史及德国刑罚执行制度为主题的博物馆，提供预约团体参观，不是现役监狱自由参观。"
-        ],
-        "en": [
-          "Museum on the history of the Wittlich prison and corrections in Germany. Group museum visits are available by arrangement, not access to the operating prison."
-        ]
-      }
-    },
-    "440": {
-      "status": "specific-days",
-      "checked": "2026-12-28",
-      "source": "https://gefaengnis.wohnen-adorf.de/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "旧监狱Fronfeste转变为社区文化与创意活动空间，开展展览、手工工作坊等。"
-        ],
-        "en": [
-          "The former jail has been repurposed as a community cultural and creative venue with exhibitions and workshops."
-        ]
-      }
-    },
-    "441": {
-      "status": "reservation",
-      "checked": "2026-12-28",
-      "source": "https://gevangenismuseum.nl/en/groepen/rondleiding-door-voormalige-strafgevangenis-de-rode-pannen/",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "芬赫伊曾国家监狱博物馆附近的旧惩戒监狱，设独立导览，可以了解牢房和监禁制度。与国家监狱博物馆为相邻但独立的参观项目。"
-        ],
-        "en": [
-          "Former punitive prison near the National Prison Museum, with a separate guided visit focused on cells and incarceration."
-        ]
-      }
-    },
-    "442": {
-      "status": "unverified",
-      "checked": "2026-12-28",
-      "source": "https://bezoekdoetinchem.nl/De-Kunstcipier%3A-expo%2C-shop%2C-ateliers-en-workshops-in-de-Kruisberg-gevangenis",
-      "sourceLabel": {
-        "zh": "参观资料",
-        "en": "Visitor information"
-      },
-      "see": {
-        "zh": [
-          "旧监狱De Kruisberg曾引入De Kunstcipier艺术项目，包含展览、艺术家工作室与商店。建筑未来用途可能变动，不保证长期开放。"
-        ],
-        "en": [
-          "The former prison has hosted De Kunstcipier exhibitions, artist studios and a shop. Future use may change, and permanent access is not guaranteed."
-        ]
-      }
-    }
+  "specific-days": {
+   "zh": "特定日期开放",
+   "en": "Open on selected days",
+   "noteZh": "只在特定日期、时段或季节开放，出发前核对当季安排。",
+   "noteEn": "Open only on specific days, times or seasons — check the current schedule before travelling."
+  },
+  "exterior-only": {
+   "zh": "仅可参观外部",
+   "en": "Exterior viewing only",
+   "noteZh": "内部不开放，只能从外部观看建筑或遗迹。",
+   "noteEn": "The interior is closed; the building or remains can only be seen from outside."
+  },
+  "closed": {
+   "zh": "暂时关闭",
+   "en": "Temporarily closed",
+   "noteZh": "目前关闭、施工或暂停接待，重新开放时间待核实。",
+   "noteEn": "Closed, under works or not receiving visitors at present; reopening date to be confirmed."
+  },
+  "demolished": {
+   "zh": "已拆除 · 遗迹或纪念标志尚存",
+   "en": "Demolished — traces or memorial remain",
+   "noteZh": "原建筑已拆除，现场仅存部分遗迹、构件或纪念标志。",
+   "noteEn": "The prison building has been demolished; only fragments, traces or a memorial remain on site."
+  },
+  "unverified": {
+   "zh": "现状待核实",
+   "en": "Current status to be confirmed",
+   "noteZh": "目录资料尚未独立复核，是否开放、如何参观需出行前确认。",
+   "noteEn": "This record has not been independently rechecked; confirm whether and how it can be visited before travelling."
   }
+ },
+ "places": {
+  "233": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.easternstate.org/",
+   "sourceLabel": {
+    "zh": "东州监狱官网",
+    "en": "Eastern State Penitentiary official site"
+   },
+   "see": {
+    "zh": [
+     "沿 Cellblock 1–15 的放射状走廊走进单人牢房：拱形天花、天窗与厚重的囚室门保留了 19 世纪的原貌。",
+     "Al Capone 住过的牢房按 1929 年前后的样子布置；“Prisons Today”展览讨论美国大规模监禁的现状。",
+     "春秋两季常设艺术装置，万圣节期间有夜场“Terror Behind the Walls”，日期与场次以官网为准。"
+    ],
+    "en": [
+     "Walk the radial corridors of Cellblocks 1–15 into individual cells: vaulted ceilings, skylights and heavy cell doors survive from the 19th century.",
+     "Al Capone’s cell is displayed as it was around 1929, while the “Prisons Today” exhibit examines mass incarceration in the United States.",
+     "Site-specific art installations run in spring and autumn, and the Halloween-season “Terror Behind the Walls” night event is ticketed separately — check dates on the official site."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1829 年启用，由建筑师 John Haviland 设计。中央瞭望厅向四周放射的布局，加上“单独监禁、静默反省”的宾夕法尼亚体系，让它成为现代监狱建筑的样板，影响了世界各地。",
+     "1913 年结束严格单独监禁，之后改为普通监区；1971 年关闭，1994 年作为博物馆向公众开放。"
+    ],
+    "en": [
+     "Opened in 1829 to a design by John Haviland. Its radial plan — a central hub watching over wings of single cells — and the “Pennsylvania system” of separate confinement made it a model for prison architecture worldwide.",
+     "Strict solitary confinement ended in 1913 and the prison later operated as a conventional institution. It closed in 1971 and reopened as a museum in 1994."
+    ]
+   },
+   "transport": {
+    "zh": "位于费城 Fairmount 区 2027 Fairmount Avenue。可乘地铁 Broad Street Line 至 Fairmount 站后向西步行约 10 分钟，或乘 43/48 路公交；具体线路以 SEPTA 与地图导航为准。",
+    "en": "2027 Fairmount Avenue in Philadelphia’s Fairmount neighbourhood. Take the Broad Street Line to Fairmount station and walk west about 10 minutes, or bus routes 43/48; check SEPTA and a map for current routes."
+   },
+   "booking": {
+    "zh": "官网提供在线购票与当日开放安排；旺季与夜场活动建议提前购票，票价与场次以官网为准。",
+    "en": "Tickets and daily hours are posted on the official site; book ahead for peak dates and evening events. Prices and times follow the official site."
+   },
+   "essays": [
+    "american-prison-architecture"
+   ]
+  },
+  "4": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "",
+   "sourceLabel": {
+    "zh": "",
+    "en": ""
+   },
+   "see": {
+    "zh": [
+     "原监狱建筑群保存完整：牢房、暗牢、检身室、刑讯室、医务室与绞刑场都能沿参观路线步行看到。",
+     "旧址内设史料陈列，介绍俄日殖民时期的监狱制度与被关押者；另有原监狱工场等附属建筑。"
+    ],
+    "en": [
+     "The prison complex survives largely intact: cells, dark punishment cells, search rooms, interrogation rooms, infirmary and execution ground can all be walked on the visitor route.",
+     "Exhibits inside document the prison system under Russian and Japanese colonial rule and the people held here; workshops and service buildings also remain."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1902 年沙俄在旅顺始建监狱，1907 年日本扩建为“旅顺刑务所”，关押中国、朝鲜、俄罗斯等地的抗日志士与普通囚犯。",
+     "1945 年后旧址由苏军接管，后辟为陈列馆；1988 年列为全国重点文物保护单位，是研究近代东北殖民监狱的重要实物。"
+    ],
+    "en": [
+     "Russia began the prison at Lüshun in 1902; from 1907 Japan expanded it as the Lüshun Penitentiary, holding Chinese, Korean and Russian resisters alongside ordinary prisoners.",
+     "After 1945 the site passed to Soviet control and was later opened as a museum. It is listed as a Major Historical and Cultural Site Protected at the National Level (1988) and is a key physical record of colonial prisons in northeast China."
+    ]
+   },
+   "transport": {
+    "zh": "位于大连市旅顺口区向阳街 139 号。从大连市区可乘旅顺方向公交或自驾前往旅顺老城区，馆前道路较窄；具体线路以地图导航为准。",
+    "en": "139 Xiangyang Street, Lüshunkou District, Dalian. Buses towards Lüshun or a car from central Dalian reach the old town; streets near the museum are narrow. Check a map for current routes."
+   },
+   "booking": {
+    "zh": "免费开放；开放时间、闭馆日与团体预约方式以馆方最新公告为准。",
+    "en": "Free admission. Opening hours, closing days and group bookings follow the museum’s current notices."
+   }
+  },
+  "263": {
+   "status": "specific-days",
+   "checked": "2026-12-23",
+   "source": "https://parquecultural.cl/",
+   "sourceLabel": {
+    "zh": "公园官网节目与开放时间",
+    "en": "Park programme & hours"
+   },
+   "see": {
+    "zh": [
+     "原监狱的岗楼（torreón）与院落仍在，院内改作展览厅、剧场、排练房与工作坊。",
+     "常设与巡回当代艺术展、音乐会、舞蹈和戏剧演出不断；部分活动免费，部分需购票。",
+     "公园位于山丘上，从平台可以俯瞰瓦尔帕莱索港与城市，本身也是市民的公共空间。"
+    ],
+    "en": [
+     "The old prison watchtower (torreón) and yards remain, now housing exhibition rooms, a theatre, rehearsal rooms and workshops.",
+     "Contemporary art shows, concerts, dance and theatre run year-round; some events are free and others ticketed.",
+     "The park sits on a hill above the port, with views over Valparaíso — it also works as an ordinary public space for the city."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1807–1810 年西班牙殖民政府在此建火药库；1840 年代改为瓦尔帕莱索公共监狱，是智利国家历史纪念建筑。",
+     "1973–1990 年皮诺切特军政府时期关押政治犯，是智利人权迫害的见证地。",
+     "2000 年代启动改造，2012 年以文化公园重新开放；2019 年被定为“国家记忆遗址”。"
+    ],
+    "en": [
+     "A Spanish colonial powder magazine stood here from 1807–1810; from the 1840s the site became Valparaíso’s public prison and is a listed national monument.",
+     "Under Pinochet’s dictatorship (1973–1990) it held political prisoners and is a witness site of state violence.",
+     "Redevelopment began in the 2000s and the cultural park opened in 2012; in 2019 it was designated a National Site of Memory."
+    ]
+   },
+   "transport": {
+    "zh": "位于瓦尔帕莱索 Cerro Cárcel，入口在 Calle Cumming 590 / Calle Cárcel 471。从市中心可乘缆车或出租车上山，步行需爬坡；具体以地图为准。",
+    "en": "On Cerro Cárcel, Valparaíso, with entrances at Calle Cumming 590 and Calle Cárcel 471. Take the lift or a taxi up from the centre; walking involves steep climbs. Check a map for the best route."
+   },
+   "booking": {
+    "zh": "公园免费进入，周二至周日 10:00–20:00（官网资料）；展厅开放时间与演出安排另见官网，部分演出需购票或预约。",
+    "en": "General park entry is free, Tuesday to Sunday 10:00–20:00 (official site); gallery hours and performance schedule differ, and some events need tickets or reservations."
+   },
+   "essays": [
+    "chile-memory-museum"
+   ]
+  },
+  "45": {
+   "status": "unverified",
+   "checked": "2026-12-26",
+   "source": "",
+   "sourceLabel": {
+    "zh": "",
+    "en": ""
+   },
+   "see": {
+    "zh": [
+     "由清迈女子惩教所培训项目提供的泰式按摩与足底按摩（以长期公开资料为准）。",
+     "门店位于清迈古城东北角，附近是护城河与塔佩门一带；项目时长与价格以现场为准。"
+    ],
+    "en": [
+     "Thai and foot massages given as part of a training programme linked to Chiang Mai Women’s Correctional Institution, as long reported.",
+     "The shop sits at the north-east corner of the old city near the moat and Tha Phae Gate; session lengths and prices are set on site."
+    ]
+   },
+   "history": {
+    "zh": [
+     "2008 年在王室“激励计划”支持下启动，作为女性在押人员的职业技能培训项目，并获得泰国公共卫生部认证。",
+     "项目长期受到旅行者关注；近年是否更名、搬迁或调整，公开资料尚不明确。"
+    ],
+    "en": [
+     "Launched in 2008 with royal patronage as a vocational training scheme for women in custody, and certified by Thailand’s Ministry of Public Health.",
+     "It has long drawn visitors, but recent renames, moves or changes to the programme are not clear from public sources."
+    ]
+   },
+   "transport": {
+    "zh": "地址：100 Rachawithi Road, Si Phum, Mueang Chiang Mai；在清迈古城东北角，从塔佩门步行约 15 分钟或乘双条车前往。",
+    "en": "100 Rachawithi Road, Si Phum, Mueang Chiang Mai — at the old city’s north-east corner, about 15 minutes on foot from Tha Phae Gate or a short songthaew ride."
+   },
+   "booking": {
+    "zh": "早期资料显示不接受预约、需现场排队；目前是否仍照常营业、是否改为预约制，出行前请先核实。",
+    "en": "Earlier sources say walk-in only, with a queue. Whether the programme still runs and whether booking is now required should be confirmed before you go."
+   },
+   "essays": [
+    "southeast-asia-prison-trip"
+   ]
+  },
+  "253": {
+   "status": "specific-days",
+   "checked": "2026-12-26",
+   "source": "https://www.angolarodeo.com/",
+   "sourceLabel": {
+    "zh": "Angola Rodeo 官方票务页",
+    "en": "Angola Rodeo official site"
+   },
+   "see": {
+    "zh": [
+     "比赛日可进入安哥拉监狱内的竞技场，观看囚犯骑野马、骑蛮牛、战车赛等节目。",
+     "场外设有囚犯手工艺品与绘画作品的售卖和拍卖区域，是活动的重要部分。",
+     "入场需按官方规定安检，随身物品有限制，以票务页面说明为准。"
+    ],
+    "en": [
+     "On event days visitors enter the rodeo arena inside Angola prison for bronc riding, bull riding and chariot races.",
+     "An outside area sells and auctions inmate crafts and artwork — a major part of the event.",
+     "Security rules and restrictions on bags follow the official ticket page."
+    ]
+   },
+   "history": {
+    "zh": [
+     "安哥拉监狱（路易斯安那州立监狱）位于密西西比河畔的旧种植园，是美国规模最大的最高戒备监狱之一。",
+     "监狱牛仔竞技创办于 1965 年，是少数对公众开放的在押监狱活动；收入用于囚犯福利、教育等项目（以官方说明为准）。"
+    ],
+    "en": [
+     "Angola — the Louisiana State Penitentiary — occupies a former plantation beside the Mississippi and is one of the largest maximum-security prisons in the United States.",
+     "The rodeo began in 1965 and is one of very few prison events open to the public; proceeds support inmate welfare and education programmes, according to the operator."
+    ]
+   },
+   "transport": {
+    "zh": "位于路易斯安那州安哥拉（Angola, LA），需自驾前往，从巴吞鲁日约 1 小时车程；具体路线以官方票务页与导航为准。",
+    "en": "Angola, Louisiana — reached by car, roughly an hour from Baton Rouge. Follow the official ticket page and a map for the route."
+   },
+   "booking": {
+    "zh": "每人 20 美元，通过电话或官网购票，无退换（原资料）；场次、日期与票务规则以官网公布为准。",
+    "en": "USD 20 per person, sold by phone or the official site, non-refundable (earlier record). Dates and ticketing rules follow the official site."
+   },
+   "essays": [
+    "angola-prison-rodeo"
+   ]
+  },
+  "219": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.libertyhotel.com/",
+   "sourceLabel": {
+    "zh": "自由酒店官网",
+    "en": "The Liberty Hotel official site"
+   },
+   "see": {
+    "zh": [
+     "原监狱的中央圆形大厅（现已是大堂）、花岗岩外墙与瞭望塔都保留下来，走廊里仍能看到原牢房铁栅与拱窗。",
+     "餐厅与酒吧以铁栅装饰，对非住客开放；部分客房由原牢房改造。"
+    ],
+    "en": [
+     "The jail’s great central rotunda (now the lobby), granite façade and watchtower survive, and cell bars and arched windows remain visible along the corridors.",
+     "The restaurant and bar use the old bars as decor and serve non-guests; some guest rooms occupy former cells."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1851 年查尔斯街监狱启用，由建筑师 Gridley J. F. Bryant 设计，以花岗岩十字形平面著称。",
+     "1990 年监狱关闭，2007 年改建为自由酒店；民权活动家马尔科姆·X 于 1946 年曾被关押于此。"
+    ],
+    "en": [
+     "Charles Street Jail opened in 1851 to a design by Gridley J. F. Bryant, notable for its granite cross-shaped plan.",
+     "It closed in 1990 and reopened as The Liberty Hotel in 2007. Civil-rights leader Malcolm X was held here in 1946."
+    ]
+   },
+   "transport": {
+    "zh": "215 Charles Street, Boston；紧邻地铁红线 Charles/MGH 站，出站即到。",
+    "en": "215 Charles Street, Boston, next door to the Red Line’s Charles/MGH station."
+   },
+   "booking": {
+    "zh": "可在酒店官网预订客房；历史导览与参观安排以酒店前台为准，非住客可使用餐厅与酒吧。",
+    "en": "Book rooms on the hotel’s official site; tours of the historic spaces depend on the front desk. Non-guests can use the restaurant and bar."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "客房位于原监狱建筑内，部分房间由原牢房改造，保留了拱窗与铁栏；具体房型与是否原牢房以官网预订页为准。",
+     "en": "Rooms occupy the former jail building, some converted from original cells with arched windows and bars; check each room type on the booking page."
+    },
+    "preserved": {
+     "zh": "中央圆形大厅、瞭望塔、花岗岩外墙，以及部分牢房墙与铁栅。",
+     "en": "The central rotunda, watchtower and granite façade, plus sections of cell walls and bars."
+    },
+    "nonGuest": {
+     "zh": "餐厅与酒吧对非住客开放；历史导览是否对非住客开放，请向酒店确认。",
+     "en": "The restaurant and bar are open to non-guests; ask the hotel whether historic tours are open to non-guests."
+    },
+    "bookingUrl": "https://www.libertyhotel.com/",
+    "bookingLabel": {
+     "zh": "自由酒店官网预订",
+     "en": "Book on the Liberty Hotel site"
+    }
+   },
+   "essays": [
+    "american-prison-architecture"
+   ]
+  },
+  "173": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.malmaison.com/",
+   "sourceLabel": {
+    "zh": "Malmaison 官网",
+    "en": "Malmaison official site"
+   },
+   "see": {
+    "zh": [
+     "酒店位于牛津城堡 A 翼，部分客房由原牢房改造，保留牢房门、铁栅窗与石墙；另有非牢房房型。",
+     "酒店设餐厅与酒吧。",
+     "旁边的牛津城堡与监狱（Oxford Castle & Prison）可另行购票参观，包括地下室原始牢房与城堡土丘。"
+    ],
+    "en": [
+     "The hotel occupies the A Wing of Oxford Castle: some rooms are converted prison cells retaining cell doors, barred windows and stone walls, alongside non-cell rooms.",
+     "The hotel has a restaurant and bar.",
+     "Next door, Oxford Castle & Prison is a separately ticketed attraction covering the original basement cells and castle mound."
+    ]
+   },
+   "history": {
+    "zh": [
+     "牛津城堡始建于 1071 年；1785 年起城堡的一部分改作郡监狱（Oxford Prison），并陆续扩建。",
+     "1996 年监狱关闭；2006 年 Malmaison Oxford 酒店在 A 翼开业，城堡其余部分作为景点与商业空间开放。"
+    ],
+    "en": [
+     "Oxford Castle was founded in 1071; from 1785 part of it was used as the county prison and later extended.",
+     "The prison closed in 1996. Malmaison Oxford opened in the A Wing in 2006, while the rest of the castle became a visitor attraction and commercial quarter."
+    ]
+   },
+   "transport": {
+    "zh": "44–46 Oxford Castle, Oxford；从牛津火车站步行约 10 分钟，从市中心步行约 5 分钟。",
+    "en": "44–46 Oxford Castle, Oxford — about 10 minutes on foot from the railway station and 5 from the city centre."
+   },
+   "booking": {
+    "zh": "通过酒店官网预订；原牢房房型数量有限，预订时请在房型说明中确认，房价以官网为准。",
+    "en": "Book through the official site; original-cell rooms are limited, so check the room description when booking. Rates follow the official site."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "A 翼客房由原牢房改造（保留牢门与铁窗），另有非牢房房型；具体房型以官网为准。",
+     "en": "A Wing rooms are converted cells retaining cell doors and barred windows; non-cell rooms are also available. See the official site for room types."
+    },
+    "preserved": {
+     "zh": "原牢房门、铁栅窗、19 世纪监狱石墙与城堡遗构。",
+     "en": "Original cell doors, barred windows, 19th-century prison stonework and castle fabric."
+    },
+    "nonGuest": {
+     "zh": "酒店餐厅与酒吧对非住客开放；牛津城堡与监狱由景点方独立售票（成人导览约 £16.20 起，以官网为准）。",
+     "en": "The restaurant and bar welcome non-guests; Oxford Castle & Prison sells its own tickets (guided tours from about £16.20 adult — check the official site)."
+    },
+    "bookingUrl": "https://www.malmaison.com/",
+    "bookingLabel": {
+     "zh": "Malmaison 官网",
+     "en": "Malmaison official site"
+    }
+   },
+   "essays": []
+  },
+  "273": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.yha.com.au/",
+   "sourceLabel": {
+    "zh": "YHA Australia",
+    "en": "YHA Australia"
+   },
+   "see": {
+    "zh": [
+     "旅舍位于弗里曼特尔监狱旧女子监区，提供真实牢房改造的多人间与客房，保留牢房墙体与门洞。",
+     "有公共厨房、休息区与洗衣设施；步行可到弗里曼特尔监狱博物馆参加日间导览与周三、五晚的火把导览（另购票）。"
+    ],
+    "en": [
+     "The hostel occupies the former women’s wing of Fremantle Prison, with dorms and rooms converted from real cells that keep the original walls and door openings.",
+     "There is a shared kitchen, lounge and laundry; the Fremantle Prison museum, daytime tours and Wednesday/Friday torchlight tours (separately ticketed) are a short walk away."
+    ]
+   },
+   "history": {
+    "zh": [
+     "弗里曼特尔监狱 1850 年启用，由流放犯参与建造，曾是西澳大利亚最大的监狱，1991 年关闭。",
+     "旧女子监区后来改作青年旅舍，由 YHA 运营，与监狱博物馆同属旧监狱建筑群。"
+    ],
+    "en": [
+     "Fremantle Prison opened in 1850, built with convict labour, and was Western Australia’s largest prison until it closed in 1991.",
+     "The former women’s wing later became a YHA hostel, part of the same prison complex as the museum."
+    ]
+   },
+   "transport": {
+    "zh": "1 The Terrace, Fremantle；从珀斯乘火车 Fremantle Line 至 Fremantle 站，步行约 10–15 分钟。",
+    "en": "1 The Terrace, Fremantle — take the Fremantle Line from Perth and walk 10–15 minutes from Fremantle station."
+   },
+   "booking": {
+    "zh": "通过 YHA 官网或前台预订；牢房房型有限，价格以官网为准。",
+    "en": "Book via the YHA site or at reception; cell rooms are limited. Rates follow the YHA site."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "真实牢房改造的多人间／宿舍与少量独立客房；具体房型与可订日期以 YHA 页面为准。",
+     "en": "Dorms and a few private rooms converted from real cells; see the YHA page for current room types and availability."
+    },
+    "preserved": {
+     "zh": "旧女子监区牢房墙体、门洞与走廊格局。",
+     "en": "Cell walls, door openings and the corridor plan of the old women’s wing."
+    },
+    "nonGuest": {
+     "zh": "非住客可参观弗里曼特尔监狱（成人 AUD 25 起）并参加火把导览（AUD 30，周三、五晚，以官网为准）。",
+     "en": "Non-guests can visit Fremantle Prison (adult AUD 25) and join torchlight tours (AUD 30, Wednesday and Friday evenings — check the prison site)."
+    },
+    "bookingUrl": "https://www.yha.com.au/",
+    "bookingLabel": {
+     "zh": "YHA Australia 官网",
+     "en": "YHA Australia site"
+    }
+   },
+   "essays": []
+  },
+  "118": {
+   "status": "reservation",
+   "checked": "2026-12-26",
+   "source": "https://karosta.lv/",
+   "sourceLabel": {
+    "zh": "Karosta Prison 官网",
+    "en": "Karosta Prison official site"
+   },
+   "see": {
+    "zh": [
+     "牢房式住宿：简朴的牢房与集体房间，部分体验项目要求穿囚服、接受“警卫”训话并吃牢饭（Behind Bars）。",
+     "另有 Extreme Night 等强度更高的夜间体验项目，内容与时长以官网安排为准。"
+    ],
+    "en": [
+     "Cell-style accommodation in plain rooms, with staged experiences such as “Behind Bars”, where guests wear prison clothes, are briefed by “guards” and eat prison food.",
+     "More intense overnight options such as “Extreme Night” run subject to the operator’s schedule."
+    ]
+   },
+   "history": {
+    "zh": [
+     "卡罗斯塔海军监狱建于 1890–1900 年代，位于沙俄海军基地卡罗斯塔，曾关押水兵与后来各时期的囚犯。",
+     "1997 年监狱关闭，此后逐步向游客开放，以监狱主题住宿与体验项目闻名。"
+    ],
+    "en": [
+     "Karosta Naval Prison was built in the 1890s–1900s at the Russian naval base of Karosta and held sailors and, in later periods, other prisoners.",
+     "It closed in 1997 and later opened to visitors, becoming known for prison-themed stays and experiences."
+    ]
+   },
+   "transport": {
+    "zh": "Invalīdu iela 4, Liepāja（利耶帕亚北部卡罗斯塔区）；从市中心乘公交或出租车前往，具体以地图为准。",
+    "en": "Invalīdu iela 4, Liepāja, in the Karosta district north of the centre; take a bus or taxi from town and check a map."
+   },
+   "booking": {
+    "zh": "需提前预约，住宿与体验项目按时段和人数安排，价格与条件以官网为准。",
+    "en": "Advance booking is required; stays and experiences run by time slot and group size. Prices and conditions follow the official site."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "牢房式房间与集体住宿，设施简朴；具体房型与卫浴条件以官网为准。",
+     "en": "Cell-style rooms and shared accommodation with basic facilities; see the official site for room types and bathroom arrangements."
+    },
+    "preserved": {
+     "zh": "原海军监狱的监区走廊、牢房门与铁栏。",
+     "en": "Cellblock corridors, cell doors and bars of the former naval prison."
+    },
+    "nonGuest": {
+     "zh": "参观与体验项目需预约并随导览进行。",
+     "en": "Visits and experiences must be booked and take place with a guide."
+    },
+    "bookingUrl": "https://karosta.lv/",
+    "bookingLabel": {
+     "zh": "Karosta Prison 官网",
+     "en": "Karosta Prison official site"
+    }
+   },
+   "essays": []
+  },
+  "55": {
+   "status": "demolished",
+   "checked": "2026-12-23",
+   "source": "https://mitsui-shopping-park.com.my/lalaportbbcc/",
+   "sourceLabel": {
+    "zh": "LaLaport BBCC 商场目录",
+    "en": "LaLaport BBCC mall directory"
+   },
+   "see": {
+    "zh": [
+     "保留的 1895 年监狱大门与一小段旧墙，大门围合成小院（Gate Plaza），内有 CHEF KECIK 面包坊。",
+     "原址其余部分为 LaLaport BBCC 商场；商场内关于旧址的介绍标识以现场为准。"
+    ],
+    "en": [
+     "The surviving 1895 prison gate and a short stretch of wall frame a small courtyard (Gate Plaza) occupied by CHEF KECIK bakery.",
+     "The rest of the site is the LaLaport BBCC mall; any on-site heritage signage depends on the mall."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1895 年由英殖民政府启用，是吉隆坡历史最久的监狱之一，1996 年关闭。",
+     "监狱外墙曾有 270 公尺长的壁画，由三名囚犯在 1983 年完成，一度号称世界最长。",
+     "2009–2012 年拆除，仅保留大门等残迹；原址兴建 LaLaport 商场。"
+    ],
+    "en": [
+     "Opened by the British colonial administration in 1895, it was one of Kuala Lumpur’s oldest prisons and closed in 1996.",
+     "Its outer wall carried a 270-metre mural painted by three inmates in 1983 and once billed as the world’s longest.",
+     "It was demolished between 2009 and 2012, keeping only the gate and fragments; LaLaport mall rose on the site."
+    ]
+   },
+   "transport": {
+    "zh": "LaLaport Bukit Bintang City Centre, 2 Jalan Hang Tuah, Kuala Lumpur；近 MRT Merdeka 站与单轨 Hang Tuah 站，步行可达（以现场指引为准）。",
+    "en": "LaLaport Bukit Bintang City Centre, 2 Jalan Hang Tuah, Kuala Lumpur — within walking distance of MRT Merdeka and the Hang Tuah monorail station; follow on-site signs."
+   },
+   "booking": {
+    "zh": "公共区域与大门无需预约；CHEF KECIK 的营业时间以商场目录与店家公告为准。",
+    "en": "The gate and public plaza need no booking; check the mall directory for CHEF KECIK’s current hours."
+   },
+   "essays": [
+    "pudu-prison-mural"
+   ]
+  },
+  "178": {
+   "status": "demolished",
+   "checked": "2026-12-26",
+   "source": "https://www.tate.org.uk/visit/tate-britain",
+   "sourceLabel": {
+    "zh": "泰特英国美术馆参观信息",
+    "en": "Tate Britain visitor information"
+   },
+   "see": {
+    "zh": [
+     "原址没有可辨认的监狱建筑：今天是泰特英国美术馆（Tate Britain）与米尔班克街区。",
+     "泰特英国美术馆免费开放常设展（特展另行售票）；馆内是否陈列与米尔班克监狱相关的展项，请向馆方确认。"
+    ],
+    "en": [
+     "No identifiable prison building survives: the site is now Tate Britain and the surrounding Millbank streets.",
+     "Tate Britain’s permanent collection is free (special exhibitions are ticketed); ask the gallery whether any Millbank Prison material is on display."
+    ]
+   },
+   "history": {
+    "zh": [
+     "1816 年启用的米尔班克国家感化院是英国第一座国家级感化院，六角形围墙内以同心环排列牢房，实践单独监禁与劳动改造。",
+     "1890 年关闭，1892 年起拆除；原址随后建起米尔班克住宅区与泰特英国美术馆（1897 年开馆）。"
+    ],
+    "en": [
+     "Millbank National Penitentiary opened in 1816 as Britain’s first national penitentiary: concentric rings of cells inside a hexagonal wall, built around solitary confinement and hard labour.",
+     "It closed in 1890 and was demolished from 1892; the Millbank Estate housing and Tate Britain (opened 1897) followed on the site."
+    ]
+   },
+   "transport": {
+    "zh": "位于伦敦威斯敏斯特区 Millbank；可乘地铁至 Pimlico 或 Vauxhall 站后步行约 10 分钟，或乘沿 Millbank 行驶的公交。",
+    "en": "Millbank, Westminster. Pimlico or Vauxhall stations are about 10 minutes’ walk away, or take a bus along Millbank."
+   },
+   "booking": {
+    "zh": "无监狱遗址可预约；泰特英国美术馆免费入场，特展与活动以官网为准。",
+    "en": "There is no prison site to book. Tate Britain is free to enter; special exhibitions and events follow its official site."
+   },
+   "essays": [
+    "millbank-penitentiary"
+   ]
+  },
+  "25": {
+   "status": "open",
+   "checked": "2026-12-26",
+   "source": "https://www.capic.or.jp/",
+   "sourceLabel": {
+    "zh": "CAPIC 官网",
+    "en": "CAPIC official site"
+   },
+   "see": {
+    "zh": [
+     "店内陈列约 1000 个品类的监狱劳动产品：木工家具与小物、缝纫布艺、日用杂货、食品等。",
+     "商品来自日本各地刑务所的作业工场，价格平实；部分商品随季节与库存变化。"
+    ],
+    "en": [
+     "Roughly a thousand lines of prison-made goods are on display: woodwork and small furniture, sewn textiles, household items and food.",
+     "Products come from prison workshops across Japan and are modestly priced; some vary by season and stock."
+    ]
+   },
+   "history": {
+    "zh": [
+     "CAPIC 是日本公益财团法人矫正协会下设的刑务作业协力事业部，负责销售全国刑务所服刑人员制作的产品。",
+     "销售所得用于支持服刑人员的作业训练与回归社会（以机构说明为准）。"
+    ],
+    "en": [
+     "CAPIC is the prison-industry division of Japan’s Correctional Association, selling goods made by people in prisons nationwide.",
+     "Proceeds support vocational training and resettlement work, according to the organisation."
+    ]
+   },
+   "transport": {
+    "zh": "東京都中野区新井 3-37-2；近西武新宿线新井药师前站，具体步行路线以地图为准。",
+    "en": "3-37-2 Arai, Nakano-ku, Tokyo, near Araiyakushi-mae station on the Seibu Shinjuku Line; check a map for the walk."
+   },
+   "booking": {
+    "zh": "无需预约，直接到店；营业时间为周二至周六 9:30–17:00（原资料），节假日以店内公告为准。",
+    "en": "No booking needed — walk in. Listed hours are Tuesday to Saturday 09:30–17:00; check notices for holidays."
+   },
+   "essays": []
+  },
+  "28": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyanarakangoku/",
+   "sourceLabel": {
+    "zh": "虹夕诺雅 奈良监狱官网",
+    "en": "HOSHINOYA Nara Prison official site"
+   },
+   "see": {
+    "zh": [
+     "全馆 48 间客房均为套房，由多间原独居牢房横向连通：The 9-Cell、The 10-Cell（由 10 间独居牢房连通，保留约 3.5 米高的拱形天花与红砖墙）和面积最大的 The 11-Cell Deluxe（另设更衣休息区）。",
+     "Main Lounge 由挑高大空间改造，全天分时段提供饮品与点心，陈列旅行与建筑类藏书；餐厅位于独立楼栋，由原独居房与接见室改造，设半开放雅座。",
+     "园内的奈良监狱博物馆（2026 年 4 月 27 日开馆）展示监狱历史与艺术；中央看守所参观需另行预约。"
+    ],
+    "en": [
+     "All 48 rooms are suites formed by joining original single cells: The 9-Cell, The 10-Cell (ten cells combined, keeping vaulted ceilings about 3.5 m high and brick walls) and the largest, The 11-Cell Deluxe, with its own dressing lounge.",
+     "The Main Lounge occupies a lofty hall and serves drinks and sweets through the day alongside travel and architecture books; the restaurant sits in a separate building converted from solitary cells and interview rooms, with semi-private seating.",
+     "The Nara Prison Museum (opened 27 April 2026) interprets penal history and art on site; the central guard station is visited by separate reservation."
+    ]
+   },
+   "history": {
+    "zh": [
+     "旧奈良监狱 1908 年（明治 41）竣工，属明治政府规划的「五大监狱」，由英国式红砖与放射状「哈维兰系统」构成，是五大监狱中唯一完整保存至今的建筑。",
+     "1946 年改称奈良少年刑务所，2017 年关闭，同年被指定为国家重要文化财；2026 年 4 月 27 日奈良监狱博物馆开馆，6 月 25 日虹夕诺雅 奈良监狱开业。"
+    ],
+    "en": [
+     "The Former Nara Prison was completed in 1908 as one of the Meiji government’s Five Great Prisons, built in red brick on the radial Haviland plan; it is the only one to survive intact.",
+     "Renamed Nara Juvenile Prison in 1946, it closed in 2017 and was designated a National Important Cultural Property the same year. The Nara Prison Museum opened on 27 April 2026 and HOSHINOYA Nara Prison on 25 June 2026."
+    ]
+   },
+   "transport": {
+    "zh": "奈良县奈良市般若寺町 18；距 JR 奈良站车程约 10 分钟、近铁奈良站约 6 分钟；官网列有无接驳班车、免费户外停车场。",
+    "en": "18 Hannyaji-cho, Nara; about 10 minutes by car from JR Nara Station and 6 minutes from Kintetsu Nara Station. No shuttle; free outdoor parking."
+   },
+   "booking": {
+    "zh": "客房在官网预订。非住客参观奈良监狱博物馆需提前购票（9:00–17:00，最终入馆 16:00；成人 3,500 日元）；住客免费且无需预约。",
+    "en": "Book rooms on the official site. Non-guests need an advance museum ticket (09:00–17:00, last entry 16:00; general admission ¥3,500); hotel guests enter free without a reservation."
+   },
+   "stay": {
+    "rooms": {
+     "zh": "全馆 48 间套房，由原独居牢房横向打通：The 9-Cell、The 10-Cell、The 11-Cell Deluxe（面积最大，带更衣休息区）。官网房价 147,000 日元起/晚（每间，含税及服务费、不含餐）。",
+     "en": "48 suites made by joining former single cells: The 9-Cell, The 10-Cell and The 11-Cell Deluxe (the largest, with a dressing lounge). Official rates from ¥147,000 per room per night, tax and service included, meals excluded."
+    },
+    "preserved": {
+     "zh": "红砖外墙、拱形天花与中央看守所向五条舍房放射的「哈维兰系统」格局；客房内露出修缮后重现的手砌红砖与加固钢柱，并保留原天花线脚。",
+     "en": "Red-brick walls, vaulted ceilings and the radial Haviland plan from the central guard station; guest rooms expose the restored hand-laid brickwork, steel reinforcement and original ceiling mouldings."
+    },
+    "nonGuest": {
+     "zh": "非住客可购票参观奈良监狱博物馆（需预约；中央看守所另需预约）；酒店餐厅、客房与住客专属通道仅供住客使用。",
+     "en": "Non-guests can visit the Nara Prison Museum by advance ticket (the central guard station needs another reservation); guest rooms, the restaurant and guest-only museum entry are for hotel guests."
+    },
+    "bookingUrl": "https://hoshinoresorts.com/zh_tw/hotels/hoshinoyanarakangoku/",
+    "bookingLabel": {
+     "zh": "虹夕诺雅官网预订",
+     "en": "Book on the HOSHINOYA site"
+    }
+   },
+   "essays": []
+  },
+  "296": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://wanderlog.com/place/details/7090071/prison-park-bogambara-by-laksam",
+   "sourceLabel": {
+    "zh": "Wanderlog 商户页（Google 评论汇总）与作者 2026-08 实地到访",
+    "en": "Wanderlog listing (Google reviews) and an August 2026 visit"
+   },
+   "see": {
+    "zh": [
+     "餐厅在博甘巴拉监狱围墙之外，不在监区内，无需进入监狱即可用餐；可望见旧监狱建筑。",
+     "咖喱、Kottu 等斯里兰卡餐点与意面、汉堡等西式餐食以陶制餐具盛装；周边是康提湖与康提火车站一带。"
+    ],
+    "en": [
+     "The restaurant stands outside the walls of Bogambara Prison, not inside the compound; no prison visit is needed to eat there, and the old prison building can be seen nearby.",
+     "Sri Lankan dishes such as curry and kottu alongside Western options are served in earthenware. It lies near Kandy Lake and the railway station."
+    ]
+   },
+   "history": {
+    "zh": [
+     "博甘巴拉监狱 1876 年在英国殖民统治下启用，2014 年关闭并迁往 Pallekele；围墙外的 Prison Park 餐厅由 Laksam 经营，作者 2026 年 8 月到访时正常营业。",
+     "2026 年 7 月政府特别公报重新将该监狱列为运行中的监狱，9 月 27 日起转移首批在押人员，改造后的监狱可容纳约 750 人；监狱恢复运营并不影响墙外餐厅对外营业。"
+    ],
+    "en": [
+     "Bogambara Prison opened in 1876 under British colonial rule and closed in 2014 when inmates moved to Pallekele. Prison Park, run by Laksam, sits outside the prison walls and was open when visited in August 2026.",
+     "In July 2026 an extraordinary gazette re-established the prison as a working facility, and inmate transfers began on 27 September 2026; the renovated prison can hold about 750 people. Its return to service does not affect the restaurant outside the walls."
+    ]
+   },
+   "transport": {
+    "zh": "康提 Ahalepola Kumarihami Mawatha，博甘巴拉监狱围墙外；靠近康提火车站与康提湖，步行可达。",
+    "en": "Ahalepola Kumarihami Mawatha in the Bogambara area of Kandy, just outside the prison walls and within walking distance of Kandy railway station and Kandy Lake."
+   },
+   "booking": {
+    "zh": "餐厅对外营业，无需购票或预约；营业时间各平台记录不一，以现场为准。",
+    "en": "Open to the public with no ticket or booking needed; opening hours differ between platforms."
+   }
+  },
+  "292": {
+   "status": "unverified"
+  },
+  "295": {
+   "status": "exterior-only",
+   "checked": "2026-10-10"
+  },
+  "297": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://turismotorino.org/it/visita/cosa-fare-e-vedere/musei-e-cultura/museo-del-carcere-le-nuove",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "298": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.invitalia.it/news-media/news/ex-carcere-di-santo-stefano-consegnato-al-comune-il-panopticon-restaurato",
+   "sourceLabel": {
+    "zh": "Invitalia：圣斯特凡诺监狱移交",
+    "en": "Invitalia news release"
+   }
+  },
+  "299": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://meis.museum/en/museum/the-building/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "300": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.comune.trieste.it/it/vivere-il-comune-227106/luoghi-227107/risiera-di-san-sabba-217932",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "301": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.lemurate.it/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "302": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.museolombroso.unito.it/en/museum/intro/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "303": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.visitprocida.com/en/experiences/history/old-prison-guided-tour/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "304": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.musei.unipa.it/en/carceri-dei-penitenziati",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "305": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://bargellomusei.it/en/museum/museo-nazionale-del-bargello/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "113": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://direzionemuseiroma.cultura.gov.it/en/museo-nazionale-di-castel-santangelo/",
+   "sourceLabel": {
+    "zh": "官方博物馆网站",
+    "en": "Official museum website"
+   }
+  },
+  "115": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://palazzoducale.visitmuve.it/en/layout-and-collections/prisons/",
+   "sourceLabel": {
+    "zh": "官方博物馆网站",
+    "en": "Official museum website"
+   }
+  },
+  "116": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.turismoroma.it/en/node/1023",
+   "sourceLabel": {
+    "zh": "罗马官方旅游网站",
+    "en": "Rome official tourism"
+   }
+  },
+  "306": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://femalefactory.org.au/",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "307": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.adelaidegaol.sa.gov.au/visiting-the-gaol/visitor-information",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "308": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://parks.tas.gov.au/things-to-do/60-great-short-walks/coal-mines-historic-site",
+   "sourceLabel": {
+    "zh": "官方参观资料",
+    "en": "Official visitor information"
+   }
+  },
+  "151": {
+   "status": "closed",
+   "checked": "2026-12-27",
+   "source": "https://sites.aberdeencity.gov.uk/AAGM/plan-your-visit/tolbooth-museum",
+   "sourceLabel": {
+    "zh": "阿伯丁市议会",
+    "en": "Aberdeen City Council"
+   }
+  },
+  "167": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://crumlinroadgaol.com/",
+   "sourceLabel": {
+    "zh": "监狱博物馆官网",
+    "en": "Crumlin Road Gaol official site"
+   }
+  },
+  "309": {
+   "status": "closed",
+   "checked": "2026-12-27",
+   "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321948",
+   "sourceLabel": {
+    "zh": "英格兰历史遗产名录",
+    "en": "Historic England listing"
+   }
+  },
+  "310": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.tolboothtavern.co.uk/about-tolbooth-tavern",
+   "sourceLabel": {
+    "zh": "酒馆官网",
+    "en": "Tolbooth Tavern official site"
+   }
+  },
+  "311": {
+   "status": "demolished",
+   "checked": "2026-12-27",
+   "source": "https://oldedinburghclub.org.uk/who-was-jailed-in-the-old-tolbooth/",
+   "sourceLabel": {
+    "zh": "Old Edinburgh Club 历史资料",
+    "en": "Old Edinburgh Club"
+   }
+  },
+  "312": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.shrewsburyprison.com/",
+   "sourceLabel": {
+    "zh": "监狱官网",
+    "en": "Shrewsbury Prison official site"
+   }
+  },
+  "313": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://thebridewellpub.co.uk/",
+   "sourceLabel": {
+    "zh": "酒馆官网",
+    "en": "The Bridewell Pub official site"
+   }
+  },
+  "314": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://historicengland.org.uk/listing/the-list/list-entry/1321437",
+   "sourceLabel": {
+    "zh": "英格兰历史遗产名录",
+    "en": "Historic England listing"
+   }
+  },
+  "315": {
+   "status": "exterior-only",
+   "checked": "2026-12-27",
+   "source": "https://www.communities-ni.gov.uk/",
+   "sourceLabel": {
+    "zh": "北爱尔兰社区部",
+    "en": "NI Department for Communities"
+   }
+  },
+  "316": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.bunyanmeeting.co.uk/museum",
+   "sourceLabel": {
+    "zh": "Bunyan Meeting 博物馆页",
+    "en": "Bunyan Meeting museum page"
+   }
+  },
+  "317": {
+   "status": "demolished",
+   "checked": "2026-12-27",
+   "source": "https://www.ratp.fr/decouvrir/patrimoine/histoire-station-bastille",
+   "sourceLabel": {
+    "zh": "RATP 遗产资料",
+    "en": "RATP heritage page"
+   }
+  },
+  "318": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.paris.fr/lieux/square-henri-galli-34",
+   "sourceLabel": {
+    "zh": "巴黎市政府",
+    "en": "City of Paris"
+   }
+  },
+  "319": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://parcoursrevolution.paris.fr/fr/points-interet/119-une-prison-sous-la-revolution",
+   "sourceLabel": {
+    "zh": "巴黎大革命步道",
+    "en": "Paris revolutionary heritage trail"
+   }
+  },
+  "320": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://gwinzegal.com/infos-pratiques",
+   "sourceLabel": {
+    "zh": "GwinZegal 官网",
+    "en": "GwinZegal official site"
+   }
+  },
+  "321": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.ot-paysdelunel.fr/12071-la-tour-des-prisons.htm",
+   "sourceLabel": {
+    "zh": "吕内尔旅游局",
+    "en": "Lunel tourist office"
+   }
+  },
+  "322": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-du-masque-de-fer-et-du-fort-royal.html",
+   "sourceLabel": {
+    "zh": "戛纳市政府",
+    "en": "City of Cannes"
+   }
+  },
+  "323": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.chateau-cadillac.fr/agenda/p-comme-prison",
+   "sourceLabel": {
+    "zh": "城堡官网",
+    "en": "Chateau de Cadillac official site"
+   }
+  },
+  "324": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.annecy-ville.fr/palais-isle-annecy/",
+   "sourceLabel": {
+    "zh": "安纳西市政府",
+    "en": "City of Annecy"
+   }
+  },
+  "325": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.abbaye-mont-saint-michel.fr/en/discover/history-of-the-monument",
+   "sourceLabel": {
+    "zh": "修道院官网",
+    "en": "Abbey official site"
+   }
+  },
+  "326": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.fontevraud.fr/prison-de-fontevraud-quand-la-vie-monastique-devient-carcerale/",
+   "sourceLabel": {
+    "zh": "修道院官网",
+    "en": "Abbaye de Fontevraud official site"
+   }
+  },
+  "327": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.parcoarcipelago.info/isola-di-pianosa/",
+   "sourceLabel": {
+    "zh": "国家公园官网",
+    "en": "Tuscan Archipelago National Park"
+   }
+  },
+  "328": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.giustizia.it/giustizia/page/it/dettaglio_scheda_istituto_penitenziario?s=MII177498",
+   "sourceLabel": {
+    "zh": "意大利司法部",
+    "en": "Italian Ministry of Justice"
+   }
+  },
+  "329": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://comune.saluzzo.cn.it/vivere-il-comune/luoghi/la-castiglia/",
+   "sourceLabel": {
+    "zh": "萨卢佐市政府",
+    "en": "Comune di Saluzzo"
+   }
+  },
+  "330": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://sistemairpinia.provincia.avellino.it/en/places/carcere-borbonico-di-avellino",
+   "sourceLabel": {
+    "zh": "阿韦利诺省文化系统",
+    "en": "Province of Avellino cultural system"
+   }
+  },
+  "331": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.rioteradeipensieri.org/attivita/store-malefatte-e-meraviglie-di-rio-tera/",
+   "sourceLabel": {
+    "zh": "合作社官网",
+    "en": "Rio Tera dei Pensieri"
+   }
+  },
+  "332": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.fortedifenestrelle.it/le-visite/",
+   "sourceLabel": {
+    "zh": "要塞官网",
+    "en": "Forte di Fenestrelle official site"
+   }
+  },
+  "333": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://cultura.gov.it/luogo/museo-criminologico-di-roma",
+   "sourceLabel": {
+    "zh": "意大利文化部",
+    "en": "Italian Ministry of Culture"
+   }
+  },
+  "334": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.ingalera.it/",
+   "sourceLabel": {
+    "zh": "餐厅官网",
+    "en": "InGalera official site"
+   }
+  },
+  "335": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.burlingtoncountynj.gov/956/Prison-Museum",
+   "sourceLabel": {
+    "zh": "伯灵顿县政府",
+    "en": "Burlington County"
+   }
+  },
+  "336": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://nevadastateprison.org/pages/visit",
+   "sourceLabel": {
+    "zh": "监狱官网",
+    "en": "Nevada State Prison visitor page"
+   }
+  },
+  "337": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.fspmuseum.org/public/",
+   "sourceLabel": {
+    "zh": "博物馆官网",
+    "en": "Folsom Prison Museum official site"
+   }
+  },
+  "338": {
+   "status": "closed",
+   "checked": "2026-12-27",
+   "source": "https://www.pcmaf.org/plan-your-visit",
+   "sourceLabel": {
+    "zh": "博物馆基金会",
+    "en": "Powell County Museum Foundation"
+   }
+  },
+  "339": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://tourbrushy.com/visit-brushy/tours",
+   "sourceLabel": {
+    "zh": "景区官网",
+    "en": "Brushy Mountain visitor site"
+   }
+  },
+  "340": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://astoriamuseums.org/explore/oregon-film-museum/",
+   "sourceLabel": {
+    "zh": "Astoria Museums",
+    "en": "Astoria Museums"
+   }
+  },
+  "341": {
+   "status": "demolished",
+   "checked": "2026-12-27",
+   "source": "https://www.hmdb.org/m.asp?m=30718",
+   "sourceLabel": {
+    "zh": "历史纪念牌数据库",
+    "en": "Historical Marker Database"
+   }
+  },
+  "342": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.visitlaramie.org/listing/wyoming-territorial-prison-state-historic-site/264/",
+   "sourceLabel": {
+    "zh": "Visit Laramie",
+    "en": "Visit Laramie"
+   }
+  },
+  "343": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/fosm/planyourvisit/basicinfo.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "344": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.churchofjesuschrist.org/learn/locations/liberty-jail?lang=eng",
+   "sourceLabel": {
+    "zh": "场馆官方页面",
+    "en": "Liberty Jail official page"
+   }
+  },
+  "345": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.bulldogtours.com/tours/charleston-haunted-jail-tour/3",
+   "sourceLabel": {
+    "zh": "导览运营方",
+    "en": "Bulldog Tours"
+   }
+  },
+  "346": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.fwwm.org/exhibit-index/penitentiary-5wh76",
+   "sourceLabel": {
+    "zh": "博物馆官网",
+    "en": "Fort Walla Walla Museum"
+   }
+  },
+  "347": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://legacysites.eji.org/visit/",
+   "sourceLabel": {
+    "zh": "Legacy Sites",
+    "en": "Legacy Sites"
+   }
+  },
+  "348": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://rotaryjail.com/",
+   "sourceLabel": {
+    "zh": "监狱官网",
+    "en": "Rotary Jail official site"
+   }
+  },
+  "349": {
+   "status": "reservation",
+   "checked": "2026-12-27",
+   "source": "https://www.cd.nm.gov/divisions/corrections-industries/old-main/old-main-filming-tours/",
+   "sourceLabel": {
+    "zh": "新墨西哥州惩教部",
+    "en": "New Mexico Corrections Department"
+   }
+  },
+  "350": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://gleesonarizona.com/WalkingTour.pdf",
+   "sourceLabel": {
+    "zh": "Gleeson 步行导览资料",
+    "en": "Gleeson walking tour PDF"
+   }
+  },
+  "351": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/manz/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "352": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/tule/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "353": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.heartmountain.org/",
+   "sourceLabel": {
+    "zh": "Heart Mountain 基金会",
+    "en": "Heart Mountain Foundation"
+   }
+  },
+  "354": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/miin/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "355": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/places/central-utah-relocation-center-site.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "356": {
+   "status": "open",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/amch/",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "357": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "358": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "359": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "360": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://www.nps.gov/articles/000/war-relocation-centers.htm",
+   "sourceLabel": {
+    "zh": "美国国家公园管理局",
+    "en": "US National Park Service"
+   }
+  },
+  "361": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://tobolsk-city.ru/about_tobolsk/area/285/2896/",
+   "sourceLabel": {
+    "zh": "托博尔斯克市政府",
+    "en": "Tobolsk city administration"
+   }
+  },
+  "362": {
+   "status": "specific-days",
+   "checked": "2026-12-27",
+   "source": "https://tomskmuseum.ru/nkvd/about_nkvd/",
+   "sourceLabel": {
+    "zh": "托木斯克博物馆官网",
+    "en": "Tomsk Museum official site"
+   }
+  },
+  "363": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://spbmuseum.ru/exhibits_and_exhibitions/permanent_displays/1243/?lang_ui=en",
+   "sourceLabel": {
+    "zh": "圣彼得堡历史博物馆",
+    "en": "State Museum of the History of St Petersburg"
+   }
+  },
+  "364": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://en.wikipedia.org/wiki/Solovetsky_Stone",
+   "sourceLabel": {
+    "zh": "Wikipedia",
+    "en": "Wikipedia"
+   }
+  },
+  "365": {
+   "status": "unverified",
+   "checked": "2026-12-27",
+   "source": "https://petersburg24.ru/eng/place/pamyatnik-anne-ahmatovoj-naprotiv-tyurmy-kresty",
+   "sourceLabel": {
+    "zh": "Petersburg24",
+    "en": "Petersburg24"
+   }
+  },
+  "366": {
+   "status": "open",
+   "source": "https://www.berlin.de/ba-mitte/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "367": {
+   "status": "reservation",
+   "source": "https://theknast.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "104": {
+   "status": "open",
+   "source": "https://www.stiftung-hsh.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "368": {
+   "status": "open",
+   "source": "https://www.gedenkstaette-ploetzensee.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "369": {
+   "status": "open",
+   "source": "https://www.gedenkstaette-lindenstrasse.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "370": {
+   "status": "specific-days",
+   "source": "https://www.zitadelle-berlin.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "371": {
+   "status": "reservation",
+   "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bjv/themen/justizvollzug/gefaengnismuseum-hamburg-214928",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "372": {
+   "status": "specific-days",
+   "source": "https://www.kz-gedenkstaette-neuengamme.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "373": {
+   "status": "open",
+   "source": "https://gedenkstaette-roter-ochse.sachsen-anhalt.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "374": {
+   "status": "open",
+   "source": "https://gedenkstaette-moritzplatz.sachsen-anhalt.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "375": {
+   "status": "open",
+   "source": "https://www.runde-ecke-leipzig.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "376": {
+   "status": "specific-days",
+   "source": "https://www.runde-ecke-leipzig.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "377": {
+   "status": "open",
+   "source": "https://www.jugendwerkhof-torgau.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "378": {
+   "status": "open",
+   "source": "https://www.stsg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "379": {
+   "status": "open",
+   "source": "https://www.stsg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "380": {
+   "status": "open",
+   "source": "https://www.festung-koenigstein.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "381": {
+   "status": "reservation",
+   "source": "https://www.schloss-colditz.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "382": {
+   "status": "reservation",
+   "source": "https://www.stollberg-erzgebirge.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "103": {
+   "status": "open",
+   "source": "https://stiftung-ettersberg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "383": {
+   "status": "reservation",
+   "source": "https://museen.nuernberg.de/lochgefaengnisse/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "384": {
+   "status": "open",
+   "source": "https://museums.nuernberg.de/memorium-nuremberg-trials",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "385": {
+   "status": "reservation",
+   "source": "https://hotel-fronfeste.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "386": {
+   "status": "specific-days",
+   "source": "https://www.ludwigsburg.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "387": {
+   "status": "specific-days",
+   "source": "https://www.hdgbw.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "388": {
+   "status": "reservation",
+   "source": "https://hotel-liberty.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "389": {
+   "status": "open",
+   "source": "https://www.heicollections.uni-heidelberg.de/en/museums-collections/the-student-karzer",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "109": {
+   "status": "open",
+   "source": "https://www.sachsenhausen-sbg.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "108": {
+   "status": "open",
+   "source": "https://www.ravensbrueck-sbg.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "390": {
+   "status": "open",
+   "source": "https://www.kz-gedenkstaette-neuengamme.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "111": {
+   "status": "open",
+   "source": "https://www.bergen-belsen.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "105": {
+   "status": "open",
+   "source": "https://www.buchenwald.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "107": {
+   "status": "open",
+   "source": "https://www.gedenkstaette-flossenbuerg.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "110": {
+   "status": "open",
+   "source": "https://www.kz-gedenkstaette-dachau.de/en/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "391": {
+   "status": "open",
+   "source": "https://www.menschenrechtszentrum-cottbus.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "392": {
+   "status": "specific-days",
+   "source": "https://www.stasi-unterlagen-archiv.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "393": {
+   "status": "specific-days",
+   "source": "https://www.schmallenberger-sauerland.de/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "394": {
+   "status": "specific-days",
+   "source": "https://www.berlin.de/sen/kultur/infrastruktur/artikel.1496650.php",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "395": {
+   "status": "specific-days",
+   "source": "https://www.sinaihealth.ca/news/doors-open-for-the-historic-don-jail-may-23-24",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "207": {
+   "status": "open",
+   "source": "https://www.pama.peelregion.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "396": {
+   "status": "reservation",
+   "source": "https://woodlandculturalcentre.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "206": {
+   "status": "specific-days",
+   "source": "https://www.huroncountymuseum.ca/huron-historic-gaol/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "397": {
+   "status": "specific-days",
+   "source": "https://www.klmuseumarchives.ca/jail",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "205": {
+   "status": "reservation",
+   "source": "https://www.kingstonpentours.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "398": {
+   "status": "specific-days",
+   "source": "https://www.penitentiarymuseum.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "399": {
+   "status": "exterior-only",
+   "source": "https://www.canada.ca/en/correctional-service/programs/offenders/women/history-womens-corrections.html",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "400": {
+   "status": "specific-days",
+   "source": "https://www.forthenry.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "204": {
+   "status": "reservation",
+   "source": "https://saintlo.ca/en/hostels/ottawa-jail/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "401": {
+   "status": "specific-days",
+   "source": "https://www.lorignalprison.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "203": {
+   "status": "closed",
+   "source": "https://www.mndp.qc.ca/planifiez-votre-visite/heures-douverture/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "402": {
+   "status": "reservation",
+   "source": "https://museepop.ca/en/the-old-prison/guided-visit-in-the-big-house",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "403": {
+   "status": "reservation",
+   "source": "https://www.morrin.org/en/guided-tours/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "404": {
+   "status": "closed",
+   "source": "https://www.mnbaq.org/en/plan-your-visit/practical-information",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "405": {
+   "status": "specific-days",
+   "source": "https://ccarchives.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "406": {
+   "status": "specific-days",
+   "source": "https://sites.google.com/view/kings-county-museum/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "202": {
+   "status": "reservation",
+   "source": "https://dorchesterjail.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "407": {
+   "status": "open",
+   "source": "https://parks.canada.ca/lhn-nhs/ns/halifax/culture/histoire-history/intern",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "408": {
+   "status": "specific-days",
+   "source": "https://argylecourthouse.com/court-house-museum",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "409": {
+   "status": "open",
+   "source": "https://www.vancouverpolicemuseum.ca/plan-your-visit",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "410": {
+   "status": "specific-days",
+   "source": "https://www.nikkeicentre.ca/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "411": {
+   "status": "open",
+   "source": "https://parks.canada.ca/lhn-nhs/ab/caveandbasin/culture/internement-internment",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "412": {
+   "status": "specific-days",
+   "source": "https://fortheritageprecinct.ca/about/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "413": {
+   "status": "reservation",
+   "source": "https://algomau.ca/research/shingwauk-residential-schools-centre/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "414": {
+   "status": "closed",
+   "source": "https://parks.canada.ca/lhn-nhs/qc/lennox/visit.aspx",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "415": {
+   "status": "specific-days",
+   "source": "https://www.citypa.ca/parks-recreation-and-culture/museums/rotary-museum-of-police-and-corrections/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "416": {
+   "status": "specific-days",
+   "source": "https://www.vanderhoofmuseum.ca/murray-house-jail",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "417": {
+   "status": "specific-days",
+   "source": "https://www.fsjmuseum.com/heritage-buildings-outdoor-equipment/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "106": {
+   "status": "reservation",
+   "source": "https://wilmina.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "112": {
+   "status": "reservation",
+   "source": "https://www.alcatraz-hotel.com/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "418": {
+   "status": "reservation",
+   "source": "https://www.muehlenkreis.de/St%C3%A4dte-Gemeinden/Petershagen/index.php?FID=3147.226.1&ModID=9&NavID=3147.54&object=tx%2C3147.1",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   },
+   "checked": "2026-12-28"
+  },
+  "419": {
+   "status": "specific-days",
+   "checked": "2026-12-28",
+   "source": "https://www.buetzow.de/Kultur-und-Tourismus/Krummes-Haus-/Dokumentationsst%C3%A4tte-zum-politischen-Missbrauch-des-Strafvollzuges/",
+   "sourceLabel": {
+    "zh": "官方网站",
+    "en": "Official website"
+   }
+  },
+  "420": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.japan47go.travel/en/detail/f82ef64c-3dd7-4fd1-800c-825ea6718d02",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "旧樺户集治监的历史展览，介绍北海道开拓与囚犯劳动。"
+    ],
+    "en": [
+     "Former Kabato prison museum documenting Hokkaido settlement and convict labour."
+    ]
+   }
+  },
+  "421": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.city.toshima.lg.jp/340/shisetsu/koen/022.html",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "昔日巢鸭监狱所在地如今是公园，保存纪念碑；原监狱建筑不存。"
+    ],
+    "en": [
+     "A public park with a memorial marking the former Sugamo Prison site; the prison buildings no longer survive."
+    ]
+   }
+  },
+  "422": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://yamaguchi-tourism.jp/spot/detail_15423.html",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "江户时代相邻的两处牢狱旧址，野山狱曾关押吉田松阴。现存纪念碑。"
+    ],
+    "en": [
+     "Adjacent Edo-period prison sites; Yoshida Shōin was held at Noyama. Memorial stones remain."
+    ]
+   }
+  },
+  "423": {
+   "status": "exterior-only",
+   "checked": "2026-12-28",
+   "source": "https://www.kcic.jp/kan/keimusyo-seimon",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "1908年建成的石造监狱正门，由山下启次郎设计；监狱迁移后正门留存。"
+    ],
+    "en": [
+     "Stone gateway of the former prison, designed by Keijirō Yamashita and completed in 1908; the gate survives after relocation of the prison."
+    ]
+   }
+  },
+  "424": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.stsg.de/cms/dresden/besucherinfo/oeffnung",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "旧法院与监禁场所纪念馆，介绍1907年以来建筑的历史以及纳粹、苏占和东德时期的政治司法。"
+    ],
+    "en": [
+     "Former court and jail memorial documenting politicised justice under Nazi rule, Soviet occupation and the early GDR."
+    ]
+   }
+  },
+  "425": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.oranjehotel.nl/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "二战时期关押抵抗运动成员等人士的斯海弗宁恩监狱，现为国家纪念馆。"
+    ],
+    "en": [
+     "Former Scheveningen prison used during WWII to detain resistance members and others; now a national memorial."
+    ]
+   }
+  },
+  "426": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.museumhoorn.nl/en/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "东岛旧监狱建筑群经过改造，二十世纪博物馆在旧牢房中展示日常生活物件；同一建筑群另有监狱酒店。"
+    ],
+    "en": [
+     "Restored prison complex on Oostereiland; the Museum of the 20th Century displays everyday objects in the former cells. A prison hotel is in the complex."
+    ]
+   }
+  },
+  "427": {
+   "status": "exterior-only",
+   "checked": "2026-12-28",
+   "source": "https://mapcarta.com/W1020211177",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "1886年建成的圆顶监狱，属荷兰三座同类历史建筑之一；目前主要用于预约活动，内部参观需确认。"
+    ],
+    "en": [
+     "Domed prison completed in 1886, one of three Dutch examples; confirm scheduled events and access before travelling."
+    ]
+   }
+  },
+  "428": {
+   "status": "exterior-only",
+   "checked": "2026-12-28",
+   "source": "https://commons.wikimedia.org/wiki/Category:Koepelgevangenis_(Breda)",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "历史圆顶监狱，部分空间已转作其他用途；不保证常规参观。"
+    ],
+    "en": [
+     "Historic domed prison partly repurposed for other uses; regular tours are not guaranteed."
+    ]
+   }
+  },
+  "429": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://kampamersfoort.nl/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "二战集中营旧址及地下博物馆，展示被拘禁者的遭遇与营地历史。"
+    ],
+    "en": [
+     "Former WWII concentration camp with an underground museum documenting imprisonment and the history of the site."
+    ]
+   }
+  },
+  "430": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.nmkampvught.nl/opening-hours-ticket-prices/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "二战集中营纪念馆，保存营地遗址并以展览介绍受迫害者的经历。"
+    ],
+    "en": [
+     "WWII camp memorial with preserved grounds and exhibitions centred on the experiences of the persecuted."
+    ]
+   }
+  },
+  "431": {
+   "status": "reservation",
+   "checked": "2026-12-28",
+   "source": "https://www.dagjeweg.nl/arrangement/2851172/Rondleiding-kerkers-via-stadmuseum",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "旧市政厅地下的17世纪牢房，可关注当地博物馆安排的导览。"
+    ],
+    "en": [
+     "Seventeenth-century detention cells beneath the town hall; ask the local museum about scheduled tours."
+    ]
+   }
+  },
+  "432": {
+   "status": "reservation",
+   "checked": "2026-12-28",
+   "source": "https://www.historicsdgjail.com/intro",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "1833年建成，2002年关闭，现为历史监狱景点，提供季节性导览及团体预约。"
+    ],
+    "en": [
+     "Built in 1833 and closed in 2002; now a historic jail offering seasonal guided visits and private group bookings."
+    ]
+   }
+  },
+  "433": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.ptbocounty.ca/recreation-culture-lifestyle/peterborough-county-heritage-jail-park/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "县监狱关闭后经过选择性拆除、转为历史公园；保留部分遗迹并讲述监禁历史。坐标为旧址历史标牌附近。"
+    ],
+    "en": [
+     "The former county jail was selectively demolished and converted to a heritage park, with remnants and interpretation. Pin marks the vicinity of the historical plaque."
+    ]
+   }
+  },
+  "434": {
+   "status": "closed",
+   "checked": "2026-12-28",
+   "source": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/kyunakanokeimusyo/seimon_ichiku_shuufuku.html",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "旧中野监狱的砖砌正门正在移设及修复，计划于2028财年开放；坐标为依据移设方向估算的位置，不代表入口。"
+    ],
+    "en": [
+     "The former brick prison gate is being relocated and restored; public opening is planned for fiscal 2028. The marker is an approximate relocated site, not an entrance."
+    ]
+   }
+  },
+  "435": {
+   "status": "unverified",
+   "checked": "2026-12-28",
+   "source": "https://www.nagasakicitylegacy.info/heritage/1450/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "旧长崎监狱的正门遗存，其他主要建筑已不存。地图坐标为遗存近似位置；目前未证实可近距离参观。"
+    ],
+    "en": [
+     "The gate survives from the former Nagasaki Prison. Approximate location of the remains; close-up public access has not been confirmed."
+    ]
+   }
+  },
+  "436": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.city.ueda.nagano.jp/uploaded/attachment/69445.pdf#page=89",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "日本监狱制度改良研究者小河滋次郎的纪念胸像，位于上田城址公园二之丸。坐标为公园入口附近，具体位置参照公园文物图。"
+    ],
+    "en": [
+     "A bronze memorial to Shigejiro Ogawa, a scholar and prison reformer, in the Ninomaru of Ueda Castle Park. The marker is near the park entrance; consult the municipal site plan."
+    ]
+   }
+  },
+  "437": {
+   "status": "open",
+   "checked": "2026-12-28",
+   "source": "https://www.e-capic.jp/shop/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "函馆刑务所监狱文创品牌 MARUGOKU（マル獄）及其他囚产商品的公开常设展示销售点，坐标取自CAPIC官方店铺地图。并非监狱参观入口。"
+    ],
+    "en": [
+     "Public showroom and shop for MARUGOKU and other prison-made goods. The marker comes from CAPIC’s official shop map, not a prison tour entrance."
+    ]
+   }
+  },
+  "438": {
+   "status": "specific-days",
+   "checked": "2026-12-28",
+   "source": "https://www.uni-marburg.de/de/uniarchiv/karzer",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "马尔堡旧大学建筑内保留的学生禁闭室，展示昔日大学纪律制度及学生留下的痕迹。坐标为旧大学建筑。"
+    ],
+    "en": [
+     "Historic student detention room in the old university building, associated with university disciplinary practices and student inscriptions."
+    ]
+   }
+  },
+  "439": {
+   "status": "reservation",
+   "checked": "2026-12-28",
+   "source": "https://www.museumsportal-rlp.de/museen/justizvollzugsmuseum-wittlich",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "以维特利希监狱历史及德国刑罚执行制度为主题的博物馆，提供预约团体参观，不是现役监狱自由参观。"
+    ],
+    "en": [
+     "Museum on the history of the Wittlich prison and corrections in Germany. Group museum visits are available by arrangement, not access to the operating prison."
+    ]
+   }
+  },
+  "440": {
+   "status": "specific-days",
+   "checked": "2026-12-28",
+   "source": "https://gefaengnis.wohnen-adorf.de/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "旧监狱Fronfeste转变为社区文化与创意活动空间，开展展览、手工工作坊等。"
+    ],
+    "en": [
+     "The former jail has been repurposed as a community cultural and creative venue with exhibitions and workshops."
+    ]
+   }
+  },
+  "441": {
+   "status": "reservation",
+   "checked": "2026-12-28",
+   "source": "https://gevangenismuseum.nl/en/groepen/rondleiding-door-voormalige-strafgevangenis-de-rode-pannen/",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "芬赫伊曾国家监狱博物馆附近的旧惩戒监狱，设独立导览，可以了解牢房和监禁制度。与国家监狱博物馆为相邻但独立的参观项目。"
+    ],
+    "en": [
+     "Former punitive prison near the National Prison Museum, with a separate guided visit focused on cells and incarceration."
+    ]
+   }
+  },
+  "442": {
+   "status": "unverified",
+   "checked": "2026-12-28",
+   "source": "https://bezoekdoetinchem.nl/De-Kunstcipier%3A-expo%2C-shop%2C-ateliers-en-workshops-in-de-Kruisberg-gevangenis",
+   "sourceLabel": {
+    "zh": "参观资料",
+    "en": "Visitor information"
+   },
+   "see": {
+    "zh": [
+     "旧监狱De Kruisberg曾引入De Kunstcipier艺术项目，包含展览、艺术家工作室与商店。建筑未来用途可能变动，不保证长期开放。"
+    ],
+    "en": [
+     "The former prison has hosted De Kunstcipier exhibitions, artist studios and a shop. Future use may change, and permanent access is not guaranteed."
+    ]
+   }
+  }
+ }
 }

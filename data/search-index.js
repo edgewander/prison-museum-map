@@ -2,19 +2,19 @@
  * 字段 purpose 为可多选的访问目的；status 为编辑核验状态（verified / unconfirmed / closed）。
  */
 window.PRISON_SEARCH = {
- "generated": "2026-12-28",
+ "generated": "2026-12-30",
  "purposes": [
   {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 441
+   "count": 440
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 259
+   "count": 258
   },
   {
    "id": "heritage",
@@ -992,21 +992,6 @@ window.PRISON_SEARCH = {
    "address": "科伦坡 Fort 区",
    "purpose": [
     "heritage"
-   ],
-   "status": "unconfirmed"
-  },
-  {
-   "id": 64,
-   "name": "科伦坡港航海博物馆",
-   "en": "Colombo Port Maritime Museum",
-   "country": "斯里兰卡",
-   "countryEn": "Sri Lanka",
-   "region": "南亚",
-   "regionEn": "South Asia",
-   "location": "Colombo",
-   "address": "",
-   "purpose": [
-    "museum"
    ],
    "status": "unconfirmed"
   },
@@ -6722,12 +6707,12 @@ window.PRISON_SEARCH = {
   }
  ],
  "routes": [
- {
-  "zh": "透过监狱看西班牙",
-  "en": "Spain Beyond the Walls",
-  "zhPath": "/routes/spain-prison-travel/",
-  "enPath": "/en/routes/spain-prison-travel/",
-  "keywords": "西班牙 Spain 西班牙监狱 巴塞罗那 Barcelona 赫罗纳 Girona 菲格雷斯 Figueres 达利 Dalí Dali 塞万提斯 Cervantes 塞哥维亚 Segovia 佩德拉萨 Pedraza 塞普尔韦达 Sepúlveda 索尔特 Sort 穆尔西亚 Murcia 莫雷利亚 Morella 拉弗雷斯内达 La Fresneda 塞维利亚 Sevilla Seville 哈罗 Haro 圣西蒙岛 San Simón 加利西亚 Galicia 宗教裁判所 Inquisition"
- }
-]
+  {
+   "zh": "透过监狱看西班牙",
+   "en": "Spain Beyond the Walls",
+   "zhPath": "/routes/spain-prison-travel/",
+   "enPath": "/en/routes/spain-prison-travel/",
+   "keywords": "西班牙 Spain 西班牙监狱 巴塞罗那 Barcelona 赫罗纳 Girona 菲格雷斯 Figueres 达利 Dalí Dali 塞万提斯 Cervantes 塞哥维亚 Segovia 佩德拉萨 Pedraza 塞普尔韦达 Sepúlveda 索尔特 Sort 穆尔西亚 Murcia 莫雷利亚 Morella 拉弗雷斯内达 La Fresneda 塞维利亚 Sevilla Seville 哈罗 Haro 圣西蒙岛 San Simón 加利西亚 Galicia 宗教裁判所 Inquisition"
+  }
+ ]
 };
