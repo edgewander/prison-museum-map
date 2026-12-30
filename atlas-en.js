@@ -3339,5 +3339,41 @@ window.ATLAS_EN = Object.freeze({
     "visitChecked": "2026-12-30",
     "visitSource": "https://www.love-weymouth.co.uk/things_to_do/portland-1/attractions-places-to-visit/the-grove-prison-museum/",
     "visitSourceLabel": "Love Weymouth"
+  },
+  "462": {
+    "name": "Redruth Gaol Museum",
+    "location": "Tregony Street, Burra, SA 5417, Australia",
+    "desc": "Built in 1856 as South Australia’s first gaol outside Adelaide, it closed in 1894 and housed a girls’ reformatory from 1897 to 1922. Restored as a museum, it was a filming location for Breaker Morant.",
+    "travel": "Self-guided access with a Burra Heritage Passport: adults AUD 35; refundable AUD 50 key deposit per group. Collect the key at 2 Market Square, weekdays 9–17, weekends/public holidays 10–16. Valid up to two days.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://visitburra.com.au/burra-heritage-pass/",
+    "visitSourceLabel": "Visit Burra"
+  },
+  "463": {
+    "name": "Old Alice Springs Gaol & Women’s Museum of Australia",
+    "location": "2 Stuart Terrace, Alice Springs, NT 0870, Australia",
+    "desc": "Opened in 1938 and closed in 1996, the former HM Gaol and Labour Prison has housed the Women’s Museum of Australia since 2007. Male and female cellblocks retain inscriptions and artwork; audiovisual exhibits explore relationships between prisoners, staff and the wider community. This is distinct from Stuart Town Gaol on Parsons Street.",
+    "travel": "Tue–Sat 10–15, doors close 14:30; other times by appointment. Adults AUD 20, concessions 14, children 5–15 AUD 6, families AUD 45; admission includes both museums.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.wmoa.com.au/visit",
+    "visitSourceLabel": "Women’s Museum of Australia"
+  },
+  "464": {
+    "name": "Fannie Bay Gaol Museum",
+    "location": "Corner East Point Road and Ross Smith Avenue, Fannie Bay, Darwin, NT, Australia",
+    "desc": "Darwin’s principal prison operated from 1883 to 1979. Separate male and female blocks date from 1928, and a section for Aboriginal prisoners was added in the 1950s. Managed by the Museum and Art Gallery of the Northern Territory, the historic site includes an audio experience narrated by Larrakia Elder Dr Richard Fejo.",
+    "travel": "Free admission; Wed–Sun 10–14. Closed New Year’s Day, Good Friday, Christmas Day and Boxing Day.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.magnt.net.au/fannie-bay-gaol",
+    "visitSourceLabel": "Museum and Art Gallery of the Northern Territory"
+  },
+  "465": {
+    "name": "Stuart Town Gaol Museum",
+    "location": "8 Parsons Street, Alice Springs, NT 0870, Australia",
+    "desc": "Construction began in 1907 and was completed in 1909 using local stone. The town gaol served until 1938, when it was replaced by the Stuart Terrace prison. It now displays police and prisoner history in Central Australia; collect the key at Hartley Street School. The photograph shows construction in 1908.",
+    "travel": "Mon–Fri 10:30–14:30; closed December–February. Adults AUD 5, children 15 and under free; AUD 20 key deposit at Hartley Street School, 39 Hartley Street.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.nationaltrust.org.au/places/stuart-town-gaol/",
+    "visitSourceLabel": "National Trust of Australia (NT)"
   }
 });

@@ -457,7 +457,11 @@ window.PLACE_PAGES = {
 "458": "/places/st-neots-museum.html",
 "459": "/places/armagh-gaol.html",
 "460": "/places/anamosa-state-penitentiary-museum.html",
-"461": "/places/grove-prison-museum.html"
+"461": "/places/grove-prison-museum.html",
+"462": "/places/redruth-gaol.html",
+"463": "/places/old-alice-springs-gaol.html",
+"464": "/places/fannie-bay-gaol.html",
+"465": "/places/stuart-town-gaol.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -4578,6 +4582,42 @@ window.PLACE_INFO = {
 "en": "Grove Prison Museum",
 "country_zh": "英国",
 "country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"462": {
+"zh": "雷德鲁斯监狱博物馆",
+"en": "Redruth Gaol Museum",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"463": {
+"zh": "爱丽丝泉旧监狱（澳大利亚女性博物馆）",
+"en": "Old Alice Springs Gaol & Women’s Museum of Australia",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"464": {
+"zh": "范妮湾监狱博物馆",
+"en": "Fannie Bay Gaol Museum",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"465": {
+"zh": "斯图尔特镇监狱博物馆",
+"en": "Stuart Town Gaol Museum",
+"country_zh": "澳大利亚",
+"country_en": "Australia",
 "type_zh": "监狱博物馆",
 "type_en": "Prison museum",
 "status": "verified"
