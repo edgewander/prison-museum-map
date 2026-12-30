@@ -415,12 +415,36 @@ def test_place_schema_types():
     print('PASS all six place classifications generate bilingual schema')
 
 
+def test_archived_uploads_survive(tmp):
+    root, data = fresh(tmp)
+    import cms_worker
+    raw = S.RAW_BASE
+    name = 'cms-1-888.jpg'
+    (root / name).write_bytes(b'jpeg')
+    run(root, data, [{'op': 'update', 'id': 1, 'zh': {'image': raw + name}}])
+    run(root, read_atlas_json(root), [{'op': 'delete', 'id': 1}])
+    assert (root / name).exists(), 'archived upload must survive deletion'
+    old = (cms_worker.ROOT, cms_worker.INBOX, cms_worker.FAILED)
+    try:
+        cms_worker.ROOT = root
+        cms_worker.INBOX = root / 'cms/inbox'
+        cms_worker.FAILED = root / 'cms/failed'
+        assert name not in cms_worker.prune_orphan_uploads()
+    finally:
+        cms_worker.ROOT, cms_worker.INBOX, cms_worker.FAILED = old
+    run(root, read_atlas_json(root), [{'op': 'restore', 'id': 1}])
+    assert read_atlas_json(root)[0]['image'] == raw + name
+    assert (root / name).exists()
+    print('PASS archive keeps admin uploads through delete and restore')
+
+
 def main():
     test_place_schema_types()
     with tempfile.TemporaryDirectory() as tmp:
         for fn in (test_roundtrip_and_idempotency, test_update_fields_and_categories, test_update_validation,
                    test_date_normalization_and_upload_ref, test_create_move_and_restore, test_stay_guards,
-                   test_gallery_reorder_and_counts, test_rollback, test_upload_pruning, test_worker_orphan_cleanup):
+                   test_gallery_reorder_and_counts, test_rollback, test_upload_pruning, test_worker_orphan_cleanup,
+                   test_archived_uploads_survive):
             fn(tmp)
     print('CMS tests: all passed')
 

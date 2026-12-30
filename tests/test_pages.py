@@ -7,6 +7,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from contextlib import contextmanager
+from catalogue_expectations import IDS, TOTAL, COUNTS, STATUS
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://map.prison-art.cn'
@@ -243,7 +244,7 @@ print('PASS homepage essay links')
 src = read('data/search-index.js')
 idx = json.loads(src[src.index('{'):src.rindex('};') + 1])
 ids = [p['id'] for p in idx['places']]
-assert len(ids) == 441 and len(set(ids)) == 441
+assert len(ids) == TOTAL and set(ids) == IDS
 assert [p['id'] for p in idx['purposes']] == ['all', 'museum', 'heritage', 'merch', 'stay', 'eat', 'other']
 valid = set(p['id'] for p in idx['purposes'])
 for p in idx['places']:
@@ -251,7 +252,8 @@ for p in idx['places']:
     assert p['status'] in ('verified', 'unconfirmed', 'closed'), p
     assert p['name'] and p['en'] and p['country'] and p['region'], p
 counts = {s: sum(1 for p in idx['places'] if p['status'] == s) for s in ('verified', 'unconfirmed', 'closed')}
-assert counts == {'verified': 192, 'unconfirmed': 237, 'closed': 12}, counts
+assert counts == COUNTS, counts
+assert {p['id']: p['status'] for p in idx['places']} == STATUS
 place_info_src = read('data/place-pages.js').split('window.PLACE_INFO = ', 1)[1]
 place_info = json.loads(place_info_src.rstrip().removesuffix(';'))
 assert set(place_info) == {str(i) for i in ids}
@@ -260,7 +262,7 @@ assert place_info['253']['status'] == 'verified'
 assert place_info['253']['type_zh'] == '现役监狱公众活动'
 assert 'href="/en/vanished.html" lang="en" hreflang="en">English' in read('vanished.html')
 assert place_info['55']['status'] == 'verified'  # public gate remains visible
-print('PASS search index 441 places', counts)
+print(f'PASS search index {TOTAL} places', counts)
 
 # 6) Light browser check: essay layout at desktop and narrow widths.
 @contextmanager

@@ -250,6 +250,12 @@ def _cms_upload_refs(state):
         for it in items or []:
             if isinstance(it, dict):
                 add(it.get('image'))
+    # Hidden/deleted records remain restorable, including their original uploads.
+    for bucket in ('hidden', 'deleted'):
+        for item in state['archive'].get(bucket) or []:
+            add(((item.get('record') or {}).get('zh') or {}).get('image'))
+            for gallery in item.get('galleries') or []:
+                add((gallery.get('item') or {}).get('image'))
     return names
 
 

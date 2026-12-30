@@ -11,6 +11,7 @@ import socketserver
 import tempfile
 import threading
 from pathlib import Path
+from catalogue_expectations import TOTAL
 
 from playwright.sync_api import sync_playwright
 
@@ -150,7 +151,7 @@ def main():
         stats = page.evaluate('window.PrisonJourney.stats()')
         assert stats['visited'] == 50 and stats['undated'] == 50
         assert stats['byYear'] == {}, stats['byYear']
-        assert stats['total'] == 441, stats['total']
+        assert stats['total'] == TOTAL, stats['total']
         assert all(isinstance(c['country'], str) for c in stats['countryProgress'])
         # Same place visited again must not increase the count.
         page.evaluate("window.PrisonJourney.setVisited('10', true, '')")

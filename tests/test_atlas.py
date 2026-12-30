@@ -2,6 +2,7 @@ from playwright.sync_api import sync_playwright
 from pathlib import Path
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 import threading, json, os
+from catalogue_expectations import TOTAL, COUNTS
 def mapped_count(page):
  return page.evaluate("""() => {
    const ids = Object.keys(markers).filter(id=>map.hasLayer(markers[id])).map(Number);
@@ -32,7 +33,7 @@ with sync_playwright() as pw:
   errors=[]
   page.on('pageerror',lambda e: errors.append(str(e)))
   page.goto(url,wait_until='domcontentloaded',timeout=20000)
-  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===441',timeout=20000)
+  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===EXPECTED_TOTAL'.replace('EXPECTED_TOTAL',str(TOTAL)),timeout=20000)
   page.wait_for_timeout(1200)
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), f'{width} page overflow'
   assert page.locator('.atlas-cluster').count()>0
@@ -44,8 +45,8 @@ with sync_playwright() as pw:
    page.wait_for_timeout(500)
    assert mapped_count(page)>0
   assert page.evaluate('MUSEUMS.every(m=>PLACE_PAGES[m.id] && PLACE_INFO[m.id] && ATLAS_EN[m.id])')
-  assert page.locator('#total-count').inner_text()=='441'
-  assert page.evaluate('MUSEUMS.length===441 && new Set(MUSEUMS.map(m=>m.id)).size===441')
+  assert page.locator('#total-count').inner_text()==str(TOTAL)
+  assert page.evaluate('MUSEUMS.length===EXPECTED_TOTAL && new Set(MUSEUMS.map(m=>m.id)).size===EXPECTED_TOTAL'.replace('EXPECTED_TOTAL',str(TOTAL)))
   assert page.evaluate("MUSEUMS.find(m=>m.id===295).hours.includes('暂不开放') && MUSEUMS.find(m=>m.id===295).hours.includes('实地确认')")
   assert page.evaluate('[62,286,287,288,289,290,291,292,293,294,295].every(id=>markers[id]&&MUSEUMS.find(m=>m.id===id).sources.length>1)')
   assert page.evaluate("""Object.entries({263:[-33.046196,-71.627576],265:[-34.536642,-58.465333],268:[-39.484479,176.918793],269:[-30.87733,153.07019],272:[-37.80781,144.96513],281:[-33.869444,151.2125]}).every(([id,[lat,lng]])=>{const m=MUSEUMS.find(m=>m.id===Number(id));return m.lat===lat&&m.lng===lng&&m.sources.length>=2&&markers[id]&&Math.abs(markers[id].getLatLng().lat-lat)<0.00001})""")
@@ -70,23 +71,23 @@ with sync_playwright() as pw:
    assert page.locator('#sidebar').evaluate('(el)=>el.classList.contains("drawer-open")')
    if width==390:page.screenshot(path=str(out/'atlas-mobile-list.png'))
   # Three-state editorial verification (已核 / 待核 / 暂停开放) is independent of check-ins, shared by pins, list and timeline.
-  assert page.locator('#access-select option').all_inner_texts()==['全部核验状态 · 441','已核 · 192','待核 · 237','暂停开放 · 12']
+  assert page.locator('#access-select option').all_inner_texts()==[f'全部核验状态 · {TOTAL}',f"已核 · {COUNTS['verified']}",f"待核 · {COUNTS['unconfirmed']}",f"暂停开放 · {COUNTS['closed']}"]
   assert '已核' in page.locator('.trust-legend').inner_text() and '待核' in page.locator('.trust-legend').inner_text() and '暂停开放' in page.locator('.trust-legend').inner_text()
   page.locator('#access-select').select_option('closed')
-  assert page.locator('.museum-item').count()==12
-  assert mapped_count(page)==12
+  assert page.locator('.museum-item').count()==COUNTS['closed']
+  assert mapped_count(page)==COUNTS['closed']
   assert page.locator('#item-295 .access-badge').inner_text()=='暂停开放'
   assert 'status=closed' in page.url
   page.locator('#btn-timeline').click()
-  assert page.locator('.tl-item').count()==12
-  assert page.locator('.tl-item .access-badge').count()==12
+  assert page.locator('.tl-item').count()==COUNTS['closed']
+  assert page.locator('.tl-item .access-badge').count()==COUNTS['closed']
   page.locator('#btn-all').click()
   page.locator('#access-select').select_option('verified')
-  assert page.locator('.museum-item').count()==192
+  assert page.locator('.museum-item').count()==COUNTS['verified']
   assert page.locator('#btn-timeline').inner_text()=='时间轴'
   assert page.locator('.museum-item .access-badge').first.inner_text()=='已核'
   page.locator('#access-select').select_option('all')
-  assert page.locator('.museum-item').count()==441
+  assert page.locator('.museum-item').count()==TOTAL
   page.locator('#search-box').fill('东州监狱')
   assert page.locator('.museum-item').count()==1
   assert mapped_count(page)==1
@@ -113,7 +114,7 @@ with sync_playwright() as pw:
    assert event.value.path().read_bytes().startswith(bytes([137,80,78,71]))
   saved=page.evaluate('Object.keys(window.PrisonJourney.getState().records).length')
   page.reload(wait_until='domcontentloaded')
-  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===441')
+  page.wait_for_function('typeof map !== "undefined" && map && document.querySelectorAll(".museum-item").length===EXPECTED_TOTAL'.replace('EXPECTED_TOTAL',str(TOTAL)))
   page.wait_for_function('window.PrisonJourney && Object.keys(window.PrisonJourney.getState().records).length>0',timeout=10000)
   assert page.evaluate('Object.keys(window.PrisonJourney.getState().records).length')==saved
   assert page.evaluate('localStorage.getItem("prison_checked")') is None
@@ -130,7 +131,7 @@ with sync_playwright() as pw:
   assert not page.locator('#stats-overlay').is_visible()
   if width < 769:page.locator('#hamburger-btn').click()
   page.locator('#btn-timeline').click()
-  assert page.locator('.tl-item').count()==441
+  assert page.locator('.tl-item').count()==TOTAL
   if width < 769:page.locator('#drawer-close-btn').click()
   else:
    page.locator('#hamburger-btn').click();assert not page.locator('#sidebar').is_visible()
@@ -227,12 +228,12 @@ with sync_playwright() as pw:
   page.goto(url+'?lang=en',wait_until='load')
   page.wait_for_url('**/en/atlas.html',timeout=12000)
   assert page.locator('html').get_attribute('lang')=='en'
-  assert page.locator('#total-count').inner_text()=='441'
+  assert page.locator('#total-count').inner_text()==str(TOTAL)
   if width<769: page.locator('#hamburger-btn').click()
-  assert page.locator('#access-select option').all_inner_texts()==['All verification states · 441','Verified · 192','To confirm · 237','Closed · 12']
+  assert page.locator('#access-select option').all_inner_texts()==[f'All verification states · {TOTAL}',f"Verified · {COUNTS['verified']}",f"To confirm · {COUNTS['unconfirmed']}",f"Closed · {COUNTS['closed']}"]
   page.locator('#access-select').select_option('verified')
-  assert page.locator('.museum-item').count()==192
-  assert mapped_count(page)==192
+  assert page.locator('.museum-item').count()==COUNTS['verified']
+  assert mapped_count(page)==COUNTS['verified']
   assert page.locator('#item-55 .access-badge').inner_text()=='Verified'
   page.locator('#search-box').fill('Pudu Prison Gate')
   assert page.locator('.museum-item').count()==1
@@ -241,8 +242,8 @@ with sync_playwright() as pw:
   page.locator('#search-box').fill('半山芭')
   assert page.locator('#item-55').count()==1
   page.locator('#search-box').fill('')
-  assert page.locator('.museum-item').count()==441
-  assert page.evaluate("""Object.keys(ATLAS_EN).length===441 && MUSEUMS.every(m=>{const e=ATLAS_EN[m.id];return e && e.name && e.location && e.desc && e.travel})""")
+  assert page.locator('.museum-item').count()==TOTAL
+  assert page.evaluate("""Object.keys(ATLAS_EN).length===EXPECTED_TOTAL && MUSEUMS.every(m=>{const e=ATLAS_EN[m.id];return e && e.name && e.location && e.desc && e.travel})""".replace('EXPECTED_TOTAL',str(TOTAL)))
   assert page.evaluate("""MUSEUMS.every(m=>document.querySelector('#item-'+m.id+' .item-name').textContent.includes(ATLAS_EN[m.id].name))""")
   if width<769: page.locator('#drawer-close-btn').click()
   # Every record opens with an English title, summary and visitor guidance.
@@ -296,7 +297,7 @@ with sync_playwright() as pw:
   assert frame.locator('html').get_attribute('lang')=='en'
   assert frame.locator('.atlas-world-control button').inner_text()=='World'
   assert 'North America' in frame.locator('.atlas-world-label').all_inner_texts()
-  assert frame.locator('#map').evaluate('(el)=>Object.keys(ATLAS_EN).length===441 && !!map')
+  assert frame.locator('#map').evaluate('(el)=>Object.keys(ATLAS_EN).length===EXPECTED_TOTAL && !!map'.replace('EXPECTED_TOTAL',str(TOTAL)))
   assert page.locator('#map-preview').evaluate('(el)=>getComputedStyle(el).pointerEvents')=='none'
   page.locator('#map-toggle').click()
   assert page.locator('#map-toggle').get_attribute('aria-pressed')=='true'

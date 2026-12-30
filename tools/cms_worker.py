@@ -66,7 +66,7 @@ def last_error(output):
 def prune_orphan_uploads():
     """Delete admin uploads that nothing references any more."""
     refs = []
-    for rel in ('atlas.html', 'data/shared-content.js', 'stays.html'):
+    for rel in ('atlas.html', 'data/shared-content.js', 'stays.html', 'cms/archive.json'):
         p = ROOT / rel
         if p.exists():
             refs.append(p.read_text(encoding='utf-8', errors='replace'))
