@@ -8,19 +8,19 @@ window.PRISON_SEARCH = {
    "id": "all",
    "zh": "全部",
    "en": "All",
-   "count": 458
+   "count": 462
   },
   {
    "id": "museum",
    "zh": "博物馆",
    "en": "Museums",
-   "count": 271
+   "count": 275
   },
   {
    "id": "heritage",
    "zh": "遗址",
    "en": "Sites",
-   "count": 179
+   "count": 183
   },
   {
    "id": "merch",
@@ -6972,6 +6972,70 @@ window.PRISON_SEARCH = {
    "address": "104 Grove Road, Portland, Dorset",
    "purpose": [
     "museum"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 462,
+   "name": "雷德鲁斯监狱博物馆",
+   "en": "Redruth Gaol Museum",
+   "country": "澳大利亚",
+   "countryEn": "Australia",
+   "region": "大洋洲",
+   "regionEn": "Oceania",
+   "location": "Tregony Street, Burra, SA 5417, Australia",
+   "address": "Tregony Street, Burra, SA 5417, Australia",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 463,
+   "name": "爱丽丝泉旧监狱（澳大利亚女性博物馆）",
+   "en": "Old Alice Springs Gaol & Women’s Museum of Australia",
+   "country": "澳大利亚",
+   "countryEn": "Australia",
+   "region": "大洋洲",
+   "regionEn": "Oceania",
+   "location": "2 Stuart Terrace, Alice Springs, NT 0870, Australia",
+   "address": "2 Stuart Terrace, Alice Springs, NT 0870, Australia",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 464,
+   "name": "范妮湾监狱博物馆",
+   "en": "Fannie Bay Gaol Museum",
+   "country": "澳大利亚",
+   "countryEn": "Australia",
+   "region": "大洋洲",
+   "regionEn": "Oceania",
+   "location": "Corner East Point Road and Ross Smith Avenue, Fannie Bay, Darwin, NT, Australia",
+   "address": "Corner East Point Road and Ross Smith Avenue, Fannie Bay, Darwin, NT, Australia",
+   "purpose": [
+    "museum",
+    "heritage"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": 465,
+   "name": "斯图尔特镇监狱博物馆",
+   "en": "Stuart Town Gaol Museum",
+   "country": "澳大利亚",
+   "countryEn": "Australia",
+   "region": "大洋洲",
+   "regionEn": "Oceania",
+   "location": "8 Parsons Street, Alice Springs, NT 0870, Australia",
+   "address": "8 Parsons Street, Alice Springs, NT 0870, Australia",
+   "purpose": [
+    "museum",
+    "heritage"
    ],
    "status": "verified"
   }
