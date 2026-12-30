@@ -256,6 +256,54 @@ def main():
         page.screenshot(path=str(OUT / 'journey-desktop.png'), full_page=False)
         home.close()
 
+        # ---- 11. retired duplicate ID 258 -> canonical 257 alias migration ----
+        def alias_backup(r257, r258):
+            return {
+                'format': 'prison-journey-backup', 'version': 1,
+                'records': {'257': r257, '258': r258},
+                'unmatched': {}, 'idMap': {}, 'meta': {},
+            }
+
+        ctx4 = browser.new_context(viewport={'width': 1280, 'height': 900})
+        alias_page, ae = open_page(ctx4)
+        conflict = alias_backup(
+            {'id': '257', 'visited': True, 'date': '2024-05-01', 'wish': False, 'note': '主馆备注'},
+            {'id': '258', 'visited': True, 'date': '2023-09-12', 'wish': False, 'note': '旧馆备注'},
+        )
+        alias_page.evaluate('b => window.PrisonJourney.importBackup(b, {})', conflict)
+        alias_page.wait_for_timeout(400)
+        st = alias_page.evaluate('window.PrisonJourney.getState()')
+        assert '258' not in st['records'], st['records'].keys()
+        rec257 = st['records']['257']
+        assert rec257['date'] == '2024-05-01' and rec257['note'] == '主馆备注', rec257
+        merged = [x for x in rec257.get('mergedFrom', []) if x['id'] == '258']
+        assert merged and merged[0]['date'] == '2023-09-12' and merged[0]['note'] == '旧馆备注' and merged[0]['conflict'], merged
+        assert st['unmatched']['258']['linked'] == '257' and st['idMap']['258']['newId'] == '257'
+        assert alias_page.evaluate('window.PrisonJourney.applyAliases()') == {'merged': 0}
+        assert not ae, ae
+        ctx4.close()
+
+        ctx5 = browser.new_context(viewport={'width': 1280, 'height': 900})
+        adopt, a2e = open_page(ctx5)
+        adopt.evaluate('b => window.PrisonJourney.importBackup(b, {})', alias_backup(
+            {'id': '257', 'visited': False, 'date': '', 'wish': False, 'note': ''},
+            {'id': '258', 'visited': True, 'date': '2022-08-08', 'wish': False, 'note': '仅旧记录'},
+        ))
+        adopt.wait_for_timeout(400)
+        adopted = adopt.evaluate("window.PrisonJourney.getState().records['257']")
+        assert adopted['date'] == '2022-08-08' and adopted['note'] == '仅旧记录' and adopted['visited'], adopted
+        assert not a2e, a2e
+        ctx5.close()
+
+        for legacy, canonical in (
+            ('/places/old-st-johns-county-jail.html', '/places/old-jail-museum-st-augustine.html'),
+            ('/en/places/old-st-johns-county-jail.html', '/en/places/old-jail-museum-st-augustine.html'),
+        ):
+            red = ctx.new_page()
+            red.goto(BASE + legacy, wait_until='load')
+            assert red.url.endswith(canonical), (legacy, red.url)
+            red.close()
+
         assert not errors, errors
         browser.close()
     server.shutdown()

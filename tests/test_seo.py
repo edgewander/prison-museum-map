@@ -23,7 +23,8 @@ SITE = 'https://map.prison-art.cn'
 SM_NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'x': 'http://www.w3.org/1999/xhtml'}
 GUIDE_SLUGS = ['prison-hotels', 'prison-museums', 'prison-tourism-guide', 'former-prisons-you-can-visit',
                'prison-architecture', 'prison-experiences', 'former-prisons-reimagined']
-STUB_FILES = {'en.html', 'stays-en.html', 'stories-en.html', 'routes-en.html'}
+STUB_FILES = {'en.html', 'stays-en.html', 'stories-en.html', 'routes-en.html',
+              'places/old-st-johns-county-jail.html', 'en/places/old-st-johns-county-jail.html'}
 
 
 def read(rel):
@@ -170,7 +171,9 @@ for f in ROOT.glob('*.html'):
         expected.add(f.name)
 for sub in ('en', 'essays', 'places', 'stays', 'en/places', 'en/stays', 'en/guides', 'en/countries', 'en/cities'):
     for f in (ROOT / sub).glob('*.html'):
-        expected.add(f.relative_to(ROOT).as_posix())
+        rel = f.relative_to(ROOT).as_posix()
+        if rel not in STUB_FILES:
+            expected.add(rel)
 for sub in ('routes', 'en/routes', 'merch', 'en/merch'):
     for f in (ROOT / sub).glob('*/index.html'):
         expected.add(f.relative_to(ROOT).as_posix())
@@ -189,7 +192,7 @@ assert set(entries) == expected_urls, ('sitemap mismatch', sorted(set(entries) -
 n_pairs = sum(1 for v in entries.values() if any(h == 'zh-CN' for h, _ in v) and any(h == 'en' for h, _ in v))
 n_zh_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['zh-CN', 'x-default'])
 n_en_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['en', 'x-default'])
-assert (n_pairs, n_zh_only, n_en_only) == (932, 44, 38), (n_pairs, n_zh_only, n_en_only)
+assert (n_pairs, n_zh_only, n_en_only) == (962, 44, 38), (n_pairs, n_zh_only, n_en_only)
 for stub in STUB_FILES:
     assert SITE + '/' + stub not in entries, stub
 assert not any('?' in u or '#' in u for u in entries), 'sitemap must contain clean canonical URLs only'
@@ -387,9 +390,15 @@ assert len(zh_paths) == TOTAL
 stays_n = sum(1 for p in zh_paths if p.startswith('/stays/'))
 places_n = sum(1 for p in zh_paths if p.startswith('/places/'))
 assert (stays_n, places_n) == (25, TOTAL - 25), (stays_n, places_n)
-assert sorted(x.name for x in (ROOT / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
-assert sorted(x.name for x in (ROOT / 'en' / 'places').glob('*.html')) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
-assert len(IMAGES) == 248, len(IMAGES)
+REDIRECT_STUBS = {'places/old-st-johns-county-jail.html', 'en/places/old-st-johns-county-jail.html'}
+assert sorted(x.name for x in (ROOT / 'places').glob('*.html') if f'places/{x.name}' not in REDIRECT_STUBS) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
+assert sorted(x.name for x in (ROOT / 'en' / 'places').glob('*.html') if f'en/places/{x.name}' not in REDIRECT_STUBS) == sorted(p.rsplit('/', 1)[1] for p in zh_paths if p.startswith('/places/'))
+for stub, target in (('places/old-st-johns-county-jail.html', '/places/old-jail-museum-st-augustine.html'),
+                     ('en/places/old-st-johns-county-jail.html', '/en/places/old-jail-museum-st-augustine.html')):
+    h = read(stub)
+    assert '<meta name="robots" content="noindex">' in h, stub
+    assert f'content="0;url={target}"' in h and f"location.replace('{target}')" in h, stub
+assert len(IMAGES) == 265, len(IMAGES)
 for pid, dims in IMAGES.items():
     f = ROOT / 'assets' / 'places' / f'{pid}.webp'
     data = f.read_bytes()

@@ -91,7 +91,7 @@ def visit_info(entry_id, base_status, entry=None):
     if not label and source:
         fallback = (entry or {}).get('visit_source_label') or re.sub(r'^www\.', '', urllib.parse.urlparse(source).netloc)
         label = {'zh': fallback, 'en': fallback}
-    return {'key': key, 'checked': checked, 'source': source, 'label': label}
+    return {'id': entry_id, 'key': key, 'checked': checked, 'source': source, 'label': label}
 
 
 def status_label(key, lang):
@@ -102,8 +102,9 @@ def status_label(key, lang):
 def visit_block(info, lang):
     is_zh = lang == 'zh'
     s = enrich()['status'][info['key']]
-    label = s['zh'] if is_zh else s['en']
-    note = s['noteZh'] if is_zh else s['noteEn']
+    rec = rec_for(info.get('id'))
+    label = (rec.get('badge') or {}).get(lang) or (s['zh'] if is_zh else s['en'])
+    note = (rec.get('note') or {}).get(lang) or (s['noteZh'] if is_zh else s['noteEn'])
     tone = BADGE_TONE[info['key']]
     src = ''
     if str(info['source']).startswith('http'):

@@ -13,9 +13,20 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://map.prison-art.cn'
 
 EN_TITLE = 'World Prison Museums | Atlas'
-EN_DESCRIPTION = ('An interactive atlas of 440 prison museums, former prisons, cultural spaces '
+
+
+def catalogue_count():
+    """Read the live MUSEUMS count from atlas.html so metadata stays in sync."""
+    raw = (ROOT / 'atlas.html').read_text(encoding='utf-8')
+    import json
+    start = raw.index('const MUSEUMS = [') + len('const MUSEUMS = ')
+    museums, _ = json.JSONDecoder().raw_decode(raw, start)
+    return len(museums)
+
+
+EN_DESCRIPTION = ('An interactive atlas of {n} prison museums, former prisons, cultural spaces '
                   'and stays around the world, with region, purpose and editorial verification filters.')
-EN_OG_TITLE = 'World Prison Museums｜440 museums, sites and stays'
+EN_OG_TITLE = 'World Prison Museums｜{n} museums, sites and stays'
 EN_IMAGE_ALT = 'Kresty Prison in St Petersburg, brick cell blocks'
 
 
@@ -26,6 +37,9 @@ def set_meta(html, attr, key, content):
 
 
 def build_atlas_en():
+    n = catalogue_count()
+    description = EN_DESCRIPTION.format(n=n)
+    og_title = EN_OG_TITLE.format(n=n)
     raw = (ROOT / 'atlas.html').read_text(encoding='utf-8')
     s = raw.replace('<html lang="zh-CN">', '<html lang="en">', 1)
     assert '<html lang="en">' in s
@@ -34,17 +48,17 @@ def build_atlas_en():
         s = s.replace('<head>\n', '<head>\n<base href="/">\n', 1)
 
     s = re.sub(r'<title>.*?</title>', f'<title>{EN_TITLE}</title>', s, count=1)
-    s = set_meta(s, 'name', 'description', EN_DESCRIPTION)
+    s = set_meta(s, 'name', 'description', description)
     s = re.sub(r'<link rel="canonical" href="[^"]*">',
                f'<link rel="canonical" href="{SITE}/en/atlas.html">', s, count=1)
     s = set_meta(s, 'property', 'og:locale', 'en_US')
     s = set_meta(s, 'property', 'og:site_name', 'Prison Planet')
-    s = set_meta(s, 'property', 'og:title', EN_OG_TITLE)
-    s = set_meta(s, 'property', 'og:description', EN_DESCRIPTION)
+    s = set_meta(s, 'property', 'og:title', og_title)
+    s = set_meta(s, 'property', 'og:description', description)
     s = set_meta(s, 'property', 'og:url', f'{SITE}/en/atlas.html')
     s = set_meta(s, 'property', 'og:image:alt', EN_IMAGE_ALT)
-    s = set_meta(s, 'name', 'twitter:title', EN_OG_TITLE)
-    s = set_meta(s, 'name', 'twitter:description', EN_DESCRIPTION)
+    s = set_meta(s, 'name', 'twitter:title', og_title)
+    s = set_meta(s, 'name', 'twitter:description', description)
 
     s = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?', '', s)
     canonical = f'<link rel="canonical" href="{SITE}/en/atlas.html">'
