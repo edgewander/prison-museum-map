@@ -7,7 +7,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED = ["spain-regional","netherlands-9","canada-10","germany-15","italy-15","usa-ten","russia-seven","france-15","uk-15","australia-15","london","chile","malaysia","japan","fremantle","serbia","albania"]
+EXPECTED = ["spain-regional","netherlands-9","japan","canada-10","germany-15","italy-15","usa-ten","russia-seven","france-15","uk-15","australia-15","london","chile","malaysia","fremantle","serbia","albania"]
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_):
         pass
@@ -30,6 +30,15 @@ try:
                 assert page.locator('#routes > article.itinerary').evaluate_all('(els)=>els.map(el=>el.id)') == EXPECTED
                 assert page.locator('#routes > article.itinerary').first.is_visible()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (path, width)
+                japan = page.locator('#routes > article#japan')
+                japan_path = ('/en' if path.startswith('/en/') else '') + '/routes/japan-prison-travel/'
+                assert japan.locator('h2 a').get_attribute('href') == japan_path
+                assert japan.locator('a.text-link').get_attribute('href') == japan_path
+                assert japan.locator('h2').inner_text() == ('Japan Beyond the Walls ↗' if path.startswith('/en/') else '透过监狱看日本 ↗')
+                if width == 1440:
+                    japan.locator('h2 a').click()
+                    assert page.url == base + japan_path
+                    assert page.locator('h1').inner_text() == ('Japan Beyond the Walls' if path.startswith('/en/') else '透过监狱看日本')
                 page.close()
         browser.close()
     print('PASS compact bilingual route index: visible title only, all 17 itineraries and anchor IDs, mobile and desktop.')
