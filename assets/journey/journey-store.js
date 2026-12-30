@@ -14,6 +14,10 @@
   var BACKUP_VERSION = 1;
   var SNAPSHOT_KEEP = 10;
   var DAILY_SNAPSHOT_DAYS = 30;
+  // Permanent canonical aliases: retired ID -> surviving ID.
+  // Old visit dates and notes are preserved in both the canonical record and
+  // the linked audit entry; an existing date is never overwritten.
+  var CANONICAL_ALIASES = { '258': '257' };
 
   var db = null;
   var opening = null;
@@ -417,6 +421,56 @@
     });
   }
 
+  // ---------- canonical ID aliases ----------
+  // Runs after legacy migration and after backup import, before reconcile().
+  // Both old IDs' visit dates and notes survive; conflicting dates are recorded
+  // on the canonical record and kept intact on the linked audit entry instead of
+  // overwriting either value.
+  function applyAliases() {
+    function pending() {
+      return Object.keys(CANONICAL_ALIASES).filter(function (oldId) {
+        var newId = CANONICAL_ALIASES[oldId];
+        var rec = state.records[oldId];
+        var un = state.unmatched[oldId];
+        return !!rec || !!(un && un.linked !== newId);
+      });
+    }
+    var ids = pending();
+    if (!ids.length) return Promise.resolve({ merged: 0 });
+    return loadState().then(function () {
+      ids = pending();
+      if (!ids.length) return { merged: 0 };
+      return mutate('merge-alias-ids', function (rs, us, ms) {
+        ids.forEach(function (oldId) {
+          var newId = CANONICAL_ALIASES[oldId];
+          var old = clone(state.records[oldId] || state.unmatched[oldId] || {});
+          var target = clone(state.records[newId] || { id: newId, visited: false, wish: false, date: '', updatedAt: now() });
+          var conflict = !!(old.date && target.date && old.date !== target.date);
+          if (!target.date && old.date) target.date = old.date;
+          if (old.visited) target.visited = true;
+          if (old.wish && !target.visited && !target.wish) target.wish = true;
+          if (old.note && !target.note) target.note = old.note;
+          var from = (target.mergedFrom || []).concat((old.mergedFrom || []));
+          from.push({ id: oldId, date: old.date || '', visited: !!old.visited,
+                      wish: !!old.wish, note: old.note || '', conflict: conflict });
+          target.mergedFrom = from;
+          target.updatedAt = now();
+          rs.put(target);
+          state.records[newId] = target;
+          // Preserve the retired ID's original data as a linked audit record.
+          old.linked = newId;
+          old.reason = 'alias-merged';
+          us.put(old);
+          state.unmatched[oldId] = old;
+          rs.delete(oldId);
+          delete state.records[oldId];
+          ms.put({ oldId: oldId, newId: newId, at: now(), reason: 'canonical-alias' });
+          state.idMap[oldId] = { oldId: oldId, newId: newId };
+        });
+      }).then(function () { return { merged: ids.length }; });
+    });
+  }
+
   // ---------- backup / import ----------
   function exportBackup() {
     return {
@@ -504,6 +558,8 @@
           applied: plan.length
         };
       });
+    }).then(function (result) {
+      return applyAliases().then(function () { return result; });
     });
   }
 
@@ -577,6 +633,7 @@
     return openDB()
       .then(function () { return migrateLegacy(); })
       .then(function () { return loadState(); })
+      .then(function () { return applyAliases(); })
       .then(function () { return persist(); })
       .then(function () { return reconcile(); })
       .then(function () { return clone(state); });
@@ -597,7 +654,7 @@
     getPlaces: function () { return places ? clone(places) : null; },
     refresh: function () { return loadState(); },
     setVisited: setVisited, setDate: setDate, setWish: setWish,
-    linkUnmatched: linkUnmatched,
+    linkUnmatched: linkUnmatched, applyAliases: applyAliases,
     snapshots: snapshots, snapshot: snapshot, restore: restore,
     exportBackup: exportBackup, validateBackup: validateBackup,
     inspectImport: inspectImport, importBackup: importBackup,

@@ -692,6 +692,8 @@ def main():
     (ROOT / 'en' / 'places.html').write_text(directory_html('en', entries, manifest, hub_slugs), encoding='utf-8', newline='\n')
     # Drop pages of entries that were hidden, deleted or merged into a stay (slugs are pinned, so only removals happen).
     keep_names = {f"{e['slug']}.html" for e in entries if not e['stay']}
+    # Permanent redirect pages for retired duplicate IDs: never prune old URLs.
+    keep_names |= {'old-st-johns-county-jail.html'}
     pruned = 0
     for base in (ROOT / 'places', ROOT / 'en' / 'places'):
         if base.is_dir():

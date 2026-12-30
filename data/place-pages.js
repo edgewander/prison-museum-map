@@ -255,7 +255,6 @@ window.PLACE_PAGES = {
 "255": "/places/kirbyville-calaboose-museum.html",
 "256": "/places/old-san-jacinto-county-jail-museum.html",
 "257": "/places/old-jail-museum-st-augustine.html",
-"258": "/places/old-st-johns-county-jail.html",
 "259": "/places/wilson-county-courthouse-and-old-jail.html",
 "260": "/places/national-museum-of-colombia.html",
 "261": "/places/gorgona-island-prison-ruins.html",
@@ -439,7 +438,24 @@ window.PLACE_PAGES = {
 "439": "/places/wittlich-prison-museum.html",
 "440": "/places/adorf-fronfeste-creative-prison.html",
 "441": "/places/rode-pannen-veenhuizen.html",
-"442": "/places/de-kruisberg-art-doetinchem.html"
+"442": "/places/de-kruisberg-art-doetinchem.html",
+"443": "/places/old-allen-county-jail-museum.html",
+"444": "/places/castleton-jail-shelburne-museum.html",
+"445": "/places/accomac-debtors-prison.html",
+"446": "/places/luce-county-historical-museum.html",
+"447": "/places/old-jail-barnstable.html",
+"448": "/places/old-york-gaol.html",
+"449": "/places/pepin-county-heritage-center.html",
+"450": "/places/warden-s-house-museum.html",
+"451": "/places/old-tolland-county-jail-and-museum.html",
+"452": "/places/amelia-island-museum-of-history.html",
+"453": "/places/hamilton-county-old-jail-museum.html",
+"454": "/places/old-jail-museum-of-noble-county.html",
+"455": "/places/calaboose-african-american-history-museum.html",
+"456": "/places/old-police-cells-museum.html",
+"457": "/places/st-george-s-hall-court-cells.html",
+"458": "/places/st-neots-museum.html",
+"459": "/places/armagh-gaol.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -2729,17 +2745,8 @@ window.PLACE_INFO = {
 "status": "unconfirmed"
 },
 "257": {
-"zh": "圣奥古斯丁旧监狱博物馆",
-"en": "Old Jail Museum, St Augustine",
-"country_zh": "美国",
-"country_en": "United States",
-"type_zh": "监狱博物馆",
-"type_en": "Prison museum",
-"status": "unconfirmed"
-},
-"258": {
-"zh": "老圣约翰斯县监狱博物馆",
-"en": "Old St Johns County Jail",
+"zh": "圣奥古斯丁旧监狱博物馆（原圣约翰斯县监狱）",
+"en": "St. Augustine Old Jail Museum (Old St. Johns County Jail)",
 "country_zh": "美国",
 "country_en": "United States",
 "type_zh": "监狱博物馆",
@@ -4398,6 +4405,159 @@ window.PLACE_INFO = {
 "en": "De Kruisberg Former Prison Arts Space",
 "country_zh": "荷兰",
 "country_en": "Netherlands",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"443": {
+"zh": "艾伦县旧监狱博物馆",
+"en": "Old Allen County Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"444": {
+"zh": "卡斯尔顿监狱（谢尔本博物馆）",
+"en": "Castleton Jail, Shelburne Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"445": {
+"zh": "阿科马克债务人监狱",
+"en": "Accomac Debtors' Prison",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"446": {
+"zh": "卢斯县历史博物馆（旧监狱）",
+"en": "Luce County Historical Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"447": {
+"zh": "巴恩斯特布尔旧监狱",
+"en": "Old Jail, Barnstable",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"448": {
+"zh": "约克旧监狱（缅因州）",
+"en": "Old York Gaol",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"449": {
+"zh": "佩平县遗产中心（旧法院与监狱）",
+"en": "Pepin County Heritage Center",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"450": {
+"zh": "斯蒂尔沃特监狱长住宅博物馆",
+"en": "Warden's House Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"451": {
+"zh": "托兰县旧监狱博物馆",
+"en": "Old Tolland County Jail and Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"452": {
+"zh": "阿米莉亚岛历史博物馆（旧拿骚县监狱）",
+"en": "Amelia Island Museum of History",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"453": {
+"zh": "汉密尔顿县旧监狱博物馆",
+"en": "Hamilton County Old Jail Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"454": {
+"zh": "诺布尔县旧监狱博物馆",
+"en": "Old Jail Museum of Noble County",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"455": {
+"zh": "卡拉布斯非裔美国人历史博物馆",
+"en": "Calaboose African American History Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"456": {
+"zh": "布莱顿旧警察拘留室博物馆",
+"en": "Old Police Cells Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"457": {
+"zh": "利物浦圣乔治大厅（法院拘留室）",
+"en": "St George's Hall – Court Cells",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"458": {
+"zh": "圣尼奥茨博物馆（旧警察局）",
+"en": "St Neots Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"459": {
+"zh": "阿马监狱旧址",
+"en": "Armagh Gaol",
+"country_zh": "英国",
+"country_en": "United Kingdom",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site",
 "status": "verified"
