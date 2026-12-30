@@ -1205,9 +1205,12 @@ window.ATLAS_EN = Object.freeze({
   },
   "194": {
     "name": "Morella Historic Prison",
-    "location": "Morella, Castellón",
-    "desc": "A historic medieval prison listed in the original catalogue. Exact address and current opening arrangements require checking because the original address refers to another town.",
-    "travel": "Original venue address is inconsistent; opening and price not reliable"
+    "location": "Ayuntamiento de Morella, Carrer de Segura Barreda, 28, Morella, Spain",
+    "desc": "Built in the second half of the 14th century with the town hall, the prison continued in use until 1969. The preserved cells can be visited through a side entrance to the lower town hall. Photo shows the town and castle.",
+    "travel": "Tue–Sun 11–14 and 16–18; Mon closed. EUR 1.50; under 6 free with adult; cash only at ticket desk.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.morella.net/morellaturistica/descubre-morella/museos-y-espacios-culturales/prision-de-morella/",
+    "visitSourceLabel": "Official visitor information"
   },
   "195": {
     "name": "Site of Witness and Memory",
@@ -3375,5 +3378,167 @@ window.ATLAS_EN = Object.freeze({
     "visitChecked": "2026-12-30",
     "visitSource": "https://www.nationaltrust.org.au/places/stuart-town-gaol/",
     "visitSourceLabel": "National Trust of Australia (NT)"
+  },
+  "466": {
+    "name": "Kotor Old Prison (Creative Hub)",
+    "location": "Stari Grad 341, Trg od zatvora, Kotor, Montenegro",
+    "desc": "A mid-19th-century Austrian prison associated with the imprisoned leaders of the 1918 Cattaro sailors’ revolt. Restored through the EU-supported 3C project, it reopened in 2021 as a creative hub for cultural programming, exhibitions and residencies. The photograph shows the memorial plaque.",
+    "travel": "Exterior visible from public streets; interior access depends on programme announcements. No regular visitor hours verified.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.italy-albania-montenegro.eu/index.php/3c-project-creative-hub-in-kotor-opened-with-the-help-of-eu",
+    "visitSourceLabel": "Site history and access"
+  },
+  "467": {
+    "name": "Bogdanov Kraj Old Prison, Cetinje",
+    "location": "77 Peka Pavlovića, Bogdanov Kraj, Cetinje, Montenegro",
+    "desc": "Opened in 1909 and used until 1966, the prison held political detainees during the Second World War. After abandonment it hosted site-specific works during Atelje 22’s 2021 Re/Shaping The City festival. No regular museum access or safe interior visitor arrangements have been verified.",
+    "travel": "Exterior only from public roads; do not enter derelict or restricted areas. No verified admission or regular hours.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://atelie22.me/en/article/reshaping-city-international-art-festival",
+    "visitSourceLabel": "Site history and access"
+  },
+  "468": {
+    "name": "La Model Prison, Barcelona",
+    "location": "Carrer d’Entença, 155, Barcelona, Spain",
+    "desc": "Opened in 1904 and closed in 2017, La Model has six cell wings radiating from a central hall. The former prison now serves as a memorial, educational and cultural venue.",
+    "travel": "Free guided visits require advance reservation via official website.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://guia.barcelona.cat/detall/edifici-de-la-model_92086008654.html",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "469": {
+    "name": "Girona Art Museum – Episcopal Prison",
+    "location": "Pujada de la Catedral, 12, Girona, Spain",
+    "desc": "The prison tower in Girona’s Episcopal Palace held clergy from the 17th century. A fireplace, latrine and prisoner graffiti remain, including a dated inscription from 1716. It is not the former city prison where Dalí was detained.",
+    "travel": "Tue–Sat 10–19 May–Sep, 10–18 Oct–Apr; Sun and holidays 10–14. Normally closed Monday; standard admission EUR 6.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://visitmuseum.gencat.cat/en/museum/museu-d-art-de-girona/information-and-map",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "470": {
+    "name": "Cúria-Presó Medieval History Museum",
+    "location": "Plaça de Jaume I, 1, Castelló d’Empúries, Spain",
+    "desc": "A 14th-century judicial complex with prison use chiefly from the 17th to the 19th century. The museum preserves prisoner graffiti including depictions of ships.",
+    "travel": "Seasonal hours; Nov–Mar Tue–Sun 10–14 and 16–18. Check official tourism listing for other seasons and prices.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.catalunya.com/en/continguts/patrimoni-cultural/museu-dhistoria-medieval-de-la-curia-preso-17-16001-573657",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "471": {
+    "name": "Castell de Sant Ferran, Figueres",
+    "location": "Pujada del Castell, Figueres, Spain",
+    "desc": "An 18th-century military fortress that also served as a military prison. In 1939 the Spanish Republican parliament held its last meeting on Spanish soil here. Fortress tours and underground cistern boat tours are offered.",
+    "travel": "Check official schedules and separate tour prices; cistern boat tours are subject to booking and availability.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://castellsantferran.com/",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "472": {
+    "name": "Presó-Museu Camí de la Llibertat, Sort",
+    "location": "Plaça Sant Eloi, Sort, Spain",
+    "desc": "A former village jail that held people crossing the Pyrenees while fleeing Nazi-occupied Europe during World War II. The museum interprets the Freedom Trail through the preserved prison and historical records.",
+    "travel": "Standard admission EUR 3 for ages over 12. Weekend opening year-round; summer adds weekday evenings except Wednesday. Other times by reservation.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://camidelallibertat.sort.cat/en/visita/",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "473": {
+    "name": "Segovia Royal Prison – Casa de la Lectura",
+    "location": "Calle Juan Bravo, 11, Segovia, Spain",
+    "desc": "The former royal prison served as the city’s public jail until the early 20th century. Its Renaissance civic architecture survives; it is now the municipal library and a venue for literary and cultural events.",
+    "travel": "Public library: Tue–Fri 11–14 and 17–20; Sat 11–14; closed Sun–Mon.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://segovia.es/portal/casa-de-la-lectura-biblioteca-municipal",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "474": {
+    "name": "La Cárcel – Segovia Centro de Creación",
+    "location": "Avenida Juan Carlos I, Segovia, Spain",
+    "desc": "A provincial prison active from 1924 to 2000, associated with political detention. Converted into a creative centre, its former cells have hosted micro-theatre, exhibitions, screenings and cultural events.",
+    "travel": "Mon–Fri 17:30–21:30; Sat–Sun 12–14:30 and 17:30–21:30. Check programme and event ticketing.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.segovia.es/index.php/portal/la-carcel",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "475": {
+    "name": "Cárcel Medieval de la Villa, Pedraza",
+    "location": "Calle Real, 15, Pedraza, Spain",
+    "desc": "The medieval town jail is integrated into the gate of the walled town. The Villa de Pedraza Foundation runs guided visits of around 20 minutes.",
+    "travel": "11–14 and 16–19:30, normally closed Mon except August and some holidays. Guided tours every 30 minutes. EUR 6 standard, EUR 4 reduced.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://pedraza.net/carcel-de-la-villa/",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "476": {
+    "name": "Centro de Interpretación de la Antigua Cárcel, Sepúlveda",
+    "location": "Plaza del Trigo, Sepúlveda, Spain",
+    "desc": "Construction began in 1543. The old municipal prison, last used in 1984, preserves dungeons, separate cell areas, punishment rooms, doors and locks. It is now an interpretation centre.",
+    "travel": "Check seasonal opening and admission with the municipal tourism office.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.segoviaturismo.es/actividades/centro-interpretacion-antigua-carcel-sepulveda",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "477": {
+    "name": "Cárceles de La Fresneda",
+    "location": "Ayuntamiento / Calle Mayor, La Fresneda, Teruel, Spain",
+    "desc": "The town hall’s so-called luxury jail preserves a latrine and prisoner graffiti, while the nearby Calle Mayor jail contains a seven-metre prison well. Both are visited through the tourism office and catalogued together, with the town hall as the map reference.",
+    "travel": "Combined guided tour EUR 3.50; dungeon-only EUR 1.50 during tourism office hours; under 12 free. Reserve combined tour on +34 613 411 502.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://matarranyaturismo.es/la-fresneda-carcel",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "478": {
+    "name": "La Cárcel Vieja, Murcia",
+    "location": "Avenida General Primo de Rivera, 2, Murcia, Spain",
+    "desc": "The provincial prison operated from 1929 to 1981 and witnessed Civil War and Franco-era political imprisonment. Now a contemporary culture centre, it was designated a Site of Democratic Memory in 2025.",
+    "travel": "Free admission; Tue–Sat 10–14 and 17–20, Sun and holidays 10–14.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://lacarcelvieja.es/contacto/",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "479": {
+    "name": "Royal Prison Site, Seville – Taberna Entrecárceles",
+    "location": "Calle Sierpes / Calle Francisco Bruna, Sevilla, Spain",
+    "desc": "Miguel de Cervantes was imprisoned in the Royal Prison in 1597. The prison was demolished; nearby plaques and a bust mark its memory. Taberna Entrecárceles, established in 1894, occupies the former guardroom according to the city’s historic-business guide. The photograph shows the Cervantes memorial, not a cell.",
+    "travel": "Street memorials are freely accessible. Tavern hours and menu vary. No surviving prison interior open for tours.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://turismosevilla.org/es/que-ver-y-hacer/patrimonio/monumentos/antigua-carcel-real",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "480": {
+    "name": "Castillo de San Jorge, Seville",
+    "location": "Plaza del Altozano, Mercado de Triana, Sevilla, Spain",
+    "desc": "Seat of the Seville Inquisition from 1481. Archaeological remains of the castle and dungeons survive beneath Triana Market. The regional government reports that the underground exhibition is closed while the visitor information hall remains open.",
+    "travel": "Underground exhibition closed; entrance hall open as tourist information daily 09:30–14:30.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/castillo-de-san-jorge-sevilla",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "481": {
+    "name": "Eurostars Los Agustinos, Haro",
+    "location": "Calle San Agustín, 2, Haro, La Rioja, Spain",
+    "desc": "Founded as an Augustinian convent in 1373, the building later served as a garrison, hospital, prison and school and became a hotel in 1989. Prisoner inscriptions survive on cloister columns.",
+    "travel": "Operating hotel; book accommodation and restaurant through the official website. Rates vary.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.eurostarshotels.com/eurostars-los-agustinos.html",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "482": {
+    "name": "Illa de San Simón and Santo Antón Prison Site",
+    "location": "Ría de Vigo, Redondela, Pontevedra, Spain",
+    "desc": "The linked islands once served as a quarantine station and became a prison for political detainees from 1936 to 1943. In 2026 a Democratic Memory Site plaque was unveiled. Buildings and the stone bridge survive.",
+    "travel": "Prior written authorisation required for cultural or educational visits; ordinary independent visits are generally not permitted. Apply to illadesansimon.cultura@xunta.gal.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.cultura.gal/es/illadesansimon/visita",
+    "visitSourceLabel": "Official visitor information"
+  },
+  "483": {
+    "name": "Former Figueres Prison – Public Gardens",
+    "location": "Carrer de Sant Pau, 158, Figueres, Spain",
+    "desc": "Dalí was detained in Figueres in 1924 before transfer to Girona. The city’s former prison closed in 2014; new public gardens around the old building opened in 2026, while the interior awaits redevelopment. Photograph shows the 2012 exterior.",
+    "travel": "Public gardens open; regular interior tours not verified. Do not enter restricted areas.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://app.figueres.cat/noticiesapp/article/3",
+    "visitSourceLabel": "Official visitor information"
   }
 });

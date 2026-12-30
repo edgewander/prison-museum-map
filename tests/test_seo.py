@@ -192,7 +192,7 @@ assert set(entries) == expected_urls, ('sitemap mismatch', sorted(set(entries) -
 n_pairs = sum(1 for v in entries.values() if any(h == 'zh-CN' for h, _ in v) and any(h == 'en' for h, _ in v))
 n_zh_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['zh-CN', 'x-default'])
 n_en_only = sum(1 for v in entries.values() if [h for h, _ in v] == ['en', 'x-default'])
-assert (n_pairs, n_zh_only, n_en_only) == (974, 44, 38), (n_pairs, n_zh_only, n_en_only)
+assert (n_pairs, n_zh_only, n_en_only) == (1010, 44, 39), (n_pairs, n_zh_only, n_en_only)
 for stub in STUB_FILES:
     assert SITE + '/' + stub not in entries, stub
 assert not any('?' in u or '#' in u for u in entries), 'sitemap must contain clean canonical URLs only'
@@ -398,7 +398,7 @@ for stub, target in (('places/old-st-johns-county-jail.html', '/places/old-jail-
     h = read(stub)
     assert '<meta name="robots" content="noindex">' in h, stub
     assert f'content="0;url={target}"' in h and f"location.replace('{target}')" in h, stub
-assert len(IMAGES) == 269, len(IMAGES)
+assert len(IMAGES) == 286, len(IMAGES)
 for pid, dims in IMAGES.items():
     f = ROOT / 'assets' / 'places' / f'{pid}.webp'
     data = f.read_bytes()
@@ -511,10 +511,10 @@ for d in ('en/countries', 'en/cities'):
     for f in (ROOT / d).glob('*.html'):
         assert f'/en/{d.split("/")[1]}/{f.name}' in hub_links, ('guides index missing hub', f.name)
         hub_files.add(f.name)
-assert len(hub_files) == 30
+assert len(hub_files) == 31
 
 country_files = sorted(p.stem for p in (ROOT / 'en' / 'countries').glob('*.html'))
-assert len(country_files) == 19, country_files
+assert len(country_files) == 20, country_files
 for slug in country_files:
     rel = f'en/countries/{slug}.html'
     h = read(rel)
