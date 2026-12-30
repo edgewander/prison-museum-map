@@ -461,7 +461,25 @@ window.PLACE_PAGES = {
 "462": "/places/redruth-gaol.html",
 "463": "/places/old-alice-springs-gaol.html",
 "464": "/places/fannie-bay-gaol.html",
-"465": "/places/stuart-town-gaol.html"
+"465": "/places/stuart-town-gaol.html",
+"466": "/places/kotor-old-prison.html",
+"467": "/places/cetinje-bogdanov-kraj-prison.html",
+"468": "/places/barcelona-la-model.html",
+"469": "/places/girona-episcopal-prison.html",
+"470": "/places/castello-empuries-curia-preso.html",
+"471": "/places/figueres-sant-ferran-castle.html",
+"472": "/places/sort-freedom-trail-prison.html",
+"473": "/places/segovia-royal-prison-library.html",
+"474": "/places/segovia-la-carcel-arts.html",
+"475": "/places/pedraza-medieval-jail.html",
+"476": "/places/sepulveda-old-jail.html",
+"477": "/places/la-fresneda-jails.html",
+"478": "/places/murcia-carcel-vieja.html",
+"479": "/places/seville-royal-prison-site.html",
+"480": "/places/seville-san-jorge-castle.html",
+"481": "/places/haro-los-agustinos.html",
+"482": "/places/san-simon-prison-island.html",
+"483": "/places/figueres-old-prison.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -2190,7 +2208,7 @@ window.PLACE_INFO = {
 "country_en": "Spain",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site",
-"status": "unconfirmed"
+"status": "verified"
 },
 "195": {
 "zh": "阿尔巴尼亚·见证与记忆遗址博物馆",
@@ -4620,6 +4638,168 @@ window.PLACE_INFO = {
 "country_en": "Australia",
 "type_zh": "监狱博物馆",
 "type_en": "Prison museum",
+"status": "verified"
+},
+"466": {
+"zh": "科托尔老城旧监狱（创意中心）",
+"en": "Kotor Old Prison (Creative Hub)",
+"country_zh": "黑山",
+"country_en": "Montenegro",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"467": {
+"zh": "采蒂涅博格达诺夫克拉伊旧监狱",
+"en": "Bogdanov Kraj Old Prison, Cetinje",
+"country_zh": "黑山",
+"country_en": "Montenegro",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"468": {
+"zh": "巴塞罗那模范监狱",
+"en": "La Model Prison, Barcelona",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"469": {
+"zh": "赫罗纳艺术博物馆（主教宫监狱）",
+"en": "Girona Art Museum – Episcopal Prison",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"470": {
+"zh": "卡斯特略德恩普里耶斯中世纪法院与监狱博物馆",
+"en": "Cúria-Presó Medieval History Museum",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"471": {
+"zh": "菲格雷斯圣费兰城堡",
+"en": "Castell de Sant Ferran, Figueres",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"472": {
+"zh": "索尔特自由之路监狱博物馆",
+"en": "Presó-Museu Camí de la Llibertat, Sort",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"473": {
+"zh": "塞哥维亚皇家监狱（阅读之家）",
+"en": "Segovia Royal Prison – Casa de la Lectura",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"474": {
+"zh": "塞哥维亚旧监狱艺术中心",
+"en": "La Cárcel – Segovia Centro de Creación",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"475": {
+"zh": "佩德拉萨中世纪城镇监狱",
+"en": "Cárcel Medieval de la Villa, Pedraza",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"476": {
+"zh": "塞普尔韦达旧监狱解说中心",
+"en": "Centro de Interpretación de la Antigua Cárcel, Sepúlveda",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"477": {
+"zh": "拉弗雷斯内达双监狱",
+"en": "Cárceles de La Fresneda",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"478": {
+"zh": "穆尔西亚旧监狱当代文化中心",
+"en": "La Cárcel Vieja, Murcia",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"479": {
+"zh": "塞维利亚皇家监狱旧址（塞万提斯与两狱之间酒馆）",
+"en": "Royal Prison Site, Seville – Taberna Entrecárceles",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"480": {
+"zh": "塞维利亚圣乔治城堡遗址（宗教裁判所）",
+"en": "Castillo de San Jorge, Seville",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"481": {
+"zh": "哈罗洛斯阿古斯蒂诺斯监狱酒店",
+"en": "Eurostars Los Agustinos, Haro",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱住宿",
+"type_en": "Prison hotel & stay",
+"status": "verified"
+},
+"482": {
+"zh": "圣西蒙岛与圣安东岛监狱遗址",
+"en": "Illa de San Simón and Santo Antón Prison Site",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
+"status": "verified"
+},
+"483": {
+"zh": "菲格雷斯旧监狱（公共花园）",
+"en": "Former Figueres Prison – Public Gardens",
+"country_zh": "西班牙",
+"country_en": "Spain",
+"type_zh": "监狱旧址",
+"type_en": "Former prison site",
 "status": "verified"
 }
 };

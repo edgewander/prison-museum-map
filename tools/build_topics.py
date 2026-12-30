@@ -166,7 +166,7 @@ def body_museums(ctx):
         f'<p>Related: {link("/en/guides/prison-tourism-guide.html", "Prison Tourism Guide")} · '
         f'{link("/en/guides/former-prisons-you-can-visit.html", "Former Prisons You Can Visit")} · '
         f'{link("/en/guides/prison-architecture.html", "Prison Architecture")} · '
-        f'{link("/en/places.html", "All 458 places by country")}</p>'))
+        f'{link("/en/places.html", "All places by country")}</p>'))
     return ''.join(out), [233, 241, 43, 24, 138, 102]
 
 
@@ -399,6 +399,15 @@ GUIDES = {
 # --------------------------------------------------------------------------- countries
 
 COUNTRY_COPY = {
+    'spain': {
+        'h1': 'Prison Museums and Former Prisons in Spain',
+        'meta': 'Explore Spain through historic jails, La Model, former prisons converted into cultural spaces, the Inquisition, and San Simón.',
+        'paras': [
+            'Spain’s sites range from medieval town jails and the Episcopal prison in Girona to the radial La Model prison in Barcelona and the former prisons of Segovia and Murcia.',
+            'Some former prisons are museums, some are libraries or cultural centres, and one is now a hotel. Several locations are viewable only from outside, or require permission. Consult the individual place records for current visiting conditions.',
+        ],
+    },
+
     'united-states': {
         'h1': 'Prison Museums and Former Prisons in the United States',
         'meta': '49 prison museums, former penitentiaries and jail museums across the United States, from Eastern State and Alcatraz to county jails in the Midwest and South.',
@@ -681,7 +690,7 @@ def write_guide(slug, spec, ctx, cards_made):
         f'<p class="hub-lead">{esc(spec["lead"])}</p>'
         + body +
         related_guides_html(slug) +
-        f'<div class="stay-actions"><a href="/en/places.html">← All 458 places</a>'
+        f'<div class="stay-actions"><a href="/en/places.html">← All places</a>'
         f'<a href="/en/guides.html">All guides</a></div>'
     )
     html_out = page_shell(spec['title'], spec['meta'], share, main_html, crumbs, nodes)
@@ -714,7 +723,7 @@ def write_guides_index(ctx, cards_made):
         crumbs_html(crumbs) +
         '<p class="stay-eyebrow">Guides · Prison Planet</p>'
         '<h1>Prison Travel Guides</h1>'
-        '<p class="hub-lead">Seven editorial guides to prison travel, each built on the same 458-place catalogue: where to sleep in a former prison, which museums to prioritise, how prisons are designed, and how to visit with care.</p>'
+        '<p class="hub-lead">Seven editorial guides to prison travel, each built on the same global catalogue: where to sleep in a former prison, which museums to prioritise, how prisons are designed, and how to visit with care.</p>'
         '<h2>Theme guides</h2>'
         '<ul class="cards">' + ''.join(cards_html) + '</ul>'
         '<h2>Country guides</h2>'
@@ -723,7 +732,7 @@ def write_guides_index(ctx, cards_made):
         '<h2>City guides</h2>'
         '<p>Short guides to cities with at least two entries in the atlas.</p>'
         '<ul class="chip-row">' + city_chips + '</ul>'
-        '<div class="stay-actions"><a href="/en/places.html">← All 458 places</a><a href="/en/atlas.html">Open the map</a></div>'
+        '<div class="stay-actions"><a href="/en/places.html">← All places</a><a href="/en/atlas.html">Open the map</a></div>'
     )
     nodes = [
         {'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': title, 'description': meta,
@@ -769,7 +778,7 @@ def write_country(group, ctx, cards_made):
         '<ul class="chip-row">' +
         ''.join(f'<li><a href="/en/guides/{g}.html">{esc(GUIDE_TITLES[g][0])}</a></li>' for g in GUIDE_ORDER) +
         '</ul>' +
-        '<div class="stay-actions"><a href="/en/places.html">← All 458 places</a><a href="/en/places.html#country-' + slug + '">Directory entry</a></div>'
+        '<div class="stay-actions"><a href="/en/places.html">← All places</a><a href="/en/places.html#country-' + slug + '">Directory entry</a></div>'
     )
     nodes = [
         {'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': copy['h1'], 'description': meta,
@@ -820,7 +829,7 @@ def write_city(city, ctx, cards_made):
         (f'<li><a href="/en/countries/{country["slug"]}.html">{esc(country["en"])} guide</a></li>' if country['slug'] in ctx.hub_slugs else '') +
         ''.join(f'<li><a href="/en/cities/{c["slug"]}.html">{esc(c["name"])}</a></li>' for c in ctx.cities if c['slug'] != slug) +
         '</ul>' +
-        '<div class="stay-actions"><a href="/en/places.html">← All 458 places</a><a href="/en/guides.html">All guides</a></div>'
+        '<div class="stay-actions"><a href="/en/places.html">← All places</a><a href="/en/guides.html">All guides</a></div>'
     )
     nodes = [
         {'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': h1, 'description': meta,
