@@ -3321,5 +3321,23 @@ window.ATLAS_EN = Object.freeze({
     "visitChecked": "2026-12-30",
     "visitSource": "https://www.armaghbanbridgecraigavon.gov.uk/community-feedback-shapes-ambitious-hotel-mixed-use-vision-for-historic-armagh-gaol/",
     "visitSourceLabel": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  "460": {
+    "name": "Anamosa State Penitentiary Museum",
+    "location": "406 N High St, Anamosa, IA 52205",
+    "desc": "A museum outside the walls of the operating penitentiary interpreting Iowa's correctional history through archival photographs, quarrying and construction displays, a replica cell and memorabilia.",
+    "travel": "Seasonal opening Friday–Monday from Memorial Day weekend to the first Saturday in October; other dates by appointment. Confirm dates and fees with the museum.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.asphistory.com/museum",
+    "visitSourceLabel": "Anamosa State Penitentiary Historical Society"
+  },
+  "461": {
+    "name": "Grove Prison Museum",
+    "location": "104 Grove Road, Portland, Dorset",
+    "desc": "A volunteer-run museum founded by a retired prison officer, interpreting convict labour on Portland's breakwater and in its quarries and the site's later youth detention history.",
+    "travel": "Free entry, donations welcomed; email grove.prison.museum@gmail.com to arrange or confirm a visit date.",
+    "visitChecked": "2026-12-30",
+    "visitSource": "https://www.love-weymouth.co.uk/things_to_do/portland-1/attractions-places-to-visit/the-grove-prison-museum/",
+    "visitSourceLabel": "Love Weymouth"
   }
 });

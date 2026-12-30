@@ -455,7 +455,9 @@ window.PLACE_PAGES = {
 "456": "/places/old-police-cells-museum.html",
 "457": "/places/st-george-s-hall-court-cells.html",
 "458": "/places/st-neots-museum.html",
-"459": "/places/armagh-gaol.html"
+"459": "/places/armagh-gaol.html",
+"460": "/places/anamosa-state-penitentiary-museum.html",
+"461": "/places/grove-prison-museum.html"
 };
 window.PLACE_INFO = {
 "1": {
@@ -4560,6 +4562,24 @@ window.PLACE_INFO = {
 "country_en": "United Kingdom",
 "type_zh": "监狱旧址",
 "type_en": "Former prison site",
+"status": "verified"
+},
+"460": {
+"zh": "阿纳莫萨州立监狱博物馆",
+"en": "Anamosa State Penitentiary Museum",
+"country_zh": "美国",
+"country_en": "United States",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
+"status": "verified"
+},
+"461": {
+"zh": "格罗夫监狱博物馆",
+"en": "Grove Prison Museum",
+"country_zh": "英国",
+"country_en": "United Kingdom",
+"type_zh": "监狱博物馆",
+"type_en": "Prison museum",
 "status": "verified"
 }
 };

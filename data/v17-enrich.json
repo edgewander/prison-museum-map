@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-27",
+    "updated": "2026-12-30",
     "note": "V17 样板地点编辑资料。仅收录有公开资料可对照的内容；不确定处写明待核实。动态信息（票价、时间、房型、预约）以官方为准。"
   },
   "status": {
@@ -2602,6 +2602,34 @@
       "sourceLabel": {
         "zh": "阿马区政府公告",
         "en": "Armagh Borough Council"
+      }
+    },
+    "460": {
+      "status": "specific-days",
+      "checked": "2026-12-30",
+      "source": "https://www.asphistory.com/museum",
+      "sourceLabel": {
+        "zh": "阿纳莫萨监狱历史协会",
+        "en": "Anamosa State Penitentiary Historical Society"
+      },
+      "photoPending": true,
+      "note": {
+        "zh": "阵亡将士纪念日周末至10月首周六周五至周一季节开放，其他日期需预约；真实馆照尚待取得自由许可，照片待补。",
+        "en": "Seasonal opening Fri–Mon from Memorial Day weekend to the first Saturday in October, other dates by appointment. A freely licensed museum photo is pending."
+      }
+    },
+    "461": {
+      "status": "reservation",
+      "checked": "2026-12-30",
+      "source": "https://www.love-weymouth.co.uk/things_to_do/portland-1/attractions-places-to-visit/the-grove-prison-museum/",
+      "sourceLabel": {
+        "zh": "Love Weymouth 当地旅游信息",
+        "en": "Love Weymouth"
+      },
+      "photoPending": true,
+      "note": {
+        "zh": "免费入馆、欢迎捐款，需邮件向馆方确认参观日期；真实馆照尚待取得自由许可，照片待补。",
+        "en": "Free entry, donations welcomed; email the museum to confirm a visit date. A freely licensed museum photo is pending."
       }
     }
   }
