@@ -1,5 +1,35 @@
+# Yuwang Matrix — robots.txt
+# AI search / indexing crawlers: explicitly allowed.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Model-training crawlers: existing authorization policy unchanged (allowed).
+# Search visibility above is independent from these training preferences.
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: __usage_ai-training
+Allow: /
+
 User-agent: *
 Allow: /
-Disallow: /admin/
 
 Sitemap: https://map.prison-art.cn/sitemap.xml
