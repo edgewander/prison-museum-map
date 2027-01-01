@@ -1,0 +1,83 @@
+{
+  "as_of": "2027-01-01",
+  "record_count": 5,
+  "principle": "未提供或null均为未知，规划与实际分开，场址ID沿用R01；不做盲目评分",
+  "records": [
+    {
+      "site_id": "AP-0090",
+      "source_id": 90,
+      "name": "十字监狱",
+      "land_area_m2": 39000,
+      "gross_asset_area_m2": 41200,
+      "historical_cells": 960,
+      "typical_cell_m2": 8,
+      "original_capacity": 1150,
+      "public_space_net_m2": null,
+      "structural_condition": null,
+      "planned_room_sizes_m2": [
+        8,
+        16,
+        24
+      ],
+      "status": "2026开始修复；计划2031完成",
+      "evidence_type": "原始历史资料+开发商/政府公告（规划）",
+      "sources": [
+        "https://www.encspb.ru/object/2804022999?lc=ru",
+        "https://www.kommersant.ru/doc/8707186",
+        "https://finokrug.spb.ru/new/info/10394",
+        "https://spbinvestment.ru/ru/news/09-09-2026-investor-pristupil-k-restavracii-kompleksa-kresty",
+        "https://spb.vedomosti.ru/realty/news/2026/12/09/1419399-redevelopment-peterbursgkih-krestov-namereni-zavershit"
+      ]
+    },
+    {
+      "site_id": "AP-0182",
+      "source_id": 183,
+      "name": "Bodmin Jail",
+      "hotel_rooms": 70,
+      "cells_per_room": 3,
+      "building_condition_before": "破败",
+      "status": "已改造",
+      "sources": [
+        "https://www.arup.com/en-us/projects/bodmin-jail-hotel/"
+      ]
+    },
+    {
+      "site_id": "AP-0106",
+      "source_id": 106,
+      "name": "Wilmina",
+      "cells_per_room": null,
+      "conversion_method": "打通旧牢房成不同布局，保留原门；旧法院作文化空间",
+      "status": "2022完成",
+      "sources": [
+        "https://wilmina.org/about/",
+        "https://gruentuchernst.de/en/projects/p311/"
+      ]
+    },
+    {
+      "site_id": "AP-0078",
+      "source_id": 78,
+      "name": "Horsens",
+      "hostel_rooms": 22,
+      "hostel_beds": 55,
+      "conversion_method": "原监狱医院改青旅，共用卫浴，监舍作办公，院落作演出",
+      "status": "运营",
+      "sources": [
+        "https://www.faengslet.dk/en/experiences/accomodation/",
+        "https://www.faengslet.dk/en/about-faengslet/"
+      ]
+    },
+    {
+      "site_id": "AP-0166",
+      "source_id": 173,
+      "name": "Malmaison Oxford",
+      "cells_per_room": 3,
+      "reported_standard_cell_guestroom_min_m2": 17,
+      "conversion_method": "两间组成卧室，第三间作卫浴（原项目计划；后续报道证实三间组合）",
+      "status": "运营；17m²为2013报道",
+      "sources": [
+        "https://www.oxfordprison.co.uk/OxfordCastleBrochure.pdf#page=5",
+        "https://www.businesstraveller.com/tried-tested/hotel-check-malmaison-oxford/"
+      ]
+    }
+  ]
+}
