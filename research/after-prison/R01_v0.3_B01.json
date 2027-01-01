@@ -1,0 +1,673 @@
+[
+  {
+    "source_id": 5,
+    "decision": "待核",
+    "current_use": "农垦文化博物馆",
+    "evidence": "德令哈市政府介绍：以原德令哈农场场部为基础；未证实场部建筑曾直接承担监禁功能。2023获AAA景区。",
+    "source_urls": [
+      "https://www.delingha.gov.cn/city-documents/education",
+      "https://www.qhnews.com/newscenter/system/2023/09/03/030082705.shtml"
+    ],
+    "operator": "未知",
+    "confidence": "中",
+    "remaining": "需证农场场部与监禁设施关系",
+    "name": "德令哈农垦文化博物馆",
+    "country": "中国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 37,
+    "decision": "区域级/组合",
+    "current_use": "旧劳改岛遗址（地点待拆分）",
+    "evidence": "莫纳什大学出版社资料明确布鲁岛曾设政治拘禁营；原条目为整岛名称，未指向单一建筑或有运营主体场址。",
+    "source_urls": [
+      "https://publishing.monash.edu/product/buru-island/"
+    ],
+    "operator": "未知",
+    "confidence": "高（区域）",
+    "remaining": "细分原营区、具体遗存与当前用途",
+    "name": "布鲁岛",
+    "country": "印度尼西亚",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 42,
+    "decision": "关联非原址",
+    "current_use": "复制礼拜堂及历史博物馆",
+    "evidence": "新加坡国家文物局教学材料指出馆内礼拜堂为复制品，原礼拜堂迁澳大利亚；现博物馆为重建馆，监室亦复制。",
+    "source_urls": [
+      "https://www.heritage.sg/changichapelmuseum/-/media/ccm/ccmsec1.pdf#page=30",
+      "https://www.nhb.gov.sg/~/media/nhb/files/places/trails/world%20war%20ii/wwii-text.pdf#page=37",
+      "https://www.nca.gov.au/attractions/changi-chapel"
+    ],
+    "operator": "新加坡国家文物局相关馆",
+    "confidence": "高",
+    "remaining": "如要求同营区范围判定，另查馆地块在战时的用途；非原监舍利用",
+    "name": "新加坡樟宜礼拜堂与博物馆",
+    "country": "新加坡",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 46,
+    "decision": "关联非原址",
+    "current_use": "惩教历史博物馆（迁建至惩教署总部）",
+    "evidence": "泰国惩教署称旧馆位于Rommaninat公园，2015关闭，旧馆成为犯罪与司法博物馆；2023在暖武里惩教署总部开新馆。原条坐标与暖武里一致，不能直接计原曼谷监狱。",
+    "source_urls": [
+      "https://en.correct.go.th/opening-of-the-corrections-museum-new-learning-hub-of-history-of-punishment/",
+      "https://www.tourismthailand.org/Attraction/romaneenart-park"
+    ],
+    "operator": "泰国惩教署",
+    "confidence": "高",
+    "remaining": "另补曼谷原监狱公园及旧馆项目",
+    "name": "泰国惩教博物馆",
+    "country": "泰国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 47,
+    "decision": "关联非原址",
+    "current_use": "政治犯纪念展览，现开馆状态待核",
+    "evidence": "AAPP 2020年组织官方历史回顾明确在仰光、湄索办公室分别设馆；仰光馆并非旧监狱建筑。",
+    "source_urls": [
+      "https://aappb.org/wp-content/uploads/2020/05/20years-aapp-english-final-7apr2020.pdf#page=66"
+    ],
+    "operator": "Assistance Association for Political Prisoners (AAPP)",
+    "confidence": "高（地点）；低（现状态）",
+    "remaining": "复核2021年后开放状态",
+    "name": "缅甸“过去的记忆”博物馆",
+    "country": "缅甸",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 63,
+    "decision": "待核",
+    "current_use": "传统囚禁遗迹纪念物",
+    "evidence": "斯里兰卡考古文章援引1815年政府公报及当时医生记录指出国王被软禁在一座经布置的宅邸；现纪念物很可能为后来英军兵营岗亭，而官方文保标识仍称国王囚室。学术与官方叙述冲突，暂不计入原址转型。",
+    "source_urls": [
+      "https://www.archaeology.lk/truth-behind-the-prison-cell-of-the-last-king-in-colombo-fort-king-sri-wickrama-rajasingha/"
+    ],
+    "operator": "未知",
+    "confidence": "中",
+    "remaining": "独立核查1815年公报及文保部门档案，保留纪念物专题。",
+    "name": "Rajasinha Guard / King’s Prison Cell",
+    "country": "斯里兰卡",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 66,
+    "decision": "原址",
+    "current_use": "纪念馆/博物馆",
+    "evidence": "官方馆称2007年在原ALZHIR营区开放，原营运营1938—1953年；年接待超过4万（馆方公布、具体年度未给），多语言导览、线上虚拟参观。",
+    "source_urls": [
+      "https://alzhir.astanamuseums.kz/en",
+      "https://pamyatniki.astanamuseums.kz/en/objects/memorialno-muzeynyy-kompleks-pamyati-zhertv-politicheskih-re",
+      "https://astanamuseums.kz/en/about"
+    ],
+    "operator": "阿斯塔纳市政府联合博物馆管理机构（国家公共事业单位）",
+    "confidence": "高",
+    "remaining": "核实建筑原存程度、原始预算与现财务",
+    "name": "阿尔日尔博物馆",
+    "country": "哈萨克斯坦",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 67,
+    "decision": "原址",
+    "current_use": "纪念馆/博物馆（营区行政总部旧楼）",
+    "evidence": "馆方明确目前馆址为1935建原卡拉格行政总部，非监舍；2001—2011曾设于原雇员诊所；有原营区对象收费导览及档案复印。",
+    "source_urls": [
+      "https://www.karlagmuseum.kz/en",
+      "https://karlagmuseum.kz/en/history",
+      "https://karlagmuseum.kz/en/contacts"
+    ],
+    "operator": "卡拉格政治压迫受害者纪念博物馆（法人待核）",
+    "confidence": "高",
+    "remaining": "按原监狱设施/行政附属区分层统计；核资金、产权",
+    "name": "哈萨克斯坦·卡拉格博物馆",
+    "country": "哈萨克斯坦",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 68,
+    "decision": "原址",
+    "current_use": "停业/修缮待确认",
+    "evidence": "阿塞拜疆国家通讯社报道原兰卡兰堡垒圆塔曾作监狱，废置且不对游客开放；VisitSilkRoad称2006修复、曾引入画廊、目前关闭修复。",
+    "source_urls": [
+      "https://special.azertag.az/en/xeber/2050055",
+      "https://visitsilkroad.org/destination/round-tower/"
+    ],
+    "operator": "未知",
+    "confidence": "中",
+    "remaining": "最近开放/施工状态、产权及画廊运营需再核",
+    "name": "兰卡兰老监狱",
+    "country": "阿塞拜疆",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 77,
+    "decision": "原址",
+    "current_use": "纪念馆/博物馆（政治监禁地下室）",
+    "evidence": "边防署官方馆页及Trend报道，原国家安全部门政治拘禁地下室现为展馆；行政楼现仍由边防署使用。",
+    "source_urls": [
+      "https://dsx.gov.az/siyasi-repressiya-qurbanlari-muzeyi",
+      "https://www.trend.az/azerbaijan/politics/3132690.html"
+    ],
+    "operator": "阿塞拜疆国家边防署",
+    "confidence": "高",
+    "remaining": "区分原地下拘禁室与办公楼整体，核访问条件",
+    "name": "阿塞拜疆·政治压迫受害者博物馆",
+    "country": "阿塞拜疆",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 82,
+    "decision": "区域级/组合",
+    "current_use": "监禁遗址、墓地及纪念物分布",
+    "evidence": "纪念组织地点数据库提供沃库塔辖区不同营区、墓地独立条目；源记录整个城市/营区群，不能单独算一座建筑。",
+    "source_urls": [
+      "https://en.mapofmemory.org/11-04",
+      "https://en.mapofmemory.org/11-09",
+      "https://en.mapofmemory.org/11-06"
+    ],
+    "operator": "未知",
+    "confidence": "高（区域）",
+    "remaining": "细分具体遗址，标明现运营和接待主体",
+    "name": "沃库塔古拉格遗址",
+    "country": "俄罗斯",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 83,
+    "decision": "区域级/组合",
+    "current_use": "政治压迫博物馆（水塔）与古拉格遗产",
+    "evidence": "科米官方旅游页称因塔政治压迫博物馆位于1954年由囚犯建造的水塔（不是监舍）。城市范围营区须拆分。",
+    "source_urls": [
+      "https://tourism.rkomi.ru/en/about/cities/inta",
+      "https://museumkomi.ru/?page_id=803"
+    ],
+    "operator": "因塔地方志博物馆（具体场馆待核）",
+    "confidence": "高（区域）",
+    "remaining": "拆分水塔关联馆和具体监禁建筑",
+    "name": "因塔古拉格遗址",
+    "country": "俄罗斯",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 85,
+    "decision": "区域级/组合",
+    "current_use": "古拉格墓地与纪念点分布",
+    "evidence": "纪念组织数据库分列乌赫塔周边墓地及营区条目，原记录为城市范围，不能代表一处监狱转型。",
+    "source_urls": [
+      "https://en.mapofmemory.org/11-178",
+      "https://en.mapofmemory.org/11-181"
+    ],
+    "operator": "未知",
+    "confidence": "高（区域）",
+    "remaining": "逐个核实营区和纪念点场址",
+    "name": "乌赫塔古拉格遗址",
+    "country": "俄罗斯",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 87,
+    "decision": "原址",
+    "current_use": "遗址/废弃（旅游资源）",
+    "evidence": "马加丹地区旅游介绍确认布坦达劳改营原址残垣，介绍可参访；无博物馆或正式日常运营证据。",
+    "source_urls": [
+      "https://www.visitkolyma.ru/sights/lager-butugychag/"
+    ],
+    "operator": "未知",
+    "confidence": "高（遗址）",
+    "remaining": "核实产权、开放安全、正式管理主体",
+    "name": "布坦达营遗址",
+    "country": "俄罗斯",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 88,
+    "decision": "原址",
+    "current_use": "遗址/废弃",
+    "evidence": "古拉格史博物馆2014考察记录原Dneprovsky营地与矿区；纪念组织数据库另列原矿废址墓地；无常设运营证据。",
+    "source_urls": [
+      "https://gmig.gulagmemory.org/en/projects/ekspeditsii-muzeya/lager-dneprovskiy/",
+      "https://en.mapofmemory.org/49-12"
+    ],
+    "operator": "未知",
+    "confidence": "高（遗址）",
+    "remaining": "现时可达性、管理和安全待核",
+    "name": "杜涅普罗夫斯基营遗址",
+    "country": "俄罗斯",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 91,
+    "decision": "区域级/组合",
+    "current_use": "修道院建筑群博物馆",
+    "evidence": "馆方确认修道院建筑群为联邦国家预算文化机构。俄文历史论文证实17—19世纪其院内设有囚禁点；具体历史监禁建筑是否为现展厅待核。",
+    "source_urls": [
+      "https://kirmuseum.org/en/muzei",
+      "https://www.kirmuseum.org/en/muzeynie_kompleksi/ansambl_kirillo_belozerskogo_monastirya",
+      "https://vestnik43.ru/belova"
+    ],
+    "operator": "Kirillo-Belozersky Historical Architectural and Art Museum-Reserve",
+    "confidence": "中",
+    "remaining": "分离修道院整体与监禁建筑",
+    "name": "基里洛- 别洛泽尔斯基修道院博物馆",
+    "country": "俄罗斯",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 96,
+    "decision": "区域级/组合",
+    "current_use": "修道院、古拉格纪念遗址及世界遗产",
+    "evidence": "UNESCO确认群岛内有1923—1939年特殊囚禁营的纪念建筑并修复；世界遗产范围含多岛修道院、自然、遗址，不能统一为单一转型建筑。",
+    "source_urls": [
+      "https://whc.unesco.org/en/list/0632/"
+    ],
+    "operator": "未知",
+    "confidence": "高",
+    "remaining": "逐项分拆监狱内部建筑、历史展、宗教和遗址运营主体",
+    "name": "俄罗斯·索洛韦茨基修道院",
+    "country": "俄罗斯",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 99,
+    "decision": "原址",
+    "current_use": "改造中/规划艺术设计工作室（尚未开业）",
+    "evidence": "冰岛公共广播RÚV 2026年11月25日报道：1872旧狱2016关闭，公开产权公司Storð已装修六年，计划2027年2月艺术匠人进驻旧牢室；行业协会公告拟有工作坊、商店、多功能文化空间。",
+    "source_urls": [
+      "https://www.ruv.is/frettir/menning-og-daegurmal/2026-11-25-mikill-ahugi-a-ad-komast-i-fangaklefa-493701",
+      "https://www.handverkoghonnun.is/is/frettir/category/1/kynning-a-vinnustofum-og-framtid-hegningarhussins"
+    ],
+    "operator": "Storð（修缮）；艺术设计项目经营者待核",
+    "confidence": "高",
+    "remaining": "尚无开业证据，2027年2月后查实际执行",
+    "name": "冰岛·赫宁加胡斯监狱博物馆",
+    "country": "冰岛",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 100,
+    "decision": "现役",
+    "current_use": "惩教历史博物馆（现役监狱附属）",
+    "evidence": "匈牙利惩教署说明馆位于Sátoraljaújhely现役监狱旁；2026组织细则列维护者为该监狱。现馆是否旧牢房未证实，不能计关闭转型。",
+    "source_urls": [
+      "https://www.bv.gov.hu/en/node/1901",
+      "https://bv.gov.hu/hu/intezetek/satoraljaujhely/tortenet",
+      "https://www.bv.gov.hu/sites/default/files/felhasznalok/satoraljaujhely/2026/05/szmsz_satoraljaujhely_2026.pdf#page=63"
+    ],
+    "operator": "Sátoraljaújhely Strict and Medium Regime Prison",
+    "confidence": "高",
+    "remaining": "校正坐标；核具体展馆建筑史",
+    "name": "匈牙利·监狱服务博物馆",
+    "country": "匈牙利",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 101,
+    "decision": "现役",
+    "current_use": "监狱附属博物馆/酒店",
+    "evidence": "Hotel Srem官网提供博物馆陈列及住客免费；Vreme报道馆属于Sremska Mitrovica惩教院，酒店也属于监狱。",
+    "source_urls": [
+      "https://hotelsrem.rs/en/muzej/",
+      "https://vreme.com/vesti/muzej-u-zatvoru-zapecacene-sudbine/"
+    ],
+    "operator": "Sremska Mitrovica惩教院及Hotel Srem（关系以报道为准）",
+    "confidence": "高",
+    "remaining": "补具体馆址、现役设施与公众区分；另作为现役开放案例",
+    "name": "塞尔维亚·斯雷姆斯卡米特罗维察监狱博物馆",
+    "country": "塞尔维亚",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 129,
+    "decision": "区域级/组合",
+    "current_use": "新喀里多尼亚流放遗址群",
+    "evidence": "官方旅游网站确认Nouville原监狱建筑有历史导览、剧院、大学法律经济学院等；此记录坐标指岛域，非Nouville单一场址。",
+    "source_urls": [
+      "https://www.newcaledonia.travel/activities/cultures/heritage/",
+      "https://www.sudtourisme.nc/en/plan-your-trip/what-to-do-in-the-southern-province/culture-and-heritage/historical-site-of-ile-nou-nouville-former-prison-noumea-en-2772491/",
+      "https://www.creipac.nc/en/the-historical-site/"
+    ],
+    "operator": "Nouville导览由Témoignage d'un Passé协会组织，其他分区不同",
+    "confidence": "高",
+    "remaining": "拆分主监狱、剧院、大学、CREIPAC等并去重",
+    "name": "新喀里多尼亚监狱",
+    "country": "法国（新喀里多尼亚）",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 130,
+    "decision": "区域级/组合",
+    "current_use": "三岛流放监禁遗址群及自然保护区",
+    "evidence": "CNES与区域自然保护机构资料表明群岛原有流放监禁系统，保护区范围涉及63公顷与原管理者宅邸；三岛历史建筑分散。文化财产数据库另列CNES产权，不应与自然保护区范围混淆。",
+    "source_urls": [
+      "https://cnes.fr/geoimage/iles-salut",
+      "https://www.cen-guyane.org/les-espaces-naturels-geres-de-guyane/domaines-du-conservatoire-du-littoral-menu/iles-du-salut/",
+      "https://pop.culture.gouv.fr/notice/merimee/PA00105905",
+      "https://pop.culture.gouv.fr/notice/merimee/PA00105898"
+    ],
+    "operator": "保护区：AGAMIS协会、CNES；63公顷与原管理者宅邸为Conservatoire du Littoral所有",
+    "confidence": "高",
+    "remaining": "按岛、场址、产权和用途细分，核旅馆博物馆经营",
+    "name": "救赎群岛",
+    "country": "法国（法属圭亚那）",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 372,
+    "decision": "现役局部",
+    "current_use": "旧门房纪念馆",
+    "evidence": "1987设馆，监狱仍在运营",
+    "source_urls": [
+      "https://fuhlsbuettel.gedenkstaetten-hamburg.de/en/"
+    ],
+    "operator": "Stiftung Hamburger Gedenkstätten und Lernorte",
+    "confidence": "高",
+    "remaining": "独立门房，不计完整关闭场址",
+    "name": "福尔斯比特尔监狱纪念馆",
+    "country": "德国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 377,
+    "decision": "原址",
+    "current_use": "少年教养机构纪念馆",
+    "evidence": "官网确认历史原址，历史政治教育",
+    "source_urls": [
+      "https://www.jugendwerkhof-torgau.de/historischer-ort/gedenkstaette/"
+    ],
+    "operator": "未知",
+    "confidence": "高",
+    "remaining": "属少年教养机构，单列",
+    "name": "托尔高封闭式少年劳动教养机构纪念馆",
+    "country": "德国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 389,
+    "decision": "原址局部",
+    "current_use": "大学学生监狱历史参观",
+    "evidence": "大学馆藏页面称历史学生监狱为参观景点",
+    "source_urls": [
+      "https://www.heicollections.uni-heidelberg.de/en/museums-collections/the-student-karzer"
+    ],
+    "operator": "海德堡大学",
+    "confidence": "高",
+    "remaining": "历史院校纪律拘禁，独立分层",
+    "name": "海德堡大学学生监狱",
+    "country": "德国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 393,
+    "decision": "关联非原址",
+    "current_use": "法院司法博物馆",
+    "evidence": "法院阁楼布展，有历史狱室陈设，原建筑为市政和学校用途，未证明展厅为原狱室",
+    "source_urls": [
+      "https://gerichtsmuseum.com/?page_id=47"
+    ],
+    "operator": "未知",
+    "confidence": "中",
+    "remaining": "若原狱室原址证据出现可复核",
+    "name": "巴特弗雷德堡司法博物馆",
+    "country": "德国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 416,
+    "decision": "待核",
+    "current_use": "保存旧拘留所建筑",
+    "evidence": "政府遗产登记确认1914旧拘留所，现处博物馆园区；迁建与否待核",
+    "source_urls": [
+      "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=25568"
+    ],
+    "operator": "未知",
+    "confidence": "中",
+    "remaining": "旧址坐标及开放情况",
+    "name": "范德胡夫博物馆默里住宅与监狱",
+    "country": "加拿大",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 417,
+    "decision": "待核",
+    "current_use": "博物馆历史建筑展",
+    "evidence": "馆方展示1910警察营房与监狱，季节开放；是否迁移待核",
+    "source_urls": [
+      "https://www.fsjmuseum.com/heritage-buildings-outdoor-equipment/"
+    ],
+    "operator": "North Peace Historical Society（馆方）",
+    "confidence": "中",
+    "remaining": "建筑原址",
+    "name": "圣约翰堡北和平博物馆旧警察营房与监狱",
+    "country": "加拿大",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 422,
+    "decision": "区域级/组合",
+    "current_use": "两个历史拘禁遗址",
+    "evidence": "市府记载两处历史拘禁地点，旅游协会记载诗碑；不计为单座完整建筑",
+    "source_urls": [
+      "https://www.city.hagi.lg.jp/soshiki/5/h9352.html",
+      "https://www.hagishi.com/search/detail.php?d=100004"
+    ],
+    "operator": "未知",
+    "confidence": "高",
+    "remaining": "拆分建筑与地址，遗存详查",
+    "name": "野山狱与岩仓狱遗址",
+    "country": "日本",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 427,
+    "decision": "原址",
+    "current_use": "活动场地；酒店住宅属规划",
+    "evidence": "场地方列活动、会议、展览；市府规划文件拟50住宅及137间酒店房，未证实已建",
+    "source_urls": [
+      "https://koepelgevangenisarnhem.nl/contact",
+      "https://arnhem.bestuurlijkeinformatie.nl/Document/View/7c45a153-48cc-4cdd-9171-69cb2fe5120b#page=1"
+    ],
+    "operator": "未知",
+    "confidence": "高",
+    "remaining": "土地和实际经营者、投资核查",
+    "name": "阿纳姆圆顶监狱",
+    "country": "荷兰",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 428,
+    "decision": "原址",
+    "current_use": "临时办公出租；综合开发方案受阻",
+    "evidence": "VPS网站列临时空间租赁及2022购地；地方媒体报道市府终止与开发商合作，未来用途待定",
+    "source_urls": [
+      "https://futuredome.nl/",
+      "https://www.omroepbrabant.nl/nieuws/6039655/breda-zet-streep-door-plannen-ontwikkelaar-voor-koepel"
+    ],
+    "operator": "VPS（临时管理）；Koepel Development（2022购地）",
+    "confidence": "中",
+    "remaining": "开发终止原因及现产权需市府文件",
+    "name": "布雷达圆顶监狱",
+    "country": "荷兰",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 431,
+    "decision": "原址局部",
+    "current_use": "历史地牢导览",
+    "evidence": "旅游局提供旧市政厅17世纪地牢导览及影片",
+    "source_urls": [
+      "https://visitgroenlo.nl/instap-kerkerbezichtiging"
+    ],
+    "operator": "VVV Inspiratiepunt Groenlo（预约）",
+    "confidence": "高",
+    "remaining": "法院/市政拘禁子空间",
+    "name": "格罗恩洛市政厅地下监狱",
+    "country": "荷兰",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 438,
+    "decision": "原址局部",
+    "current_use": "大学历史拘禁室，有限开放",
+    "evidence": "大学档案馆负责，年度遗产开放日可参观，平日少开放",
+    "source_urls": [
+      "https://www.uni-marburg.de/de/uniarchiv/karzer"
+    ],
+    "operator": "马尔堡大学档案馆",
+    "confidence": "高",
+    "remaining": "院校拘禁单列",
+    "name": "马尔堡大学学生监狱",
+    "country": "德国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 439,
+    "decision": "关联非原址",
+    "current_use": "惩教学校专题博物馆",
+    "evidence": "官方称1999年在惩教学校场地建立，狱室布置历史陈设",
+    "source_urls": [
+      "https://jvswt.justiz.rlp.de/wir-ueber-uns-1"
+    ],
+    "operator": "莱茵兰-普法尔茨惩教学校",
+    "confidence": "高",
+    "remaining": "不是关闭监狱再利用",
+    "name": "维特利希监狱博物馆",
+    "country": "德国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 444,
+    "decision": "异地迁建",
+    "current_use": "博物馆历史狱舍",
+    "evidence": "馆方证实1890建于Castleton，1953整体迁移",
+    "source_urls": [
+      "https://shelburnemuseum.org/collection/jail/"
+    ],
+    "operator": "Shelburne Museum",
+    "confidence": "高",
+    "remaining": "迁建专题",
+    "name": "卡斯尔顿监狱（谢尔本博物馆）",
+    "country": "美国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 456,
+    "decision": "原址局部",
+    "current_use": "旧警察拘留室博物馆",
+    "evidence": "官页提供公共及私导览；私导览暂停至2027-02-05，旧简介仍称关闭，最新开放需核",
+    "source_urls": [
+      "https://www.oldpolicecellsmuseum.com/",
+      "https://www.oldpolicecellsmuseum.com/tours-at-opcm"
+    ],
+    "operator": "未知",
+    "confidence": "高",
+    "remaining": "开放状态不可用旧描述直接判定",
+    "name": "布莱顿旧警察拘留室博物馆",
+    "country": "英国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 457,
+    "decision": "原址局部",
+    "current_use": "法院拘留室导览",
+    "evidence": "市政场馆网站列法院和地下牢房主题导览",
+    "source_urls": [
+      "https://liverpoolcityhalls.co.uk/events/event/the-clink-and-the-court-tour/"
+    ],
+    "operator": "Liverpool City Halls（导览）",
+    "confidence": "高",
+    "remaining": "法院空间单列",
+    "name": "利物浦圣乔治大厅（法院拘留室）",
+    "country": "英国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 458,
+    "decision": "原址局部",
+    "current_use": "地方博物馆含拘留室",
+    "evidence": "馆方1995开馆，使用旧警局及法院，保留原20世纪拘留室",
+    "source_urls": [
+      "https://www.stneotsmuseum.org.uk/about/"
+    ],
+    "operator": "St Neots Museum",
+    "confidence": "高",
+    "remaining": "地方史展与原牢房单列",
+    "name": "圣尼奥茨博物馆（旧警察局）",
+    "country": "英国",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 469,
+    "decision": "原址局部",
+    "current_use": "主教宫艺术博物馆内监禁塔",
+    "evidence": "加泰地方政府介绍主教宫中原神职人员监禁室，保留狱中涂写",
+    "source_urls": [
+      "https://visitmuseum.gencat.cat/en/museum/museu-d-art-de-girona/object/la-preso",
+      "https://museuart.cat/en/visit-plan/"
+    ],
+    "operator": "Museu d'Art de Girona",
+    "confidence": "高",
+    "remaining": "只为宫殿内历史监禁空间",
+    "name": "赫罗纳艺术博物馆（主教宫监狱）",
+    "country": "西班牙",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  },
+  {
+    "source_id": 477,
+    "decision": "区域级/组合",
+    "current_use": "两座旧牢房导览",
+    "evidence": "区域旅游局列主街及市政厅两处历史牢房，提供导览与单处门票",
+    "source_urls": [
+      "https://matarranyaturismo.es/la-fresneda-carcel"
+    ],
+    "operator": "地方旅游办公室（预约）",
+    "confidence": "高",
+    "remaining": "拆分两个子地点，避免重复",
+    "name": "拉弗雷斯内达双监狱",
+    "country": "西班牙",
+    "prior_scope": "待核实是否属于原址转型",
+    "review_date": "2027-01-01"
+  }
+]
